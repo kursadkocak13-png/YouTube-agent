@@ -3,7 +3,7 @@ import sys,json,subprocess,importlib,glob,numpy as np,cairo,soundfile as sf
 from multiprocessing import Pool
 sys.path.insert(0,__file__.rsplit('/',1)[0])
 from anim_lib import *
-MODE,EPM,SEGF,VOICE,FR,OUT=sys.argv[1:7]; FPS=30; TAIL=1.2
+MODE,EPM,SEGF,VOICE,FR,OUT=sys.argv[1:7]; FPS=int(__import__('os').environ.get('FPS',30)); TAIL=1.2
 ep=importlib.import_module(EPM); SEG=json.load(open(SEGF)); voice,sr=sf.read(VOICE); TOTAL=len(voice)/sr+TAIL
 PLAN=ep.plan(SEG,TOTAL)
 import os

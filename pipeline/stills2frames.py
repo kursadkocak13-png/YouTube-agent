@@ -10,7 +10,7 @@ def depth(im):
     x=np.asarray(im.resize((518,518),Image.BICUBIC),np.float32)/255.0; x=(x-[0.485,0.456,0.406])/[0.229,0.224,0.225]
     d=sess.run(None,{inp:x.transpose(2,0,1)[None].astype(np.float32)})[0][0]; lo,hi=np.percentile(d,[2,98]); d=np.clip((d-lo)/(hi-lo+1e-6),0,1)
     return np.asarray(Image.fromarray((d*255).astype(np.uint8)).resize(im.size,Image.BICUBIC).filter(ImageFilter.GaussianBlur(4)),np.float32)/255
-import map_anim
+import map_anim, fx
 D={}
 for p in P:
     if p['set']=='map':
@@ -31,7 +31,10 @@ def shot_frame(p,t):
     z0,z1,x0,x1=MOVES[p.get('move','push')]; z=z0+(z1-z0)*q; cx=0.5+x0+(x1-x0)*q; cy=0.5-(0.03*q if p.get('move')=='rise' else 0)
     bx=(cx+nx/z)*OW; by=(cy+ny/z)*OH; dd=bil(d,bx,by)
     par=(q-0.5)*0.018; sx=bx+par*OW*(dd-0.5)*(-1 if x1<x0 else 1) - nx*OW/z*0.05*q*dd; sy=by-ny*OH/z*0.05*q*dd
+    if p.get('fx')=='flag': dx,dy=fx.wave_flag(img,t,p['set']); sx=sx+bil(dx,bx,by); sy=sy+bil(dy,bx,by)
     fr=bil(img,sx,sy)
+    if p.get('fx')=='jet': fr=fx.jet_shot(fr,t,dur,p['cutout'])
+    if p.get('fx')=='smoke': fr=fx.rising_smoke(fr,t,p['points'])
     if p.get('flicker'): fr=fr*(1+0.04*np.sin(t*13)*np.sin(t*5.3))
     if p.get('dust',True):        # sunlit dust motes drifting in front of the lens
         for i,(a,b,s,o) in enumerate(DUST):

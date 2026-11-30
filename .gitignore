@@ -1,0 +1,14 @@
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.png
+*.jpg
+*.onnx
+*.safetensors
+*.pt
+__pycache__/
+node_modules/
+package-lock.json
+pipeline/3d/package.json
+frames*/

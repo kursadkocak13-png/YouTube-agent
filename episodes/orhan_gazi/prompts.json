@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "1326, early Ottoman army camp outside the stone walls of medieval Bursa city on a hill, snowy Uludag mountain behind, red tents and banners, cavalry on horses, soldiers in white turbans and kaftans, campfire smoke, crowds of people"
+ },
+ {
+  "name": "s1",
+  "seed": 11,
+  "prompt": "Orhan Ghazi, early Ottoman ruler, bearded man in white turban and red fur-trimmed kaftan, standing on a hill, looking over medieval Bursa city below, banners in the wind"
+ },
+ {
+  "name": "s2",
+  "seed": 21,
+  "prompt": "14th century Ottoman Bursa, small town of low wooden houses with red tiled roofs, stone domed mosque with one minaret, open market with merchants, people in turbans, donkeys, dirt road, no tall buildings"
+ },
+ {
+  "name": "s3",
+  "seed": 8,
+  "prompt": "close-up of small silver medieval coins on a wooden table in a mint workshop, craftsman hammer striking a coin, candlelight, sparks"
+ },
+ {
+  "name": "s5",
+  "seed": 9,
+  "prompt": "14th century medieval Bursa town at dusk, low wooden houses with tiled roofs, oil lamps glowing, stone castle walls on a hill, small domed mosque, snowy Uludag mountain behind, purple twilight sky, no modern buildings"
+ },
+ {
+  "name": "parch",
+  "seed": 2,
+  "prompt": "blank aged parchment paper texture, empty old map paper, stained, top-down, no text"
+ }
+]

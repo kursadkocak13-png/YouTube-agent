@@ -3,6 +3,7 @@
 # ffmpeg motion-interpolates them to full rate, then entries are laid on the timeline with short crossfades.
 import sys, json, os, glob, subprocess, numpy as np
 from PIL import Image
+import film_grade
 PLAN,CG,OUT=sys.argv[1:4]; FPS=int(sys.argv[4]) if len(sys.argv)>4 else 24; P=json.load(open(PLAN)); os.makedirs(OUT,exist_ok=True)
 clips={}
 for p in P:
@@ -21,5 +22,6 @@ for f in range(N):
     t=f/FPS; k=next((j for j,p in enumerate(P) if p['start']<=t<p['end']),len(P)-1); fr=get(P[k],t)
     if k+1<len(P) and t>P[k]['end']-XF and P[k+1]['set']!=P[k]['set']:
         w=(t-(P[k]['end']-XF))/XF; w=w*w*(3-2*w); fr=fr*(1-w)+get(P[k+1],t)*w
+    if os.environ.get('GRADE','1')=='1': fr=film_grade.grade(fr,f)
     Image.fromarray(fr.astype(np.uint8)).save(f"{OUT}/f{f:05d}.png",compress_level=1)
 print("timeline frames",N)

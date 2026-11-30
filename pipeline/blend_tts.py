@@ -1,4 +1,4 @@
-# cb_blend.py <user_ref.wav> <app_ref.wav> <mix_prompt.wav> <wUser> <text.txt> <out_prefix>
+# blend_tts.py <user_ref.wav> <app_ref.wav[,app2.wav,...]> <mix_prompt.wav> <wUser> <text.txt> <out_prefix>
 # Blends two voices: speaker embeddings (T3 + S3Gen x-vector) mixed by weight; acoustic prompt = user 6s + app 4s.
 import sys, os, json, re, difflib, torch, numpy as np, soundfile as sf, librosa
 import torch.nn.functional as F
@@ -9,7 +9,9 @@ ur,ar,mr,wu,txt,out=sys.argv[1:7]; wu=float(wu)
 EX=float(os.environ.get("EXAG",0.68)); CFG=float(os.environ.get("CFG",0.38)); TEMP=float(os.environ.get("CB_TEMP",0.75)); MINR=float(os.environ.get("MINR",0.96))
 m=ChatterboxMultilingualTTS.from_pretrained(device="cpu"); sr=m.sr
 def conds(p): m.prepare_conditionals(p,exaggeration=EX); return m.conds
-U=conds(ur); A=conds(ar); X=conds(mr)
+U=conds(ur); AL=[conds(a) for a in ar.split(',')]; X=conds(mr)
+class _A: pass
+A=_A(); A.t3=_A(); A.t3.speaker_emb=torch.stack([c.t3.speaker_emb for c in AL]).mean(0); A.gen={'embedding':torch.stack([c.gen['embedding'] for c in AL]).mean(0)}
 def mix(a,b): v=wu*a+(1-wu)*b; return v*(a.norm()*wu+b.norm()*(1-wu))/v.norm()
 X.t3=T3Cond(speaker_emb=mix(U.t3.speaker_emb,A.t3.speaker_emb),cond_prompt_speech_tokens=X.t3.cond_prompt_speech_tokens,emotion_adv=EX*torch.ones(1,1,1))
 X.gen['embedding']=mix(U.gen['embedding'],A.gen['embedding']); m.conds=X

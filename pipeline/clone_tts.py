@@ -18,15 +18,20 @@ parts=[];segs=[];t=0.0
 for i,l in enumerate([l.strip() for l in open(txt) if l.strip()]):
     text,_,g=l.partition("|"); g=float(g) if g else 0.45
     best=None
-    for seed in (7,11,23,42):
+    import os
+    has_num=bool(re.search(r"\d|\b(bin|yüz|on|yirmi|otuz|kırk|elli|altmış|yetmiş|seksen|doksan)\b",text.lower()))
+    seeds=(7,11,23,42,5,17,29,61)[:int(os.environ.get("TAKES",4))+(3 if has_num else 0)]
+    for seed in seeds:
         torch.manual_seed(seed); w=m.generate(text,language_id="tr",audio_prompt_path=ref,exaggeration=float(__import__("os").environ.get("EXAG",0.5)),cfg_weight=float(__import__("os").environ.get("CFG",0.5)),temperature=float(__import__("os").environ.get("CB_TEMP",0.7)))[0].numpy()
         nz=np.where(np.abs(w)>0.01)[0]; w=w[max(0,nz[0]-240):nz[-1]+1200]
-        hyp=' '.join(s.text for s in W.transcribe(librosa.resample(w,orig_sr=sr,target_sr=16000),language="tr",beam_size=5)[0])
+        sg=list(W.transcribe(librosa.resample(w,orig_sr=sr,target_sr=16000),language="tr",beam_size=5)[0])
+        hyp=' '.join(x.text for x in sg); lp=float(np.mean([x.avg_logprob for x in sg])) if sg else -2
         r=difflib.SequenceMatcher(None,key(text),key(hyp)).ratio()
-        print(f"{i} seed{seed} ratio={r:.2f} | {hyp.strip()}",flush=True)
-        if best is None or r>best[0]: best=(r,w)
-        if r>=float(__import__("os").environ.get("MINR",0.9)): break
-    w=best[1]
+        sc=r+0.25*lp   # accuracy + Whisper confidence: garbled / warbly takes score low on confidence
+        print(f"{i} seed{seed} ratio={r:.2f} lp={lp:.2f} score={sc:.3f} | {hyp.strip()}",flush=True)
+        if best is None or sc>best[0]: best=(sc,w)
+        if not has_num and r>=float(os.environ.get("MINR",0.9)) and lp>-0.25: break
+    w=best[1]; print(f'{i} chose score={best[0]:.3f}',flush=True)
     if i: parts.append(np.zeros(int(g*sr),np.float32)); t+=g
     segs.append(dict(text=text,start=round(t,3),end=round(t+len(w)/sr,3))); parts.append(w); t+=len(w)/sr
 sf.write(out+".wav",np.concatenate(parts),sr); json.dump(segs,open(out+".json","w"),ensure_ascii=False,indent=1); print("total",round(t,2))

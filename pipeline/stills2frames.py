@@ -14,7 +14,7 @@ import map_anim
 D={}
 for p in P:
     if p['set']=='map':
-        bg=np.asarray(Image.open(f"{SHOTS}/parch.png").convert('RGB').resize((OW,OH),Image.LANCZOS),np.uint8); D['map']=(bg,None); continue
+        bg=np.asarray(Image.open(f"{SHOTS}/parch.png" if os.path.exists(f"{SHOTS}/parch.png") else f"{SHOTS}/map.png").convert('RGB').resize((OW,OH),Image.LANCZOS),np.uint8); D['map']=(bg,None); continue
     if p['set'] not in D:
         im=Image.open(f"{SHOTS}/{p['set']}.png").convert("RGB").resize((OW,OH),Image.LANCZOS); D[p['set']]=(np.asarray(im,np.float32),depth(im))
 def bil(a,x,y):
@@ -26,7 +26,7 @@ ease=lambda t: t*t*(3-2*t)
 MOVES={"push":(1.04,1.16,0,0),"pull":(1.18,1.05,0,0),"panL":(1.12,1.14,0.04,-0.04),"panR":(1.12,1.14,-0.04,0.04),"rise":(1.10,1.16,0,0)}
 rng=np.random.default_rng(1); DUST=rng.random((70,4))
 def shot_frame(p,t):
-    if p['set']=='map': return map_anim.render(t,p['end']-p['start'],D['map'][0])
+    if p['set']=='map': return (map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0])
     img,d=D[p['set']]; dur=p['end']-p['start']; q=ease(min(1,max(0,t/dur)))
     z0,z1,x0,x1=MOVES[p.get('move','push')]; z=z0+(z1-z0)*q; cx=0.5+x0+(x1-x0)*q; cy=0.5-(0.03*q if p.get('move')=='rise' else 0)
     bx=(cx+nx/z)*OW; by=(cy+ny/z)*OH; dd=bil(d,bx,by)

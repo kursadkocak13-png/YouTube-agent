@@ -43,3 +43,33 @@ def render(t,d,bg):
             r=22 if i%2==0 else 9; ang=i*math.pi/5; (c.move_to if i==0 else c.line_to)(r*math.cos(ang),r*math.sin(ang))
         c.close_path(); c.fill(); c.restore(); label(c,"BAŞKENT · 1326",bx-95,by+62,28,(0.55,0.05,0.05),a)
     arr=np.ndarray((H,W,4),np.uint8,surf.get_data()); return arr[:,:,[2,1,0]].astype(np.float32)
+
+# ---- Cyprus 1964: flight route from Anatolia to Erenköy ----
+CY=[(32.27,35.09),(32.45,35.20),(32.62,35.18),(32.80,35.17),(32.95,35.38),(33.30,35.35),(33.70,35.36),(33.95,35.45),(34.30,35.55),(34.58,35.69),(34.25,35.45),(33.95,35.30),(33.92,35.05),(33.70,34.97),(33.30,34.70),(33.02,34.56),(32.75,34.65),(32.45,34.75),(32.30,34.90),(32.27,35.09)]
+TR_COAST=[(30.6,37.6),(30.6,36.88),(31.0,36.85),(31.5,36.65),(32.0,36.52),(32.5,36.12),(32.83,36.05),(33.3,36.15),(33.7,36.2),(34.1,36.33),(34.6,36.78),(35.0,36.75),(35.6,36.65),(35.8,37.6)]
+def render_cyprus(t,d,bg):
+    global LON0,LON1,LAT0,LAT1
+    save=(LON0,LON1,LAT0,LAT1); LON0,LON1,LAT0,LAT1=31.0,35.2,34.3,37.6
+    surf=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H); c=cairo.Context(surf)
+    img=np.zeros((H,W,4),np.uint8); img[...,2]=bg[...,0]; img[...,1]=bg[...,1]; img[...,0]=bg[...,2]
+    c.set_source_surface(cairo.ImageSurface.create_for_data(img,cairo.FORMAT_RGB24,W,H)); c.paint()
+    z=1+0.05*ease(t/d); c.translate(W/2,H/2); c.scale(z,z); c.translate(-W/2,-H/2)
+    # sea tint over the whole map, then land shapes
+    c.set_source_rgba(0.42,0.55,0.6,0.35); c.rectangle(0,300,W,660); c.fill()
+    poly(c,TR_COAST,(0.86,0.78,0.6,0.85)); poly(c,CY,(0.86,0.78,0.6,0.9))
+    label(c,"ANADOLU",*P(32.4,37.1),30,(0.3,0.18,0.08),0.9); label(c,"KIBRIS",*P(33.2,35.05),30,(0.3,0.18,0.08),0.9)
+    label(c,"AKDENİZ",*P(31.3,35.6),26,(0.2,0.3,0.35),0.8,False)
+    ex,ey=P(32.62,35.17); sx,sy=P(32.0,37.6)
+    g=ease((t-0.3)/(d*0.75))
+    c.set_source_rgba(0.55,0.05,0.05,0.95); c.set_line_width(5); c.set_dash([16,10])
+    cx,cy=sx+(ex-sx)*g,sy+(ey-sy)*g; c.move_to(sx,sy); c.line_to(cx,cy); c.stroke(); c.set_dash([])
+    if 0<g<1:   # jet marker
+        ang=math.atan2(ey-sy,ex-sx); c.save(); c.translate(cx,cy); c.rotate(ang); c.set_source_rgba(0.15,0.1,0.08,1)
+        c.move_to(16,0); c.line_to(-12,-11); c.line_to(-6,0); c.line_to(-12,11); c.close_path(); c.fill(); c.restore()
+    a=ease((t-d*0.7)/0.4); pulse=1+0.25*math.sin(t*6)
+    c.set_source_rgba(0.75,0.08,0.05,0.5*a); c.arc(ex,ey,22*pulse,0,2*math.pi); c.fill()
+    c.set_source_rgba(0.2,0.08,0.04,1); c.arc(ex,ey,7,0,2*math.pi); c.fill()
+    label(c,"ERENKÖY",ex+14,ey+40,32,(0.55,0.05,0.05),max(a,0.0001))
+    label(c,"TÜRKİYE'DEN",sx+14,sy+40,24,(0.3,0.15,0.05),1,False)
+    LON0,LON1,LAT0,LAT1=save
+    arr=np.ndarray((H,W,4),np.uint8,surf.get_data()); return arr[:,:,[2,1,0]].astype(np.float32)

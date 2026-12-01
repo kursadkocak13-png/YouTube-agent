@@ -1,0 +1,37 @@
+{
+ "num": "4/36",
+ "title": "Yıldırım Bayezid Timur'a nasıl esir düştü? (4/36)",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "YILDIRIM BAYEZİD",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "1402",
+   "sub": "ANKARA SAVAŞI",
+   "move": "panR"
+  },
+  {
+   "title": "ESİR",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "1403",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "FETRET DEVRİ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

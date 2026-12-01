@@ -1,0 +1,37 @@
+{
+ "num": "17/36",
+ "title": "11 yaşında tahta çıkan, tütünü yasaklayan padişah: IV. Murad (17/36)",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1623",
+   "sub": "IV. MURAD",
+   "move": "push"
+  },
+  {
+   "title": "PERDE ARKASI",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "SERT OTORİTE",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "YASAK",
+   "sub": "kaynaklar farklı anlatır",
+   "move": "pull"
+  },
+  {
+   "title": "1638",
+   "sub": "BAĞDAT",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "num": "8/36",
+ "title": "1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? (8/36)",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1492",
+   "sub": "İSPANYA",
+   "move": "push"
+  },
+  {
+   "title": "YENİ YURT",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "II. BAYEZİD",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "BİR ARADA",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "SELANİK",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

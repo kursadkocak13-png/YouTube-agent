@@ -1,0 +1,30 @@
+#!/bin/bash
+# Resumable batch build: bash build_series.sh ep1 ep2 ...  (each step is skipped if its output exists,
+# so after a restart simply run it again). Env: REF voice reference, W_ROOT work dir, MODELS dir with da2s.onnx
+R=$(cd "$(dirname "$0")" && pwd); P=$R/pipeline; OUTDIR=${OUTDIR:-/home/user/animasyon}
+for E in "$@"; do
+  EP=$R/episodes/$E; W=$W_ROOT/$E; mkdir -p $W/img; cd $W || exit 1
+  MOOD=$(python3 -c "import json;print(json.load(open('$EP/meta.json')).get('mood','epic'))" 2>/dev/null || echo epic)
+  echo "== $E"
+  if [ ! -f voice.json ]; then
+    CB_TEMP=0.6 EXAG=0.5 CFG=0.45 MINR=0.97 TAKES=4 /tmp/cbenv/bin/python $P/clone_tts.py "$REF" $EP/metin.txt v > v.log 2>&1 || exit 1
+    ffmpeg -v error -y -i v.wav -ar 48000 v48.wav; python3 $P/dfn.py v48.wav vdf.wav 15 >/dev/null 2>&1
+    bash $P/master_voice.sh vdf.wav vm.wav; python3 $P/tighten.py vm.wav v.json voice || exit 1
+    ffmpeg -v error -y -i voice.wav -b:a 192k $OUTDIR/ses/${E}_ses.mp3; grep chose v.log
+  fi
+  python3 -c "
+import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P if not os.path.exists('img/'+p['name']+'.png')],open('missing.json','w'))"
+  if [ "$(cat missing.json)" != "[]" ]; then (cd $P && KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img > $W/img.log 2>&1) || exit 1; fi
+  if [ ! -f $OUTDIR/$E.mp4 ]; then
+    export PYTHONPATH="$EP:$P"; rm -rf frames
+    python3 $P/align_words.py voice.wav voice.json words.json
+    T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
+    python3 $P/stills2frames.py plan.json img $MODELS/da2s.onnx frames
+    python3 $P/music_gen.py music.wav "$(python3 -c "print($T+1)")" $MOOD
+    WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
+    python3 $P/watermark.py wm.png
+    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4
+    rm -rf frames; echo "VIDEO $E"
+  fi
+done
+echo ALL DONE

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "Ottoman sultan Suleiman the Magnificent, dignified bearded man in a very large white turban with jewelled aigrette and gold brocade kaftan, Topkapi palace"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "vast 16th century Ottoman army marching across a plain, janissaries, cavalry, cannons pulled by oxen, banners, epic scale"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "the Suleymaniye Mosque in Istanbul with its great dome and four minarets, Golden Horn below, 16th century, morning light"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "Ottoman sultan and scholars around a table with large law books and calligraphy manuscripts, quills, warm lamplight"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "night siege of Szigetvar fortress 1566, Ottoman camp with sultan's tent, fires, cannons, smoke over castle walls"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Istanbul skyline at sunset with Suleymaniye Mosque, ships on the Golden Horn, seagulls, golden sky"
+ }
+]

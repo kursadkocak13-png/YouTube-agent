@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "Ottoman sultan Selim I, stern face with long mustache and no beard, tall white turban, red kaftan, piercing eyes, palace background"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "1516 battle of Marj Dabiq, Ottoman cannons and janissaries firing against Mamluk cavalry in the Syrian plain, smoke, banners"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "Ottoman army entering the gates of Cairo, minarets and domes, Mamluk citadel, crowds watching, desert light"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "Ottoman banners raised over the Cairo citadel, Nile river and city below, 16th century, triumphant"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "vast Ottoman army camp in the desert at dusk stretching to the horizon, tents and banners, camels, golden sky"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "the Nile river at sunset with Cairo minarets and feluccas sailing, palm trees, golden light"
+ }
+]

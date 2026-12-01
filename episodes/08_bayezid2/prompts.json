@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "1492 crowded Spanish harbour, Jewish families with bundles and children boarding wooden ships, sad farewell, Mediterranean light"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "wooden sailing ships arriving at Ottoman Istanbul harbour, families disembarking, minarets and domes, Ottoman officials welcoming"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "Ottoman sultan Bayezid II, elderly man with long grey beard in white turban and simple kaftan, calm and pious, palace interior"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "15th century Ottoman city street with a mosque, a church and a synagogue side by side, merchants of different faiths trading, warm light"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "16th century Ottoman Salonica harbour, busy market, merchants and craftsmen, ships, white tower on the shore"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Golden Horn of Istanbul at sunset, caiques on the water, Galata and old city skyline, warm golden light"
+ }
+]

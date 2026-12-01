@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "torn Ottoman banner lying on a burned Anatolian field, ruined village, smoke, grey sky, early 15th century"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "two Ottoman armies led by rival princes clashing on a plain, cavalry with turbans, red and green banners, dust"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "dark stormy sky over a lonely Ottoman army camp at night, tents, campfires, ominous"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "victorious Ottoman prince Mehmed Celebi, bearded man in white turban and green kaftan on a white horse, soldiers cheering, banners, golden light"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "Ottoman sultan Mehmed I seated on a throne in a palace hall receiving viziers and envoys, tiles, carpets, candlelight"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "the Green Mosque of Bursa with turquoise tiles at sunset, Uludag mountain behind, 15th century town, peaceful"
+ }
+]

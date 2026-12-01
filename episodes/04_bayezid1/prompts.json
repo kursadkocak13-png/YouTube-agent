@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "Ottoman sultan Bayezid I, bearded man in white turban and golden armor on a galloping horse leading fast cavalry, lightning in stormy sky, 1390s"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "1402 battle of Ankara, huge Timurid army with war elephants and horse archers clashing with Ottoman troops, dust, banners, Ankara castle on hill in distance"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "captured Ottoman sultan Bayezid in chains brought before the Turco-Mongol conqueror Timur seated in a richly decorated tent, guards, dramatic light"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "melancholic captive Ottoman sultan in white turban sitting alone in a tent at night, candle, despair, 15th century"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "four Ottoman princes in kaftans and turbans arguing around a table with a map, swords drawn, tense, candlelight, divided"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Ankara castle on a rocky hill at sunset, Anatolian steppe, abandoned battlefield banners, melancholic golden light"
+ }
+]

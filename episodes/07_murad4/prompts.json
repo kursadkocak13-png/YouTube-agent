@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "an 11 year old Ottoman boy sultan in a big white turban with jewelled aigrette and fur kaftan sitting on a golden throne, too large for him, viziers around, Topkapi palace"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "Ottoman palace council chamber, powerful viziers and a veiled valide sultan behind a latticed window ruling, scheming, candlelight"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "stern young Ottoman sultan Murad IV with black beard in disguise walking through dark Istanbul streets at night with guards, closed coffeehouse, lanterns"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "17th century Ottoman coffee cups and long tobacco pipes confiscated on a wooden table, guards hands, dim light, still life"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "1638 Ottoman army besieging the walls of Baghdad, cannons firing, janissaries, sultan on horseback, Tigris river, dust and smoke"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Topkapi palace and Bosphorus at dusk, Baghdad Kiosk pavilion lit by lanterns, purple sky, 17th century Istanbul"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "Ottoman sultan Murad II, middle aged bearded man in white turban, placing his hand on the shoulder of a 12 year old prince in a small turban and kaftan in a palace hall, viziers watching"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "15th century crusader army of armored knights and infantry marching with banners and crosses through a green valley, autumn"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "messengers kneeling before Murad II in a quiet garden palace in Manisa, urgent letter, he rises in his kaftan, evening light"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "battle of Varna 1444, Ottoman janissaries and cavalry against crusader knights near the Black Sea coast, chaos, smoke, banners"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "Ottoman sultan Murad II seated thoughtfully on a throne, prayer beads in hand, soft window light, Edirne palace"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Black Sea coast near Varna at sunset, calm waves, Ottoman horsemen silhouettes on a hill, golden sky"
+ }
+]

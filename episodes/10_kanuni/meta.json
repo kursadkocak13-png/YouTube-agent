@@ -1,0 +1,37 @@
+{
+ "num": "10/36",
+ "title": "46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman (10/36)",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "KANUNİ",
+   "sub": "SULTAN SÜLEYMAN",
+   "move": "push"
+  },
+  {
+   "title": "1520 – 1566",
+   "sub": "46 YIL",
+   "move": "panR"
+  },
+  {
+   "title": "ZİRVE",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "KANUNİ",
+   "sub": "Avrupa'da: Muhteşem",
+   "move": "pull"
+  },
+  {
+   "title": "1566",
+   "sub": "ZİGETVAR",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

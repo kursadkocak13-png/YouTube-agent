@@ -1,0 +1,37 @@
+{
+ "num": "5/36",
+ "title": "Dağılan devleti toparlayan padişah: Çelebi Mehmed (5/36)",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "PARÇALANAN DEVLET",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "KARDEŞ KAVGASI",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "FETRET DEVRİ",
+   "sub": "1402 – 1413",
+   "move": "pull"
+  },
+  {
+   "title": "ÇELEBİ MEHMED",
+   "sub": "1413",
+   "move": "push"
+  },
+  {
+   "title": "İKİNCİ KURUCU",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

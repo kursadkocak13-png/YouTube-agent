@@ -1,0 +1,37 @@
+{
+ "num": "6/36",
+ "title": "Tahtı oğluna bırakıp çekilen padişah: II. Murad (6/36)",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1444",
+   "sub": "II. MURAD",
+   "move": "push"
+  },
+  {
+   "title": "HAÇLI ORDUSU",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "GERİ DÖNÜŞ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "VARNA",
+   "sub": "10 KASIM 1444",
+   "move": "pull"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

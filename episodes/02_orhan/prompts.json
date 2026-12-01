@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "1326, early Ottoman army camp outside the stone walls of medieval Bursa city on a hill, snowy Uludag mountain behind, red tents and banners, cavalry on horses, soldiers in white turbans and kaftans, campfire smoke, crowds of people"
+ },
+ {
+  "name": "s2",
+  "seed": 14,
+  "prompt": "14th century medieval Byzantine city of Bursa under long blockade, closed heavy wooden city gates, empty market stalls, hungry townspeople, guards on stone walls, grey overcast sky, Uludag mountain behind"
+ },
+ {
+  "name": "s3",
+  "seed": 6,
+  "prompt": "Byzantine governor in robes kneeling and handing large iron city keys on a cushion to Orhan Ghazi, bearded Ottoman ruler in white turban and red fur-trimmed kaftan on horseback, soldiers with banners, city gate behind, 1326"
+ },
+ {
+  "name": "s4",
+  "seed": 10,
+  "prompt": "old Osman Ghazi, elderly bearded Ottoman ruler in white turban lying ill on a simple bed in a modest wooden room, a messenger kneeling with news, candlelight, emotional, 14th century"
+ },
+ {
+  "name": "s5",
+  "seed": 9,
+  "prompt": "14th century medieval Bursa town at dusk, low wooden houses with tiled roofs, oil lamps glowing, stone castle walls on a hill, small domed mosque, snowy Uludag mountain behind, purple twilight sky, no modern buildings"
+ },
+ {
+  "name": "parch",
+  "seed": 2,
+  "prompt": "blank aged parchment paper texture, empty old map paper, stained, top-down, no text"
+ }
+]

@@ -13,5 +13,5 @@ def overlay(ctx,p,t,d):
     if s=='s4': text(ctx,"OSMAN GAZİ",W/2,230,52,PAL['cream'],serif=True,alpha=a,stroke=6); text(ctx,"rivayete göre",W/2,280,28,PAL['gold'],alpha=a,stroke=4)
     if s=='s5':
         text(ctx,"İLK BÜYÜK BAŞKENT",W/2,230,46,PAL['gold'],serif=True,alpha=a*(1-ease((t-d+3)/0.4)),stroke=6)
-        b=ease((t-d+2.4)/0.5); text(ctx,"DEVAMI YARIN",W/2,280,58,PAL['cream'],serif=True,alpha=b,stroke=6,track=4); text(ctx,"Osmanlı Padişahları · 2/36",W/2,335,30,PAL['gold'],alpha=b,stroke=4)
+        b=ease((t-d+2.4)/0.5); text(ctx,"DEVAMI YARIN",W/2,280,58,PAL['cream'],serif=True,alpha=b,stroke=6,track=4); text(ctx,"Osmanlı Padişahları",W/2,335,30,PAL['gold'],alpha=b,stroke=4)
     if p['start']==0 and t<0.4: rgb(ctx,(0,0,0),1-ease(t/0.4)); ctx.paint()

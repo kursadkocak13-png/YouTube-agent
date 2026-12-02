@@ -61,5 +61,14 @@ while b<DUR:
 # --- reverb (synthetic hall IR) and master
 ir_n=int(2.6*SR); ir=rng.standard_normal(ir_n)*np.exp(-np.arange(ir_n)/SR*2.4); ir=lp(ir,5000); ir/=np.abs(ir).sum()**0.5*8
 L=L+0.5*fftconvolve(L,ir)[:N]; Rch=Rch+0.5*fftconvolve(Rch,ir[::-1].copy()*0+np.roll(ir,97))[:N]
-fade=np.clip(t/2.5,0,1)*np.clip((DUR-t)/3.0,0,1); st=np.stack([L*fade,Rch*fade],1); st=st/np.abs(st).max()*0.9
+import os
+if os.environ.get('LOOP')=='1':
+    # seamless loop: the last 1.5 s cross-fade into the opening, so the track's end flows straight into its start
+    X=int(1.5*SR); w=np.linspace(0,1,X)
+    for ch in (L,Rch): ch[:X]=ch[:X]*w+ch[N-X:N]*(1-w)
+    fade=np.ones(N); fade[N-X:]=1.0
+    L=np.concatenate([L[:N-X]]); Rch=np.concatenate([Rch[:N-X]]); t=t[:N-X]; fade=fade[:N-X]
+else:
+    fade=np.clip(t/2.5,0,1)*np.clip((DUR-t)/3.0,0,1)
+st=np.stack([L*fade,Rch*fade],1); st=st/np.abs(st).max()*0.9
 sf.write(out,st,SR); print("music",out,DUR,"s",MOOD)

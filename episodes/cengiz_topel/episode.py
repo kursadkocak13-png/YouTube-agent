@@ -1,3 +1,4 @@
+import os
 from anim_lib import *
 def plan(SEG,total):
     m=[(0,'s0','push'),(1,'s0','pull'),(2,'s2','push'),(3,'map','push'),(4,'s5bg','push'),(5,'s6','push'),(6,'s7','push'),(7,'s10','pull')]
@@ -22,4 +23,4 @@ def overlay(ctx,p,t,d):
         text(ctx,"CENGİZ TOPEL",W/2,300,72,PAL['cream'],serif=True,alpha=a,stroke=6,track=2)
         text(ctx,"1934 – 1964",W/2,350,32,PAL['gold'],alpha=a,stroke=4,track=6)
         b=ease((t-1.0)/0.6); text(ctx,"Ruhu şad, mekânı cennet olsun",W/2,410,32,PAL['white'],bold=False,alpha=b,stroke=4)
-    if p['start']==0 and t<0.4: rgb(ctx,(0,0,0),1-ease(t/0.4)); ctx.paint()
+    if p['start']==0 and t<0.4 and os.environ.get('LOOP')!='1': rgb(ctx,(0,0,0),1-ease(t/0.4)); ctx.paint()

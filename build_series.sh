@@ -20,11 +20,11 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
     python3 $P/align_words.py voice.wav voice.json words.json
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
     python3 $P/stills2frames.py plan.json img $MODELS/da2s.onnx frames
-    python3 $P/music_gen.py music.wav "$(python3 -c "print($T+1)")" $MOOD
+    MD=$(python3 -c "print($T+(1.5 if '${LOOP:-1}'=='1' else 1))"); LOOP=${LOOP:-1} python3 $P/music_gen.py music.wav $MD $MOOD
     [ "${SIGNATURE:-0}" = 1 ] && python3 $P/signature.py mix music.wav music.wav
-    WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
+    LOOP=${LOOP:-1} WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
     python3 $P/watermark.py wm.png
-    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4
+    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && if [ "${LOOP:-1}" = 1 ]; then python3 $P/loop_end.py $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4 && rm -f $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4.first.png; else mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4; fi
     rm -rf frames; echo "VIDEO $E"
   fi
 done

@@ -1,3 +1,4 @@
+import os
 from anim_lib import *
 import json, os
 META=json.load(open(os.path.join(os.path.dirname(__file__),'meta.json')))
@@ -17,4 +18,4 @@ def overlay(ctx,p,t,d):
         if sc['sub']: text(ctx,sc['sub'],W/2,282,30,PAL['gold'] if k%2==0 else PAL['cream'],alpha=a,stroke=4,track=2)
     if last:
         b=ease((t-d+2.4)/0.5); text(ctx,"DEVAMI YARIN",W/2,280,58,PAL['cream'],serif=True,alpha=b,stroke=6,track=4); text(ctx,"Osmanlı Padişahları",W/2,335,30,PAL['gold'],alpha=b,stroke=4)
-    if p['start']==0 and t<0.4: rgb(ctx,(0,0,0),1-ease(t/0.4)); ctx.paint()
+    if p['start']==0 and t<0.4 and os.environ.get('LOOP')!='1': rgb(ctx,(0,0,0),1-ease(t/0.4)); ctx.paint()

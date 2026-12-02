@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 13,
+  "prompt": "older Ottoman man in a turban and kaftan seen from behind walking down a long palace corridor, 1754, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 20,
+  "prompt": "Ottoman palace room with latticed windows and a divan, dim, empty, 18th century"
+ },
+ {
+  "name": "s2",
+  "seed": 27,
+  "prompt": "Ottoman musical instruments, ney, tanbur and kanun lying silent in a palace hall, dusty light, no people"
+ },
+ {
+  "name": "s3",
+  "seed": 34,
+  "prompt": "close-up of leather Ottoman shoes with iron nails on a marble palace floor, 18th century"
+ },
+ {
+  "name": "s4",
+  "seed": 41,
+  "prompt": "Nuruosmaniye Mosque in Istanbul with baroque details, 1755"
+ },
+ {
+  "name": "s5",
+  "seed": 48,
+  "prompt": "Istanbul old city near the Grand Bazaar at dusk, 18th century"
+ }
+]

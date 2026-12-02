@@ -13,4 +13,31 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 5 Ara 11:00 | 2026-12-05T08:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
 | 9 | 09_selim1.mp4 | 8 yıllık saltanatta Mısır'ı alan padişah: Yavuz Selim | 5 Ara 16:00 | 2026-12-05T13:00Z | yüklendi (6B6HLv0kAzY) — saat Studio'da güncellendi |
 | 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 6 Ara 11:00 | 2026-12-06T08:00Z | 3 Ara 11:10'da yüklenecek |
-| 11 | ? | (konu bekleniyor) | 6 Ara 16:00 | 2026-12-06T13:00Z | – |
+| 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | hazırlanıyor |
+| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | hazırlanıyor |
+| 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | hazırlanıyor |
+| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 8 Ara 11:00 | 2026-12-08T08:00Z | hazırlanıyor |
+| 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | hazırlanıyor |
+| 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 9 Ara 11:00 | 2026-12-09T08:00Z | hazırlanıyor |
+| 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | hazırlanıyor |
+| 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 10 Ara 11:00 | 2026-12-10T08:00Z | hazırlanıyor |
+| 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | hazırlanıyor |
+| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | hazırlanıyor |
+| 21 | 21_osman3.mp4 | 55 yaşında tahta çıkan padişah: III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
+| 22 | 22_mustafa3.mp4 | Çeşme'de donanmasını kaybeden padişah: III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | hazırlanıyor |
+| 23 | 23_abdulhamid1.mp4 | Kırım'ın kaybedildiği dönemin padişahı: I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |
+| 24 | 24_selim3.mp4 | Ordusunu yenilemek isterken tahtını kaybeden padişah: III. Selim | 13 Ara 11:00 | 2026-12-13T08:00Z | hazırlanıyor |
+| 25 | 25_mustafa4.mp4 | Sadece 14 ay tahtta kalan padişah: IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | hazırlanıyor |
+| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı'nı kaldıran padişah: II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | hazırlanıyor |
+| 27 | 27_abdulmecid.mp4 | 16 yaşında tahta çıkıp Tanzimat'ı ilan eden padişah: Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | hazırlanıyor |
+| 28 | 28_abdulaziz.mp4 | Avrupa'ya gezi yapan ilk Osmanlı padişahı: Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | hazırlanıyor |
+| 29 | 29_murad5.mp4 | Sadece 93 gün tahtta kalan padişah: V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | hazırlanıyor |
+| 30 | 30_abdulhamid2.mp4 | 33 yıl tahtta kalan padişah: II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | hazırlanıyor |
+| 31 | 31_mehmed5.mp4 | Yetkileri en sınırlı padişahlardan: Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | hazırlanıyor |
+| 32 | 32_vahdeddin.mp4 | Son Osmanlı padişahı: Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | hazırlanıyor |
+
+## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
+| Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
+|---|---|---|---|---|---|
+| L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | hazırlanıyor |
+| L2 | – | Hilafetin kaldırıldığı gün | 11 Ara 20:00 | 2026-12-11T17:00Z | sırada |

@@ -1,7 +1,7 @@
 # watermark.py <out.png>  -> 1080x1920 transparent watermark (top-left, outside Shorts UI zones)
-import cairo, math, sys
-W,H=1080,1920; s=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H); c=cairo.Context(s)
-x,y=62,150; gold=(0.93,0.78,0.42); A=0.38
+import cairo, math, sys, os
+W,H=(1920,1080) if os.environ.get('ORIENT')=='land' else (1080,1920); s=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H); c=cairo.Context(s)
+x,y=(60,80) if W>H else (62,150); gold=(0.93,0.78,0.42); A=0.38
 def draw(dx,dy,col,a):
     c.new_path(); c.set_source_rgba(*col,a); c.set_line_width(3); c.arc(x+dx+18,y+dy-14,17,0,2*math.pi); c.stroke()   # clock
     c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_width(3)

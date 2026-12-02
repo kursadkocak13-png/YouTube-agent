@@ -1,0 +1,37 @@
+{
+ "num": "13/36",
+ "title": "Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1595",
+   "sub": "III. MEHMED",
+   "move": "push"
+  },
+  {
+   "title": "KARDEŞ KATLİ",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1596",
+   "sub": "SEFER",
+   "move": "rise"
+  },
+  {
+   "title": "HAÇOVA",
+   "sub": "EĞRİ",
+   "move": "pull"
+  },
+  {
+   "title": "CELALİ",
+   "sub": "İSYANLARI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 18,
+  "prompt": "Ottoman sultan seen from behind in a turban and fur kaftan in a palace hall, 1808, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 25,
+  "prompt": "silhouette of a man at a palace window at night looking over Istanbul, a candle, contemplative, no face visible"
+ },
+ {
+  "name": "s2",
+  "seed": 32,
+  "prompt": "Istanbul square in 1826 with cannon smoke and soldiers, dramatic sky, burning barracks in the distance"
+ },
+ {
+  "name": "s3",
+  "seed": 39,
+  "prompt": "Ottoman soldiers in red fezzes and dark blue European-style uniforms on parade, 1830s, Istanbul"
+ },
+ {
+  "name": "s4",
+  "seed": 46,
+  "prompt": "Greek sailing ships in the Aegean sea, 1830s, dramatic sky"
+ },
+ {
+  "name": "s5",
+  "seed": 53,
+  "prompt": "the Bosphorus with Ottoman seaside palaces at sunset, 1830s"
+ }
+]

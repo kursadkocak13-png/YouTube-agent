@@ -1,0 +1,37 @@
+{
+ "num": "12/36",
+ "title": "Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1574",
+   "sub": "III. MURAD",
+   "move": "push"
+  },
+  {
+   "title": "SAFEVİLER",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1590",
+   "sub": "FERHAT PAŞA ANTLAŞMASI",
+   "move": "rise"
+  },
+  {
+   "title": "DOĞU SINIRI",
+   "sub": "EN GENİŞ",
+   "move": "pull"
+  },
+  {
+   "title": "İNGİLTERE",
+   "sub": "TİCARET",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Kronik ayar - flat vector animation toolkit (pycairo only, no paid services)
-import cairo, math, random
-W,H=720,1280
+import cairo, math, random, os
+W,H=(1280,720) if os.environ.get('ORIENT')=='land' else (720,1280)
 def C(h): h=h.lstrip('#'); return tuple(int(h[i:i+2],16)/255 for i in (0,2,4))
 PAL=dict(night=C('0f1330'),ink=C('15112a'),dusk1=C('2a1f4d'),dusk2=C('c8553d'),dusk3=C('f2a65a'),
  gold=C('e9b949'),red=C('b8262f'),teal=C('1f6f78'),cream=C('f3e6c8'),skin=C('d9a078'),brown=C('5b3a29'),

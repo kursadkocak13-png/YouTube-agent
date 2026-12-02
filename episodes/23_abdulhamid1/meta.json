@@ -1,0 +1,37 @@
+{
+ "num": "23/36",
+ "title": "Kırım'ın kaybedildiği dönemin padişahı: I. Abdülhamid",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1774",
+   "sub": "I. ABDÜLHAMİD",
+   "move": "push"
+  },
+  {
+   "title": "KÜÇÜK KAYNARCA",
+   "sub": "1774",
+   "move": "panR"
+  },
+  {
+   "title": "KIRIM",
+   "sub": "BAĞIMSIZ",
+   "move": "rise"
+  },
+  {
+   "title": "1783",
+   "sub": "KIRIM'IN KAYBI",
+   "move": "pull"
+  },
+  {
+   "title": "1789",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

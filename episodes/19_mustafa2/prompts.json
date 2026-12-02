@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 11,
+  "prompt": "Ottoman sultan seen from behind in a turban on horseback before his army, 1695, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 18,
+  "prompt": "Ottoman cavalry victory in a Balkan valley, 1695, banners and dust"
+ },
+ {
+  "name": "s2",
+  "seed": 25,
+  "prompt": "1697 battle of Zenta, Ottoman troops crossing a river bridge under fire, chaos, smoke"
+ },
+ {
+  "name": "s3",
+  "seed": 32,
+  "prompt": "diplomats at a long table in a wooden pavilion signing a treaty, 1699, European and Ottoman envoys, seen from a distance"
+ },
+ {
+  "name": "s4",
+  "seed": 39,
+  "prompt": "crowd of janissaries and townspeople gathered in an Edirne square, 1703, uprising, banners"
+ },
+ {
+  "name": "s5",
+  "seed": 46,
+  "prompt": "Edirne skyline at sunset with the Selimiye mosque"
+ }
+]

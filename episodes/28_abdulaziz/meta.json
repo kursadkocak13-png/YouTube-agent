@@ -1,0 +1,37 @@
+{
+ "num": "28/36",
+ "title": "Avrupa'ya gezi yapan ilk Osmanlı padişahı: Abdülaziz",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1861",
+   "sub": "ABDÜLAZİZ",
+   "move": "push"
+  },
+  {
+   "title": "1867",
+   "sub": "AVRUPA GEZİSİ",
+   "move": "panR"
+  },
+  {
+   "title": "DONANMA",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1875",
+   "sub": "BORÇ",
+   "move": "pull"
+  },
+  {
+   "title": "1876",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "num": "16/36",
+ "title": "6 yaşında tahta çıkan padişah: Avcı Mehmed",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1648",
+   "sub": "IV. MEHMED",
+   "move": "push"
+  },
+  {
+   "title": "AVCI",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "KÖPRÜLÜLER",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1683",
+   "sub": "VİYANA",
+   "move": "pull"
+  },
+  {
+   "title": "39 YIL",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

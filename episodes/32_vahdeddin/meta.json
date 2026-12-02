@@ -1,0 +1,41 @@
+{
+ "num": "32/36",
+ "title": "Son Osmanlı padişahı: Vahdeddin",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1918",
+   "sub": "VAHDEDDİN",
+   "move": "push"
+  },
+  {
+   "title": "MONDROS",
+   "sub": "İŞGAL",
+   "move": "panR"
+  },
+  {
+   "title": "MİLLİ MÜCADELE",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1922",
+   "sub": "SALTANAT KALDIRILDI",
+   "move": "pull"
+  },
+  {
+   "title": "SAN REMO",
+   "sub": "1926",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "SERİNİN SONU",
+  "Osmanlı Padişahları"
+ ]
+}

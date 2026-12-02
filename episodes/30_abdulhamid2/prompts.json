@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 22,
+  "prompt": "Ottoman sultan seen from behind in a red fez and dark military coat at Yildiz palace, 1876, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 29,
+  "prompt": "first Ottoman parliament hall in 1877 with deputies in fezzes and turbans, seen from the gallery"
+ },
+ {
+  "name": "s2",
+  "seed": 36,
+  "prompt": "closed heavy doors of a parliament hall with guards, 1878, grey light"
+ },
+ {
+  "name": "s3",
+  "seed": 43,
+  "prompt": "Hejaz railway steam locomotive crossing the desert on a stone viaduct, early 1900s"
+ },
+ {
+  "name": "s4",
+  "seed": 50,
+  "prompt": "Yildiz palace gardens in autumn, 1909, melancholic"
+ },
+ {
+  "name": "s5",
+  "seed": 57,
+  "prompt": "Istanbul skyline at sunset, early 20th century"
+ }
+]

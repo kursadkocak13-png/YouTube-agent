@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 4,
+  "prompt": "Ottoman sultan seen from behind sitting in an ornate tiled Topkapi palace chamber, 1570s, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 11,
+  "prompt": "16th century Ottoman army marching through the Caucasus mountains, snowy peaks, janissaries and cavalry, banners"
+ },
+ {
+  "name": "s2",
+  "seed": 18,
+  "prompt": "Ottoman and Persian envoys at a peace ceremony in a grand tent, documents and seals on a carpet, 16th century, faces in shadow"
+ },
+ {
+  "name": "s3",
+  "seed": 25,
+  "prompt": "Tabriz city with domes and a bazaar under Ottoman banners, 16th century, mountains behind"
+ },
+ {
+  "name": "s4",
+  "seed": 32,
+  "prompt": "Elizabethan English merchant ship arriving at Istanbul harbor, Ottoman officials on the quay, 16th century"
+ },
+ {
+  "name": "s5",
+  "seed": 39,
+  "prompt": "Topkapi palace courtyard at dusk, lanterns, cypress trees"
+ }
+]

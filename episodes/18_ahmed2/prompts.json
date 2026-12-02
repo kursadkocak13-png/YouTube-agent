@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 10,
+  "prompt": "Ottoman sultan seen from behind in a white turban riding through Edirne streets with his retinue, 1691, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 17,
+  "prompt": "1691 battle of Slankamen, Ottoman and Habsburg armies clash on the Danube plain, smoke and cannon fire"
+ },
+ {
+  "name": "s2",
+  "seed": 24,
+  "prompt": "fallen Ottoman commander's banner on a battlefield at dusk, smoke, somber, no people"
+ },
+ {
+  "name": "s3",
+  "seed": 31,
+  "prompt": "Venetian galleys attacking the island of Chios, Aegean sea, 1694"
+ },
+ {
+  "name": "s4",
+  "seed": 38,
+  "prompt": "Edirne Selimiye mosque in winter at dusk, snow"
+ },
+ {
+  "name": "s5",
+  "seed": 45,
+  "prompt": "Ottoman army camp at sunset with tents and banners"
+ }
+]

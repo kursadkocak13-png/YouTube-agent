@@ -1,0 +1,37 @@
+{
+ "num": "26/36",
+ "title": "Yeniçeri Ocağı'nı kaldıran padişah: II. Mahmud",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1808",
+   "sub": "II. MAHMUD",
+   "move": "push"
+  },
+  {
+   "title": "SABIR",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1826",
+   "sub": "VAKA-İ HAYRİYE",
+   "move": "rise"
+  },
+  {
+   "title": "FES",
+   "sub": "YENİ ORDU",
+   "move": "pull"
+  },
+  {
+   "title": "YUNANİSTAN",
+   "sub": "MISIR",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

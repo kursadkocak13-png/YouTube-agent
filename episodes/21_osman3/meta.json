@@ -1,0 +1,37 @@
+{
+ "num": "21/36",
+ "title": "55 yaşında tahta çıkan padişah: III. Osman",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1754",
+   "sub": "III. OSMAN",
+   "move": "push"
+  },
+  {
+   "title": "55 YAŞINDA",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "MÜZİK",
+   "sub": "YASAK",
+   "move": "rise"
+  },
+  {
+   "title": "DEMİR ÇİVİ",
+   "sub": "RİVAYET",
+   "move": "pull"
+  },
+  {
+   "title": "NURUOSMANİYE",
+   "sub": "1755",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

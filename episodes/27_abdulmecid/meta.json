@@ -1,0 +1,37 @@
+{
+ "num": "27/36",
+ "title": "16 yaşında tahta çıkıp Tanzimat'ı ilan eden padişah: Abdülmecid",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1839",
+   "sub": "ABDÜLMECİD",
+   "move": "push"
+  },
+  {
+   "title": "TANZİMAT",
+   "sub": "GÜLHANE",
+   "move": "panR"
+  },
+  {
+   "title": "EŞİTLİK",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1853",
+   "sub": "KIRIM SAVAŞI",
+   "move": "pull"
+  },
+  {
+   "title": "DOLMABAHÇE",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

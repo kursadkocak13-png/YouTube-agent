@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 20,
+  "prompt": "Ottoman sultan seen from behind in a red fez and dark military frock coat on a palace terrace over the Bosphorus, 1861, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 27,
+  "prompt": "Paris in 1867, grand boulevard with carriages and crowds, a royal carriage with an escort"
+ },
+ {
+  "name": "s2",
+  "seed": 34,
+  "prompt": "Ottoman ironclad warships at anchor in the Golden Horn, 1870s, steam and smoke"
+ },
+ {
+  "name": "s3",
+  "seed": 41,
+  "prompt": "19th century finance office with stacks of ledgers and coins, clerks in fezzes seen from behind, 1875"
+ },
+ {
+  "name": "s4",
+  "seed": 48,
+  "prompt": "Ciragan Palace at night in the rain, gloomy, 1876"
+ },
+ {
+  "name": "s5",
+  "seed": 55,
+  "prompt": "the Bosphorus at sunset with ironclad ships"
+ }
+]

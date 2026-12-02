@@ -1,0 +1,37 @@
+{
+ "num": "15/36",
+ "title": "Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1640",
+   "sub": "SULTAN İBRAHİM",
+   "move": "push"
+  },
+  {
+   "title": "KAFES",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "KÖSEM SULTAN",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1645",
+   "sub": "GİRİT",
+   "move": "pull"
+  },
+  {
+   "title": "1648",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

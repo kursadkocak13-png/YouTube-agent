@@ -1,0 +1,37 @@
+{
+ "num": "31/36",
+ "title": "Yetkileri en sınırlı padişahlardan: Mehmed Reşad",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1909",
+   "sub": "MEHMED REŞAD",
+   "move": "push"
+  },
+  {
+   "title": "İTTİHAT VE TERAKKİ",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "TRABLUSGARP",
+   "sub": "BALKAN SAVAŞLARI",
+   "move": "rise"
+  },
+  {
+   "title": "1915",
+   "sub": "ÇANAKKALE",
+   "move": "pull"
+  },
+  {
+   "title": "1918",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

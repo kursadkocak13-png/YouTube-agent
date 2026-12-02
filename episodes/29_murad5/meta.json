@@ -1,0 +1,37 @@
+{
+ "num": "29/36",
+ "title": "Sadece 93 gün tahtta kalan padişah: V. Murad",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1876",
+   "sub": "V. MURAD",
+   "move": "push"
+  },
+  {
+   "title": "SAĞLIK",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "93 GÜN",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "ÇIRAĞAN",
+   "sub": "28 YIL",
+   "move": "pull"
+  },
+  {
+   "title": "1878",
+   "sub": "ÇIRAĞAN VAKASI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

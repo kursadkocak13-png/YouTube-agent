@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 12,
+  "prompt": "Ottoman sultan seen from behind in a white turban and fur-trimmed kaftan entering a Topkapi palace hall, 18th century, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 19,
+  "prompt": "rioting crowd of janissaries and townsmen in an 18th century Istanbul street, torches, smoke"
+ },
+ {
+  "name": "s2",
+  "seed": 26,
+  "prompt": "18th century Ottoman bombardier corps with mortars at a training ground near Istanbul"
+ },
+ {
+  "name": "s3",
+  "seed": 33,
+  "prompt": "Belgrade fortress on the Danube with Ottoman flags, 1739, morning"
+ },
+ {
+  "name": "s4",
+  "seed": 40,
+  "prompt": "Nuruosmaniye Mosque in Istanbul, Ottoman baroque architecture, golden light"
+ },
+ {
+  "name": "s5",
+  "seed": 47,
+  "prompt": "18th century Ottoman library interior with manuscripts on wooden shelves, warm lamplight"
+ }
+]

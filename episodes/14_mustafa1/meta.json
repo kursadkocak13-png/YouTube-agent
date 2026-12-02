@@ -1,0 +1,37 @@
+{
+ "num": "14/36",
+ "title": "İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1617",
+   "sub": "I. MUSTAFA",
+   "move": "push"
+  },
+  {
+   "title": "ÜÇ AY",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "GENÇ OSMAN",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1622",
+   "sub": "YENİDEN TAHTTA",
+   "move": "pull"
+  },
+  {
+   "title": "1623",
+   "sub": "TAHTTAN İNDİRİLDİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

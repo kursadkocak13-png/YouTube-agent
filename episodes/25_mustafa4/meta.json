@@ -1,0 +1,37 @@
+{
+ "num": "25/36",
+ "title": "Sadece 14 ay tahtta kalan padişah: IV. Mustafa",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1807",
+   "sub": "IV. MUSTAFA",
+   "move": "push"
+  },
+  {
+   "title": "NİZAM-I CEDİD",
+   "sub": "KALDIRILDI",
+   "move": "panR"
+  },
+  {
+   "title": "ALEMDAR",
+   "sub": "MUSTAFA PAŞA",
+   "move": "rise"
+  },
+  {
+   "title": "1808",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "II. MAHMUD",
+   "sub": "TAHTTA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

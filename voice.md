@@ -85,4 +85,7 @@ Başlık kalıbı: **Tarih + üç nokta + kader cümlesi + tek emoji.**
 - Günde 2 yayın: 11:00 ve 16:00 (Türkiye; 3 Ara 2026 itibarıyla). Yükleme sırası yayin_takvimi.md ile 2 kez kontrol edilir.
 - Görsellerde yaş/dönem doğruluğu kontrol edilir (ör. çocuk şehzade çocuk görünmeli, Yavuz Selim sakalsız); emin olunamazsa yüz göstermeyen sahne.
 - Ücretli araç yok; yükleme yalnızca kullanıcı onayıyla.
+- Kanalda zaten olan Osman Gazi, Fatih, Genç Osman (II. Osman) ve III. Ahmed seriye alınmaz; 11-32: II. Selim -> Vahdeddin.
+- Görüntü: gerçek Full HD (Real-ESRGAN x2 büyütme + 1080x1920 doğrudan kare üretimi).
+- Haftada 1 uzun video (yatay 1920x1080, 4-8 dk), cuma 20:00. Sıra: 1924 sürgünü, hilafetin kaldırıldığı gün, en çok izlenen konunun detayı, seriden bir olay.
 - İki (veya daha fazla) videoya bölünen konular: başlığın sonunda "Part 1", "Part 2" yazılır; Part 1'in bitişinde "DEVAMI: PART 2", Part 2'nin açılışında küçük "PART 2" etiketi ve anlatımda "İlk bölümde ..." diye kısa bağlantı. Tek videoluk konularda hiçbir numara yok.

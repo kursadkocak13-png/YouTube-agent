@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 19,
+  "prompt": "a slim teenage Ottoman sultan seen from behind in a red fez and dark frock coat standing in a palace hall, 1839, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 26,
+  "prompt": "crowd of Ottoman officials in red fezzes in a park, an official reading a large decree scroll, 1839"
+ },
+ {
+  "name": "s2",
+  "seed": 33,
+  "prompt": "diverse Ottoman townspeople and merchants in an Istanbul street, 1840s, fezzes"
+ },
+ {
+  "name": "s3",
+  "seed": 40,
+  "prompt": "Crimean War 1854, Ottoman, British and French soldiers in trenches before Sevastopol, smoke"
+ },
+ {
+  "name": "s4",
+  "seed": 47,
+  "prompt": "Dolmabahce Palace on the Bosphorus, neo-baroque facade, 1856, golden light"
+ },
+ {
+  "name": "s5",
+  "seed": 54,
+  "prompt": "the Bosphorus at sunset with steamships, 1850s"
+ }
+]

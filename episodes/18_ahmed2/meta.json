@@ -1,0 +1,37 @@
+{
+ "num": "18/36",
+ "title": "Savaşla geçen 4 yıllık saltanat: II. Ahmed",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1691",
+   "sub": "II. AHMED",
+   "move": "push"
+  },
+  {
+   "title": "SALANKAMEN",
+   "sub": "1691",
+   "move": "panR"
+  },
+  {
+   "title": "FAZIL MUSTAFA PAŞA",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1694",
+   "sub": "SAKIZ ADASI",
+   "move": "pull"
+  },
+  {
+   "title": "EDİRNE",
+   "sub": "1695",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 8,
+  "prompt": "a small six-year-old boy prince in a tiny turban and gold kaftan sitting on a huge golden Ottoman throne, courtiers around, 1648, seen from a distance"
+ },
+ {
+  "name": "s1",
+  "seed": 15,
+  "prompt": "Ottoman royal hunting party on horseback with falcons and hounds in a misty forest, 17th century, riders seen from behind"
+ },
+ {
+  "name": "s2",
+  "seed": 22,
+  "prompt": "Ottoman imperial council in Topkapi, officials in tall turbans around a grand vizier, 17th century, seen from the side"
+ },
+ {
+  "name": "s3",
+  "seed": 29,
+  "prompt": "1683 siege of Vienna, Ottoman camp and trenches before the city walls, smoke, relief army on the hills"
+ },
+ {
+  "name": "s4",
+  "seed": 36,
+  "prompt": "middle-aged Ottoman sultan seen from behind walking in a palace garden in autumn, no face visible"
+ },
+ {
+  "name": "s5",
+  "seed": 43,
+  "prompt": "Edirne palace and mosques at sunset, 17th century"
+ }
+]

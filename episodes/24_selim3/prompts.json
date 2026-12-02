@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 16,
+  "prompt": "Ottoman sultan seen from behind in a white turban and kaftan watching soldiers drill in a courtyard, 1790s, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 23,
+  "prompt": "Nizam-i Cedid soldiers in new European-style Ottoman uniforms drilling with muskets in formation, 1790s"
+ },
+ {
+  "name": "s2",
+  "seed": 30,
+  "prompt": "angry janissaries gathered around their cauldrons in a barracks courtyard, 18th century, tense"
+ },
+ {
+  "name": "s3",
+  "seed": 37,
+  "prompt": "rebels storming a palace gate at night with torches, 1807, smoke"
+ },
+ {
+  "name": "s4",
+  "seed": 44,
+  "prompt": "Ottoman tanbur and ney with handwritten music on a cushion in a palace room, warm lamplight"
+ },
+ {
+  "name": "s5",
+  "seed": 51,
+  "prompt": "the Bosphorus at sunset with an Ottoman seaside palace"
+ }
+]

@@ -1,0 +1,227 @@
+{
+ "title": "1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi",
+ "mood": "somber",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "Hilafetin kaldırıldığı gün"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "3 MART 1924",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "BÖLÜM 1|GECE YARISI KARAR",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "",
+   "label": "KASIM 1922 · SALTANAT KALDIRILDI",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "HALİFE ABDÜLMECİD EFENDİ",
+   "move": "push"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "3 MART 1924 · 431 SAYILI KANUN",
+   "move": "panR"
+  },
+  {
+   "frm": 9,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 10,
+   "chapter": "",
+   "label": "4 MART 1924 · ŞAFAK",
+   "move": "panL"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 14,
+   "chapter": "BÖLÜM 2|155 KİŞİ",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 16,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 18,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "BÖLÜM 3|SON HALİFE",
+   "label": "İSVİÇRE · 1924",
+   "move": "pull"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 25,
+   "chapter": "",
+   "label": "NICE · FRANSA",
+   "move": "rise"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 29,
+   "chapter": "",
+   "label": "PARİS · 1939",
+   "move": "pull"
+  },
+  {
+   "frm": 30,
+   "chapter": "",
+   "label": "23 AĞUSTOS 1944",
+   "move": "panL"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "MEDİNE",
+   "move": "rise"
+  },
+  {
+   "frm": 32,
+   "chapter": "BÖLÜM 4|DAĞILAN AİLE",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "FRANSA · LÜBNAN · SURİYE · MISIR",
+   "move": "panR"
+  },
+  {
+   "frm": 34,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 37,
+   "chapter": "BÖLÜM 5|DÖNÜŞ",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "1952",
+   "move": "push"
+  },
+  {
+   "frm": 40,
+   "chapter": "",
+   "label": "1974",
+   "move": "panR"
+  },
+  {
+   "frm": 42,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 43,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 45,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 47,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  }
+ ]
+}

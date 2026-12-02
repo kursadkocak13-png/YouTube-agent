@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 5,
+  "prompt": "Ottoman sultan seen from behind on horseback in a white turban leading an army out of the Istanbul city gates, 1596, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 12,
+  "prompt": "dark empty corridor of the Topkapi harem at night, a single oil lamp, somber, no people"
+ },
+ {
+  "name": "s2",
+  "seed": 19,
+  "prompt": "Ottoman army column with cannons crossing a pontoon bridge over the Danube, 16th century, banners"
+ },
+ {
+  "name": "s3",
+  "seed": 26,
+  "prompt": "1596 battle of Keresztes, Ottoman cavalry charging across a marshy plain, smoke, epic"
+ },
+ {
+  "name": "s4",
+  "seed": 33,
+  "prompt": "Anatolian rebel horsemen on a dry hill at sunset, 17th century, dust, silhouettes"
+ },
+ {
+  "name": "s5",
+  "seed": 40,
+  "prompt": "Eger fortress on a hill in Hungary with Ottoman flags, evening light"
+ }
+]

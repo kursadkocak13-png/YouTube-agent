@@ -1,0 +1,37 @@
+{
+ "num": "20/36",
+ "title": "Bir isyanın ardından tahta çıkan padişah: I. Mahmud",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1730",
+   "sub": "I. MAHMUD",
+   "move": "push"
+  },
+  {
+   "title": "PATRONA HALİL",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "HUMBARACI",
+   "sub": "AHMED PAŞA",
+   "move": "rise"
+  },
+  {
+   "title": "1739",
+   "sub": "BELGRAD",
+   "move": "pull"
+  },
+  {
+   "title": "NURUOSMANİYE",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

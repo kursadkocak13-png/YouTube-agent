@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 21,
+  "prompt": "Ottoman sultan seen from behind in a red fez and frock coat at a window of Dolmabahce palace, 1876, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 28,
+  "prompt": "dim palace bedroom with heavy curtains and a doctor's bag on a table, 1876, melancholic, no people"
+ },
+ {
+  "name": "s2",
+  "seed": 35,
+  "prompt": "empty throne in the Dolmabahce ceremonial hall with a huge crystal chandelier, 1876"
+ },
+ {
+  "name": "s3",
+  "seed": 42,
+  "prompt": "Ciragan Palace on the Bosphorus, 19th century, misty morning"
+ },
+ {
+  "name": "s4",
+  "seed": 49,
+  "prompt": "men in a rowing boat approaching a seaside palace at night, 1878, tense, silhouettes"
+ },
+ {
+  "name": "s5",
+  "seed": 56,
+  "prompt": "the Bosphorus at sunset, 1870s"
+ }
+]

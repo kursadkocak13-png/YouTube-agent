@@ -1,0 +1,37 @@
+{
+ "num": "30/36",
+ "title": "33 yıl tahtta kalan padişah: II. Abdülhamid",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1876",
+   "sub": "II. ABDÜLHAMİD",
+   "move": "push"
+  },
+  {
+   "title": "KANUN-İ ESASİ",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1878",
+   "sub": "MECLİS KAPANDI",
+   "move": "rise"
+  },
+  {
+   "title": "HİCAZ",
+   "sub": "DEMİRYOLU",
+   "move": "pull"
+  },
+  {
+   "title": "1909",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

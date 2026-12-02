@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 9,
+  "prompt": "middle-aged Ottoman man in a modest robe and turban seen from behind looking out of a latticed palace window, no face visible, 17th century"
+ },
+ {
+  "name": "s1",
+  "seed": 16,
+  "prompt": "quiet Ottoman palace room with books, prayer beads and a latticed window, dim light, no people"
+ },
+ {
+  "name": "s2",
+  "seed": 23,
+  "prompt": "retreating Ottoman army in the rain across a muddy plain, 1680s, somber"
+ },
+ {
+  "name": "s3",
+  "seed": 30,
+  "prompt": "Ottoman army retaking Belgrade fortress on the Danube, 1690, cannons and banners"
+ },
+ {
+  "name": "s4",
+  "seed": 37,
+  "prompt": "Edirne mosque courtyard at dusk, mourning crowd silhouettes"
+ },
+ {
+  "name": "s5",
+  "seed": 44,
+  "prompt": "the Danube at sunset with Belgrade fortress"
+ }
+]

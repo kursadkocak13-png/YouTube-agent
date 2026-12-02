@@ -1,0 +1,37 @@
+{
+ "num": "24/36",
+ "title": "Ordusunu yenilemek isterken tahtını kaybeden padişah: III. Selim",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1789",
+   "sub": "III. SELİM",
+   "move": "push"
+  },
+  {
+   "title": "NİZAM-I CEDİD",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "YENİÇERİLER",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1807",
+   "sub": "KABAKÇI İSYANI",
+   "move": "pull"
+  },
+  {
+   "title": "BESTECİ",
+   "sub": "SUZİDİLARA MAKAMI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

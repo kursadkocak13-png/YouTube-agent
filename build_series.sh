@@ -15,16 +15,18 @@ for E in "$@"; do
   python3 -c "
 import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P if not os.path.exists('img/'+p['name']+'.png')],open('missing.json','w'))"
   if [ "$(cat missing.json)" != "[]" ]; then (cd $P && KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img > $W/img.log 2>&1) || exit 1; fi
+  UPW=${UPW:-$MODELS/RealESRGAN_x2plus.pth}; SH=img
+  if [ -f "$UPW" ]; then /tmp/sdenv/bin/python $P/upscale.py img img_hd "$UPW" >> img.log 2>&1 || exit 1; SH=img_hd; fi
   if [ ! -f $OUTDIR/$E.mp4 ]; then
     export PYTHONPATH="$EP:$P"; rm -rf frames
     python3 $P/align_words.py voice.wav voice.json words.json
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
-    python3 $P/stills2frames.py plan.json img $MODELS/da2s.onnx frames
+    python3 $P/stills2frames.py plan.json $SH $MODELS/da2s.onnx frames
     MD=$(python3 -c "print($T+(1.5 if '${LOOP:-0}'=='1' else 1))"); LOOP=${LOOP:-0} python3 $P/music_gen.py music.wav $MD $MOOD
     [ "${SIGNATURE:-0}" = 1 ] && python3 $P/signature.py mix music.wav music.wav
-    LOOP=${LOOP:-0} WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
+    CRF=10 PRESET=fast LOOP=${LOOP:-0} WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
     python3 $P/watermark.py wm.png
-    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && if [ "${LOOP:-0}" = 1 ]; then python3 $P/loop_end.py $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4 && rm -f $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4.first.png; else mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4; fi
+    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && if [ "${LOOP:-0}" = 1 ]; then python3 $P/loop_end.py $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4 && rm -f $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4.first.png; else mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4; fi
     rm -rf frames; echo "VIDEO $E"
   fi
 done

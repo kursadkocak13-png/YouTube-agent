@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 7,
+  "prompt": "a lone man in a simple robe seen from behind at a latticed window of an Ottoman palace room, 17th century, no face visible, melancholic"
+ },
+ {
+  "name": "s1",
+  "seed": 14,
+  "prompt": "closed Ottoman palace chamber with latticed windows, dim light, no people"
+ },
+ {
+  "name": "s2",
+  "seed": 21,
+  "prompt": "Ottoman queen mother in rich robes and a veil seen from behind in a palace hall, 17th century, no face visible"
+ },
+ {
+  "name": "s3",
+  "seed": 28,
+  "prompt": "Ottoman fleet landing troops on the coast of Crete near a Venetian fortress, 1645"
+ },
+ {
+  "name": "s4",
+  "seed": 35,
+  "prompt": "Topkapi palace gate at night with janissary guards and torches, tense"
+ },
+ {
+  "name": "s5",
+  "seed": 42,
+  "prompt": "Istanbul at sunset, mosques and the Bosphorus, 17th century"
+ }
+]

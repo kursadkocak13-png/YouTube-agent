@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 17,
+  "prompt": "Ottoman throne room in Topkapi with a sultan seen from behind seated on the throne, 1807, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 24,
+  "prompt": "abandoned barracks with discarded European-style uniforms and muskets, 1807, gloomy"
+ },
+ {
+  "name": "s2",
+  "seed": 31,
+  "prompt": "Ottoman pasha's army marching from the Balkans toward Istanbul, 1808, banners and cavalry, dust"
+ },
+ {
+  "name": "s3",
+  "seed": 38,
+  "prompt": "night in Topkapi palace, soldiers with torches running down a corridor, tense, no faces"
+ },
+ {
+  "name": "s4",
+  "seed": 45,
+  "prompt": "a young Ottoman prince seen from behind hiding on a palace rooftop at night, moonlight, 1808, no face visible"
+ },
+ {
+  "name": "s5",
+  "seed": 52,
+  "prompt": "Istanbul at dawn over the Bosphorus, 1808"
+ }
+]

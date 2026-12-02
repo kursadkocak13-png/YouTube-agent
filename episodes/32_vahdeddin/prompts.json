@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 24,
+  "prompt": "Ottoman sultan seen from behind in a red fez and dark coat at a window of Yildiz palace, 1918, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 31,
+  "prompt": "allied warships anchored in the Bosphorus off Istanbul, 1918, grey sky"
+ },
+ {
+  "name": "s2",
+  "seed": 38,
+  "prompt": "Turkish national forces marching across an Anatolian plateau, 1920, flags, dust"
+ },
+ {
+  "name": "s3",
+  "seed": 45,
+  "prompt": "the Turkish Grand National Assembly building in Ankara in 1922, people gathered outside, flags"
+ },
+ {
+  "name": "s4",
+  "seed": 52,
+  "prompt": "British battleship leaving Istanbul harbor at dawn, 1922, mist, melancholic"
+ },
+ {
+  "name": "s5",
+  "seed": 59,
+  "prompt": "Istanbul skyline at sunset with mosques and seagulls, end of an era"
+ }
+]

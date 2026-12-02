@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 14,
+  "prompt": "Ottoman sultan seen from behind in a turban and fur kaftan looking over plans on a table in a palace room, 1757, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 21,
+  "prompt": "18th century Ottoman naval school, students with compasses and charts, Golden Horn shipyard"
+ },
+ {
+  "name": "s2",
+  "seed": 28,
+  "prompt": "18th century Ottoman army marching north across the steppe under heavy clouds"
+ },
+ {
+  "name": "s3",
+  "seed": 35,
+  "prompt": "1770 battle of Chesma, burning Ottoman fleet in a bay at night, flames reflecting on the water"
+ },
+ {
+  "name": "s4",
+  "seed": 42,
+  "prompt": "Laleli Mosque in Istanbul at dusk, 18th century"
+ },
+ {
+  "name": "s5",
+  "seed": 49,
+  "prompt": "Istanbul at sunset with sailing ships, 18th century"
+ }
+]

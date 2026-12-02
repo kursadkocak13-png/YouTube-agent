@@ -1,0 +1,37 @@
+{
+ "num": "19/36",
+ "title": "Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1695",
+   "sub": "II. MUSTAFA",
+   "move": "push"
+  },
+  {
+   "title": "SEFER",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1697",
+   "sub": "ZENTA",
+   "move": "rise"
+  },
+  {
+   "title": "1699",
+   "sub": "KARLOFÇA",
+   "move": "pull"
+  },
+  {
+   "title": "1703",
+   "sub": "EDİRNE VAKASI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

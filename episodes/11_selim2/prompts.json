@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 3,
+  "prompt": "Ottoman sultan seen from behind in a large white turban and gold kaftan on a palace balcony overlooking Istanbul, 1566, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 10,
+  "prompt": "Ottoman grand vizier in a tall white turban and robes at a desk with documents and seals in a palace council chamber, seen from the side, 16th century"
+ },
+ {
+  "name": "s2",
+  "seed": 17,
+  "prompt": "16th century Ottoman galleys and troops landing on the coast of Cyprus, fortress walls of Famagusta, banners"
+ },
+ {
+  "name": "s3",
+  "seed": 24,
+  "prompt": "1571 naval battle of Lepanto, hundreds of galleys clashing, smoke and fire on the sea, dramatic"
+ },
+ {
+  "name": "s4",
+  "seed": 31,
+  "prompt": "the Selimiye Mosque in Edirne with its huge dome and four slender minarets, golden light"
+ },
+ {
+  "name": "s5",
+  "seed": 38,
+  "prompt": "Ottoman shipyard on the Golden Horn with new galleys being built, workers, sunset"
+ }
+]

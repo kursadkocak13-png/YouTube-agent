@@ -1,0 +1,37 @@
+{
+ "num": "17/36",
+ "title": "Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1687",
+   "sub": "II. SÜLEYMAN",
+   "move": "push"
+  },
+  {
+   "title": "KAFES",
+   "sub": "40 YIL",
+   "move": "panR"
+  },
+  {
+   "title": "KAYIPLAR",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1690",
+   "sub": "BELGRAD",
+   "move": "pull"
+  },
+  {
+   "title": "1691",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

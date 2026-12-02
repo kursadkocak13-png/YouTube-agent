@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 23,
+  "prompt": "elderly Ottoman sultan seen from behind in a red fez and frock coat walking down a Dolmabahce palace corridor, 1909, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 30,
+  "prompt": "group of young Ottoman officers in fezzes and uniforms around a table with maps, 1910, seen from the side"
+ },
+ {
+  "name": "s2",
+  "seed": 37,
+  "prompt": "desert battlefield in Libya in 1911 with Ottoman officers and local fighters among the dunes"
+ },
+ {
+  "name": "s3",
+  "seed": 44,
+  "prompt": "Gallipoli 1915, Ottoman soldiers in trenches on a hillside above the Dardanelles, warships in the strait, smoke"
+ },
+ {
+  "name": "s4",
+  "seed": 51,
+  "prompt": "Dolmabahce palace under a grey sky, 1918, flags at half mast"
+ },
+ {
+  "name": "s5",
+  "seed": 58,
+  "prompt": "the Bosphorus at sunset, 1918"
+ }
+]

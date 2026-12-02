@@ -3,7 +3,7 @@
 import sys, json, os, numpy as np, onnxruntime as ort
 from PIL import Image, ImageFilter
 from multiprocessing import Pool
-PLAN,SHOTS,MODEL,OUT=sys.argv[1:5]; FPS=int(sys.argv[5]) if len(sys.argv)>5 else 30; OW,OH=720,1280
+PLAN,SHOTS,MODEL,OUT=sys.argv[1:5]; FPS=int(sys.argv[5]) if len(sys.argv)>5 else 30; LAND=os.environ.get('ORIENT')=='land'; OW,OH=int(os.environ.get('OUT_W',1920 if LAND else 1080)),int(os.environ.get('OUT_H',1080 if LAND else 1920)); SC=max(OW,OH)/1280; EXT=os.environ.get('FRAME_EXT','png')
 P=json.load(open(PLAN)); os.makedirs(OUT,exist_ok=True)
 sess=ort.InferenceSession(MODEL); inp=sess.get_inputs()[0].name
 def depth(im):
@@ -14,7 +14,7 @@ import map_anim, fx
 D={}
 for p in P:
     if p['set']=='map':
-        bg=np.asarray(Image.open(f"{SHOTS}/parch.png" if os.path.exists(f"{SHOTS}/parch.png") else f"{SHOTS}/map.png").convert('RGB').resize((OW,OH),Image.LANCZOS),np.uint8); D['map']=(bg,None); continue
+        bg=np.asarray(Image.open(f"{SHOTS}/parch.png" if os.path.exists(f"{SHOTS}/parch.png") else f"{SHOTS}/map.png").convert('RGB').resize((720,1280),Image.LANCZOS),np.uint8); D['map']=(bg,None); continue
     if p['set'] not in D:
         im=Image.open(f"{SHOTS}/{p['set']}.png").convert("RGB").resize((OW,OH),Image.LANCZOS); D[p['set']]=(np.asarray(im,np.float32),depth(im))
 def bil(a,x,y):
@@ -26,7 +26,9 @@ ease=lambda t: t*t*(3-2*t)
 MOVES={"push":(1.04,1.16,0,0),"pull":(1.18,1.05,0,0),"panL":(1.12,1.14,0.04,-0.04),"panR":(1.12,1.14,-0.04,0.04),"rise":(1.10,1.16,0,0)}
 rng=np.random.default_rng(1); DUST=rng.random((70,4))
 def shot_frame(p,t):
-    if p['set']=='map': return (map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0])
+    if p['set']=='map':
+        m=np.asarray((map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0]))
+        return np.asarray(Image.fromarray(m.astype(np.uint8)).resize((OW,OH),Image.LANCZOS),np.float32) if SC!=1 else m
     img,d=D[p['set']]; dur=p['end']-p['start']; q=ease(min(1,max(0,t/dur)))
     z0,z1,x0,x1=MOVES[p.get('move','push')]; z=z0+(z1-z0)*q; cx=0.5+x0+(x1-x0)*q; cy=0.5-(0.03*q if p.get('move')=='rise' else 0)
     bx=(cx+nx/z)*OW; by=(cy+ny/z)*OH; dd=bil(d,bx,by)
@@ -38,15 +40,17 @@ def shot_frame(p,t):
     if p.get('flicker'): fr=fr*(1+0.04*np.sin(t*13)*np.sin(t*5.3))
     if p.get('dust',True):        # sunlit dust motes drifting in front of the lens
         for i,(a,b,s,o) in enumerate(DUST):
-            x=((a+t*0.012*(0.5+s))%1)*OW; y=((b-t*0.02*(0.3+s)+0.03*np.sin(t+o*6))%1)*OH; r=1.2+s*2.4
-            x0_,y0_=int(x-6),int(y-6); patch=np.exp(-(((gx[y0_:y0_+12,x0_:x0_+12]-x)**2+(gy[y0_:y0_+12,x0_:x0_+12]-y)**2)/(r*r)))[...,None]
-            if patch.shape[:2]==(12,12): fr[y0_:y0_+12,x0_:x0_+12]+=patch*np.array([255,220,170])*0.35*(0.5+0.5*np.sin(t*2+o*9))
+            x=((a+t*0.012*(0.5+s))%1)*OW; y=((b-t*0.02*(0.3+s)+0.03*np.sin(t+o*6))%1)*OH; r=(1.2+s*2.4)*SC; PS=int(12*SC); hp=PS//2
+            x0_,y0_=int(x-hp),int(y-hp); patch=np.exp(-(((gx[y0_:y0_+PS,x0_:x0_+PS]-x)**2+(gy[y0_:y0_+PS,x0_:x0_+PS]-y)**2)/(r*r)))[...,None]
+            if patch.shape[:2]==(PS,PS): fr[y0_:y0_+PS,x0_:x0_+PS]+=patch*np.array([255,220,170])*0.35*(0.5+0.5*np.sin(t*2+o*9))
     return fr
 def frame(i):
     t=i/FPS; k=next((j for j,p in enumerate(P) if p['start']<=t<p['end']),len(P)-1); p=P[k]; fr=shot_frame(p,t-p['start'])
     XF=0.4
     if k+1<len(P) and t>p['end']-XF: a=ease((t-(p['end']-XF))/XF); n=P[k+1]; fr=fr*(1-a)+shot_frame(n,t-n['start'])*a
-    Image.fromarray(np.clip(fr,0,255).astype(np.uint8)).save(f"{OUT}/f{i:05d}.png",compress_level=1)
+    im=Image.fromarray(np.clip(fr,0,255).astype(np.uint8))
+    if EXT=='jpg': im.save(f"{OUT}/f{i:05d}.jpg",quality=95)
+    else: im.save(f"{OUT}/f{i:05d}.png",compress_level=1)
 if __name__=='__main__':
     N=int(P[-1]['end']*FPS)
     with Pool(4) as pool: pool.map(frame,range(N),chunksize=16)

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 15,
+  "prompt": "Ottoman sultan seen from behind in a turban and ermine kaftan in a palace hall, 1774, no face visible"
+ },
+ {
+  "name": "s1",
+  "seed": 22,
+  "prompt": "Ottoman and Russian envoys in a military tent signing a treaty by candlelight, 1774, faces in shadow"
+ },
+ {
+  "name": "s2",
+  "seed": 29,
+  "prompt": "Crimean Tatar horsemen on the steppe near the Bakhchisaray palace, 18th century"
+ },
+ {
+  "name": "s3",
+  "seed": 36,
+  "prompt": "a foreign flag raised over a Crimean fortress by the Black Sea, 1783, grey sky"
+ },
+ {
+  "name": "s4",
+  "seed": 43,
+  "prompt": "Ottoman army camp by the Danube in autumn 1789, somber"
+ },
+ {
+  "name": "s5",
+  "seed": 50,
+  "prompt": "Black Sea coast at sunset"
+ }
+]

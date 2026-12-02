@@ -1,0 +1,37 @@
+{
+ "num": "11/36",
+ "title": "Kıbrıs'ı alan padişah: II. Selim",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1566",
+   "sub": "II. SELİM",
+   "move": "push"
+  },
+  {
+   "title": "SOKULLU",
+   "sub": "SADRAZAM",
+   "move": "panR"
+  },
+  {
+   "title": "1571",
+   "sub": "KIBRIS",
+   "move": "rise"
+  },
+  {
+   "title": "İNEBAHTI",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "SELİMİYE",
+   "sub": "EDİRNE",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ]
+}

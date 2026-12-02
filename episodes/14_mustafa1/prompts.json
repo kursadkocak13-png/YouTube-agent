@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6,
+  "prompt": "empty golden Ottoman throne in the Topkapi audience hall, candlelight, 1617, no people"
+ },
+ {
+  "name": "s1",
+  "seed": 13,
+  "prompt": "Ottoman palace officials whispering in a dim corridor, seen from behind, 17th century, tense"
+ },
+ {
+  "name": "s2",
+  "seed": 20,
+  "prompt": "young Ottoman sultan seen from behind riding out with cavalry, 17th century, no face visible"
+ },
+ {
+  "name": "s3",
+  "seed": 27,
+  "prompt": "janissaries crowding a palace courtyard in an uprising, torches, 1622, dramatic"
+ },
+ {
+  "name": "s4",
+  "seed": 34,
+  "prompt": "a closed ornate wooden door of an Ottoman palace chamber, dim light, melancholic"
+ },
+ {
+  "name": "s5",
+  "seed": 41,
+  "prompt": "Istanbul skyline with the Sultan Ahmed Mosque at dusk, 17th century, seagulls"
+ }
+]

@@ -17,7 +17,7 @@
  {
   "name": "s3",
   "seed": 42,
-  "prompt": "Ciragan Palace on the Bosphorus, 19th century, misty morning"
+  "prompt": "Ciragan Palace on the Bosphorus, 19th century, misty morning, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s4",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 56,
-  "prompt": "the Bosphorus at sunset, 1870s"
+  "prompt": "the Bosphorus at sunset, 1870s, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

@@ -17,7 +17,7 @@
  {
   "name": "s3",
   "seed": 44,
-  "prompt": "Gallipoli 1915, Ottoman soldiers in trenches on a hillside above the Dardanelles, warships in the strait, smoke"
+  "prompt": "Gallipoli 1915, Ottoman soldiers in trenches on a hillside above the Dardanelles, warships in the strait, smoke, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s4",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 58,
-  "prompt": "the Bosphorus at sunset, 1918"
+  "prompt": "the Bosphorus at sunset, 1918, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

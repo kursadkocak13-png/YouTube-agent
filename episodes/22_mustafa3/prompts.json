@@ -7,7 +7,7 @@
  {
   "name": "s1",
   "seed": 21,
-  "prompt": "18th century Ottoman naval school, students with compasses and charts, Golden Horn shipyard"
+  "prompt": "18th century Ottoman naval school, students with compasses and charts, Golden Horn shipyard, only period-accurate historical wooden sailing ships, no modern boats, no cruise ships"
  },
  {
   "name": "s2",
@@ -22,11 +22,11 @@
  {
   "name": "s4",
   "seed": 42,
-  "prompt": "Laleli Mosque in Istanbul at dusk, 18th century"
+  "prompt": "Laleli Mosque in Istanbul at dusk, 18th century, only period-accurate historical wooden sailing ships, no modern boats, no cruise ships"
  },
  {
   "name": "s5",
   "seed": 49,
-  "prompt": "Istanbul at sunset with sailing ships, 18th century"
+  "prompt": "Istanbul at sunset with sailing ships, 18th century, only period-accurate historical wooden sailing ships, no modern boats, no cruise ships"
  }
 ]

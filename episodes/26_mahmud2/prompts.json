@@ -22,11 +22,11 @@
  {
   "name": "s4",
   "seed": 46,
-  "prompt": "Greek sailing ships in the Aegean sea, 1830s, dramatic sky"
+  "prompt": "Greek sailing ships in the Aegean sea, 1830s, dramatic sky, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s5",
   "seed": 53,
-  "prompt": "the Bosphorus with Ottoman seaside palaces at sunset, 1830s"
+  "prompt": "the Bosphorus with Ottoman seaside palaces at sunset, 1830s, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

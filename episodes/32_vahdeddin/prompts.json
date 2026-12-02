@@ -7,7 +7,7 @@
  {
   "name": "s1",
   "seed": 31,
-  "prompt": "allied warships anchored in the Bosphorus off Istanbul, 1918, grey sky"
+  "prompt": "allied warships anchored in the Bosphorus off Istanbul, 1918, grey sky, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s2",
@@ -22,11 +22,11 @@
  {
   "name": "s4",
   "seed": 52,
-  "prompt": "British battleship leaving Istanbul harbor at dawn, 1922, mist, melancholic"
+  "prompt": "British battleship leaving Istanbul harbor at dawn, 1922, mist, melancholic, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s5",
   "seed": 59,
-  "prompt": "Istanbul skyline at sunset with mosques and seagulls, end of an era"
+  "prompt": "Istanbul skyline at sunset with mosques and seagulls, end of an era, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

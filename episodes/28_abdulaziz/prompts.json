@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 20,
-  "prompt": "Ottoman sultan seen from behind in a red fez and dark military frock coat on a palace terrace over the Bosphorus, 1861, no face visible"
+  "prompt": "Ottoman sultan seen from behind in a red fez and dark military frock coat on a palace terrace over the Bosphorus, 1861, no face visible, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s1",
@@ -12,7 +12,7 @@
  {
   "name": "s2",
   "seed": 34,
-  "prompt": "Ottoman ironclad warships at anchor in the Golden Horn, 1870s, steam and smoke"
+  "prompt": "Ottoman ironclad warships at anchor in the Golden Horn, 1870s, steam and smoke, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s3",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 55,
-  "prompt": "the Bosphorus at sunset with ironclad ships"
+  "prompt": "the Bosphorus at sunset with ironclad ships, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

@@ -7,7 +7,7 @@
  {
   "name": "s1",
   "seed": 12,
-  "prompt": "Dolmabahce Palace on the Bosphorus on a grey winter morning in 1924, mist over the water"
+  "prompt": "Dolmabahce Palace on the Bosphorus on a grey winter morning in 1924, mist over the water, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s2",
@@ -82,7 +82,7 @@
  {
   "name": "s16",
   "seed": 117,
-  "prompt": "steamship departing Istanbul harbor in 1924, passengers on deck seen from behind looking at the skyline of mosques"
+  "prompt": "steamship departing Istanbul harbor in 1924, passengers on deck seen from behind looking at the skyline of mosques, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s17",
@@ -97,7 +97,7 @@
  {
   "name": "s19",
   "seed": 138,
-  "prompt": "Nice on the French Riviera in the 1920s, palm trees, seaside promenade, villas, blue sea"
+  "prompt": "Nice on the French Riviera in the 1920s, palm trees, seaside promenade, villas, blue sea, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s20",
@@ -132,7 +132,7 @@
  {
   "name": "s26",
   "seed": 187,
-  "prompt": "Beirut seafront in the 1930s with old stone buildings and the Mediterranean sea"
+  "prompt": "Beirut seafront in the 1930s with old stone buildings and the Mediterranean sea, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s27",
@@ -142,7 +142,7 @@
  {
   "name": "s28",
   "seed": 201,
-  "prompt": "an elderly woman seen from behind at a window in a foreign city, looking out at the sea, 1940s, nostalgic"
+  "prompt": "an elderly woman seen from behind at a window in a foreign city, looking out at the sea, 1940s, nostalgic, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s29",
@@ -167,7 +167,7 @@
  {
   "name": "s33",
   "seed": 236,
-  "prompt": "elderly gentleman seen from behind on a ferry looking at the Istanbul skyline with Suleymaniye mosque, golden hour"
+  "prompt": "elderly gentleman seen from behind on a ferry looking at the Istanbul skyline with Suleymaniye mosque, golden hour, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s34",
@@ -177,6 +177,6 @@
  {
   "name": "s35",
   "seed": 250,
-  "prompt": "Istanbul skyline at sunset with the Bosphorus and mosques, seagulls"
+  "prompt": "Istanbul skyline at sunset with the Bosphorus and mosques, seagulls, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

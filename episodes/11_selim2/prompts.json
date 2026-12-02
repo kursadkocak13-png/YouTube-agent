@@ -17,7 +17,7 @@
  {
   "name": "s3",
   "seed": 24,
-  "prompt": "1571 naval battle of Lepanto, hundreds of galleys clashing, smoke and fire on the sea, dramatic"
+  "prompt": "1571 naval battle of Lepanto, hundreds of galleys clashing, smoke and fire on the sea, dramatic, only period-accurate historical wooden sailing ships, no modern boats, no cruise ships"
  },
  {
   "name": "s4",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 38,
-  "prompt": "Ottoman shipyard on the Golden Horn with new galleys being built, workers, sunset"
+  "prompt": "Ottoman shipyard on the Golden Horn with new galleys being built, workers, sunset, only period-accurate historical wooden sailing ships, no modern boats, no cruise ships"
  }
 ]

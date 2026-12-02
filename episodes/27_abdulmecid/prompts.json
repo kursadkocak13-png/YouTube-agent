@@ -22,11 +22,11 @@
  {
   "name": "s4",
   "seed": 47,
-  "prompt": "Dolmabahce Palace on the Bosphorus, neo-baroque facade, 1856, golden light"
+  "prompt": "Dolmabahce Palace on the Bosphorus, neo-baroque facade, 1856, golden light, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  },
  {
   "name": "s5",
   "seed": 54,
-  "prompt": "the Bosphorus at sunset with steamships, 1850s"
+  "prompt": "the Bosphorus at sunset with steamships, 1850s, only period-accurate historical ships of that era, no modern boats, no cruise ships"
  }
 ]

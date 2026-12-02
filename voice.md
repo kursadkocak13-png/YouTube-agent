@@ -77,3 +77,11 @@ Başlık kalıbı: **Tarih + üç nokta + kader cümlesi + tek emoji.**
   Coqui TTS, müzik kodla. Ücretli servis (ElevenLabs, vidIQ görsel vb.) kullanılmaz.
 - **Konular:** Osmanlı (Fatih, Kanuni, Mimar Sinan, kuruluş), Selçuklu (Malazgirt 1071), Kurtuluş
   Savaşı (Sakarya). Arada gerilim/gizem denemesi ("Saat 02:10…").
+
+## Seri kuralları (kullanıcı kararları)
+- Başlıkta, açıklamada ve video sonunda bölüm numarası YOK ("(N/36)" kullanma). Bitiş: "DEVAMI YARIN · Osmanlı Padişahları".
+- Başlıkta hashtag yok; hashtag'ler açıklamada.
+- Kapanış cümlesi: soru + "Devamı yarın. Kaçırmamak için abone ol."
+- Günde 2 yayın: 13:00 ve 19:00 (Türkiye). Yükleme sırası yayin_takvimi.md ile 2 kez kontrol edilir.
+- Görsellerde yaş/dönem doğruluğu kontrol edilir (ör. çocuk şehzade çocuk görünmeli, Yavuz Selim sakalsız); emin olunamazsa yüz göstermeyen sahne.
+- Ücretli araç yok; yükleme yalnızca kullanıcı onayıyla.

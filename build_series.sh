@@ -21,6 +21,7 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
     python3 $P/stills2frames.py plan.json img $MODELS/da2s.onnx frames
     python3 $P/music_gen.py music.wav "$(python3 -c "print($T+1)")" $MOOD
+    [ "${SIGNATURE:-1}" = 1 ] && python3 $P/signature.py mix music.wav music.wav
     WORDS=words.json MUSIC=music.wav MUSIC_DB=-10 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
     python3 $P/watermark.py wm.png
     ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4

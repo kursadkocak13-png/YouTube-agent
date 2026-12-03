@@ -39,5 +39,5 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
 |---|---|---|---|---|---|
-| L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak Studio'dan eklenecek |
+| L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | – | Hilafetin kaldırıldığı gün | 11 Ara 20:00 | 2026-12-11T17:00Z | sırada |

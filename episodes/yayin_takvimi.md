@@ -22,7 +22,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k |
 | 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 10 Ara 11:00 | 2026-12-10T08:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
-| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | hazırlanıyor |
+| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
 | 21 | 21_osman3.mp4 | 55 yaşında tahta çıkan padişah: III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
 | 22 | 22_mustafa3.mp4 | Çeşme'de donanmasını kaybeden padişah: III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | hazırlanıyor |
 | 23 | 23_abdulhamid1.mp4 | Kırım'ın kaybedildiği dönemin padişahı: I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |

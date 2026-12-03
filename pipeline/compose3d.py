@@ -76,7 +76,7 @@ if __name__=='__main__':
           "[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1:LRA=9",'-ar','48000',OUT+'.wav'],check=True)
     else:
         mix=v*0.95+music(n)*0.13; sf.write(OUT+'.wav',mix/np.abs(mix).max()*0.95,sr)
-    ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{FW}x{FH}','-r',str(FPS),'-i','-','-i',OUT+'.wav','-vf','scale=1080:1920:flags=lanczos',
+    ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{FW}x{FH}','-r',str(FPS),'-i','-','-i',OUT+'.wav','-vf',f'scale={FW}:{FH}:flags=lanczos',
         '-c:v','libx264','-crf',os.environ.get('CRF','16'),'-preset',os.environ.get('PRESET','slow'),'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
     with Pool(4) as p:
         for fr in p.imap(frame,range(N),chunksize=8): ff.stdin.write(fr)

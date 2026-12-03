@@ -17,15 +17,15 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
   if [ "$(cat missing.json)" != "[]" ]; then (cd $P && KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img 1344 768 8 > $W/img.log 2>&1) || exit 1; fi
   /tmp/sdenv/bin/python $P/upscale.py img img_hd $MODELS/RealESRGAN_x2plus.pth >> img.log 2>&1 || exit 1; echo IMAGES
   if [ ! -f $OUTDIR/$E.mp4 ]; then
-    export PYTHONPATH="$EP:$P" FRAME_EXT=jpg KEEP_JPG=1; rm -rf frames
+    export PYTHONPATH="$EP:$P" FRAME_EXT=jpg KEEP_JPG=1
     python3 $P/align_words.py voice.wav voice.json words.json
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
-    python3 $P/stills2frames.py plan.json img_hd $MODELS/da2s.onnx frames; echo FRAMES
+    N=$(python3 -c "import json;print(int(json.load(open('plan.json'))[-1]['end']*30))"); [ "$(ls frames 2>/dev/null | wc -l)" -ge "$N" ] || python3 $P/stills2frames.py plan.json img_hd $MODELS/da2s.onnx frames; echo FRAMES
     python3 $P/music_gen.py music.wav $(python3 -c "print($T+1)") $MOOD
     CRF=12 PRESET=fast WORDS=words.json MUSIC=music.wav MUSIC_DB=-12 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
     python3 $P/watermark.py wm.png
     ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4
-    rm -rf frames; echo "VIDEO $E"
+    [ -f $OUTDIR/$E.mp4 ] && rm -rf frames; echo "VIDEO $E"
   fi
 done
 echo ALL DONE

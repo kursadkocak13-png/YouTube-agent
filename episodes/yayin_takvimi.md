@@ -23,18 +23,18 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 10 Ara 11:00 | 2026-12-10T08:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
 | 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
-| 21 | 21_osman3.mp4 | 55 yaşında tahta çıkan padişah: III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
-| 22 | 22_mustafa3.mp4 | Çeşme'de donanmasını kaybeden padişah: III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | hazırlanıyor |
-| 23 | 23_abdulhamid1.mp4 | Kırım'ın kaybedildiği dönemin padişahı: I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |
-| 24 | 24_selim3.mp4 | Ordusunu yenilemek isterken tahtını kaybeden padişah: III. Selim | 13 Ara 11:00 | 2026-12-13T08:00Z | hazırlanıyor |
-| 25 | 25_mustafa4.mp4 | Sadece 14 ay tahtta kalan padişah: IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | hazırlanıyor |
-| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı'nı kaldıran padişah: II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | hazırlanıyor |
-| 27 | 27_abdulmecid.mp4 | 16 yaşında tahta çıkıp Tanzimat'ı ilan eden padişah: Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | hazırlanıyor |
-| 28 | 28_abdulaziz.mp4 | Avrupa'ya gezi yapan ilk Osmanlı padişahı: Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | hazırlanıyor |
-| 29 | 29_murad5.mp4 | Sadece 93 gün tahtta kalan padişah: V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | hazırlanıyor |
-| 30 | 30_abdulhamid2.mp4 | 33 yıl tahtta kalan padişah: II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | hazırlanıyor |
-| 31 | 31_mehmed5.mp4 | Yetkileri en sınırlı padişahlardan: Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | hazırlanıyor |
-| 32 | 32_vahdeddin.mp4 | Son Osmanlı padişahı: Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | hazırlanıyor |
+| 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
+| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | hazırlanıyor |
+| 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |
+| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 13 Ara 11:00 | 2026-12-13T08:00Z | hazırlanıyor |
+| 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | hazırlanıyor |
+| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | hazırlanıyor |
+| 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | hazırlanıyor |
+| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | hazırlanıyor |
+| 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | hazırlanıyor |
+| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | hazırlanıyor |
+| 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | hazırlanıyor |
+| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | hazırlanıyor |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |

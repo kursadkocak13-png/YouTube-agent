@@ -12,7 +12,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 7 | 07_murad4.mp4 | 11 yaşında tahta çıkan, tütünü yasaklayan padişah: IV. Murad | 4 Ara 16:00 | 2026-12-04T13:00Z | yüklendi (g50pdOaQnx0) — saat Studio'da güncellendi |
 | 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 5 Ara 11:00 | 2026-12-05T08:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
 | 9 | 09_selim1.mp4 | 8 yıllık saltanatta Mısır'ı alan padişah: Yavuz Selim | 5 Ara 16:00 | 2026-12-05T13:00Z | yüklendi (6B6HLv0kAzY) — saat Studio'da güncellendi |
-| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 6 Ara 11:00 | 2026-12-06T08:00Z | 3 Ara 11:10'da yüklenecek |
+| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 6 Ara 11:00 | 2026-12-06T08:00Z | 3 Ara yüklendi, ID seFWhaHltTQ |
 | 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | hazırlanıyor |
 | 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | hazırlanıyor |
 | 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | hazırlanıyor |

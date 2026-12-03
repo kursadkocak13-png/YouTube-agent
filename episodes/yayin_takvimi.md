@@ -13,8 +13,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 5 Ara 11:00 | 2026-12-05T08:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
 | 9 | 09_selim1.mp4 | 8 yıllık saltanatta Mısır'ı alan padişah: Yavuz Selim | 5 Ara 16:00 | 2026-12-05T13:00Z | yüklendi (6B6HLv0kAzY) — saat Studio'da güncellendi |
 | 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 6 Ara 11:00 | 2026-12-06T08:00Z | 3 Ara yüklendi, ID seFWhaHltTQ |
-| 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | hazırlanıyor |
-| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | hazırlanıyor |
+| 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | onaylandı, 4 Ara 11:05'te yüklenecek (Selimiye düzeltmesiyle) |
+| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 |
 | 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | hazırlanıyor |
 | 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 8 Ara 11:00 | 2026-12-08T08:00Z | hazırlanıyor |
 | 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | hazırlanıyor |

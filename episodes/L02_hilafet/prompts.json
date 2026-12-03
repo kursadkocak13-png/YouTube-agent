@@ -7,7 +7,7 @@
  {
   "name": "s1",
   "seed": 12,
-  "prompt": "ornate Ottoman calligraphy panel and gold-embroidered green banner in a dim palace hall, no people, no readable text"
+  "prompt": "ornate Ottoman calligraphy panel and gold-embroidered green banner in a dim palace hall, no readable text"
  },
  {
   "name": "s2",
@@ -27,7 +27,7 @@
  {
   "name": "s5",
   "seed": 40,
-  "prompt": "Ottoman palace treasury room with gold-embroidered green cloths and ornate calligraphy panels, soft light, no people"
+  "prompt": "Ottoman palace treasury room with gold-embroidered green cloths and ornate calligraphy panels, soft light"
  },
  {
   "name": "s6",
@@ -42,12 +42,12 @@
  {
   "name": "s8",
   "seed": 61,
-  "prompt": "empty Ottoman throne in a grand palace hall, dust in light rays, 1920s, abandoned, no people"
+  "prompt": "empty Ottoman throne in a grand palace hall, dust in light rays, 1920s, abandoned"
  },
  {
   "name": "s9",
   "seed": 68,
-  "prompt": "grey passenger steamship leaving Istanbul harbor at dawn in 1922, mist, only period-accurate historical ships of that era, no modern boats, no cruise ships"
+  "prompt": "grey passenger steamship leaving Istanbul harbor at dawn in 1922, mist"
  },
  {
   "name": "s10",
@@ -57,7 +57,7 @@
  {
   "name": "s11",
   "seed": 82,
-  "prompt": "painter's easel with an unfinished landscape in a palace room, 1920s, soft window light, no people"
+  "prompt": "painter's easel with an unfinished landscape in a palace room, 1920s, soft window light"
  },
  {
   "name": "s12",
@@ -72,7 +72,7 @@
  {
   "name": "s14",
   "seed": 103,
-  "prompt": "Dolmabahce Palace on the Bosphorus at dusk in 1924, a single lit window, mist over the water, only period-accurate historical ships of that era, no modern boats"
+  "prompt": "Dolmabahce Palace on the Bosphorus at dusk in 1924, a single lit window, mist over the water"
  },
  {
   "name": "s15",
@@ -82,7 +82,7 @@
  {
   "name": "s16",
   "seed": 117,
-  "prompt": "Ankara Assembly building at night in 1924, lit arched windows, light snow, no people"
+  "prompt": "Ankara Assembly building at night in 1924, lit arched windows, light snow"
  },
  {
   "name": "s17",
@@ -127,7 +127,7 @@
  {
   "name": "s25",
   "seed": 180,
-  "prompt": "view from a 1920s train compartment window onto snowy countryside, leather seat, soft light, no people"
+  "prompt": "view from a 1920s train compartment window onto snowy countryside, leather seat, soft light"
  },
  {
   "name": "s26",
@@ -152,7 +152,7 @@
  {
   "name": "s30",
   "seed": 215,
-  "prompt": "painter's studio with easel, oil paintings and brushes in a Mediterranean villa, 1920s, soft window light, no people"
+  "prompt": "painter's studio with easel, oil paintings and brushes in a Mediterranean villa, 1920s, soft window light"
  },
  {
   "name": "s31",
@@ -177,6 +177,6 @@
  {
   "name": "s35",
   "seed": 250,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting, no water, no boats, no modern buildings"
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
  }
 ]

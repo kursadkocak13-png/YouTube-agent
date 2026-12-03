@@ -24,9 +24,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
 | 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
 | 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
-| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | hazırlanıyor |
+| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | YouTube günlük limiti: vidIQ 4 Ara 11:19 TR yeniden dener (post f7679044-3170-476c-9c64-47945958ed57) |
 | 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |
-| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 13 Ara 11:00 | 2026-12-13T08:00Z | hazırlanıyor |
+| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 13 Ara 11:00 | 2026-12-13T08:00Z | YouTube günlük limiti: vidIQ 4 Ara 11:19 TR yeniden dener (post 916ca303-bd72-4e7d-a19e-7b674d145168) |
 | 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | hazırlanıyor |
 | 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | hazırlanıyor |
 | 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | hazırlanıyor |

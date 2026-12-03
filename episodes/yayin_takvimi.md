@@ -16,7 +16,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | 3 Ara yüklendi, ID KMm4TQCw5TA |
 | 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 |
 | 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | 3 Ara yüklendi, ID Uh0LXGQzPs8 |
-| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 8 Ara 11:00 | 2026-12-08T08:00Z | hazırlanıyor |
+| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 8 Ara 11:00 | 2026-12-08T08:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 |
 | 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | hazırlanıyor |
 | 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 9 Ara 11:00 | 2026-12-09T08:00Z | hazırlanıyor |
 | 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | hazırlanıyor |

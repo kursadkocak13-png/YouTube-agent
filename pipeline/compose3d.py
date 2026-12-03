@@ -78,6 +78,7 @@ if __name__=='__main__':
         mix=v*0.95+music(n)*0.13; sf.write(OUT+'.wav',mix/np.abs(mix).max()*0.95,sr)
     ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{FW}x{FH}','-r',str(FPS),'-i','-','-i',OUT+'.wav','-vf',f'scale={FW}:{FH}:flags=lanczos',
         '-c:v','libx264','-crf',os.environ.get('CRF','16'),'-preset',os.environ.get('PRESET','slow'),'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
-    with Pool(4) as p:
-        for fr in p.imap(frame,range(N),chunksize=8): ff.stdin.write(fr)
+    with Pool(4) as p:  # sınırlı parti: imap ffmpeg'i beklemez, 1080p karelerde bellek taşar (OOM)
+        for b in range(0,N,64):
+            for fr in p.imap(frame,range(b,min(N,b+64)),chunksize=4): ff.stdin.write(fr)
     ff.stdin.close(); ff.wait(); print('done',OUT)

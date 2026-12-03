@@ -1,13 +1,13 @@
 [
  {
   "name": "s0",
-  "seed": 3,
-  "prompt": "Ottoman sultan seen from behind in a large white turban and gold kaftan on a palace balcony overlooking Istanbul, 1566, no face visible"
+  "seed": 61,
+  "prompt": "Ottoman sultan seen from behind wearing a very large round white Ottoman turban and a red and gold silk kaftan with tulip and carnation patterns and long hanging sleeves, standing in a Topkapi palace kiosk with blue and white Iznik tile walls and a carved wooden lattice window, 16th century"
  },
  {
   "name": "s1",
-  "seed": 10,
-  "prompt": "Ottoman grand vizier in a tall white turban and robes at a desk with documents and seals in a palace council chamber, seen from the side, 16th century"
+  "seed": 66,
+  "prompt": "16th century Ottoman grand vizier with a tall white cylindrical turban and a dark green kaftan with a fur collar, seen from the side, at a low cushioned divan with documents and seals in the Topkapi council chamber with Iznik tiles"
  },
  {
   "name": "s2",
@@ -21,8 +21,8 @@
  },
  {
   "name": "s4",
-  "seed": 31,
-  "prompt": "the Selimiye Mosque in Edirne with its huge dome and four slender minarets, golden light"
+  "seed": 71,
+  "prompt": "the Selimiye Mosque in Edirne seen from a distance, one single enormous lead-grey central dome surrounded by small domes, exactly four extremely tall thin pencil-shaped Ottoman minarets at the corners, 16th century town around it, golden light"
  },
  {
   "name": "s5",

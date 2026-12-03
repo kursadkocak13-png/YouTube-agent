@@ -16,8 +16,8 @@
  },
  {
   "name": "s3",
-  "seed": 26,
-  "prompt": "the first Turkish Grand National Assembly stone building in Ankara in 1924 with red flags, winter, people in coats outside"
+  "seed": 91,
+  "prompt": "modest two-story stone building of the first Turkish Grand National Assembly in Ankara in 1924, small tiled roof, arched windows, a few people in coats and kalpak hats outside, winter, no dome"
  },
  {
   "name": "s4",
@@ -146,8 +146,8 @@
  },
  {
   "name": "s29",
-  "seed": 208,
-  "prompt": "Ankara in the 1950s with Turkish flags and modern buildings, sunny day"
+  "seed": 93,
+  "prompt": "Ankara street in the 1950s with modest modern buildings, people in 1950s coats and hats, sunny day, a red flag with white crescent and star"
  },
  {
   "name": "s30",

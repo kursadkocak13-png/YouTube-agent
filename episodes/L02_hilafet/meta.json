@@ -1,0 +1,227 @@
+{
+ "title": "Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu?",
+ "mood": "somber",
+ "long": true,
+ "end": [
+  "BİR SONRAKİ VİDEO",
+  "Her cuma 20:00"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "3 MART 1924",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "BÖLÜM 1|HİLAFETİN YOLCULUĞU",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "",
+   "label": "1517 · MISIR'IN FETHİ",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "BÖLÜM 2|İKİ MAKAM",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "1 KASIM 1922 · SALTANAT KALDIRILDI",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "",
+   "label": "KASIM 1922 · HALİFE SEÇİLDİ",
+   "move": "push"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "29 EKİM 1923 · CUMHURİYET",
+   "move": "pull"
+  },
+  {
+   "frm": 14,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 17,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 18,
+   "chapter": "BÖLÜM 3|3 MART 1924",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "431 SAYILI KANUN",
+   "move": "pull"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 21,
+   "chapter": "",
+   "label": "TEVHİD-İ TEDRİSAT",
+   "move": "rise"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 25,
+   "chapter": "BÖLÜM 4|SON SABAH",
+   "label": "4 MART 1924 · ŞAFAK",
+   "move": "pull"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 27,
+   "chapter": "",
+   "label": "ÇATALCA",
+   "move": "rise"
+  },
+  {
+   "frm": 29,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 30,
+   "chapter": "BÖLÜM 5|DÜNYADA YANKI",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "1926 · KAHİRE",
+   "move": "panL"
+  },
+  {
+   "frm": 35,
+   "chapter": "BÖLÜM 6|SÜRGÜN YILLARI",
+   "label": "İSVİÇRE · NİCE",
+   "move": "rise"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "23 AĞUSTOS 1944 · PARİS",
+   "move": "panR"
+  },
+  {
+   "frm": 39,
+   "chapter": "",
+   "label": "MEDİNE",
+   "move": "pull"
+  },
+  {
+   "frm": 40,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 42,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 44,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  }
+ ]
+}

@@ -40,4 +40,4 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
-| L2 | – | Hilafetin kaldırıldığı gün | 11 Ara 20:00 | 2026-12-11T17:00Z | sırada |
+| L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | hazırlanıyor |

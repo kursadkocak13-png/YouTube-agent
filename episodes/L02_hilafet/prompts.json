@@ -1,0 +1,182 @@
+[
+ {
+  "name": "s0",
+  "seed": 5,
+  "prompt": "modest two-story stone building of the first Turkish Grand National Assembly in Ankara in 1924, small tiled roof, arched windows, a few people in coats and kalpak hats outside, winter, no dome"
+ },
+ {
+  "name": "s1",
+  "seed": 12,
+  "prompt": "ornate Ottoman calligraphy panel and gold-embroidered green banner in a dim palace hall, no people, no readable text"
+ },
+ {
+  "name": "s2",
+  "seed": 19,
+  "prompt": "old Ottoman map and stack of aged history books on a wooden desk, candle light, sepia, no readable text"
+ },
+ {
+  "name": "s3",
+  "seed": 26,
+  "prompt": "Cairo skyline with minarets and the citadel at sunset, 1500s, dusty golden light, painting style"
+ },
+ {
+  "name": "s4",
+  "seed": 33,
+  "prompt": "Ottoman army of the 1500s with horses and banners marching through desert toward Cairo, seen from behind, oil painting style"
+ },
+ {
+  "name": "s5",
+  "seed": 40,
+  "prompt": "Ottoman palace treasury room with gold-embroidered green cloths and ornate calligraphy panels, soft light, no people"
+ },
+ {
+  "name": "s6",
+  "seed": 47,
+  "prompt": "Topkapi Palace courtyard in the 1600s, courtiers in turbans and caftans seen from behind, cypress trees, oil painting style"
+ },
+ {
+  "name": "s7",
+  "seed": 54,
+  "prompt": "small Ankara town on a hillside in 1921, mud roads, simple stone houses, people in kalpak hats and coats seen from behind, cold light"
+ },
+ {
+  "name": "s8",
+  "seed": 61,
+  "prompt": "empty Ottoman throne in a grand palace hall, dust in light rays, 1920s, abandoned, no people"
+ },
+ {
+  "name": "s9",
+  "seed": 68,
+  "prompt": "grey passenger steamship leaving Istanbul harbor at dawn in 1922, mist, only period-accurate historical ships of that era, no modern boats, no cruise ships"
+ },
+ {
+  "name": "s10",
+  "seed": 75,
+  "prompt": "elderly Ottoman gentleman in a dark robe and fez seen from behind in a palace salon with oil paintings on the walls, 1922, no face visible"
+ },
+ {
+  "name": "s11",
+  "seed": 82,
+  "prompt": "painter's easel with an unfinished landscape in a palace room, 1920s, soft window light, no people"
+ },
+ {
+  "name": "s12",
+  "seed": 89,
+  "prompt": "Ankara in October 1923, crowd in coats and kalpak hats seen from behind celebrating with red flags with white crescent and star, bright day"
+ },
+ {
+  "name": "s13",
+  "seed": 96,
+  "prompt": "1923 parliament hall with deputies in suits and kalpak hats seen from the gallery, sepia light"
+ },
+ {
+  "name": "s14",
+  "seed": 103,
+  "prompt": "Dolmabahce Palace on the Bosphorus at dusk in 1924, a single lit window, mist over the water, only period-accurate historical ships of that era, no modern boats"
+ },
+ {
+  "name": "s15",
+  "seed": 110,
+  "prompt": "1924 parliament hall with deputies in suits gesturing in debate, seen from behind from the gallery, sepia light"
+ },
+ {
+  "name": "s16",
+  "seed": 117,
+  "prompt": "Ankara Assembly building at night in 1924, lit arched windows, light snow, no people"
+ },
+ {
+  "name": "s17",
+  "seed": 124,
+  "prompt": "1924 parliament hall with deputies in suits and kalpak hats raising hands to vote, seen from the gallery, sepia light"
+ },
+ {
+  "name": "s18",
+  "seed": 131,
+  "prompt": "official 1924 government documents with wax seals and rubber stamps on a desk, sepia light, no readable text"
+ },
+ {
+  "name": "s19",
+  "seed": 138,
+  "prompt": "1924 classroom with wooden desks and a blackboard, pupils in school uniforms and a teacher seen from behind, window light"
+ },
+ {
+  "name": "s20",
+  "seed": 145,
+  "prompt": "old Ottoman madrasa courtyard with domed student cells and a fountain, empty, afternoon light"
+ },
+ {
+  "name": "s21",
+  "seed": 152,
+  "prompt": "1924 telegraph office, an operator seen from behind at a telegraph machine, oil lamp, night"
+ },
+ {
+  "name": "s22",
+  "seed": 159,
+  "prompt": "Dolmabahce Palace gate before dawn in 1924, black 1920s automobiles waiting, light snow, seen from a distance"
+ },
+ {
+  "name": "s23",
+  "seed": 166,
+  "prompt": "1920s black automobiles on a muddy road through Thracian countryside at dawn, light snow"
+ },
+ {
+  "name": "s24",
+  "seed": 173,
+  "prompt": "1920s steam locomotive waiting at a small rural station in Thrace at dawn, steam rising, a family with suitcases seen from behind on the platform"
+ },
+ {
+  "name": "s25",
+  "seed": 180,
+  "prompt": "view from a 1920s train compartment window onto snowy countryside, leather seat, soft light, no people"
+ },
+ {
+  "name": "s26",
+  "seed": 187,
+  "prompt": "Hejaz desert town in the 1920s with stone houses and minarets, men in long robes and headdresses seen from behind, golden light"
+ },
+ {
+  "name": "s27",
+  "seed": 194,
+  "prompt": "Arab elder in a robe and headdress seen from behind in a large tent in the Arabian desert, 1924, lantern light"
+ },
+ {
+  "name": "s28",
+  "seed": 201,
+  "prompt": "1926 Cairo conference hall with ornate arches, men in fezes and turbans seated seen from behind, warm light"
+ },
+ {
+  "name": "s29",
+  "seed": 208,
+  "prompt": "Lake Geneva with Swiss Alps and a grand Belle Epoque hotel on the shore, 1924, spring"
+ },
+ {
+  "name": "s30",
+  "seed": 215,
+  "prompt": "painter's studio with easel, oil paintings and brushes in a Mediterranean villa, 1920s, soft window light, no people"
+ },
+ {
+  "name": "s31",
+  "seed": 222,
+  "prompt": "quiet Paris street at dusk in the rain, 1940s, melancholic"
+ },
+ {
+  "name": "s32",
+  "seed": 229,
+  "prompt": "the Prophet's Mosque in Medina with its green dome, 1950s, golden sunset"
+ },
+ {
+  "name": "s33",
+  "seed": 236,
+  "prompt": "old black and white family photographs and newspapers scattered on a desk, sepia, nostalgic close-up, no readable text"
+ },
+ {
+  "name": "s34",
+  "seed": 243,
+  "prompt": "antique brass balance scale beside a stack of history books on a desk, sepia, soft window light"
+ },
+ {
+  "name": "s35",
+  "seed": 250,
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting, no water, no boats, no modern buildings"
+ }
+]

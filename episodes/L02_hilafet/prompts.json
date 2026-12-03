@@ -7,12 +7,12 @@
  {
   "name": "s1",
   "seed": 12,
-  "prompt": "ornate Ottoman calligraphy panel and gold-embroidered green banner in a dim palace hall, no readable text"
+  "prompt": "ornate Ottoman calligraphy panel and gold-embroidered green banner in a dim palace hall"
  },
  {
   "name": "s2",
   "seed": 19,
-  "prompt": "old Ottoman map and stack of aged history books on a wooden desk, candle light, sepia, no readable text"
+  "prompt": "old Ottoman map and stack of aged history books on a wooden desk, candle light, sepia"
  },
  {
   "name": "s3",
@@ -47,12 +47,12 @@
  {
   "name": "s9",
   "seed": 68,
-  "prompt": "grey passenger steamship leaving Istanbul harbor at dawn in 1922, mist"
+  "prompt": "1920s coal-fired steamship with a tall black funnel and smoke leaving Istanbul harbor at dawn in 1922, mist, minarets on the shore, classical oil painting"
  },
  {
   "name": "s10",
   "seed": 75,
-  "prompt": "elderly Ottoman gentleman in a dark robe and fez seen from behind in a palace salon with oil paintings on the walls, 1922, no face visible"
+  "prompt": "elderly Ottoman gentleman in a dark robe and fez seen from behind in a palace salon with oil paintings on the walls, 1922"
  },
  {
   "name": "s11",
@@ -92,7 +92,7 @@
  {
   "name": "s18",
   "seed": 131,
-  "prompt": "official 1924 government documents with wax seals and rubber stamps on a desk, sepia light, no readable text"
+  "prompt": "official 1924 government documents with wax seals and rubber stamps on a desk, sepia light"
  },
  {
   "name": "s19",
@@ -162,12 +162,12 @@
  {
   "name": "s32",
   "seed": 229,
-  "prompt": "the Prophet's Mosque in Medina with its green dome, 1950s, golden sunset"
+  "prompt": "the Prophet's Mosque in Medina with its green dome, 1920s, golden sunset"
  },
  {
   "name": "s33",
   "seed": 236,
-  "prompt": "old black and white family photographs and newspapers scattered on a desk, sepia, nostalgic close-up, no readable text"
+  "prompt": "old black and white family photographs and newspapers scattered on a desk, sepia, nostalgic close-up"
  },
  {
   "name": "s34",

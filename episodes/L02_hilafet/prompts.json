@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 5,
-  "prompt": "modest two-story stone building of the first Turkish Grand National Assembly in Ankara in 1924, small tiled roof, arched windows, a few people in coats and kalpak hats outside, winter, no dome"
+  "seed": 211,
+  "prompt": "small plain two-storey cut stone building with a red tiled pitched roof and arched windows, dirt street, a few men in coats and kalpak hats outside, Ankara winter 1924, light snow, classical oil painting"
  },
  {
   "name": "s1",
@@ -81,8 +81,8 @@
  },
  {
   "name": "s16",
-  "seed": 117,
-  "prompt": "Ankara Assembly building at night in 1924, lit arched windows, light snow"
+  "seed": 213,
+  "prompt": "small plain two-storey cut stone building with a red tiled pitched roof at night in Ankara 1924, warm lit arched windows, light snow on the dirt street, classical oil painting"
  },
  {
   "name": "s17",

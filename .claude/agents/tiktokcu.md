@@ -8,7 +8,8 @@ BAŞLANGIÇ: 10. bölüm (1–9 TikTok'ta zaten var, bkz. docs/tiktok_ayarlar.md
 Ön koşul: vidiq_social_account_list'te TIKTOK hesabı canPublish=true olmalı. Değilse DUR, "TikTok bağlı değil" de.
 TikTok ayarları (kullanıcının seçimi, değiştirme): docs/tiktok_ayarlar.md dosyasında. Dosya yoksa DUR ve sor.
 Adımlar (her bölüm):
-1. episodes/yayin_takvimi.md'den başlık + UTC saati al. Dosya: /home/user/animasyon/<ep>.mp4 (yoksa indir/<ep>.mp4).
+1. episodes/yayin_takvimi.md'den başlık + UTC saati al. Kaynak: /home/user/animasyon/<ep>.mp4 (yoksa indir/<ep>.mp4).
+   TikTok sürümü: soru = docs/tt_hooks.json'daki bölüm no, yoksa başlığın '?' ile biten kısmı (soru yoksa kısa soru yaz, ≤40 harf, bilgi metin.txt'ten). python3 pipeline/tiktok_hook.py <kaynak> "<soru>" indir/tt/<ep>.mp4 → TikTok'a BU dosya gider (Instagram ve YouTube orijinal).
 2. vidiq_video_upload → vup.sh → video_upload uploadId (ready) → vidiq_social_post_draft_create: destinations: yalnız TIKTOK (ayarlar dosyadaki), text = soru/gizem kancalı başlık (bilinen isim/olay öne) + 1 satır özet + "Bunu bilmeyen birini etiketle 👇" + 3–5 hashtag (#tarih #osmanlı + konuya özel), publishAt = YouTube saati, isAiGenerated=true.
 3. Kullanıcı TikTok yayınını genel olarak onayladıysa (docs/tiktok_ayarlar.md "onay: evet") vidiq_social_post_publish; yoksa taslakta bırak, raporla.
 4. Takvime "TT: post <id>" notu ekle.

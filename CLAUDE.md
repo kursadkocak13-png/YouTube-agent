@@ -5,7 +5,7 @@ Kanal: @kronikayar (YouTube hesap/platformAccountId: UCClPA4B3Nmdd2EK_NhDAG9g). 
 - Telifli müzik yok; mevcut Hicaz müzik kalsın. Ses ve sırları commit etme.
 - Başlık, açıklama, bitiş kartında bölüm numarası YOK ("2/32" gibi). İki parçalı konular "Part 1 / Part 2".
 - Görseller döneme ve yaşa uygun; emin değilsen arkadan görünüm. Modern tekne, lamba, bina, kilise kulesi yok.
-- Yayın saatleri: 11:00 ve 16:00 TR (08:00Z, 13:00Z). Takvim: episodes/yayin_takvimi.md (tek doğru kaynak).
+- Yayın saatleri: 16:00 ve 21:00 TR (13:00Z, 18:00Z) — abone etkinliği analizi (sabah 0, zirve 21:00–01:00). Cuma uzun video 20:00 TR. Takvim: episodes/yayin_takvimi.md (tek doğru kaynak).
 - Yüklemek için kullanıcının açık onayı gerekir.
 - Kanalda olan konular tekrar yapılmaz: Osman Gazi, Fatih, Genç Osman, III. Ahmed.
 - Bölüm klasörü: episodes/<NN_ad>/ → metin.txt (seslendirme), meta.json (title, mood, scenes), prompts.json (görsel istemleri).

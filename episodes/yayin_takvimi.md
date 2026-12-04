@@ -1,4 +1,4 @@
-# Yayın takvimi — Osmanlı Padişahları (günde 2: 11:00 ve 16:00 (3 Ara'dan itibaren; önce 13:00/19:00), Türkiye saati)
+# Yayın takvimi — Osmanlı Padişahları (günde 2: 16:00 ve 21:00 Türkiye saati — 4 Ara abone etkinliği analizine göre; sabah izlenme yok, zirve 21:00–01:00. Önce 11:00/16:00)
 Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2) yayın saati sırası bölüm sırasıyla aynı mı.
 
 | Bölüm | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
@@ -10,31 +10,31 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 5 | 05_mehmed1.mp4 | Dağılan devleti toparlayan padişah: Çelebi Mehmed | 3 Ara 16:00 | 2026-12-03T13:00Z | yüklendi (tEeMwlPf5jE) — saat Studio'da güncellendi |
 | 6 | 06_murad2.mp4 | Tahtı oğluna bırakıp çekilen padişah: II. Murad | 4 Ara 11:00 | 2026-12-04T08:00Z | yüklendi (3esryVgbLNo) — saat Studio'da güncellendi |
 | 7 | 07_murad4.mp4 | 11 yaşında tahta çıkan, tütünü yasaklayan padişah: IV. Murad | 4 Ara 16:00 | 2026-12-04T13:00Z | yüklendi (g50pdOaQnx0) — saat Studio'da güncellendi |
-| 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 5 Ara 11:00 | 2026-12-05T08:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
+| 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 4 Ara 21:00 | 2026-12-04T18:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
 | 9 | 09_selim1.mp4 | 8 yıllık saltanatta Mısır'ı alan padişah: Yavuz Selim | 5 Ara 16:00 | 2026-12-05T13:00Z | yüklendi (6B6HLv0kAzY) — saat Studio'da güncellendi |
-| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 6 Ara 11:00 | 2026-12-06T08:00Z | 3 Ara yüklendi, ID seFWhaHltTQ |
+| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 5 Ara 21:00 | 2026-12-05T18:00Z | 3 Ara yüklendi, ID seFWhaHltTQ |
 | 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | 3 Ara yüklendi, ID KMm4TQCw5TA |
-| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 7 Ara 11:00 | 2026-12-07T08:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 |
+| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 6 Ara 21:00 | 2026-12-06T18:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 |
 | 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | 3 Ara yüklendi, ID Uh0LXGQzPs8 |
-| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 8 Ara 11:00 | 2026-12-08T08:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 |
+| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 7 Ara 21:00 | 2026-12-07T18:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 |
 | 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | 3 Ara yüklendi, ID m0IaG5TY5cY |
-| 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 9 Ara 11:00 | 2026-12-09T08:00Z | 3 Ara yüklendi, ID P4sH18n_Aro |
+| 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 8 Ara 21:00 | 2026-12-08T18:00Z | 3 Ara yüklendi, ID P4sH18n_Aro |
 | 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k |
-| 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 10 Ara 11:00 | 2026-12-10T08:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
+| 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 9 Ara 21:00 | 2026-12-09T18:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
-| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
+| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 10 Ara 21:00 | 2026-12-10T18:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
 | 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | 4 Ara yüklendi, ID iUTBBL4G5KM |
-| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | 4 Ara yüklendi, ID UvK5J0uLijk |
+| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 11 Ara 21:00 | 2026-12-11T18:00Z | 4 Ara yüklendi, ID UvK5J0uLijk |
 | 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | 4 Ara yüklendi, ID 1F2Y5X7Wmbo |
-| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 13 Ara 11:00 | 2026-12-13T08:00Z | 4 Ara yüklendi, ID 437V7EJeZvA |
+| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 12 Ara 21:00 | 2026-12-12T18:00Z | 4 Ara yüklendi, ID 437V7EJeZvA |
 | 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | 4 Ara yüklendi, ID t1E-002tPV4 |
-| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | 4 Ara yüklendi, ID i3w8GCqvhV0 |
+| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 13 Ara 21:00 | 2026-12-13T18:00Z | 4 Ara yüklendi, ID i3w8GCqvhV0 |
 | 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | 4 Ara yüklendi, ID m4EH7-_hNQk |
-| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | 4 Ara yüklendi, ID UWRBZiFlqi0 |
+| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 14 Ara 21:00 | 2026-12-14T18:00Z | 4 Ara yüklendi, ID UWRBZiFlqi0 — saat değişimi bekliyor |
 | 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | 4 Ara yüklendi, ID ojuJq3dBY9M |
-| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) |
+| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) — saat değişimi bekliyor |
 | 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 28082a15-7c26-4cee-a0b4-9067f79a723a) |
-| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 70658bb4-b6b4-4494-8b74-aa5ca2fcd132) |
+| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 70658bb4-b6b4-4494-8b74-aa5ca2fcd132) — saat değişimi bekliyor |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |

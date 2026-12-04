@@ -30,7 +30,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | 4 Ara yüklendi, ID t1E-002tPV4 |
 | 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 13 Ara 21:00 | 2026-12-13T18:00Z | 4 Ara yüklendi, ID i3w8GCqvhV0 |
 | 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | 4 Ara yüklendi, ID m4EH7-_hNQk |
-| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 14 Ara 21:00 | 2026-12-14T18:00Z | 4 Ara yüklendi, ID UWRBZiFlqi0 — saat değişimi bekliyor |
+| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 14 Ara 21:00 | 2026-12-14T18:00Z | 4 Ara yüklendi, ID UWRBZiFlqi0 |
 | 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | 4 Ara yüklendi, ID ojuJq3dBY9M |
 | 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) — saat değişimi bekliyor |
 | 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 28082a15-7c26-4cee-a0b4-9067f79a723a) |

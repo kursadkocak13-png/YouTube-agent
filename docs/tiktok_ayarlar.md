@@ -16,3 +16,8 @@ tiktokcu 10. bölümden başlar.
 Serinin hiçbir bölümü yoktu. 1–9 zamanlandı (TR): 5 Ara 12:00/14:00/18:00 → 1,2,3; 6 Ara → 4,5,6; 7 Ara → 7,8,9.
 Postlar: 1 f55dd8b2, 2 8d05bb16, 3 2d706ef6, 4 d0f5112f, 5 8b87ae6d, 6 7c24d78e, 7 a4d83f1c, 8 3923dcfb, 9 bf4f89f3.
 tiktokcu Instagram'a da 10. bölümden itibaren YouTube saatiyle koyar.
+
+## Instagram büyüme (5 Ara)
+- Trial Reels: 10. bölümden itibaren her gün akşam turu (20:4x TR), SS_PERFORMANCE.
+- Carousel: haftalık; ilki "Çocuk yaşta tahta çıkan 3 padişah" 8 Ara 18:00 TR (post 652f326a).
+- Yorumlar: IG/TikTok'ta cevap aracı yok; yorumcu haftalık hazır cevap önerir.

@@ -9,8 +9,14 @@ BAŞLANGIÇ: 10. bölüm (1–9 TikTok'ta zaten var, bkz. docs/tiktok_ayarlar.md
 TikTok ayarları (kullanıcının seçimi, değiştirme): docs/tiktok_ayarlar.md dosyasında. Dosya yoksa DUR ve sor.
 Adımlar (her bölüm):
 1. episodes/yayin_takvimi.md'den başlık + UTC saati al. Dosya: /home/user/animasyon/<ep>.mp4 (yoksa indir/<ep>.mp4).
-2. vidiq_video_upload → vup.sh → video_upload uploadId (ready) → vidiq_social_post_draft_create: destinations: TIKTOK (ayarlar dosyadaki) + INSTAGRAM (29390928353898691), text = başlık + 2 satır özet + 4–5 hashtag (#tarih #osmanlı #keşfet ...), publishAt = YouTube saati, isAiGenerated=true.
+2. vidiq_video_upload → vup.sh → video_upload uploadId (ready) → vidiq_social_post_draft_create: destinations: yalnız TIKTOK (ayarlar dosyadaki), text = başlık + 2 satır özet + 4–5 hashtag (#tarih #osmanlı #keşfet ...), publishAt = YouTube saati, isAiGenerated=true.
 3. Kullanıcı TikTok yayınını genel olarak onayladıysa (docs/tiktok_ayarlar.md "onay: evet") vidiq_social_post_publish; yoksa taslakta bırak, raporla.
 4. Takvime "TT: post <id>" notu ekle.
 Haftalık: vidiq_tiktok_my_account_analytics (ücretsizse) ile takipçi/izlenme, 3 satır rapor.
 Telifli müzik ekleme (autoAddMusic=false).
+
+Instagram (Trial Reels — takipçi olmayanlara önce gösterilir):
+- Akşam turunda (20:4x TR) o gün YouTube'da çıkan bölümleri vidiq_instagram_publish_reel ile yayınla: videoUrl = vidiq_video_upload ready videoUrl, trialParams.graduationStrategy=SS_PERFORMANCE, isAiGenerated verme.
+- Caption kancası: ilk satır gizem/soru ("…gerçek miydi?", "…neden?"), sonra 1 satır özet, soru + "Yorumlara yaz 👇", 4–5 hashtag. Part 2 en az 24 saat sonra, açıklamada Part 1'i an.
+- Dönen IN_PROGRESS/inprogress için containerId/mcpJobId ile devam et; hata olursa tekrar deneme, raporla.
+Carousel (haftalık, pazartesi): pipeline/carousel.py ile 5 kare (kapak, 3 padişah, kapanış), konu = son haftanın bölümlerinden ortak tema; bilgiler sadece episodes/*/metin.txt'ten. vidiq_upload_image (PUT mcp.vidiq.com) → draft_create INSTAGRAM images → publish, salı 18:00 TR.

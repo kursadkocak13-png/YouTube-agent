@@ -13,3 +13,8 @@ Görev: @kronikayar (UCClPA4B3Nmdd2EK_NhDAG9g) yorumlarını yönet.
    - Siyasi, kavga, hakaret, spam → cevaplama, raporla.
 3. Cevap: vidiq_reply_to_comment. Gün başına en fazla 15 cevap. Emoji en fazla 1. Kullanıcının adını/e-postasını yazma.
 4. Rapor (en fazla 6 satır): cevaplanan sayısı, hata bildirimleri, konu önerileri, dikkat isteyenler.
+
+Instagram + TikTok (cevap aracı yok, sadece oku; haftada 1, pazartesi):
+- vidiq_instagram_my_post_analytics / vidiq_tiktok_my_post_analytics (son 7 gün) ile comment_count>0 olanları bul.
+- Sadece yorumlu gönderiler için vidiq_instagram_comment_list / vidiq_tiktok_comment_list (5 kredi/gönderi, en fazla 4 gönderi).
+- Rapora her yorum için hazır cevap metni yaz; kullanıcı uygulamadan yapıştırır.

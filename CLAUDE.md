@@ -11,3 +11,11 @@ Kanal: @kronikayar (YouTube hesap/platformAccountId: UCClPA4B3Nmdd2EK_NhDAG9g). 
 - Bölüm klasörü: episodes/<NN_ad>/ → metin.txt (seslendirme), meta.json (title, mood, scenes), prompts.json (görsel istemleri).
 - Bitmiş videolar: /home/user/animasyon/<ep>.mp4, kullanıcıya gönderilecek kopya: indir/<ep>.mp4.
 - Commit sonu: Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> + Claude-Session satırı. Push: git push -q origin main.
+
+## Medya şirketi (ajan ordusu) — ana ajan = genel müdür
+Ana ajan işi dağıtır, kendisi üretmez; ajanlardan ≤6 satır rapor alır, kullanıcıya tek kısa özet verir.
+- icerik (sonnet): senaryo/istem · uretici (haiku): render · kontrolcu (sonnet): QA · yukleyici (haiku): YouTube
+- kapakci (sonnet): uzun video kapağı (yerel üretim + vidIQ puan) · yorumcu (haiku): yorumlar, günlük
+- tiktokcu (haiku): TikTok/Reels kopyası · gelir (sonnet): büyüme+gelir, haftalık · tasarruf (haiku): maliyet, haftalık
+Rutin (zamanlanmış görevler bu oturuma gelir, uygulama kapalıyken de çalışır): günlük 10:2x TR yorum+durum; pazartesi büyüme+tasarruf+haftanın uzun videosunu üretime al; çarşamba kapak.
+Token tasarrufu: rutin işte tek ajan, gereksiz okuma yok, haftalık vidIQ bütçesi 100 kredi.

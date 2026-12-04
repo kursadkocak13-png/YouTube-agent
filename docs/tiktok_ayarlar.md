@@ -11,3 +11,8 @@
 Bölüm 1–9 kullanıcı tarafından elle yüklenmiş (1 Ahmed, 2 Bursa, 3 Kosova, 4 Bayezid, 5–9 "Daha fazlası için..." açıklamalı 5 video: 30/33/32/29/33 sn).
 Ayrıca serisiz eski videolar da var (Patrona Halil, Mimar Sinan, Sakarya, Malazgirt, Fatih vb.) — tekrar yükleme.
 tiktokcu 10. bölümden başlar.
+
+## Instagram (4 Ara kontrol)
+Serinin hiçbir bölümü yoktu. 1–9 zamanlandı (TR): 5 Ara 12:00/14:00/18:00 → 1,2,3; 6 Ara → 4,5,6; 7 Ara → 7,8,9.
+Postlar: 1 f55dd8b2, 2 8d05bb16, 3 2d706ef6, 4 d0f5112f, 5 8b87ae6d, 6 7c24d78e, 7 a4d83f1c, 8 3923dcfb, 9 bf4f89f3.
+tiktokcu Instagram'a da 10. bölümden itibaren YouTube saatiyle koyar.

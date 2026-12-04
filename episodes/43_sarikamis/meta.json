@@ -1,0 +1,40 @@
+{
+ "title": "Sarıkamış'ta ordu neden soğukta eridi?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1914",
+   "sub": "SARIKAMIŞ",
+   "move": "push"
+  },
+  {
+   "title": "PLAN",
+   "sub": "KUŞATMA",
+   "move": "panR"
+  },
+  {
+   "title": "DAĞLAR",
+   "sub": "DONDURUCU SOĞUK",
+   "move": "rise"
+  },
+  {
+   "title": "KAYIPLAR",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "BAŞARISIZ",
+   "sub": "HAREKÂT",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

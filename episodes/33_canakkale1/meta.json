@@ -1,0 +1,40 @@
+{
+ "title": "Çanakkale Boğazı neden geçilemedi? Part 1",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1915",
+   "sub": "ÇANAKKALE",
+   "move": "push"
+  },
+  {
+   "title": "İSTANBUL",
+   "sub": "HEDEF",
+   "move": "panR"
+  },
+  {
+   "title": "TABYALAR",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "BOUVET",
+   "sub": "BATTI",
+   "move": "pull"
+  },
+  {
+   "title": "GERİ ÇEKİLDİ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

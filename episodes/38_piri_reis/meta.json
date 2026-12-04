@@ -1,0 +1,40 @@
+{
+ "title": "Piri Reis dünya haritasını nasıl çizdi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "PİRİ REİS",
+   "sub": "GELİBOLU",
+   "move": "push"
+  },
+  {
+   "title": "1513",
+   "sub": "DÜNYA HARİTASI",
+   "move": "panR"
+  },
+  {
+   "title": "KITALAR",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1517",
+   "sub": "YAVUZ SELİM",
+   "move": "pull"
+  },
+  {
+   "title": "1929",
+   "sub": "TOPKAPI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

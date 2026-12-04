@@ -1,0 +1,40 @@
+{
+ "title": "Seyit Onbaşı ağır mermiyi nasıl taşıdı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1915",
+   "sub": "SEYİT ONBAŞI",
+   "move": "push"
+  },
+  {
+   "title": "MECİDİYE",
+   "sub": "TABYASI",
+   "move": "panR"
+  },
+  {
+   "title": "MERMİ",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "ATEŞ",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "SİMGE",
+   "sub": "ÇANAKKALE",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

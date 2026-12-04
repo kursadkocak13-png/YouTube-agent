@@ -1,0 +1,40 @@
+{
+ "title": "Hicaz Demiryolu çölde nasıl yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1900",
+   "sub": "II. ABDÜLHAMİD",
+   "move": "push"
+  },
+  {
+   "title": "ŞAM — MEDİNE",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "1300 KM",
+   "sub": "BAĞIŞLARLA",
+   "move": "rise"
+  },
+  {
+   "title": "1908",
+   "sub": "MEDİNE'YE VARIŞ",
+   "move": "pull"
+  },
+  {
+   "title": "HACI YOLU",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

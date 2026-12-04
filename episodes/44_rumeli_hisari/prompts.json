@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 157,
+  "prompt": "young Ottoman sultan in a white turban and crimson caftan seen from behind on a steep wooded bank above the narrow Bosphorus, 1452, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 164,
+  "prompt": "narrow Bosphorus strait seen from a steep hillside with a stone fortress on one shore and a smaller tower on the opposite shore, 15th century, only wooden sailing boats"
+ },
+ {
+  "name": "s2",
+  "seed": 171,
+  "prompt": "thousands of 15th century workers and stonemasons building a great stone fortress on a hillside, scaffolding, oxen pulling stone blocks, oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 178,
+  "prompt": "three tall round stone towers of a medieval fortress connected by crenellated walls climbing a steep hill, golden light"
+ },
+ {
+  "name": "s4",
+  "seed": 185,
+  "prompt": "15th century Ottoman army with cannons and banners gathering below the walls of Constantinople at dawn, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 192,
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 53,
+  "prompt": "Allied battleships firing at an Ottoman coastal fort on the Dardanelles, smoke and shell splashes, 18 March 1915, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 60,
+  "prompt": "inside a stone coastal fort, Ottoman gun crew in khaki uniforms seen from behind around a heavy cannon, smoke and dust, 1915"
+ },
+ {
+  "name": "s2",
+  "seed": 67,
+  "prompt": "Ottoman artilleryman in a khaki uniform seen from behind carrying a huge artillery shell on his back inside a smoky coastal fort, 1915, oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 74,
+  "prompt": "heavy Ottoman coastal cannon firing with a great flash and smoke over the strait, battleships in the distance, 1915"
+ },
+ {
+  "name": "s4",
+  "seed": 81,
+  "prompt": "Ottoman soldiers in khaki uniforms seen from behind on a ridge looking over the strait at sunset, 1915, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 88,
+  "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
+ }
+]

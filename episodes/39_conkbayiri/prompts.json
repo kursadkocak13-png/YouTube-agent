@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 92,
+  "prompt": "early morning on the Gallipoli coast, boats landing soldiers on a narrow beach below steep scrubby hills, 1915, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 99,
+  "prompt": "barren steep ridge on the Gallipoli peninsula with a bare summit against a hazy sky, 1915, dust and smoke"
+ },
+ {
+  "name": "s2",
+  "seed": 106,
+  "prompt": "Ottoman officer in a khaki uniform and peaked cap seen from behind leading a column of soldiers up a barren hill under shell smoke, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 113,
+  "prompt": "Ottoman officer seen from behind raising his arm on a hilltop as soldiers fix bayonets in front of him, smoke and dust, 1915, dramatic light"
+ },
+ {
+  "name": "s4",
+  "seed": 120,
+  "prompt": "Ottoman soldiers in khaki uniforms seen from behind kneeling on a ridge at dusk, long shadows, somber light, 1915, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 127,
+  "prompt": "Turkish red flag with white crescent and star waving on a green hill of the Gallipoli peninsula at sunrise, classical oil painting"
+ }
+]

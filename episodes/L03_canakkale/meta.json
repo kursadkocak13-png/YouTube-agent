@@ -1,0 +1,245 @@
+{
+ "title": "Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu?",
+ "mood": "epic",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "Mohaç Meydan Muharebesi"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "18 MART 1915",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "BÖLÜM 1|SAVAŞIN ARKA PLANI",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "",
+   "label": "1914 · SAVAŞA GİRİŞ",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "RUSYA'NIN İSTEĞİ",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "CHURCHILL",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "BÖLÜM 2|BOĞAZ VE MAYINLAR",
+   "label": "19 ŞUBAT 1915 · İLK BOMBARDIMAN",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 11,
+   "chapter": "",
+   "label": "CEVAT PAŞA",
+   "move": "panR"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 14,
+   "chapter": "",
+   "label": "MART 1915 · NUSRET",
+   "move": "rise"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 16,
+   "chapter": "BÖLÜM 3|18 MART 1915",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 17,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 18,
+   "chapter": "",
+   "label": "BOUVET",
+   "move": "panL"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "IRRESISTIBLE · OCEAN",
+   "move": "push"
+  },
+  {
+   "frm": 21,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 23,
+   "chapter": "",
+   "label": "SEYİT ONBAŞI",
+   "move": "panL"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "18 MART · ZAFER GÜNÜ",
+   "move": "rise"
+  },
+  {
+   "frm": 25,
+   "chapter": "BÖLÜM 4|KARA SAVAŞI",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "25 NİSAN 1915 · ÇIKARMA",
+   "move": "panR"
+  },
+  {
+   "frm": 27,
+   "chapter": "",
+   "label": "SEDDÜLBAHİR · ARIBURNU",
+   "move": "pull"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "LİMAN VON SANDERS",
+   "move": "panL"
+  },
+  {
+   "frm": 29,
+   "chapter": "",
+   "label": "CONKBAYIRI",
+   "move": "rise"
+  },
+  {
+   "frm": 30,
+   "chapter": "",
+   "label": "AĞUSTOS 1915 · ANAFARTALAR",
+   "move": "push"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 32,
+   "chapter": "",
+   "label": "ARALIK 1915 · TAHLİYE",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 34,
+   "chapter": "BÖLÜM 5|ZAFERİN MİRASI",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "ÇANAKKALE · ŞEHİTLİK",
+   "move": "panR"
+  },
+  {
+   "frm": 37,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  }
+ ]
+}

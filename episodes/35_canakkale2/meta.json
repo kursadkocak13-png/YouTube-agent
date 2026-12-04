@@ -1,0 +1,40 @@
+{
+ "title": "Çanakkale'de çıkarma nasıl durduruldu? Part 2",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "KARADAN",
+   "sub": "SALDIRI",
+   "move": "push"
+  },
+  {
+   "title": "25 NİSAN",
+   "sub": "GELİBOLU",
+   "move": "panR"
+  },
+  {
+   "title": "ARIBURNU",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "SİPER SAVAŞI",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "1916",
+   "sub": "TAHLİYE",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

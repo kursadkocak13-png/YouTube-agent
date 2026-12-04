@@ -1,0 +1,40 @@
+{
+ "title": "Evliya Çelebi kırk yıl nerelere gitti?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1611",
+   "sub": "EVLİYA ÇELEBİ",
+   "move": "push"
+  },
+  {
+   "title": "40 YIL",
+   "sub": "SEYAHAT",
+   "move": "panR"
+  },
+  {
+   "title": "SEYAHATNAME",
+   "sub": "10 CİLT",
+   "move": "rise"
+  },
+  {
+   "title": "BİLİNMEYEN",
+   "sub": "SON",
+   "move": "pull"
+  },
+  {
+   "title": "MİRAS",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

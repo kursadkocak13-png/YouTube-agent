@@ -1,0 +1,40 @@
+{
+ "title": "Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1915",
+   "sub": "KUT'ÜL AMÂRE",
+   "move": "push"
+  },
+  {
+   "title": "KUŞATMA",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "KURTARMA",
+   "sub": "BAŞARISIZ",
+   "move": "rise"
+  },
+  {
+   "title": "1916",
+   "sub": "TESLİMİYET",
+   "move": "pull"
+  },
+  {
+   "title": "ESİRLER",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

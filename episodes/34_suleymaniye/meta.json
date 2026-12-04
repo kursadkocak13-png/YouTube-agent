@@ -1,0 +1,40 @@
+{
+ "title": "Süleymaniye Camii yedi yılda nasıl yapıldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1550",
+   "sub": "KANUNİ",
+   "move": "push"
+  },
+  {
+   "title": "YEDİ YIL",
+   "sub": "İNŞAAT",
+   "move": "panR"
+  },
+  {
+   "title": "KÜLLİYE",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "TÜRBELER",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "SİLÜET",
+   "sub": "İSTANBUL",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

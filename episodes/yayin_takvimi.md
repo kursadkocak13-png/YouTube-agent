@@ -35,9 +35,24 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) — saat değişimi bekliyor |
 | 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 28082a15-7c26-4cee-a0b4-9067f79a723a) |
 | 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 70658bb4-b6b4-4494-8b74-aa5ca2fcd132) — saat değişimi bekliyor |
+| 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | hazırlanıyor |
+| 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | hazırlanıyor |
+| 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | hazırlanıyor |
+| 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | hazırlanıyor |
+| 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | hazırlanıyor |
+| 38 | 38_piri_reis.mp4 | Piri Reis dünya haritasını nasıl çizdi? | 19 Ara 21:00 | 2026-12-19T18:00Z | hazırlanıyor |
+| 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | hazırlanıyor |
+| 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | hazırlanıyor |
+| 41 | 41_kut.mp4 | Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu? | 21 Ara 16:00 | 2026-12-21T13:00Z | hazırlanıyor |
+| 42 | 42_kapalicarsi.mp4 | Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü? | 21 Ara 21:00 | 2026-12-21T18:00Z | hazırlanıyor |
+| 43 | 43_sarikamis.mp4 | Sarıkamış'ta ordu neden soğukta eridi? | 22 Ara 16:00 | 2026-12-22T13:00Z | hazırlanıyor |
+| 44 | 44_rumeli_hisari.mp4 | Rumeli Hisarı dört ayda nasıl yapıldı? | 22 Ara 21:00 | 2026-12-22T18:00Z | hazırlanıyor |
+| 45 | 45_medine.mp4 | Fahreddin Paşa Medine'yi neden teslim etmedi? | 23 Ara 16:00 | 2026-12-23T13:00Z | hazırlanıyor |
+| 46 | 46_hicaz_demiryolu.mp4 | Hicaz Demiryolu çölde nasıl yapıldı? | 23 Ara 21:00 | 2026-12-23T18:00Z | hazırlanıyor |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
+| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | hazırlanıyor |

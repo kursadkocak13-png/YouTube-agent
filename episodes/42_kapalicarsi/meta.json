@@ -1,0 +1,40 @@
+{
+ "title": "Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "İSTANBUL",
+   "sub": "CANLANIYOR",
+   "move": "push"
+  },
+  {
+   "title": "BEDESTEN",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "DÜKKÂNLAR",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "BİNLERCE",
+   "sub": "DÜKKÂN",
+   "move": "pull"
+  },
+  {
+   "title": "KAPALIÇARŞI",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

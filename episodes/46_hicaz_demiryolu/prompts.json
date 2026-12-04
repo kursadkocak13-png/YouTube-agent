@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 183,
+  "prompt": "Ottoman sultan in a dark frock coat and red fez seen from behind at a desk with a railway map, Yildiz Palace study, 1900, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 190,
+  "prompt": "pilgrims in white robes and turbans seen from behind waiting on a dusty desert station platform beside a black steam locomotive, early 1900s"
+ },
+ {
+  "name": "s2",
+  "seed": 7,
+  "prompt": "workers laying railway tracks across a vast desert plain, wooden sleepers and iron rails, steam locomotive far away, 1900s, golden light"
+ },
+ {
+  "name": "s3",
+  "seed": 14,
+  "prompt": "black steam locomotive with a tall funnel arriving at a desert station with a crowd in robes and fezzes cheering, 1908, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 21,
+  "prompt": "steam train crossing a stone bridge in a desert valley at sunset, plume of smoke and long shadows, 1900s"
+ },
+ {
+  "name": "s5",
+  "seed": 28,
+  "prompt": "desert railway line stretching to the horizon at sunset, telegraph poles, soft orange sky, classical oil painting"
+ }
+]

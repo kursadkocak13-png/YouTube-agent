@@ -1,0 +1,40 @@
+{
+ "title": "Fahreddin Paşa Medine'yi neden teslim etmedi?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1916",
+   "sub": "MEDİNE",
+   "move": "push"
+  },
+  {
+   "title": "FAHREDDİN PAŞA",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "İKİ BUÇUK YIL",
+   "sub": "DİRENİŞ",
+   "move": "rise"
+  },
+  {
+   "title": "MONDROS",
+   "sub": "SONRASI",
+   "move": "pull"
+  },
+  {
+   "title": "OCAK 1919",
+   "sub": "TESLİM",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

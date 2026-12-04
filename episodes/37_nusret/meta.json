@@ -1,0 +1,40 @@
+{
+ "title": "Nusret mayın gemisi donanmayı nasıl durdurdu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1915",
+   "sub": "NUSRET",
+   "move": "push"
+  },
+  {
+   "title": "ERENKÖY",
+   "sub": "GECE",
+   "move": "panR"
+  },
+  {
+   "title": "MAYIN",
+   "sub": "HATTI",
+   "move": "rise"
+  },
+  {
+   "title": "MAYINA",
+   "sub": "ÇARPTI",
+   "move": "pull"
+  },
+  {
+   "title": "PLAN",
+   "sub": "BOZULDU",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

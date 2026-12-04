@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 144,
+  "prompt": "Ottoman soldiers in long greatcoats and wool caps seen from behind marching in a long column through deep snow in a pine forest, December 1914"
+ },
+ {
+  "name": "s1",
+  "seed": 151,
+  "prompt": "Ottoman general in a greatcoat and peaked cap seen from behind studying a map on a table in a snowy mountain camp, 1914, lantern light"
+ },
+ {
+  "name": "s2",
+  "seed": 158,
+  "prompt": "line of soldiers in thin coats seen from behind climbing a steep snowy mountain pass in a blizzard, 1914, grey light"
+ },
+ {
+  "name": "s3",
+  "seed": 165,
+  "prompt": "snow-covered mountain slope at dusk with dark silhouettes of resting soldiers huddled in the snow, somber light, 1915"
+ },
+ {
+  "name": "s4",
+  "seed": 172,
+  "prompt": "frozen mountain valley with abandoned wooden carts and a few soldiers seen from behind walking away, snow, grey sky, 1915"
+ },
+ {
+  "name": "s5",
+  "seed": 179,
+  "prompt": "snowy mountain peaks at sunrise under a pale pink sky, still and quiet, classical oil painting"
+ }
+]

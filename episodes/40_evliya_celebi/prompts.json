@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 105,
+  "prompt": "17th century Istanbul street with wooden houses and a mosque, a young man in a turban and caftan seen from behind, morning light, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 112,
+  "prompt": "17th century Ottoman traveller in a turban and long robe seen from behind riding a horse along a caravan road through hills, caravan of camels ahead"
+ },
+ {
+  "name": "s2",
+  "seed": 119,
+  "prompt": "17th century Ottoman scribe seen from behind writing in a thick leather-bound book at a low desk, quill and inkwell, lamplight"
+ },
+ {
+  "name": "s3",
+  "seed": 126,
+  "prompt": "narrow winding road leading through misty hills at dusk, a lone horseman far away seen from behind, 17th century"
+ },
+ {
+  "name": "s4",
+  "seed": 133,
+  "prompt": "stack of old leather-bound Ottoman manuscripts on a carved wooden shelf, warm light, sepia"
+ },
+ {
+  "name": "s5",
+  "seed": 140,
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+ }
+]

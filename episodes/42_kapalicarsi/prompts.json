@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 131,
+  "prompt": "15th century Istanbul street with a freshly conquered city, merchants in turbans and robes seen from behind, wooden stalls, morning light, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 138,
+  "prompt": "massive stone vaulted bedesten with thick domed roof and heavy iron-bound doors, 15th century, warm light"
+ },
+ {
+  "name": "s2",
+  "seed": 145,
+  "prompt": "covered Ottoman bazaar street with stone arches, merchants in turbans arranging carpets and copper pots, lantern light"
+ },
+ {
+  "name": "s3",
+  "seed": 152,
+  "prompt": "busy covered Ottoman bazaar with hundreds of small shops, hanging lamps, colorful carpets, copper and jewelry, crowd seen from behind"
+ },
+ {
+  "name": "s4",
+  "seed": 159,
+  "prompt": "long arched stone corridor of the covered bazaar with shafts of light from the domes above, merchants and shoppers seen from behind"
+ },
+ {
+  "name": "s5",
+  "seed": 166,
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+ }
+]

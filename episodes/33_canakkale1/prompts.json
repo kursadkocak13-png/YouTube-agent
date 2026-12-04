@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 14,
+  "prompt": "grey Allied battleships with tall funnels and masts steaming in line into the narrow Dardanelles strait, 1915, smoke on the horizon, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 21,
+  "prompt": "Istanbul skyline of domes and minarets seen across the Sea of Marmara at dawn, 1915, golden mist, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 28,
+  "prompt": "Ottoman coastal gun battery behind earth ramparts on a cliff above the strait, soldiers in khaki uniforms and peaked caps seen from behind, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 35,
+  "prompt": "French battleship with tall funnels tilting and sinking in a strait, smoke and spray, 1915, dramatic oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 42,
+  "prompt": "Allied warships turning back from the strait at dusk, smoke trails, calm water, 1915, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 49,
+  "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
+ }
+]

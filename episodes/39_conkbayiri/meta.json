@@ -1,0 +1,40 @@
+{
+ "title": "Conkbayırı'nda Mustafa Kemal ne emretti?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1915",
+   "sub": "ARIBURNU",
+   "move": "push"
+  },
+  {
+   "title": "CONKBAYIRI",
+   "sub": "HEDEF",
+   "move": "panR"
+  },
+  {
+   "title": "MUSTAFA KEMAL",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "EMİR",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "ŞEHİTLER",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Dönüm Noktaları"
+ ]
+}

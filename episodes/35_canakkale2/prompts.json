@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 40,
+  "prompt": "Gallipoli peninsula coast with rugged cliffs and a sandy beach, grey warships offshore, morning haze, 1915, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 47,
+  "prompt": "rowing boats full of soldiers approaching a steep scrubby beach under gunfire, dawn, 1915, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 54,
+  "prompt": "Ottoman officer in a khaki uniform and peaked cap seen from behind leading soldiers up a steep scrubby hillside under shell smoke, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 61,
+  "prompt": "long zigzag trenches on a dry hillside with soldiers in khaki uniforms resting behind sandbags, 1915, sepia light"
+ },
+ {
+  "name": "s4",
+  "seed": 68,
+  "prompt": "empty sandy beach at night with abandoned wooden crates and small boats pulling away, winter 1915, moonlight"
+ },
+ {
+  "name": "s5",
+  "seed": 75,
+  "prompt": "Turkish red flag with white crescent and star waving on a green hill of the Gallipoli peninsula at sunrise, classical oil painting"
+ }
+]

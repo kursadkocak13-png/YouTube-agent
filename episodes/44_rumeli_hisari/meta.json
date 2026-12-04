@@ -1,0 +1,40 @@
+{
+ "title": "Rumeli Hisarı dört ayda nasıl yapıldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1452",
+   "sub": "RUMELİ HİSARI",
+   "move": "push"
+  },
+  {
+   "title": "BOĞAZ",
+   "sub": "EN DAR YER",
+   "move": "panR"
+  },
+  {
+   "title": "DÖRT AY",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "ÜÇ KULE",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "1453",
+   "sub": "FETİH",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "DEVAMI YARIN",
+  "Yapılar ve İsimler"
+ ]
+}

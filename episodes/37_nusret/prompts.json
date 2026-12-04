@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 66,
+  "prompt": "small Ottoman minelayer steamship with one funnel moving quietly through a dark bay at night, moonlight on calm water, 1915, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 73,
+  "prompt": "Ottoman sailors in dark uniforms and caps seen from behind on the deck of a small steamship at night, lowering round iron mines, lantern glow, 1915"
+ },
+ {
+  "name": "s2",
+  "seed": 80,
+  "prompt": "dark bay water at night with a faint line of round iron mine buoys floating in a row, coastal hills behind, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 87,
+  "prompt": "grey Allied battleship with tall funnels tilting after an explosion in a strait, smoke and spray, 1915, dramatic oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 94,
+  "prompt": "Allied warships withdrawing from the strait at dusk, smoke trails on the horizon, quiet water, 1915"
+ },
+ {
+  "name": "s5",
+  "seed": 101,
+  "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
+ }
+]

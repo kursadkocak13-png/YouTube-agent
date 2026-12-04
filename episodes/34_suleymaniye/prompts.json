@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 27,
+  "prompt": "Ottoman sultan seen from behind in a very large white turban and gold brocade kaftan, standing on a hilltop above Istanbul, 1550, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 34,
+  "prompt": "16th century stonemasons and carpenters with wooden scaffolding building a huge domed mosque on a hill above the Golden Horn, oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 41,
+  "prompt": "Ottoman madrasa courtyard with a domed arcade, students in turbans and long robes seen from behind, fountain in the centre, warm light"
+ },
+ {
+  "name": "s3",
+  "seed": 48,
+  "prompt": "two octagonal Ottoman tombs with domes in a quiet garden behind a great mosque, cypress trees, soft evening light"
+ },
+ {
+  "name": "s4",
+  "seed": 55,
+  "prompt": "the Suleymaniye Mosque with its great dome and four slender minarets above the rooftops of old Istanbul, morning light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 62,
+  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+ }
+]

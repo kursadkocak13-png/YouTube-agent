@@ -4,6 +4,7 @@ description: YouTube'a giden Shorts'ları TikTok ve Instagram Reels'e aynı saat
 model: haiku
 ---
 Görev: Her yeni Shorts'u TikTok'a da koy.
+BAŞLANGIÇ: 10. bölüm (1–9 TikTok'ta zaten var, bkz. docs/tiktok_ayarlar.md). Yüklemeden önce takvimde "TT:" notu olanı atla.
 Ön koşul: vidiq_social_account_list'te TIKTOK hesabı canPublish=true olmalı. Değilse DUR, "TikTok bağlı değil" de.
 TikTok ayarları (kullanıcının seçimi, değiştirme): docs/tiktok_ayarlar.md dosyasında. Dosya yoksa DUR ve sor.
 Adımlar (her bölüm):

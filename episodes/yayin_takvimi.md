@@ -23,21 +23,21 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 10 Ara 11:00 | 2026-12-10T08:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
 | 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 11 Ara 11:00 | 2026-12-11T08:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
-| 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | hazırlanıyor |
+| 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post df39f541-7a23-4c08-bbf3-fa1afbde01d2) |
 | 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 12 Ara 11:00 | 2026-12-12T08:00Z | YouTube günlük limiti: vidIQ 4 Ara 11:19 TR yeniden dener (post f7679044-3170-476c-9c64-47945958ed57) |
-| 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | hazırlanıyor |
+| 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post e32d0b7e-bcbc-4add-9407-0a6fc6640cf8) |
 | 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 13 Ara 11:00 | 2026-12-13T08:00Z | YouTube günlük limiti: vidIQ 4 Ara 11:19 TR yeniden dener (post 916ca303-bd72-4e7d-a19e-7b674d145168) |
-| 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | hazırlanıyor |
-| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | hazırlanıyor |
-| 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | hazırlanıyor |
-| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | hazırlanıyor |
-| 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | hazırlanıyor |
-| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | hazırlanıyor |
-| 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | hazırlanıyor |
-| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | hazırlanıyor |
+| 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 8b92fe16-7738-4d2f-ae8f-427df96bf9f5) |
+| 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 14 Ara 11:00 | 2026-12-14T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 30380469-ac55-4789-af7f-580c9a0af220) |
+| 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 9c069734-2790-4bc8-993e-13f2a7fcf744) |
+| 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 15 Ara 11:00 | 2026-12-15T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 15311ec4-a303-49c4-a43e-c6f38f6731d5) |
+| 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 29bcf784-111b-4667-9d51-d478af2f86f3) |
+| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 16 Ara 11:00 | 2026-12-16T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) |
+| 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 28082a15-7c26-4cee-a0b4-9067f79a723a) |
+| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 17 Ara 11:00 | 2026-12-17T08:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 70658bb4-b6b4-4494-8b74-aa5ca2fcd132) |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
-| L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | hazırlanıyor |
+| L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | vidIQ sırada, YouTube limiti bekleniyor (post c1ef4789-cc56-44ce-ae83-95b2cc3330c7) |

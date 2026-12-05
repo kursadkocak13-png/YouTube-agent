@@ -26,3 +26,4 @@
 - 44_rumeli_hisari: QA geçti (1080x1920, 30.4 sn; Fatih arkadan, kale+su, cami yok) -> indir/tt/44_rumeli_hisari.mp4
 - 39_conkbayiri: QA kaldı: s0 "1915" üç direkli yelkenli gemi (1915 müttefik filosu çelik/buharlı; yelkenli anakronizm)
 - 42_kapalicarsi: QA kaldı: s0 çok katlı evler+tel/kablo; s2-s5 asılı fener/lamba; s4/s5 rozet pencereli kilise nefi gibi iç mekân
+- 36_seyit_onbasi, 37_nusret, 45_medine: QA geçti (5 Ara, yeniden render; 1080x1920, 28.0/29.1/33.8 sn; altyazı, DEVAMI YARIN, gemi/gece/lamba yok, kapanış takvimle uyumlu) -> indir/tt/<ep>.mp4. Not: 37 s3 küre gövdeli mayın kulesi fantastik ama modern nesne değil, geçildi

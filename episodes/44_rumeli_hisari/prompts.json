@@ -2,12 +2,12 @@
  {
   "name": "s0",
   "seed": 157,
-  "prompt": "young man seen strictly from behind, face not visible, white turban, crimson caftan, standing on a steep wooded bank above the narrow Bosphorus, 1452, classical oil painting"
+  "prompt": "slim young man seen entirely from behind, face and beard not visible, white turban, crimson caftan, standing on a wooded bank above the narrow Bosphorus, 1452, classical oil painting"
  },
  {
   "name": "s1",
   "seed": 164,
-  "prompt": "stone fortress standing on the shore of the narrow Bosphorus, steep hillside, a smaller tower on the opposite shore, the strait only a short stretch of water wide, 15th century, only wooden sailing boats"
+  "prompt": "narrow strip of blue water in the foreground, on the steep shore a stone fortress with three towers, opposite bank close across the water, wooden sailing boats, 15th century, classical oil painting"
  },
  {
   "name": "s2",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 192,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+  "prompt": "stone fortress with three round towers and crenellated walls on a steep hill above the Bosphorus at golden sunset, seagulls in the sky, classical oil painting"
  }
 ]

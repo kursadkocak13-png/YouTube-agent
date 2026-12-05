@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 131,
-  "prompt": "low one-storey 15th century wooden and stone shopfronts along a street of freshly conquered Istanbul, merchants in turbans and robes seen from behind, wooden stalls, morning light, classical oil painting"
+  "prompt": "row of low single-storey flat-roofed stone shops along a street of freshly conquered Istanbul, merchants in turbans and robes seen from behind, wooden stalls, morning daylight, classical oil painting"
  },
  {
   "name": "s1",
@@ -12,7 +12,7 @@
  {
   "name": "s2",
   "seed": 145,
-  "prompt": "covered Ottoman bazaar street with stone arches, merchants in turbans arranging carpets and copper pots, daylight from dome openings only"
+  "prompt": "covered stone-arched Ottoman bazaar interior, a row of single-storey stone shops, merchants in turbans arranging carpets and copper pots seen from behind, daylight, classical oil painting"
  },
  {
   "name": "s3",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 166,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+  "prompt": "interior of a massive stone vaulted bedesten with thick domed ceiling and heavy iron-bound doors, merchants in turbans seen from behind, warm golden light, classical oil painting"
  }
 ]

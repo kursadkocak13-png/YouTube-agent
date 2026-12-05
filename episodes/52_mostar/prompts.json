@@ -1,32 +1,32 @@
 [
- {
-  "name": "s0",
-  "seed": 286,
-  "prompt": "Mostar Old Bridge 1566, one single tall pointed stone arch spanning the Neretva river in a single leap, a stone tower at each end of the bridge, turquoise river below, small Ottoman stone houses on the banks, morning light, classical oil painting"
- },
- {
-  "name": "s1",
-  "seed": 323,
-  "prompt": "master builder in a turban and plain robe seen from behind studying stone block plans beside a river, wooden scaffolding, 16th century, classical oil painting"
- },
- {
-  "name": "s2",
-  "seed": 360,
-  "prompt": "pale stone bridge with a single arch reflected in calm green water, townspeople in long robes and turbans crossing, classical oil painting"
- },
- {
-  "name": "s3",
-  "seed": 397,
-  "prompt": "ruined stone arch fragments and mist over a river gorge at dawn, somber mood, classical oil painting"
- },
- {
-  "name": "s4",
-  "seed": 434,
-  "prompt": "stonemasons lifting carved pale stone blocks with ropes and wooden cranes beside a river, careful reconstruction, golden light, classical oil painting"
- },
- {
-  "name": "s5",
-  "seed": 471,
-  "prompt": "daytime view of one single tall pointed stone arch bridge over the Neretva river, Ottoman stone houses with flat gray stone slab roofs on the banks, bright sunny afternoon, bird's-eye view, classical oil painting"
- }
+  {
+    "name": "s0",
+    "seed": 286,
+    "prompt": "Mostar Old Bridge 1566, one single tall pointed stone arch spanning the Neretva river in a single leap, a stone tower at each end of the bridge, turquoise river below, small Ottoman stone houses on the banks, morning light, classical oil painting"
+  },
+  {
+    "name": "s1",
+    "seed": 323,
+    "prompt": "master builder in a turban and plain robe seen from behind studying stone block plans beside a river, wooden scaffolding, 16th century, classical oil painting"
+  },
+  {
+    "name": "s2",
+    "seed": 360,
+    "prompt": "pale stone bridge with a single arch reflected in calm green water, townspeople in long robes and turbans crossing, classical oil painting"
+  },
+  {
+    "name": "s3",
+    "seed": 397,
+    "prompt": "ruined stone arch fragments and mist over a river gorge at dawn, somber mood, classical oil painting"
+  },
+  {
+    "name": "s4",
+    "seed": 434,
+    "prompt": "stonemasons lifting carved pale stone blocks with ropes and wooden cranes beside a river, careful reconstruction, golden light, classical oil painting"
+  },
+  {
+    "name": "s5",
+    "seed": 286,
+    "prompt": "Mostar Old Bridge 1566, one single tall pointed stone arch spanning the Neretva river in a single leap, a stone tower at each end of the bridge, turquoise river below, small Ottoman stone houses on the banks, warm afternoon light, classical oil painting"
+  }
 ]

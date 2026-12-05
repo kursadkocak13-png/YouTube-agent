@@ -1,5 +1,12 @@
 # Üretim durumu
 
+## QA (5 Ara, 4. tur: yeni strateji, 35-38)
+- 35_canakkale2: QA geçti (1080x1920, 28.0 sn; arkadan/uzak asker, DEVAMI YARIN, promo takvimle uyumlu) -> indir/tt/35_canakkale2.mp4
+- 36_seyit_onbasi: QA kaldı: "ATEŞ" sahnesinde fener tepeli kule (deniz feneri/modern); "1915" sahnesinde gemi yakın ve alevli, uzak puslu siluet olmalı
+- 37_nusret: QA kaldı: "1915" açılışta Nusret yakın plan, yanan lambalı ve ışıklı; "MAYINA" sahnesinde zırhlı yakın. Uzak puslu siluet, ışıksız olmalı
+- 38_piri_reis: QA geçti (1080x1920, 29.6 sn; arkadan Piri Reis/Yavuz, altyazı, DEVAMI YARIN) -> indir/tt/38_piri_reis.mp4
+- Not: 33-37 hâlâ yüklenmedi, takvimde "hazırlanıyor"; 31/32 YouTube limiti bekliyor
+
 ## QA (5 Ara, 3. tur: 40, 42, 44, 46)
 - 40_evliya_celebi: QA geçti (1080x1920, 30.6 sn; altyazı, DEVAMI YARIN, takvimle uyumlu) -> indir/tt/40_evliya_celebi.mp4
 - 42_kapalicarsi: QA kaldı: "DÜKKÂNLAR"/"BİNLERCE" sahnelerinde asılı fener/lamba (istemde "lantern light", "hanging lamps"); s0 binalar çok katlı/modern görünümlü

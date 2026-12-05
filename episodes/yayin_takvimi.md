@@ -39,7 +39,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | 5 Ara yüklendi, ID 5MUHIYsa24E |
 | 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | 5 Ara yüklendi, ID KoJXgvj9iLQ |
 | 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | 5 Ara yüklendi, ID WcFGVZbY-4Y |
-| 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | hazırlanıyor |
+| 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 5 Ara yüklendi, ID gH3yRnv-hJ8 |
 | 38 | 38_piri_reis.mp4 | Piri Reis dünya haritasını nasıl çizdi? | 19 Ara 21:00 | 2026-12-19T18:00Z | hazırlanıyor |
 | 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | hazırlanıyor |
 | 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | hazırlanıyor |

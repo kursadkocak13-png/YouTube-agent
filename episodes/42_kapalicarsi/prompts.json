@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 131,
-  "prompt": "row of low single-storey flat-roofed stone shops along a street of freshly conquered Istanbul, merchants in turbans and robes seen from behind, wooden stalls, morning daylight, classical oil painting"
+  "seed": 138,
+  "prompt": "old parchment map of Istanbul with ink drawn city walls, the Golden Horn and small domes marked, aged paper, 15th century, classical drawing"
  },
  {
   "name": "s1",
@@ -11,22 +11,22 @@
  },
  {
   "name": "s2",
-  "seed": 145,
-  "prompt": "covered stone-arched Ottoman bazaar interior, a row of single-storey stone shops, merchants in turbans arranging carpets and copper pots seen from behind, daylight, classical oil painting"
+  "seed": 152,
+  "prompt": "close-up of a weathered stone market counter in daylight, folded carpets, stacked copper pots and rolls of colorful cloth, a merchant's hands in a robe sleeve arranging them, classical oil painting"
  },
  {
   "name": "s3",
-  "seed": 152,
-  "prompt": "busy covered Ottoman bazaar with hundreds of small shops, colorful carpets, copper and jewelry, crowd seen from behind, daylight from dome openings only"
+  "seed": 159,
+  "prompt": "aerial bird's-eye view of a dense cluster of small lead-covered domes of an Ottoman covered market roof, open sky, warm daylight, classical oil painting"
  },
  {
   "name": "s4",
-  "seed": 159,
-  "prompt": "long arched stone corridor of the covered bazaar with shafts of light from the domes above, merchants and shoppers seen from behind"
+  "seed": 166,
+  "prompt": "close-up of a merchant's hands holding a brass balance scale on a stone counter, silver coins and sacks of spices beside it, warm daylight, classical oil painting"
  },
  {
   "name": "s5",
-  "seed": 166,
-  "prompt": "interior of a massive stone vaulted bedesten with thick domed ceiling and heavy iron-bound doors, merchants in turbans seen from behind, warm golden light, classical oil painting"
+  "seed": 173,
+  "prompt": "bird's-eye view over rows of grey lead-covered domes of a stone vaulted bedesten roof, open sky, warm golden light, classical oil painting"
  }
 ]

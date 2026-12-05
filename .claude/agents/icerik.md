@@ -12,3 +12,4 @@ Görev: episodes/<NN_ad>/ içine 3 dosya yaz. Örnek olarak bir önceki bölüm�
 Çıktı: dosya yolları + başlık. Metni sohbete tekrar yazma.
 - 1900 sonrası askerler: yalnız uzak siluet/arkadan; gece yok
 - 1900 sonrası gemiler: kadrajda gemi yok; duman, harita veya nesne detayıyla anlat (istemde ship/boat/vessel/battleship kelimesi geçmesin)
+- Kalabalık iç mekân/sokak yerine yakın nesne, kuşbakışı çatı veya harita kullan.

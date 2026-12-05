@@ -16,17 +16,17 @@
  },
  {
   "name": "s3",
-  "seed": 48,
-  "prompt": "two octagonal Ottoman tombs with domes in a quiet garden behind a great mosque, cypress trees, soft evening light"
+  "seed": 293,
+  "prompt": "a single small octagonal Ottoman tomb with one stone dome and plain walls, standing alone in a quiet garden with cypress trees, soft evening light, classical oil painting"
  },
  {
   "name": "s4",
-  "seed": 55,
-  "prompt": "the Suleymaniye Mosque with its great dome and four slender minarets above the rooftops of old Istanbul, morning light, classical oil painting"
+  "seed": 300,
+  "prompt": "the Suleymaniye Mosque seen from a hilltop: one great central dome with cascading half domes and exactly four tall slender pencil minarets, one at each corner of the forecourt, silhouette against a pale morning sky, classical oil painting"
  },
  {
   "name": "s5",
-  "seed": 62,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+  "seed": 307,
+  "prompt": "the Suleymaniye Mosque seen from a hilltop: one great central dome with cascading half domes and exactly four tall slender pencil minarets, one at each corner of the forecourt, seen over old wooden Ottoman houses and tall cypress trees, golden sunset, seagulls in the sky, classical oil painting"
  }
 ]

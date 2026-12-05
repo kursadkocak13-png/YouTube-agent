@@ -16,8 +16,8 @@
  },
  {
   "name": "s3",
-  "seed": 100,
-  "prompt": "Ottoman sultan in a large white turban receiving an admiral who presents a rolled map in a grand tent in Cairo, 1517, faces turned away, oil painting"
+  "seed": 373,
+  "prompt": "grand tent interior in Cairo, 1517: an admiral in a turban and dark caftan seen from behind in the foreground presenting a rolled map, far away at the end of the tent a small distant figure of the sultan in a tall turban and rich kaftan seated on a low divan, oil painting"
  },
  {
   "name": "s4",
@@ -26,7 +26,7 @@
  },
  {
   "name": "s5",
-  "seed": 114,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+  "seed": 380,
+  "prompt": "the Suleymaniye Mosque seen from a hilltop: one great central dome with cascading half domes and exactly four tall slender pencil minarets, one at each corner of the forecourt, seen over old wooden Ottoman houses and tall cypress trees, golden sunset, seagulls in the sky, classical oil painting"
  }
 ]

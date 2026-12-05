@@ -22,12 +22,12 @@
  {
   "name": "s4",
   "seed": 242,
-  "prompt": "Ottoman soldiers in khaki uniforms and peaked caps marching in formation through an Istanbul street in 1914, seen from behind, oil painting"
+  "prompt": "Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees marching in formation through an Istanbul street in 1914, seen from behind, oil painting"
  },
  {
   "name": "s5",
   "seed": 249,
-  "prompt": "winter Caucasus front, soldiers in long greatcoats trudging through deep snow, seen from behind, 1915, grey light"
+  "prompt": "winter Caucasus front, soldiers in long khaki wool greatcoats and khaki wrapped brimless headgear trudging through deep snow, seen from behind, 1915, grey light"
  },
  {
   "name": "s6",
@@ -37,7 +37,7 @@
  {
   "name": "s7",
   "seed": 13,
-  "prompt": "naval officers in 1915 uniforms around a chart table with a map of the Dardanelles, seen from behind, lamplight"
+  "prompt": "naval officers in 1915 dark uniforms around a chart table with a map of the Dardanelles, seen from behind, soft window light"
  },
  {
   "name": "s8",
@@ -57,12 +57,12 @@
  {
   "name": "s11",
   "seed": 41,
-  "prompt": "Ottoman general in a khaki uniform and peaked cap seen from behind standing on a coastal hill looking over the strait, 1915"
+  "prompt": "Ottoman general in a khaki wool tunic and khaki wrapped brimless headgear seen from behind standing on a coastal hill looking over the strait, 1915"
  },
  {
   "name": "s12",
   "seed": 48,
-  "prompt": "Ottoman coastal gun battery with heavy cannons behind earth ramparts overlooking the narrow Dardanelles strait, soldiers in khaki, 1915"
+  "prompt": "Ottoman coastal gun battery with heavy grey steel guns behind earth ramparts overlooking the narrow Dardanelles strait, gunners in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind, 1915"
  },
  {
   "name": "s13",
@@ -92,7 +92,7 @@
  {
   "name": "s18",
   "seed": 90,
-  "prompt": "French battleship with tall funnels tilting and sinking rapidly in a strait, smoke and spray, 1915, dramatic oil painting"
+  "prompt": "old French 1900s grey pre-dreadnought battleship with two tall masts, two tall funnels and two big gun turrets, low flat hull tilting and sinking rapidly in a strait, smoke and spray, 1915, dramatic oil painting"
  },
  {
   "name": "s19",
@@ -117,12 +117,12 @@
  {
   "name": "s23",
   "seed": 125,
-  "prompt": "Ottoman artilleryman in a khaki uniform seen from behind carrying a huge artillery shell on his back inside a smoky coastal fort, 1915, oil painting"
+  "prompt": "Ottoman artilleryman in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind carrying a huge steel artillery shell on his back inside a smoky stone coastal fort, 1915, oil painting"
  },
  {
   "name": "s24",
   "seed": 132,
-  "prompt": "Ottoman soldiers in khaki uniforms seen from behind looking over the strait toward retreating ships at sunset, 1915"
+  "prompt": "Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind looking over the strait toward retreating ships at sunset, 1915"
  },
  {
   "name": "s25",
@@ -137,7 +137,7 @@
  {
   "name": "s27",
   "seed": 153,
-  "prompt": "steep scrubby hillside trenches with Ottoman soldiers in khaki firing from behind sandbags, 1915, dust and smoke"
+  "prompt": "steep scrubby hillside trenches with Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees firing from behind sandbags, 1915, dust and smoke"
  },
  {
   "name": "s28",
@@ -147,7 +147,7 @@
  {
   "name": "s29",
   "seed": 167,
-  "prompt": "Ottoman officer in khaki seen from behind leading soldiers up a barren hill under shell smoke, 1915, dramatic light"
+  "prompt": "Ottoman officer in a khaki wool tunic and khaki wrapped brimless headgear seen from far behind leading soldiers up a barren hill under shell smoke, 1915, dramatic light"
  },
  {
   "name": "s30",
@@ -157,7 +157,7 @@
  {
   "name": "s31",
   "seed": 181,
-  "prompt": "long zigzag trenches on a dry hillside with soldiers in khaki resting behind sandbags, 1915, sepia"
+  "prompt": "long zigzag trenches on a dry hillside with Anzac soldiers in khaki shirts and soft wide-brimmed slouch hats seen from behind resting behind sandbags, 1915, sepia"
  },
  {
   "name": "s32",
@@ -172,12 +172,12 @@
  {
   "name": "s34",
   "seed": 202,
-  "prompt": "silhouettes of Ottoman soldiers in khaki marching along a ridge at sunset, seen from behind, 1915, classical oil painting"
+  "prompt": "silhouettes of Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees marching along a ridge at sunset, seen from behind, 1915, classical oil painting"
  },
  {
   "name": "s35",
   "seed": 209,
-  "prompt": "young Ottoman officer in a khaki uniform and peaked cap seen from behind on a hilltop looking over the peninsula, 1915"
+  "prompt": "young Ottoman officer in a khaki wool tunic and khaki wrapped brimless headgear seen from behind on a hilltop looking over the peninsula, 1915"
  },
  {
   "name": "s36",
@@ -192,6 +192,6 @@
  {
   "name": "s38",
   "seed": 230,
-  "prompt": "the Suleymaniye Mosque and the domes of old Istanbul, seen from a hilltop garden with tall cypress trees and wooden Ottoman houses, golden sunset, seagulls in the sky, classical oil painting"
+  "prompt": "the Suleymaniye Mosque seen from a hilltop: one great central dome with cascading half domes and exactly four tall slender pencil minarets, one at each corner of the forecourt, seen over old wooden Ottoman houses and tall cypress trees, golden sunset, seagulls in the sky, classical oil painting"
  }
 ]

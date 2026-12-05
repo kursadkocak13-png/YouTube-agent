@@ -27,3 +27,4 @@
 - 44_rumeli_hisari: QA geçti (1080x1920, 30.4 sn; Fatih arkadan, kale+su, cami yok) -> indir/tt/44_rumeli_hisari.mp4
 - 36_seyit_onbasi, 37_nusret, 45_medine: QA geçti (5 Ara, yeniden render; 1080x1920, 28.0/29.1/33.8 sn; altyazı, DEVAMI YARIN, gemi/gece/lamba yok, kapanış takvimle uyumlu) -> indir/tt/<ep>.mp4. Not: 37 s3 küre gövdeli mayın kulesi fantastik ama modern nesne değil, geçildi
 - 39_conkbayiri (s0 parşömen harita), 42_kapalicarsi (s0 harita, s2 tezgâh, s3/s5 kuşbakışı kubbe, s4 terazi), 47_mohac1: QA geçti (5 Ara; 1080x1920, 27.7/32.0/29.9 sn; altyazı, DEVAMI YARIN/TAKİP ET, anakronizm yok, kapanışlar doğru) -> indir/tt/<ep>.mp4. Not: 47 s0 üç şeritli kolaj görünümlü, küçük kusur, geçildi
+- 48_hurrem, 49_mohac2: QA geçti (5 Ara; 1080x1920, 32.3/27.7 sn; altyazı, TAKİP ET kartı, saat/numara yok, anakronizm yok, kapanışlar "Sıradaki: X" doğru, 49 "Part 2") -> indir/tt/<ep>.mp4. Not: 48 s2 yazan figür erkek görünümlü, küçük kusur, geçildi

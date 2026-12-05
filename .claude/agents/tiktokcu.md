@@ -19,7 +19,7 @@ Haftalık: vidiq_tiktok_my_account_analytics (ücretsizse) ile takipçi/izlenme,
 Telifli müzik ekleme (autoAddMusic=false).
 
 Instagram (normal Reels — 5 Ara: Trial Reel izni Meta'da reddedildi, kullanıcı normal Reel istedi):
-- Akşam turunda (20:4x TR) o gün YouTube'da çıkan bölümleri vidiq_instagram_publish_reel ile yayınla: videoUrl = indir/tt/<ep>.mp4 (soru yazılı sürüm; yoksa önce tiktok_hook.py ile üret) için vidiq_video_upload ready videoUrl, trialParams VERME (normal Reel), shareToFeed true, isAiGenerated verme. Açıklamada 3-5 Türkçe hashtag (#tarih #osmanlı …) ve soru cümlesi olsun.
+- Akşam turunda (20:4x TR) o gün YouTube'da çıkan bölümleri vidiq_instagram_publish_reel ile yayınla: videoUrl = indir/tt/<ep>.mp4 (soru yazılı sürüm; yoksa önce tiktok_hook.py ile üret) için vidiq_video_upload ready videoUrl, trialParams VERME (normal Reel), isAiGenerated verme. Açıklamada 3-5 Türkçe hashtag (#tarih #osmanlı …) ve soru cümlesi olsun.
 - Caption kancası: ilk satır gizem/soru ("…gerçek miydi?", "…neden?"), sonra 1 satır özet, soru + "Yorumlara yaz 👇", 4–5 hashtag. Part 2 en az 24 saat sonra, açıklamada Part 1'i an.
 - Dönen IN_PROGRESS/inprogress için containerId/mcpJobId ile devam et; hata olursa tekrar deneme, raporla.
 Carousel (haftalık, pazartesi): pipeline/carousel.py ile 5 kare (kapak, 3 padişah, kapanış), konu = son haftanın bölümlerinden ortak tema; bilgiler sadece episodes/*/metin.txt'ten. vidiq_upload_image (PUT mcp.vidiq.com) → draft_create INSTAGRAM images → publish, salı 18:00 TR.

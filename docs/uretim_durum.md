@@ -1,5 +1,8 @@
 # Üretim durumu
 
+## QA (5 Ara, uzun video)
+- L03_canakkale: QA geçti (1920x1080, 229.2 sn; altyazı, bölüm numarası yok, askerler uzak/arkadan, gece/lamba/modern gemi yok, takvim L3 18 Ara 20:00 ile uyumlu). Not: s17 küre gövdeli mayın fantastik, ahşap yelkenli tekneler ve bayrak çerçevesi küçük kusur, geçildi
+
 ## QA (5 Ara, 4. tur: yeni strateji, 35-38)
 - 35_canakkale2: QA geçti (1080x1920, 28.0 sn; arkadan/uzak asker, DEVAMI YARIN, promo takvimle uyumlu) -> indir/tt/35_canakkale2.mp4
 - 36_seyit_onbasi: QA kaldı: "ATEŞ" sahnesinde fener tepeli kule (deniz feneri/modern); "1915" sahnesinde gemi yakın ve alevli, uzak puslu siluet olmalı

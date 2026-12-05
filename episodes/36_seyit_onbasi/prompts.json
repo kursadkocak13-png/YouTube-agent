@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 53,
-  "prompt": "distant hazy ship silhouette on the horizon, small smoke plume, Allied battleship far away in the Dardanelles, 18 March 1915, classical oil painting"
+  "seed": 60,
+  "prompt": "old parchment map of the Dardanelles strait with ink coastlines, small fort symbols and a dotted line of mine points across the narrow channel, aged paper, 1915, classical drawing"
  },
  {
   "name": "s1",
@@ -16,8 +16,8 @@
  },
  {
   "name": "s3",
-  "seed": 5121,
-  "prompt": "plain stone fortress bastion, flat battlements, no lantern, no lighthouse top, gun emplacement on stone fort wall, seen from distance, firing with a great flash and smoke over the strait, distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, 1915"
+  "seed": 5128,
+  "prompt": "low flat earthen and stone coastal battery with a large old artillery gun, seen from behind, no tower, firing with a great flash and thick smoke drifting over an empty misty strait, thin grey smoke columns on the far horizon, 1915, classical oil painting"
  },
  {
   "name": "s4",

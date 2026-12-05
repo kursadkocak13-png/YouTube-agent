@@ -11,13 +11,13 @@
  },
  {
   "name": "s2",
-  "seed": 127,
-  "prompt": "small old steamship with a black hull and one tall funnel leaving an Istanbul harbor with the skyline of domes behind it, morning, 1919, classical oil painting"
+  "seed": 134,
+  "prompt": "old stone harbor quay of Istanbul with the skyline of domes behind it, empty water, thin dark smoke column on the horizon, morning, 1919, classical oil painting"
  },
  {
   "name": "s3",
-  "seed": 164,
-  "prompt": "small old steamship with one funnel arriving at a Black Sea harbor with stone quays and hills, a few tiny distant dark silhouettes of people seen from behind on the quay, daylight, 1919, classical oil painting"
+  "seed": 171,
+  "prompt": "Black Sea harbor with stone quays and hills, a few tiny distant dark silhouettes of people seen from behind on the quay, empty water, daylight, 1919, classical oil painting"
  },
  {
   "name": "s4",
@@ -26,7 +26,7 @@
  },
  {
   "name": "s5",
-  "seed": 238,
-  "prompt": "small steamship silhouette on a calm bright sea under a pink morning sky, 1919, classical oil painting"
+  "seed": 245,
+  "prompt": "calm bright sea under a pink morning sky, a single thin dark smoke column far on the horizon, 1919, classical oil painting"
  }
 ]

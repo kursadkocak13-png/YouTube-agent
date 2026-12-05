@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 5207,
-  "prompt": "tiny distant foggy dark ship silhouette, no lights, no lamps, overcast dawn, far from camera, misty bay, calm pale water, 1915, classical oil painting"
+  "seed": 5214,
+  "prompt": "old parchment map of the Dardanelles strait with Erenkoy bay marked, a row of small dots along the shore for the mine line, aged paper and ink, 1915, classical drawing"
  },
  {
   "name": "s1",
@@ -16,8 +16,8 @@
  },
  {
   "name": "s3",
-  "seed": 5228,
-  "prompt": "tiny distant foggy dark ship silhouette, no lights, no lamps, overcast dawn, far from camera, misty strait, smoke and spray, 1915, dramatic oil painting"
+  "seed": 5235,
+  "prompt": "rusty spherical iron sea mine with horns seen underwater in murky green light, chain trailing down, rising bubbles, bright waves and a column of grey smoke at the surface above, 1915, dramatic oil painting"
  },
  {
   "name": "s4",

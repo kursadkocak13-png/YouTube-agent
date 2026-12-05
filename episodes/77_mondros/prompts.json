@@ -1,23 +1,23 @@
 [
  {
   "name": "s0",
-  "seed": 1,
-  "prompt": "grey steel battleship with two tall funnels and long gun turrets at anchor in a calm island bay, bright morning, 1918, classical oil painting"
+  "seed": 8,
+  "prompt": "calm island bay with empty water, thin grey smoke column on the horizon, bright morning, 1918, classical oil painting"
  },
  {
   "name": "s1",
-  "seed": 38,
-  "prompt": "large grey warship seen from the side, white foam at the bow, a rocky Aegean island behind it, daylight, 1918, classical oil painting"
+  "seed": 45,
+  "prompt": "rocky Aegean island coast with white foam on rocks, empty sea, daylight, 1918, classical oil painting"
  },
  {
   "name": "s2",
-  "seed": 75,
-  "prompt": "a few tiny distant dark silhouettes of men in fezzes and dark coats seen from behind climbing a gangway toward a grey warship, daylight, 1918, classical oil painting"
+  "seed": 82,
+  "prompt": "a few tiny distant dark silhouettes of men in fezzes and dark coats seen from behind climbing stone steps of a quay, daylight, 1918, classical oil painting"
  },
  {
   "name": "s3",
-  "seed": 112,
-  "prompt": "wooden table in a ship's cabin with a folded paper, an inkwell and two pens, daylight through a round porthole, 1918, classical oil painting"
+  "seed": 119,
+  "prompt": "wooden table in a plain cabin room with a folded paper, an inkwell and two pens, daylight through a round window, 1918, classical oil painting"
  },
  {
   "name": "s4",
@@ -26,7 +26,7 @@
  },
  {
   "name": "s5",
-  "seed": 186,
-  "prompt": "grey warship silhouette on a calm sea at sunrise, soft pink sky, 1918, classical oil painting"
+  "seed": 193,
+  "prompt": "empty calm sea at sunrise, soft pink sky, thin grey smoke column on the horizon, 1918, classical oil painting"
  }
 ]

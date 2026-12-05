@@ -1,13 +1,13 @@
 [
  {
   "name": "s0",
-  "seed": 214,
-  "prompt": "Allied battleships with tall funnels and masts steaming in line into the narrow Dardanelles strait under gunfire smoke, 1915, grey sky, classical oil painting"
+  "seed": 221,
+  "prompt": "view from a high stone waterside mansion window over the empty Dardanelles strait, thin grey smoke columns on the far horizon, morning mist, 1915, classical oil painting"
  },
  {
   "name": "s1",
-  "seed": 221,
-  "prompt": "fleet of grey battleships at anchor off a rocky island coast at dawn, 1915, mist, classical oil painting"
+  "seed": 228,
+  "prompt": "empty calm sea off a rocky island coast at dawn, thin grey smoke columns far on the horizon, mist, 1915, classical oil painting"
  },
  {
   "name": "s2",
@@ -41,13 +41,13 @@
  },
  {
   "name": "s8",
-  "seed": 20,
-  "prompt": "Sea of Marmara at sunrise with the Istanbul silhouette in the distance and a line of grey warships, 1915, oil painting"
+  "seed": 27,
+  "prompt": "Sea of Marmara at sunrise, empty calm water, the Istanbul skyline with domes and minarets in the distance, thin grey smoke on the horizon, 1915, oil painting"
  },
  {
   "name": "s9",
-  "seed": 27,
-  "prompt": "Allied battleships firing salvos at coastal forts, smoke and flashes on the shore, 1915, classical oil painting"
+  "seed": 34,
+  "prompt": "coastal stone forts and low earthen batteries firing, great flashes and smoke on the shore, shell splashes on empty water, 1915, classical oil painting"
  },
  {
   "name": "s10",
@@ -66,13 +66,13 @@
  },
  {
   "name": "s13",
-  "seed": 5849,
-  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, a few small dark steam trawlers far off under shell splashes, tense grey light, 1915"
+  "seed": 5856,
+  "prompt": "old parchment map of the Dardanelles strait with mine line dots across the channel and small splash marks, aged paper and ink, 1915, classical drawing"
  },
  {
   "name": "s14",
-  "seed": 5856,
-  "prompt": "small steamship with one funnel moving quietly through a misty bay at dawn, calm pale water, 1915"
+  "seed": 5863,
+  "prompt": "misty bay at dawn, calm pale water, a single thin grey smoke column rising far away, empty shore, 1915, classical oil painting"
  },
  {
   "name": "s15",
@@ -81,18 +81,18 @@
  },
  {
   "name": "s16",
-  "seed": 76,
-  "prompt": "Allied fleet entering the Dardanelles strait on a bright morning, battleships in two lines, hills on both banks, 1915, oil painting"
+  "seed": 83,
+  "prompt": "view from a high hill over the Dardanelles strait on a bright morning, hills on both banks, empty blue water, thin grey smoke columns on the far horizon, 1915, oil painting"
  },
  {
   "name": "s17",
-  "seed": 83,
-  "prompt": "battleship broadside firing at coastal forts with a huge flash and smoke, shell splashes around the ships, 1915"
+  "seed": 90,
+  "prompt": "stone coastal fort firing with a huge flash and smoke, tall shell splashes rising on empty water, 1915, classical oil painting"
  },
  {
   "name": "s18",
-  "seed": 90,
-  "prompt": "old French 1900s grey pre-dreadnought battleship with two tall masts, two tall funnels and two big gun turrets, low flat hull tilting and sinking rapidly in a strait, smoke and spray, 1915, dramatic oil painting"
+  "seed": 97,
+  "prompt": "large water column and spray bursting upward from empty strait water, thick grey smoke, dark sea, 1915, dramatic oil painting"
  },
  {
   "name": "s19",
@@ -101,18 +101,18 @@
  },
  {
   "name": "s20",
-  "seed": 5877,
-  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, one ship listing in the water at sunset, smoke, 1915, oil painting"
+  "seed": 5884,
+  "prompt": "rusty spherical iron sea mine floating half submerged on grey water at sunset, smoke on the horizon, 1915, oil painting"
  },
  {
   "name": "s21",
-  "seed": 111,
-  "prompt": "three battleship wrecks sinking in a strait at sunset, orange sky, 1915, oil painting"
+  "seed": 118,
+  "prompt": "orange sunset over empty strait water with rising smoke columns and floating wooden debris, 1915, oil painting"
  },
  {
   "name": "s22",
-  "seed": 118,
-  "prompt": "Allied warships withdrawing from the strait at dusk, smoke on the horizon, quiet water, 1915"
+  "seed": 125,
+  "prompt": "empty strait at dusk, smoke thinning on the horizon, quiet water, 1915, classical oil painting"
  },
  {
   "name": "s23",
@@ -121,18 +121,18 @@
  },
  {
   "name": "s24",
-  "seed": 5891,
-  "prompt": "tiny distant dark silhouettes of soldiers seen from behind on a distant ridge looking over the strait toward retreating ships, backlit at sunset, 1915"
+  "seed": 5898,
+  "prompt": "tiny distant dark silhouettes of soldiers seen from behind on a distant ridge looking over the empty strait, thin smoke on the horizon, backlit at sunset, 1915"
  },
  {
   "name": "s25",
-  "seed": 139,
-  "prompt": "Gallipoli peninsula coast with rugged cliffs and a sandy beach, grey warships offshore, morning haze, 1915, oil painting"
+  "seed": 146,
+  "prompt": "Gallipoli peninsula coast with rugged cliffs and a sandy beach, empty sea, thin grey smoke on the horizon, morning haze, 1915, oil painting"
  },
  {
   "name": "s26",
-  "seed": 5898,
-  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait offshore, a few tiny dark rowing boats near a steep scrubby beach at dawn, 1915, classical oil painting"
+  "seed": 5905,
+  "prompt": "steep scrubby beach at dawn with rocks, rope and chain coiled on the sand, empty misty sea, 1915, classical oil painting"
  },
  {
   "name": "s27",
@@ -161,8 +161,8 @@
  },
  {
   "name": "s32",
-  "seed": 5940,
-  "prompt": "empty sandy beach at sunset with abandoned wooden crates and a few small boats far out on calm water, winter 1915, orange sky"
+  "seed": 5947,
+  "prompt": "empty sandy beach at sunset with abandoned wooden crates and coils of rope, calm empty water, winter 1915, orange sky"
  },
  {
   "name": "s33",

@@ -11,3 +11,4 @@ Görev: episodes/<NN_ad>/ içine 3 dosya yaz. Örnek olarak bir önceki bölüm�
 - Takvime (episodes/yayin_takvimi.md) satır ekle: sıradaki boş slot, durum "hazırlanıyor".
 Çıktı: dosya yolları + başlık. Metni sohbete tekrar yazma.
 - 1900 sonrası askerler: yalnız uzak siluet/arkadan; gece yok
+- 1900 sonrası gemiler: kadrajda gemi yok; duman, harita veya nesne detayıyla anlat (istemde ship/boat/vessel/battleship kelimesi geçmesin)

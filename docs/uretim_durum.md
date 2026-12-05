@@ -1,5 +1,12 @@
 # Üretim durumu
 
+## QA (5 Ara, 3. tur: 40, 42, 44, 46)
+- 40_evliya_celebi: QA geçti (1080x1920, 30.6 sn; altyazı, DEVAMI YARIN, takvimle uyumlu) -> indir/tt/40_evliya_celebi.mp4
+- 42_kapalicarsi: QA kaldı: "DÜKKÂNLAR"/"BİNLERCE" sahnelerinde asılı fener/lamba (istemde "lantern light", "hanging lamps"); s0 binalar çok katlı/modern görünümlü
+- 44_rumeli_hisari: QA kaldı: "1452" açılış sahnesinde Fatih gri sakallı yaşlı (20 yaşında olmalı); istem "seen strictly from behind, no face, no beard" olmalı
+- 46_hicaz_demiryolu: QA geçti (1080x1920, 28.7 sn; 1900 telgraf direği dönemine uygun) -> indir/tt/46_hicaz_demiryolu.mp4
+- Not: 40/42/44/46 kapanış "yarın akşam dokuzda" tanıtımları takvimle uyumlu (40->42->44->46->48)
+
 ## QA (5 Ara, 2. tur: düzeltilen 6 Shorts)
 - 34_suleymaniye: QA geçti (1080x1920, 31.5 sn; 4 minareli kapanış, türbede minare yok) -> indir/tt/34_suleymaniye.mp4
 - 35_canakkale2: QA kaldı: "ARIBURNU" sahnesinde Osmanlı askerlerde çelik/kolonyal miğfer (1915 kabalak olmalı)

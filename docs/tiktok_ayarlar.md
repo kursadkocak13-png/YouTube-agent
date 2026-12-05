@@ -31,3 +31,8 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 | Bölüm | Slot (TR) | Post |
 |---|---|---|
 | 10 | 5 Ara 16:00 (13:00Z) | 54cb0ed0-072f-411b-9a1f-4444e19e2058 (scheduled) |
+| 11 | 5 Ara 21:30 (18:30Z) | 284dacd8-6da2-4b8d-93d6-dc2df24a8cdb (scheduled) |
+| 12 | 6 Ara 08:00 (05:00Z) | 24fbf61a-5922-4508-b83d-7183973809d0 (scheduled) |
+| 13 | 6 Ara 16:00 (13:00Z) | df72115b-68c1-483f-8b51-f415e6513f3d (scheduled) |
+| 14 | 6 Ara 21:30 (18:30Z) | 83b10f2a-95a0-43b7-a46c-38a1dc77c0fc (scheduled) |
+| 15 | 7 Ara 08:00 (05:00Z) | e192be9f-9ff2-4735-8c9b-797441774694 (scheduled) |

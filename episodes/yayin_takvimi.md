@@ -12,12 +12,12 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 7 | 07_murad4.mp4 | 11 yaşında tahta çıkan, tütünü yasaklayan padişah: IV. Murad | 4 Ara 16:00 | 2026-12-04T13:00Z | yüklendi (g50pdOaQnx0) — saat Studio'da güncellendi |
 | 8 | 08_bayezid2.mp4 | 1492'de İspanya'dan kovulan Yahudiler Osmanlı'ya neden geldi? | 4 Ara 21:00 | 2026-12-04T18:00Z | yüklendi (UEf5JjJhhno) — saat Studio'da güncellendi |
 | 9 | 09_selim1.mp4 | 8 yıllık saltanatta Mısır'ı alan padişah: Yavuz Selim | 5 Ara 16:00 | 2026-12-05T13:00Z | yüklendi (6B6HLv0kAzY) — saat Studio'da güncellendi |
-| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 5 Ara 21:00 | 2026-12-05T18:00Z | 3 Ara yüklendi, ID seFWhaHltTQ |
-| 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | 3 Ara yüklendi, ID KMm4TQCw5TA |
-| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 6 Ara 21:00 | 2026-12-06T18:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 |
-| 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | 3 Ara yüklendi, ID Uh0LXGQzPs8 |
-| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 7 Ara 21:00 | 2026-12-07T18:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 |
-| 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | 3 Ara yüklendi, ID m0IaG5TY5cY |
+| 10 | 10_kanuni.mp4 | 46 yıl tahtta kalan padişah: Kanuni Sultan Süleyman | 5 Ara 21:00 | 2026-12-05T18:00Z | 3 Ara yüklendi, ID seFWhaHltTQ · TT: post 54cb0ed0 5 Ara 16:00 |
+| 11 | 11_selim2.mp4 | Kıbrıs'ı alan padişah: II. Selim | 6 Ara 16:00 | 2026-12-06T13:00Z | 3 Ara yüklendi, ID KMm4TQCw5TA · TT: post 284dacd8 5 Ara 21:30 |
+| 12 | 12_murad3.mp4 | Osmanlı'yı doğuda en geniş sınırlara ulaştıran padişah: III. Murad | 6 Ara 21:00 | 2026-12-06T18:00Z | 3 Ara yüklendi, ID AC7iQbB3kd4 · TT: post 24fbf61a 6 Ara 08:00 |
+| 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | 3 Ara yüklendi, ID Uh0LXGQzPs8 · TT: post df72115b 6 Ara 16:00 |
+| 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 7 Ara 21:00 | 2026-12-07T18:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 · TT: post 83b10f2a 6 Ara 21:30 |
+| 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | 3 Ara yüklendi, ID m0IaG5TY5cY · TT: post e192be9f 7 Ara 08:00 |
 | 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 8 Ara 21:00 | 2026-12-08T18:00Z | 3 Ara yüklendi, ID P4sH18n_Aro |
 | 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k |
 | 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 9 Ara 21:00 | 2026-12-09T18:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |

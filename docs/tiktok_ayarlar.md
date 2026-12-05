@@ -21,3 +21,12 @@ tiktokcu Instagram'a da 10. bölümden itibaren YouTube saatiyle koyar.
 - Trial Reels: 10. bölümden itibaren her gün akşam turu (20:4x TR), SS_PERFORMANCE.
 - Carousel: haftalık; ilki "Çocuk yaşta tahta çıkan 3 padişah" 8 Ara 18:00 TR (post 652f326a).
 - Yorumlar: IG/TikTok'ta cevap aracı yok; yorumcu haftalık hazır cevap önerir.
+
+## TikTok takvimi (5 Ara, kullanıcı: "etkileşim saatlerine göre paylaşım sayısını arttır")
+Son 10 TikTok'un saat/izlenme analizi (TR saati): 07:56 → 358, 21:38 → 334, 16:19 → 322, 21:41 → 305 en iyi; 12:00–13:00 (222–232) ve 18:00–19:30 (236–278) en zayıf.
+Karar: TikTok günde 3 paylaşım, 08:00 / 16:00 / 21:30 TR (05:00Z / 13:00Z / 18:30Z). TikTok YouTube'dan bağımsız, sırayla önden gider. Instagram YouTube saatinde kalır.
+Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (YouTube'a göre); 47'den sonra saat söylenmez.
+
+## TikTok sırası
+| Bölüm | Slot (TR) | Post |
+|---|---|---|

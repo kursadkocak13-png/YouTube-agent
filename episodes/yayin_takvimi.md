@@ -35,7 +35,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | 4 Ara yüklendi, ID 6Ug7jWO16zM |
 | 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | 4 Ara yüklendi, ID VnrpH5MTMjU |
 | 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | 4 Ara yüklendi, ID WSdujIBYvTU |
-| 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | hazırlanıyor |
+| 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | 5 Ara yüklendi, ID q2zWs9JxjKo |
 | 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | hazırlanıyor |
 | 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | hazırlanıyor |
 | 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | hazırlanıyor |

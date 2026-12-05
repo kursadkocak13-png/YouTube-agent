@@ -30,3 +30,4 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 ## TikTok sırası
 | Bölüm | Slot (TR) | Post |
 |---|---|---|
+| 10 | 5 Ara 16:00 (13:00Z) | 54cb0ed0-072f-411b-9a1f-4444e19e2058 (scheduled) |

@@ -1,10 +1,10 @@
 # Üretim durumu
 
-## QA (5 Ara)
-- 33_canakkale1: QA geçti (TikTok/Reels: indir/tt/33_canakkale1.mp4)
-- 34_suleymaniye: QA kaldı: "TÜRBELER" sahnesinde türbenin yanında minare; kapanış silüeti 6 minareli (Sultanahmet görünümlü), Süleymaniye 4 minareli
-- 35_canakkale2: QA kaldı: "SİPER SAVAŞI" sahnesinde Müttefik askerlerde çelik miğfer (1915 için erken), "ARIBURNU" sahnesinde şapkalı asker
-- 36_seyit_onbasi: QA kaldı: "MERMİ"/"MECİDİYE" sahnelerinde yeşil siperlikli kasket (Osmanlı 1915 haki kabalak), "ATEŞ" sahnesinde eski bronz gemi topu
-- 37_nusret: QA kaldı: "ERENKÖY" sahnesinde fener/lamba, "MAYIN HATTI" sahnesinde modern pagoda gövdeli zırhlı, güvertede kalabalık
-- 38_piri_reis: QA kaldı: "1517 YAVUZ SELİM" sahnesinde Yavuz Selim yaşlı, beyaz sakallı (46 yaşında, bıyıklı olmalı)
-- 39_conkbayiri: QA kaldı: "EMİR"/"ŞEHİTLER" sahnelerinde yeşil siperlikli kasket ve palto, "MUSTAFA KEMAL" sahnesinde bazı askerlerde Müttefik tipi şapka
+## QA (5 Ara, 2. tur: düzeltilen 6 Shorts)
+- 34_suleymaniye: QA geçti (1080x1920, 31.5 sn; 4 minareli kapanış, türbede minare yok) -> indir/tt/34_suleymaniye.mp4
+- 35_canakkale2: QA kaldı: "ARIBURNU" sahnesinde Osmanlı askerlerde çelik/kolonyal miğfer (1915 kabalak olmalı)
+- 36_seyit_onbasi: QA kaldı: "MECİDİYE" sahnesinde geniş kenarlı şapkalar (Anzac tipi) ve lokomotif/kazan görünümlü top; "MERMİ" sahnesinde mermi kafayı kaplıyor
+- 37_nusret: QA kaldı: "ERENKÖY" ve "1915" sahnelerinde fener/lamba hâlâ var; "MAYINA" sahnesinde pagoda gövdeli zırhlı
+- 38_piri_reis: QA kaldı: "1517 YAVUZ SELİM" sahnesinde odak figür (kırmızı kaftanlı) gri sakallı yaşlı; Yavuz 46 yaşında bıyıklı olmalı, belirsiz
+- 39_conkbayiri: QA kaldı: "MUSTAFA KEMAL"/"EMİR" sahnelerinde arkadaki askerlerde çelik miğfer, "ŞEHİTLER"de kenarı kıvrık şapka
+- Not: 34-39 kapanış tanıtımları takvimle uyuşmuyor (ör. 34 "Seyit Onbaşı akşam dokuzda" diyor, sıradaki 35 Çanakkale 2 16:00); sıra/metin düzeltilmeli

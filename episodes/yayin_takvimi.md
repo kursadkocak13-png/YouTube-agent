@@ -32,9 +32,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | 4 Ara yüklendi, ID m4EH7-_hNQk |
 | 28 | 28_abdulaziz.mp4 | Avrupa'ya giden ilk padişah neden indirildi? Abdülaziz | 14 Ara 21:00 | 2026-12-14T18:00Z | 4 Ara yüklendi, ID UWRBZiFlqi0 |
 | 29 | 29_murad5.mp4 | 93 günde tahttan inen padişah kimdi? V. Murad | 15 Ara 16:00 | 2026-12-15T13:00Z | 4 Ara yüklendi, ID ojuJq3dBY9M |
-| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post dc05b5b2-26d6-48ee-a6da-196bf3af2699) — saat değişimi bekliyor |
-| 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 28082a15-7c26-4cee-a0b4-9067f79a723a) |
-| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | vidIQ sırada, YouTube limiti bekleniyor (post 70658bb4-b6b4-4494-8b74-aa5ca2fcd132) — saat değişimi bekliyor |
+| 30 | 30_abdulhamid2.mp4 | Meclisi kapatan padişah neden tartışılır? II. Abdülhamid | 15 Ara 21:00 | 2026-12-15T18:00Z | 4 Ara yüklendi, ID 6Ug7jWO16zM |
+| 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | 4 Ara yüklendi, ID VnrpH5MTMjU |
+| 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | 4 Ara yüklendi, ID WSdujIBYvTU |
 | 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | hazırlanıyor |
 | 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | hazırlanıyor |
 | 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | hazırlanıyor |

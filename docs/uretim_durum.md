@@ -22,3 +22,4 @@
 - 38_piri_reis: QA kaldı: "1517 YAVUZ SELİM" sahnesinde odak figür (kırmızı kaftanlı) gri sakallı yaşlı; Yavuz 46 yaşında bıyıklı olmalı, belirsiz
 - 39_conkbayiri: QA kaldı: "MUSTAFA KEMAL"/"EMİR" sahnelerinde arkadaki askerlerde çelik miğfer, "ŞEHİTLER"de kenarı kıvrık şapka
 - Not: 34-39 kapanış tanıtımları takvimle uyuşmuyor (ör. 34 "Seyit Onbaşı akşam dokuzda" diyor, sıradaki 35 Çanakkale 2 16:00); sıra/metin düzeltilmeli
+- 41_kut: QA geçti (1080x1920, 36.1 sn; altyazı, DEVAMI YARIN, askerler arkadan/uzak, gece yok) -> indir/tt/41_kut.mp4

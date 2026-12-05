@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 27,
+  "prompt": "line of grey steel warships with tall funnels entering the Bosphorus, Istanbul skyline with domes and slender minarets beyond, hazy daylight, 1918, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 64,
+  "prompt": "grey warships at anchor in front of the Istanbul skyline with a great dome and slender minarets, midday, 1918, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 101,
+  "prompt": "empty narrow strait between green hills with a distant grey warship, pale daylight, 1918, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 138,
+  "prompt": "Istanbul street with stone houses and a few tiny distant dark silhouettes of soldiers seen from behind far away, daylight, 1919, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 175,
+  "prompt": "old stone square in Istanbul beside a domed mosque, a few tiny distant dark silhouettes of men in fezzes seen from behind, March daylight, 1920, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 212,
+  "prompt": "Istanbul skyline with domes and slender minarets under heavy clouds, grey sea in the foreground, classical oil painting"
+ }
+]

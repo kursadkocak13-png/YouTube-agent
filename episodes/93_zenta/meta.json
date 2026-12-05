@@ -1,0 +1,40 @@
+{
+ "title": "Zenta'da Osmanlı ordusu nasıl bozguna uğradı?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1697",
+   "sub": "ZENTA",
+   "move": "push"
+  },
+  {
+   "title": "TİSA NEHRİ",
+   "sub": "KÖPRÜ",
+   "move": "panR"
+  },
+  {
+   "title": "PRENS EUGEN",
+   "sub": "SALDIRI",
+   "move": "rise"
+  },
+  {
+   "title": "SADRAZAM",
+   "sub": "ELMAS MEHMED",
+   "move": "pull"
+  },
+  {
+   "title": "KARLOFÇA",
+   "sub": "1699",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "İtilaf donanması İstanbul'a nasıl girdi?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1918",
+   "sub": "İSTANBUL",
+   "move": "push"
+  },
+  {
+   "title": "DONANMA",
+   "sub": "BOĞAZ GİRİŞİ",
+   "move": "panR"
+  },
+  {
+   "title": "MONDROS",
+   "sub": "ŞARTLAR",
+   "move": "rise"
+  },
+  {
+   "title": "İTİLAF",
+   "sub": "BİRLİKLER",
+   "move": "pull"
+  },
+  {
+   "title": "1920",
+   "sub": "RESMÎ İŞGAL",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

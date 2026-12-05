@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 222,
+  "prompt": "poet in a long robe and turban seen from behind seated on a cushion before a latticed window, a quill and paper beside him, soft daylight, 16th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 259,
+  "prompt": "young man in a plain robe wandering alone in a desert of golden dunes, his back to the viewer, tent camps far away, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 296,
+  "prompt": "two scholars in turbans seated with open illuminated manuscripts in a library with tiled walls, daylight, 15th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 333,
+  "prompt": "illuminated manuscript page with blue and gold borders and flowing calligraphy lying on a wooden desk, daylight, 16th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 370,
+  "prompt": "Mesopotamian riverside city with palm trees and a golden dome and slender minarets at sunset reflected in a river, 16th century, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 407,
+  "prompt": "single red rose on an open manuscript beside a reed pen, soft daylight, classical oil painting"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "title": "Köprülü Mehmed Paşa devleti nasıl toparladı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1656",
+   "sub": "KRİZ",
+   "move": "push"
+  },
+  {
+   "title": "SADRAZAM",
+   "sub": "KÖPRÜLÜ",
+   "move": "panR"
+  },
+  {
+   "title": "TAM YETKİ",
+   "sub": "ANLATILIR",
+   "move": "rise"
+  },
+  {
+   "title": "DÜZEN",
+   "sub": "İSYANLAR",
+   "move": "pull"
+  },
+  {
+   "title": "ABLUKA",
+   "sub": "KIRILDI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 209,
+  "prompt": "wide river with a wooden bridge of boats and an Ottoman army crossing with horsemen and cannons, late afternoon, 1697, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 246,
+  "prompt": "half of an Ottoman army already across a river on a wooden pontoon bridge, the other half waiting on the near bank, golden light, 1697, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 283,
+  "prompt": "Habsburg cavalry in steel breastplates and powdered wigs charging at the Ottoman rear lines with swords, smoke and dust, 1697, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 320,
+  "prompt": "crowd of Ottoman soldiers pressed against the bank of a wide river, smoke and fallen standards, 1697, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 357,
+  "prompt": "elderly Ottoman grand vizier in a large white turban seen from behind standing at the edge of a smoky field, 1697, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 394,
+  "prompt": "broken wooden bridge and floating debris on a quiet river at sunset, classical oil painting"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 170,
+  "prompt": "Ottoman council hall with a domed ceiling and viziers in tall turbans looking worried around an empty cushion, 1656, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 207,
+  "prompt": "elderly Ottoman statesman with a long white beard and a large white turban seen from behind walking toward a young sultan seated on a cushioned throne, 1656, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 244,
+  "prompt": "elderly pasha in a large white turban seen from behind standing before a seated young sultan in a domed chamber, formal audience, 1656, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 281,
+  "prompt": "Ottoman horsemen in kaftans riding through a city street where rebels scatter, dust and smoke, 17th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 318,
+  "prompt": "Ottoman galleys with many oars and tall stern castles sailing at the mouth of a narrow strait, afternoon sun, 1657, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 355,
+  "prompt": "old wooden desk with a sealed decree, an inkwell and a seal, daylight from a window, 17th century, classical oil painting"
+ }
+]

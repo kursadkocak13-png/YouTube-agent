@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 37,
+  "prompt": "curved bay with rows of Ottoman wooden sailing warships anchored in a crescent, steep hills behind, afternoon sun, 1827, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 74,
+  "prompt": "three squadrons of tall wooden sailing ships with full white sails entering a bay in line, bright afternoon, 1827, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 111,
+  "prompt": "two wooden sailing warships very close together in a bay with white smoke beginning to rise from the guns, 1827, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 148,
+  "prompt": "burning wooden sailing ships and floating wreckage in a bay filled with thick smoke, afternoon, 1827, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 185,
+  "prompt": "green hills above a calm bay with broken masts and drifting debris, soft golden evening light, 1827, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 222,
+  "prompt": "single broken ship mast rising from calm water at sunset, classical oil painting"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 196,
+  "prompt": "Ottoman military band in red and gold costume with tall hats playing large drums, shawms and cymbals on a parade ground, daylight, 17th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 233,
+  "prompt": "janissaries in tall white caps marching behind a band with drums and standards toward a battlefield, dust, 17th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 270,
+  "prompt": "European townspeople in wigs and coats on a stone bridge watching a distant marching band with turbans and horsetail standards, 18th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 307,
+  "prompt": "European military band in powdered wigs and tricorn hats playing a large drum and brass cymbals in a parade, 18th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 344,
+  "prompt": "composer in a powdered wig seen from behind at a harpsichord in a sunlit salon with tall windows, sheet music, 1780s, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 381,
+  "prompt": "pair of brass cymbals and a drum resting on a velvet cloth, soft daylight, classical oil painting"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 14,
+  "prompt": "narrow stone courtyard of an Ottoman palace with blue-and-white tiled walls, a small fountain and arched doorways, soft daylight, 17th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 51,
+  "prompt": "long corridor with many small arched wooden doors and a domed ceiling, dappled daylight, 17th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 88,
+  "prompt": "richly decorated domed room with cushioned sofas and tiled walls, a woman in silk robes seen from behind sitting beside a young boy in a small turban, 17th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 125,
+  "prompt": "women in layered silk robes and light veils seen from behind carrying brass trays along a tiled corridor, 17th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 162,
+  "prompt": "elegant older woman in a jeweled headdress and long embroidered kaftan seen from behind seated on a raised divan in a tiled chamber, 17th century, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 199,
+  "prompt": "latticed wooden window with sunlight falling on a tiled floor and a single cushion, classical oil painting"
+ }
+]

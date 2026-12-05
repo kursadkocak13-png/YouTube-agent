@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 79,
+  "prompt": "old river town in a narrow green valley with rock-cut royal tombs in a cliff above wooden riverside houses, morning light, 1919, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 116,
+  "prompt": "stone government building in Istanbul with a wide façade and tall windows, a few tiny distant dark silhouettes of men in fezzes seen from behind, 1919, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 153,
+  "prompt": "wooden desk with a handwritten circular letter, an inkwell and a quill, daylight from a window, 1919, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 190,
+  "prompt": "rolling Anatolian plain with a distant town and a dusty road under a wide sky, 1919, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 227,
+  "prompt": "rider in a long coat seen from behind galloping along a road through green hills toward a distant town, 1919, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 264,
+  "prompt": "folded letter and a quill on a table beside a window with a view of a river valley, classical oil painting"
+ }
+]

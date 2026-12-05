@@ -1,0 +1,251 @@
+{
+ "title": "Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı?",
+ "mood": "warm",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "İkinci Viyana Kuşatması"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "TOPKAPI SARAYI",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "BÖLÜM 1|SARAYIN KURULUŞU",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "SARAYBURNU",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "BÖLÜM 2|DEVLETİN MERKEZİ",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 11,
+   "chapter": "",
+   "label": "BİRİNCİ AVLU",
+   "move": "panR"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "ORTA KAPI",
+   "move": "pull"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "KUBBEALTI",
+   "move": "panL"
+  },
+  {
+   "frm": 14,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 16,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 17,
+   "chapter": "BÖLÜM 3|PADİŞAHIN GÜNÜ",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 18,
+   "chapter": "",
+   "label": "ARZ ODASI",
+   "move": "panL"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "ENDERUN",
+   "move": "rise"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 21,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 23,
+   "chapter": "BÖLÜM 4|HAREM",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 25,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "VALİDE SULTAN",
+   "move": "panR"
+  },
+  {
+   "frm": 27,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "KAFES",
+   "move": "panL"
+  },
+  {
+   "frm": 29,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 30,
+   "chapter": "BÖLÜM 5|SON YILLAR VE MİRAS",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 32,
+   "chapter": "",
+   "label": "1856 · DOLMABAHÇE",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 34,
+   "chapter": "",
+   "label": "1924 · MÜZE",
+   "move": "rise"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 37,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 39,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  }
+ ]
+}

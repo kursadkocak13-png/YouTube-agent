@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 157,
+  "prompt": "huge Ottoman army with horsemen and janissaries in tall white caps marching along a dusty road under many horsetail standards, summer, 1683, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 194,
+  "prompt": "Ottoman and Habsburg envoys in turbans and powdered wigs seated at a long table with a sealed treaty scroll in a tent, 1664, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 231,
+  "prompt": "Hungarian nobleman in a fur-trimmed cloak and feathered cap seen from behind speaking to a seated Ottoman pasha in a large turban, 1682, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 268,
+  "prompt": "Ottoman army marching through a green valley with cannons on wooden carts and pack camels, spring, 1683, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 305,
+  "prompt": "distant walled city with tall stone towers and domed churches on a river plain, seen from a hilltop, summer, 1683, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 342,
+  "prompt": "grand vizier in a very large white turban and fur-lined crimson kaftan seen from behind before a vast silk tent, 1683, classical oil painting"
+ }
+]

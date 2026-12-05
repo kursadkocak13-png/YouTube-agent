@@ -1,0 +1,40 @@
+{
+ "title": "Osmanlı Belgrad'ı 1739'da nasıl geri aldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1717",
+   "sub": "BELGRAD'IN KAYBI",
+   "move": "push"
+  },
+  {
+   "title": "YİRMİ İKİ YIL",
+   "sub": "SONRA",
+   "move": "panR"
+  },
+  {
+   "title": "1739",
+   "sub": "HİSARCIK",
+   "move": "rise"
+  },
+  {
+   "title": "KUŞATMA",
+   "sub": "BELGRAD",
+   "move": "pull"
+  },
+  {
+   "title": "ANTLAŞMA",
+   "sub": "GERİ ALINDI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

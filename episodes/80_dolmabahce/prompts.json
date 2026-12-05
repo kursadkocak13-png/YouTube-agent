@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 40,
+  "prompt": "long white marble palace façade with a monumental gate and a stone quay on the Bosphorus shore, bright morning, 1850s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 77,
+  "prompt": "two architects in frock coats seen from behind studying a large unrolled plan on a table by a window, 1840s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 114,
+  "prompt": "workers and stonemasons on wooden scaffolding along a marble palace wall by the sea, 1840s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 151,
+  "prompt": "white marble palace reflected in calm Bosphorus water with wooden rowing caiques in front, golden afternoon light, 1850s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 188,
+  "prompt": "grand ballroom with a huge crystal chandelier, polished parquet floor and tall gilded windows, empty, 1856, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 225,
+  "prompt": "marble palace gate with ornate carved iron railings in morning mist, classical oil painting"
+ }
+]

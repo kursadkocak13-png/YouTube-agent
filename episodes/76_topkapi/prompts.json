@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 238,
+  "prompt": "Ottoman palace of many small domed pavilions and stone courtyards on a green headland above the sea, morning light, 16th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 275,
+  "prompt": "wide stone palace courtyard with cypress trees, a gate with twin towers, viziers in tall turbans walking across, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 312,
+  "prompt": "domed council chamber with tiled walls, viziers in turbans seated on cushions, a high gilded latticed window above, 16th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 349,
+  "prompt": "palace kitchens with rows of tall chimneys and cooks in white caps carrying copper pots, daylight, 17th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 386,
+  "prompt": "Ottoman sultan in a white turban and fur-trimmed kaftan seen from behind walking toward a white marble palace on the Bosphorus shore, 1850s, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 423,
+  "prompt": "empty palace terrace with tulips in a garden and a view over the sea, evening glow, classical oil painting"
+ }
+]

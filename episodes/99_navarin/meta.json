@@ -1,0 +1,40 @@
+{
+ "title": "Navarin'de Osmanlı donanması nasıl yok oldu?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1827",
+   "sub": "NAVARIN",
+   "move": "push"
+  },
+  {
+   "title": "ÜÇ DONANMA",
+   "sub": "İNGİLİZ FRANSIZ RUS",
+   "move": "panR"
+  },
+  {
+   "title": "İLK ATIŞ",
+   "sub": "TARTIŞMALI",
+   "move": "rise"
+  },
+  {
+   "title": "BİRKAÇ SAAT",
+   "sub": "FİLO YOK OLDU",
+   "move": "pull"
+  },
+  {
+   "title": "YUNAN",
+   "sub": "BAĞIMSIZLIK",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

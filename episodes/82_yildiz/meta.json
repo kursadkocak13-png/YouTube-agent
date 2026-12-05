@@ -1,0 +1,40 @@
+{
+ "title": "Yıldız Sarayı'nı II. Abdülhamid neden tercih etti?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "YILDIZ",
+   "sub": "SARAYI",
+   "move": "push"
+  },
+  {
+   "title": "ABDÜLHAMİD",
+   "sub": "II.",
+   "move": "panR"
+  },
+  {
+   "title": "TEPEDE",
+   "sub": "KORUNAKLI",
+   "move": "rise"
+  },
+  {
+   "title": "ŞALE KÖŞKÜ",
+   "sub": "TİYATRO",
+   "move": "pull"
+  },
+  {
+   "title": "MARANGOZLUK",
+   "sub": "PADİŞAHIN HOBİSİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

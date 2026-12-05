@@ -1,0 +1,40 @@
+{
+ "title": "Kara Mustafa Paşa Viyana'ya neden yürüdü? Part 1",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1683",
+   "sub": "VİYANA SEFERİ",
+   "move": "push"
+  },
+  {
+   "title": "VASVAR",
+   "sub": "BARIŞI",
+   "move": "panR"
+  },
+  {
+   "title": "THÖKÖLY",
+   "sub": "MACAR İSYANI",
+   "move": "rise"
+  },
+  {
+   "title": "EDİRNE",
+   "sub": "BELGRAD",
+   "move": "pull"
+  },
+  {
+   "title": "HEDEF",
+   "sub": "VİYANA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

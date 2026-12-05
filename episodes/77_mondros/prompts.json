@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 1,
+  "prompt": "grey steel battleship with two tall funnels and long gun turrets at anchor in a calm island bay, bright morning, 1918, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 38,
+  "prompt": "large grey warship seen from the side, white foam at the bow, a rocky Aegean island behind it, daylight, 1918, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 75,
+  "prompt": "a few tiny distant dark silhouettes of men in fezzes and dark coats seen from behind climbing a gangway toward a grey warship, daylight, 1918, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 112,
+  "prompt": "wooden table in a ship's cabin with a folded paper, an inkwell and two pens, daylight through a round porthole, 1918, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 149,
+  "prompt": "empty strait with steep green shores and a narrow channel under a pale morning sky, 1918, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 186,
+  "prompt": "grey warship silhouette on a calm sea at sunrise, soft pink sky, 1918, classical oil painting"
+ }
+]

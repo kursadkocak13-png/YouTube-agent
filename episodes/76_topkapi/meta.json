@@ -1,0 +1,40 @@
+{
+ "title": "Topkapı Sarayı'nda padişahlar nasıl yaşardı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "TOPKAPI",
+   "sub": "SARAYBURNU",
+   "move": "push"
+  },
+  {
+   "title": "İKİNCİ AVLU",
+   "sub": "DEVLET İŞLERİ",
+   "move": "panR"
+  },
+  {
+   "title": "DİVAN",
+   "sub": "KAFESLİ PENCERE",
+   "move": "rise"
+  },
+  {
+   "title": "HAZİNE",
+   "sub": "MUTFAKLAR",
+   "move": "pull"
+  },
+  {
+   "title": "DOLMABAHÇE",
+   "sub": "TAŞINMA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Viyana Kuşatması nasıl kırıldı? Part 2",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1683",
+   "sub": "KUŞATMA",
+   "move": "push"
+  },
+  {
+   "title": "12 EYLÜL",
+   "sub": "KAHLENBERG",
+   "move": "panR"
+  },
+  {
+   "title": "JAN SOBIESKI",
+   "sub": "YARDIM ORDUSU",
+   "move": "rise"
+  },
+  {
+   "title": "BOZGUN",
+   "sub": "GERİ ÇEKİLİŞ",
+   "move": "pull"
+  },
+  {
+   "title": "KARA MUSTAFA",
+   "sub": "BELGRAD",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

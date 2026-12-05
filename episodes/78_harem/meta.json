@@ -1,0 +1,40 @@
+{
+ "title": "Topkapı'da Harem'de kimler yaşardı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "HAREM",
+   "sub": "TOPKAPI",
+   "move": "push"
+  },
+  {
+   "title": "YÜZLERCE ODA",
+   "sub": "DAR AVLULAR",
+   "move": "panR"
+  },
+  {
+   "title": "AİLE",
+   "sub": "ŞEHZADELER",
+   "move": "rise"
+  },
+  {
+   "title": "CARİYELER",
+   "sub": "HİZMETLİLER",
+   "move": "pull"
+  },
+  {
+   "title": "VALİDE SULTAN",
+   "sub": "HAREMİN BAŞI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

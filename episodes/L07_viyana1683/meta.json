@@ -1,0 +1,251 @@
+{
+ "title": "İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu?",
+ "mood": "epic",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "Büyük Taarruz"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "14 TEMMUZ 1683",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "BÖLÜM 1|SEFERE GİDEN YOL",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "1664 · VASVAR",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "THÖKÖLY",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "1682",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "KARA MUSTAFA PAŞA",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "BÖLÜM 2|SEFER",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "",
+   "label": "BELGRAD",
+   "move": "push"
+  },
+  {
+   "frm": 11,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "STARHEMBERG",
+   "move": "panL"
+  },
+  {
+   "frm": 14,
+   "chapter": "BÖLÜM 3|KUŞATMA",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 16,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 17,
+   "chapter": "",
+   "label": "LAĞIMCILAR",
+   "move": "pull"
+  },
+  {
+   "frm": 18,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 21,
+   "chapter": "BÖLÜM 4|KAHLENBERG",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 23,
+   "chapter": "",
+   "label": "KAHLENBERG",
+   "move": "panL"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "12 EYLÜL",
+   "move": "rise"
+  },
+  {
+   "frm": 25,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 27,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "25 ARALIK",
+   "move": "panL"
+  },
+  {
+   "frm": 29,
+   "chapter": "BÖLÜM 5|SONUÇLAR",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 30,
+   "chapter": "",
+   "label": "1684",
+   "move": "push"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 32,
+   "chapter": "",
+   "label": "1686 · BUDİN",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "1699 · KARLOFÇA",
+   "move": "panL"
+  },
+  {
+   "frm": 34,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 37,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 39,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  }
+ ]
+}

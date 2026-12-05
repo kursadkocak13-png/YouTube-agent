@@ -1,0 +1,40 @@
+{
+ "title": "Orient Express'in son durağı neden Sirkeci'ydi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "ORIENT EXPRESS",
+   "sub": "AVRUPA",
+   "move": "push"
+  },
+  {
+   "title": "RUMELİ",
+   "sub": "DEMİRYOLU",
+   "move": "panR"
+  },
+  {
+   "title": "SİRKECİ",
+   "sub": "GARI",
+   "move": "rise"
+  },
+  {
+   "title": "1890",
+   "sub": "AÇILIŞ",
+   "move": "pull"
+  },
+  {
+   "title": "TARİHÎ YARIMADA",
+   "sub": "ŞEHRİN KALBİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

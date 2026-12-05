@@ -1,0 +1,40 @@
+{
+ "title": "Amasya Genelgesi neden yayınlandı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1919",
+   "sub": "AMASYA",
+   "move": "push"
+  },
+  {
+   "title": "İSTANBUL",
+   "sub": "HÜKÛMET",
+   "move": "panR"
+  },
+  {
+   "title": "GENELGE",
+   "sub": "VATAN",
+   "move": "rise"
+  },
+  {
+   "title": "SİVAS",
+   "sub": "KONGRE",
+   "move": "pull"
+  },
+  {
+   "title": "ÖRGÜTLÜ ÇAĞRI",
+   "sub": "MİLLÎ MÜCADELE",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

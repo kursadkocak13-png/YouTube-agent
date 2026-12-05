@@ -1,0 +1,40 @@
+{
+ "title": "Dolmabahçe Sarayı'nı kim neden yaptırdı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "DOLMABAHÇE",
+   "sub": "SARAYI",
+   "move": "push"
+  },
+  {
+   "title": "BALYAN",
+   "sub": "MİMARLAR",
+   "move": "panR"
+  },
+  {
+   "title": "1843–1856",
+   "sub": "İNŞAAT",
+   "move": "rise"
+  },
+  {
+   "title": "BOĞAZ",
+   "sub": "KIYISINDA",
+   "move": "pull"
+  },
+  {
+   "title": "YENİ SARAY",
+   "sub": "PADİŞAHLAR",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

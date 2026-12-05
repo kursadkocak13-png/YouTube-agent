@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 235,
+  "prompt": "massive stone fortress on a cliff at the meeting of two wide rivers with Habsburg soldiers in white coats on the ramparts, 1717, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 272,
+  "prompt": "Ottoman army with horsemen and cannons marching along a dusty road under many horsetail standards, summer, 1739, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 309,
+  "prompt": "Ottoman cavalry with curved swords charging across a field against Austrian infantry in white coats, smoke and dust, 1739, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 346,
+  "prompt": "Ottoman cannons firing at the stone walls of a fortress above a river, thick white smoke, 1739, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 383,
+  "prompt": "seated diplomats in turbans and powdered wigs signing a treaty on a wooden table in a large tent, 1739, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 420,
+  "prompt": "stone fortress above a wide river under a golden sunrise, classical oil painting"
+ }
+]

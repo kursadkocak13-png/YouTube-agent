@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 183,
+  "prompt": "walled city with tall stone bastions under Ottoman cannon smoke and trenches in front of the walls, summer, 1683, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 220,
+  "prompt": "armored cavalry with lances and plumed helmets charging down a wooded hillside in bright sunshine, Habsburg and Polish soldiers, 1683, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 257,
+  "prompt": "Polish king in a plumed helmet and steel breastplate seen from behind on a white horse on a hilltop overlooking a vast encampment, 1683, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 294,
+  "prompt": "Ottoman tents and cannons abandoned on a field with scattered horsetail standards and drifting smoke, late afternoon, 1683, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 331,
+  "prompt": "grand vizier in a large white turban seen from behind in a stone fortress hall at Belgrade, a servant waiting near a door, December light, 1683, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 368,
+  "prompt": "empty plain with trampled grass and a broken horsetail standard under a grey sky, classical oil painting"
+ }
+]

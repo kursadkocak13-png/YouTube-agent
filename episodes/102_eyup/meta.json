@@ -1,0 +1,40 @@
+{
+ "title": "Eyüp Sultan'ın türbesi nasıl bulundu?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "EYÜP SULTAN",
+   "sub": "EBU EYYUB",
+   "move": "push"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "ARAP KUŞATMASI",
+   "move": "panR"
+  },
+  {
+   "title": "AKŞEMSEDDİN",
+   "sub": "MEZARIN YERİ",
+   "move": "rise"
+  },
+  {
+   "title": "TÜRBE",
+   "sub": "CAMİ",
+   "move": "pull"
+  },
+  {
+   "title": "EYÜP",
+   "sub": "ZİYARET",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

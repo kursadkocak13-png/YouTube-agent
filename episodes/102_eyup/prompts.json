@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 76,
+  "prompt": "white-turbaned elderly companion in a plain robe seen from behind on a hilltop above a bay, early Islamic era, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 113,
+  "prompt": "Arab army with spears and green banners camped on a hillside outside great Byzantine city walls, 7th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 150,
+  "prompt": "elderly sheikh in a white turban and green robe seen from behind kneeling on a hillside among grass and cypress trees, dawn, 1453, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 187,
+  "prompt": "stone masons building a domed tomb and a small mosque beside a tall plane tree on a hillside above a bay, 15th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 224,
+  "prompt": "domed shrine and mosque with two slender minarets beside a courtyard with a huge plane tree and visitors in robes seen from behind, golden afternoon, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 261,
+  "prompt": "old plane tree courtyard with a marble fountain and a green-doored tomb in the afternoon light, classical oil painting"
+ }
+]

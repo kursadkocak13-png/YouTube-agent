@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 225,
+  "prompt": "grand Ottoman government compound with a tall arched stone gateway on a narrow Istanbul street, cold winter afternoon, a few tiny distant dark silhouettes of men seen from behind far away, 1913, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 262,
+  "prompt": "hilltop town with a large domed mosque and four slender minarets above a river with stone bridges, winter haze, 1913, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 299,
+  "prompt": "a few tiny distant dark silhouettes of men in fezzes and long coats seen from behind walking toward a tall arched stone gateway, winter daylight, 1913, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 336,
+  "prompt": "empty stone corridor with tall arched windows and a long red carpet, scattered papers on the floor, winter daylight, 1913, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 373,
+  "prompt": "elderly Ottoman statesman in a fez and dark frock coat seen from behind sitting at a large wooden desk by a tall window, papers in front of him, 1913, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 410,
+  "prompt": "wooden desk with a fez, an inkwell and a folded document by a tall window, winter light, 1913, classical oil painting"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "title": "Sinop'ta Osmanlı donanması nasıl yandı?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1853",
+   "sub": "SİNOP",
+   "move": "push"
+  },
+  {
+   "title": "NAHİMOV",
+   "sub": "RUS GEMİLERİ",
+   "move": "panR"
+  },
+  {
+   "title": "PATLAYICI MERMİ",
+   "sub": "LİMAN YANDI",
+   "move": "rise"
+  },
+  {
+   "title": "OSMAN PAŞA",
+   "sub": "ESİR",
+   "move": "pull"
+  },
+  {
+   "title": "KIRIM SAVAŞI",
+   "sub": "BAŞLANGIÇ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

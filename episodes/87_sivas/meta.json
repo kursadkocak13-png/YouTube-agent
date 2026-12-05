@@ -1,0 +1,40 @@
+{
+ "title": "Sivas Kongresi nasıl toplandı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1919",
+   "sub": "SİVAS",
+   "move": "push"
+  },
+  {
+   "title": "DELEGELER",
+   "sub": "ANADOLU",
+   "move": "panR"
+  },
+  {
+   "title": "İSTANBUL",
+   "sub": "ENGEL",
+   "move": "rise"
+  },
+  {
+   "title": "BİRLEŞME",
+   "sub": "MÜDAFAA-İ HUKUK",
+   "move": "pull"
+  },
+  {
+   "title": "MANDA",
+   "sub": "REDDEDİLDİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

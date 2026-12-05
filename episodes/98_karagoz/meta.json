@@ -1,0 +1,40 @@
+{
+ "title": "Karagöz ile Hacivat gerçekten yaşadı mı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "KARAGÖZ",
+   "sub": "HACİVAT",
+   "move": "push"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "BURSA'DA İKİ USTA",
+   "move": "panR"
+  },
+  {
+   "title": "GÜLDÜRDÜLER",
+   "sub": "İŞ AKSADI",
+   "move": "rise"
+  },
+  {
+   "title": "PİŞMANLIK",
+   "sub": "PERDE",
+   "move": "pull"
+  },
+  {
+   "title": "BELGE YOK",
+   "sub": "TARİHÇİLER",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

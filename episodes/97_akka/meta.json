@@ -1,0 +1,40 @@
+{
+ "title": "Napolyon Akka'da neden durduruldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1799",
+   "sub": "SURİYE SEFERİ",
+   "move": "push"
+  },
+  {
+   "title": "CEZZAR AHMED",
+   "sub": "AKKA VALİSİ",
+   "move": "panR"
+  },
+  {
+   "title": "İNGİLİZ",
+   "sub": "GEMİLER",
+   "move": "rise"
+  },
+  {
+   "title": "AKKA",
+   "sub": "DÜŞMEDİ",
+   "move": "pull"
+  },
+  {
+   "title": "MISIR",
+   "sub": "GERİ DÖNÜŞ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

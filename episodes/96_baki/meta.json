@@ -1,0 +1,40 @@
+{
+ "title": "Baki Kanuni'nin şairi nasıl oldu?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "BAKİ",
+   "sub": "İSTANBUL",
+   "move": "push"
+  },
+  {
+   "title": "MEDRESE",
+   "sub": "ŞİİRE YÖNELİŞ",
+   "move": "panR"
+  },
+  {
+   "title": "KASİDE",
+   "sub": "KANUNİ",
+   "move": "rise"
+  },
+  {
+   "title": "MERSİYE",
+   "sub": "KANUNİ'NİN ÖLÜMÜ",
+   "move": "pull"
+  },
+  {
+   "title": "ŞAİRLER SULTANI",
+   "sub": "SULTANÜŞŞUARA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

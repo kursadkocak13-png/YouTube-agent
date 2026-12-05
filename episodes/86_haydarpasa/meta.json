@@ -1,0 +1,40 @@
+{
+ "title": "Haydarpaşa Garı neden yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "HAYDARPAŞA",
+   "sub": "GARI",
+   "move": "push"
+  },
+  {
+   "title": "ANADOLU",
+   "sub": "BAĞDAT HATTI",
+   "move": "panR"
+  },
+  {
+   "title": "ALMAN",
+   "sub": "MİMARLAR",
+   "move": "rise"
+  },
+  {
+   "title": "KAZIKLAR",
+   "sub": "DENİZ KIYISI",
+   "move": "pull"
+  },
+  {
+   "title": "1908",
+   "sub": "AÇILIŞ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

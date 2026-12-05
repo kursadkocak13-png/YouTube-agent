@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 11,
+  "prompt": "French army in blue coats and bicorn hats marching across a sunny desert toward a coastal town, 1799, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 48,
+  "prompt": "elderly Ottoman governor in a large turban and fur-lined robe seen from behind on the ramparts of a seaside fortress, 1799, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 85,
+  "prompt": "British sailing warship with white sails firing at a coastal road near the sea, white smoke, 1799, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 122,
+  "prompt": "thick stone walls of a seaside fortress under cannon fire, trenches in the sand, smoke rising, 1799, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 159,
+  "prompt": "French army in blue coats retreating along a sandy road past palm trees, tired soldiers with wagons, 1799, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 196,
+  "prompt": "seaside fortress with high walls on a rocky coast under a golden sunset, classical oil painting"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "title": "Mondros Mütarekesi bir gemide nasıl imzalandı?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1918",
+   "sub": "MONDROS",
+   "move": "push"
+  },
+  {
+   "title": "AGAMEMNON",
+   "sub": "İNGİLİZ ZIRHLISI",
+   "move": "panR"
+  },
+  {
+   "title": "RAUF BEY",
+   "sub": "HEYET",
+   "move": "rise"
+  },
+  {
+   "title": "ORDU",
+   "sub": "TERHİS",
+   "move": "pull"
+  },
+  {
+   "title": "BOĞAZLAR",
+   "sub": "AÇILDI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

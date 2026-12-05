@@ -1,0 +1,40 @@
+{
+ "title": "Mustafa Kemal Samsun'a neden gönderildi?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1919",
+   "sub": "MUSTAFA KEMAL",
+   "move": "push"
+  },
+  {
+   "title": "MÜFETTİŞ",
+   "sub": "DOKUZUNCU ORDU",
+   "move": "panR"
+  },
+  {
+   "title": "16 MAYIS",
+   "sub": "BANDIRMA",
+   "move": "rise"
+  },
+  {
+   "title": "19 MAYIS",
+   "sub": "SAMSUN",
+   "move": "pull"
+  },
+  {
+   "title": "MİLLÎ MÜCADELE",
+   "sub": "BAŞLANGIÇ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 144,
+  "prompt": "elegant dark-green steam express train with a tall funnel crossing a green European countryside, white steam, daylight, 1890s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 181,
+  "prompt": "steam train on a track beside the Marmara shore with stone city walls and domes in the distance, morning, 1890s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 218,
+  "prompt": "stone railway terminal with pointed arches, decorative brick bands and a glass-and-iron hall, passengers in coats and fezzes seen from behind, daylight, 1890s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 255,
+  "prompt": "steam locomotive with a tall funnel arriving at a stone terminal with iron columns, white steam, bright morning, 1890s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 292,
+  "prompt": "city skyline of domes and slender minarets above the sea seen from a railway platform, golden afternoon light, 1890s, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 329,
+  "prompt": "empty iron-and-glass railway hall with sun rays and a long platform, classical oil painting"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "title": "Babıali Baskını'nda neler yaşandı?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1913",
+   "sub": "BABIALİ",
+   "move": "push"
+  },
+  {
+   "title": "EDİRNE",
+   "sub": "SÖYLENTİSİ",
+   "move": "panR"
+  },
+  {
+   "title": "ENVER BEY",
+   "sub": "BASKIN",
+   "move": "rise"
+  },
+  {
+   "title": "NAZIM PAŞA",
+   "sub": "ÇATIŞMA",
+   "move": "pull"
+  },
+  {
+   "title": "KÂMİL PAŞA",
+   "sub": "İSTİFA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

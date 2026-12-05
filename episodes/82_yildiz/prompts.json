@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 66,
+  "prompt": "hillside park with scattered ornate pavilions among old trees above the Bosphorus, soft morning light, 1890s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 103,
+  "prompt": "Ottoman sultan in a dark frock coat and a fez seen from behind standing on a garden terrace, bearded, middle aged, 1890s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 140,
+  "prompt": "wooded hillside high above the Bosphorus with a walled palace garden and a winding path, clear day, 1890s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 177,
+  "prompt": "wooden chalet-style palace with carved eaves, wide balconies and a manicured garden, afternoon, 1890s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 214,
+  "prompt": "carpenter's workshop with wooden benches, chisels, planks and a half-finished inlaid cabinet, daylight from a window, 1890s, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 251,
+  "prompt": "garden pavilion with carved wooden eaves among blossoming trees, calm afternoon, classical oil painting"
+ }
+]

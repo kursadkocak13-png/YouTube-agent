@@ -1,0 +1,40 @@
+{
+ "title": "Fuzuli Leyla ile Mecnun'u neden yazdı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "FUZULİ",
+   "sub": "ŞAİR",
+   "move": "push"
+  },
+  {
+   "title": "LEYLA İLE MECNUN",
+   "sub": "ARAP HİKÂYESİ",
+   "move": "panR"
+  },
+  {
+   "title": "NİZAMİ",
+   "sub": "CÂMİ",
+   "move": "rise"
+  },
+  {
+   "title": "TÜRKÇE",
+   "sub": "MESNEVİ",
+   "move": "pull"
+  },
+  {
+   "title": "İLAHÎ AŞK",
+   "sub": "DÜNYEVİ AŞK",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

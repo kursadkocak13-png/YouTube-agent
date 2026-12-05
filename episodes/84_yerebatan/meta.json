@@ -1,0 +1,40 @@
+{
+ "title": "Yerebatan Sarnıcı İstanbul'un altına nasıl yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "YEREBATAN",
+   "sub": "SARNICI",
+   "move": "push"
+  },
+  {
+   "title": "SU",
+   "sub": "YERALTI DEPOSU",
+   "move": "panR"
+  },
+  {
+   "title": "336 SÜTUN",
+   "sub": "TAVAN",
+   "move": "rise"
+  },
+  {
+   "title": "MEDUSA",
+   "sub": "SÜTUN ALTLARI",
+   "move": "pull"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "KUYUDAN BALIK",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

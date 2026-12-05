@@ -1,0 +1,40 @@
+{
+ "title": "Selimiye Camii Edirne'ye neden yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "SELİMİYE",
+   "sub": "EDİRNE",
+   "move": "push"
+  },
+  {
+   "title": "BAŞKENT",
+   "sub": "İSTANBUL'DAN ÖNCE",
+   "move": "panR"
+  },
+  {
+   "title": "1569–1575",
+   "sub": "İNŞAAT",
+   "move": "rise"
+  },
+  {
+   "title": "MİMAR SİNAN",
+   "sub": "USTALIK ESERİ",
+   "move": "pull"
+  },
+  {
+   "title": "DÖRT MİNARE",
+   "sub": "BÜYÜK KUBBE",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

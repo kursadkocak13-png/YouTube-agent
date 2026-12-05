@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 24,
+  "prompt": "white cloth screen glowing with colorful translucent leather puppet shadows of two comic figures, a puppeteer's hand visible below, soft warm light, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 61,
+  "prompt": "two stonemasons in baggy trousers and caps seen from behind on a wooden scaffold at a mosque construction site, Bursa, 14th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 98,
+  "prompt": "workers laughing in a circle around two masons on a wooden scaffold while stones sit idle, 14th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 135,
+  "prompt": "elderly sheikh in a long robe and a tall hat seen from behind before a white screen with puppets lit by soft daylight, 14th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 172,
+  "prompt": "scholars in turbans with old manuscripts and a magnifying glass at a desk, daylight from a window, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 209,
+  "prompt": "leather shadow puppet with jointed arms hanging against a white screen, soft light, classical oil painting"
+ }
+]

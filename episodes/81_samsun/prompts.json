@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 53,
+  "prompt": "officer in a long grey military greatcoat and a kalpak seen from behind standing on a hill overlooking a calm bay, morning, 1919, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 90,
+  "prompt": "stone government room with a wooden desk, a map of the Black Sea coast and rolled papers, daylight from a window, 1919, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 127,
+  "prompt": "small old steamship with a black hull and one tall funnel leaving an Istanbul harbor with the skyline of domes behind it, morning, 1919, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 164,
+  "prompt": "small old steamship with one funnel arriving at a Black Sea harbor with stone quays and hills, a few tiny distant dark silhouettes of people seen from behind on the quay, daylight, 1919, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 201,
+  "prompt": "green hills above the Black Sea coast with a small harbor town under a clear sky, morning light, 1919, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 238,
+  "prompt": "small steamship silhouette on a calm bright sea under a pink morning sky, 1919, classical oil painting"
+ }
+]

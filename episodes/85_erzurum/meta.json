@@ -1,0 +1,40 @@
+{
+ "title": "Erzurum Kongresi'nde neler kararlaştırıldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1919",
+   "sub": "ERZURUM",
+   "move": "push"
+  },
+  {
+   "title": "TEMSİLCİLER",
+   "sub": "CEMİYETLER",
+   "move": "panR"
+  },
+  {
+   "title": "VATAN",
+   "sub": "BÖLÜNEMEZ",
+   "move": "rise"
+  },
+  {
+   "title": "MANDA",
+   "sub": "REDDEDİLDİ",
+   "move": "pull"
+  },
+  {
+   "title": "TEMSİL HEYETİ",
+   "sub": "BAŞKAN",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

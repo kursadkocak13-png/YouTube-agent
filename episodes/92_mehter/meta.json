@@ -1,0 +1,40 @@
+{
+ "title": "Mehter marşı Avrupa müziğini nasıl etkiledi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "MEHTER",
+   "sub": "OSMANLI BANDOSU",
+   "move": "push"
+  },
+  {
+   "title": "MORAL",
+   "sub": "SAVAŞTA",
+   "move": "panR"
+  },
+  {
+   "title": "AVRUPA",
+   "sub": "TANIŞMA",
+   "move": "rise"
+  },
+  {
+   "title": "DAVUL VE ZİL",
+   "sub": "BANDOLAR",
+   "move": "pull"
+  },
+  {
+   "title": "MOZART",
+   "sub": "BEETHOVEN",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

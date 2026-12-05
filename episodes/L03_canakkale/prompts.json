@@ -21,23 +21,23 @@
  },
  {
   "name": "s4",
-  "seed": 242,
-  "prompt": "Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees marching in formation through an Istanbul street in 1914, seen from behind, oil painting"
+  "seed": 5807,
+  "prompt": "Istanbul street at dawn in 1914, a column of tiny distant dark silhouettes of soldiers seen from behind far away, hazy backlit light, oil painting"
  },
  {
   "name": "s5",
-  "seed": 249,
-  "prompt": "winter Caucasus front, soldiers in long khaki wool greatcoats and khaki wrapped brimless headgear trudging through deep snow, seen from behind, 1915, grey light"
+  "seed": 5814,
+  "prompt": "winter Caucasus mountains in deep snow, a thin line of tiny distant dark silhouettes of soldiers seen from behind far away, grey light, 1915"
  },
  {
   "name": "s6",
-  "seed": 6,
-  "prompt": "British statesman in a dark suit seen from behind at a large desk covered with maps in a 1915 office, window light"
+  "seed": 5821,
+  "prompt": "large desk covered with maps and an inkwell in a 1915 office, window light, hands resting on the maps, no faces"
  },
  {
   "name": "s7",
-  "seed": 13,
-  "prompt": "naval officers in 1915 dark uniforms around a chart table with a map of the Dardanelles, seen from behind, soft window light"
+  "seed": 5828,
+  "prompt": "chart table with a map of the Dardanelles, brass dividers and a pencil, soft window light, empty room, 1915"
  },
  {
   "name": "s8",
@@ -56,28 +56,28 @@
  },
  {
   "name": "s11",
-  "seed": 41,
-  "prompt": "Ottoman general in a khaki wool tunic and khaki wrapped brimless headgear seen from behind standing on a coastal hill looking over the strait, 1915"
+  "seed": 5835,
+  "prompt": "coastal hill above the strait at dawn, a lone tiny backlit silhouette with binoculars seen from far behind, 1915"
  },
  {
   "name": "s12",
-  "seed": 48,
-  "prompt": "Ottoman coastal gun battery with heavy grey steel guns behind earth ramparts overlooking the narrow Dardanelles strait, gunners in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind, 1915"
+  "seed": 5842,
+  "prompt": "old coastal fortress gun emplacement on stone fort wall, seen from distance, earth ramparts overlooking the narrow Dardanelles strait, empty emplacement, dawn haze, 1915"
  },
  {
   "name": "s13",
-  "seed": 55,
-  "prompt": "small steam trawlers sweeping the water of a strait under shell splashes, 1915, tense grey light"
+  "seed": 5849,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, a few small dark steam trawlers far off under shell splashes, tense grey light, 1915"
  },
  {
   "name": "s14",
-  "seed": 62,
-  "prompt": "small Ottoman minelayer steamship with one funnel moving quietly through a dark bay at night, moonlight on calm water, 1915"
+  "seed": 5856,
+  "prompt": "small steamship with one funnel moving quietly through a misty bay at dawn, calm pale water, 1915"
  },
  {
   "name": "s15",
-  "seed": 69,
-  "prompt": "dark bay water at night with a faint line of round iron mine buoys floating in a row, coastal hills behind, 1915"
+  "seed": 5863,
+  "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm water, coastal hills behind, 1915"
  },
  {
   "name": "s16",
@@ -96,13 +96,13 @@
  },
  {
   "name": "s19",
-  "seed": 97,
-  "prompt": "sailors in the cold sea among wreckage and lifebuoys under a grey sky, 1915, somber"
+  "seed": 5870,
+  "prompt": "wreckage and lifebuoys floating on a grey cold sea under a grey sky, no people, 1915, somber"
  },
  {
   "name": "s20",
-  "seed": 104,
-  "prompt": "British battleship listing in the water with small boats alongside, dusk, smoke, 1915, oil painting"
+  "seed": 5877,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, one ship listing in the water at sunset, smoke, 1915, oil painting"
  },
  {
   "name": "s21",
@@ -116,13 +116,13 @@
  },
  {
   "name": "s23",
-  "seed": 125,
-  "prompt": "Ottoman artilleryman in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind carrying a huge steel artillery shell on his back inside a smoky stone coastal fort, 1915, oil painting"
+  "seed": 5884,
+  "prompt": "a huge steel artillery shell standing upright on the stone floor of an empty coastal fort, smoky dusty light, 1915, oil painting"
  },
  {
   "name": "s24",
-  "seed": 132,
-  "prompt": "Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind looking over the strait toward retreating ships at sunset, 1915"
+  "seed": 5891,
+  "prompt": "tiny distant dark silhouettes of soldiers seen from behind on a distant ridge looking over the strait toward retreating ships, backlit at sunset, 1915"
  },
  {
   "name": "s25",
@@ -131,38 +131,38 @@
  },
  {
   "name": "s26",
-  "seed": 146,
-  "prompt": "rowing boats full of soldiers approaching a steep scrubby beach under gunfire at dawn, 1915, classical oil painting"
+  "seed": 5898,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait offshore, a few tiny dark rowing boats near a steep scrubby beach at dawn, 1915, classical oil painting"
  },
  {
   "name": "s27",
-  "seed": 153,
-  "prompt": "steep scrubby hillside trenches with Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees firing from behind sandbags, 1915, dust and smoke"
+  "seed": 5905,
+  "prompt": "steep scrubby hillside trenches with sandbags, empty, rifles on the parapet, dust and smoke drifting, backlit dawn, 1915"
  },
  {
   "name": "s28",
-  "seed": 160,
-  "prompt": "German general in a grey-green uniform and peaked cap seen from behind studying a map on a hillside with Ottoman officers, 1915"
+  "seed": 5912,
+  "prompt": "map on a table on a hillside under an awning, brass compass, hands resting on the map, no faces, 1915"
  },
  {
   "name": "s29",
-  "seed": 167,
-  "prompt": "Ottoman officer in a khaki wool tunic and khaki wrapped brimless headgear seen from far behind leading soldiers up a barren hill under shell smoke, 1915, dramatic light"
+  "seed": 5919,
+  "prompt": "barren hill under shell smoke at dawn, a few tiny backlit tiny distant dark silhouettes of soldiers seen from behind on the summit, 1915, dramatic light"
  },
  {
   "name": "s30",
-  "seed": 174,
-  "prompt": "wide sandy bay and a flat salt lake plain at dawn with distant soldiers advancing, 1915, hazy light"
+  "seed": 5926,
+  "prompt": "wide sandy bay and a flat salt lake plain at dawn with a few tiny distant tiny distant dark silhouettes of soldiers seen from behind, hazy light, 1915"
  },
  {
   "name": "s31",
-  "seed": 181,
-  "prompt": "long zigzag trenches on a dry hillside with Anzac soldiers in khaki shirts and soft wide-brimmed slouch hats seen from behind resting behind sandbags, 1915, sepia"
+  "seed": 5933,
+  "prompt": "long empty zigzag trenches on a dry hillside with sandbags, no one in sight, golden dawn light, 1915, sepia"
  },
  {
   "name": "s32",
-  "seed": 188,
-  "prompt": "empty sandy beach at night with abandoned wooden crates and small boats pulling away, winter 1915, moonlight"
+  "seed": 5940,
+  "prompt": "empty sandy beach at sunset with abandoned wooden crates and a few small boats far out on calm water, winter 1915, orange sky"
  },
  {
   "name": "s33",
@@ -171,13 +171,13 @@
  },
  {
   "name": "s34",
-  "seed": 202,
-  "prompt": "silhouettes of Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees marching along a ridge at sunset, seen from behind, 1915, classical oil painting"
+  "seed": 5947,
+  "prompt": "tiny distant dark silhouettes of soldiers seen from behind walking along a far ridge at sunset, backlit, 1915, classical oil painting"
  },
  {
   "name": "s35",
-  "seed": 209,
-  "prompt": "young Ottoman officer in a khaki wool tunic and khaki wrapped brimless headgear seen from behind on a hilltop looking over the peninsula, 1915"
+  "seed": 5954,
+  "prompt": "hilltop above the Gallipoli peninsula at dawn, a single tiny backlit silhouette with binoculars seen from far behind, 1915"
  },
  {
   "name": "s36",

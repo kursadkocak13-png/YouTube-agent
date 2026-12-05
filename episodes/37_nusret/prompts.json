@@ -1,28 +1,28 @@
 [
  {
   "name": "s0",
-  "seed": 66,
-  "prompt": "small Ottoman minelayer steamship with one funnel moving quietly through a dark bay at night, moonlight on calm water, 1915, classical oil painting"
+  "seed": 5207,
+  "prompt": "small steamship with one funnel moving quietly through a misty bay at dawn, calm pale water, 1915, classical oil painting"
  },
  {
   "name": "s1",
-  "seed": 345,
-  "prompt": "Ottoman sailors in dark wool jackets seen from behind on the deck of a small steamship in pitch-dark night, lowering round iron mines over the side, faint moonlight on black water, 1915"
+  "seed": 5214,
+  "prompt": "wooden deck of a small steamship at dawn, round iron mines resting in a row on the deck, coils of rope, grey mist over the water, no people, 1915"
  },
  {
   "name": "s2",
-  "seed": 352,
-  "prompt": "pitch-dark bay at night with a faint line of round iron mine buoys floating in a row on black water, coastal hills in silhouette, pale moonlight, 1915"
+  "seed": 5221,
+  "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm grey water, coastal hills in silhouette, 1915"
  },
  {
   "name": "s3",
-  "seed": 359,
-  "prompt": "Allied 1900s grey pre-dreadnought battleship with two tall masts, two tall funnels and two big gun turrets, low flat hull tilting after an explosion in a strait, a few sailors on deck, smoke and spray, 1915, dramatic oil painting"
+  "seed": 5228,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, one ship tilting low after an explosion, smoke and spray, 1915, dramatic oil painting"
  },
  {
   "name": "s4",
-  "seed": 366,
-  "prompt": "Allied 1900s grey pre-dreadnought battleship with two tall masts, two tall funnels and two big gun turrets, low flat hull and a second one withdrawing from the strait at dusk, smoke trails on the horizon, quiet water, 1915"
+  "seed": 5235,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, two ships withdrawing from the strait at sunset, smoke trails on the horizon, quiet water, 1915"
  },
  {
   "name": "s5",

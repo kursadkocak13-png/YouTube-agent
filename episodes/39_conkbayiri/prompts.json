@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 92,
-  "prompt": "early morning on the Gallipoli coast, boats landing soldiers on a narrow beach below steep scrubby hills, 1915, classical oil painting"
+  "seed": 5407,
+  "prompt": "early morning on the Gallipoli coast, distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait offshore, a narrow beach below steep scrubby hills with a few tiny boats, 1915, classical oil painting"
  },
  {
   "name": "s1",
@@ -11,18 +11,18 @@
  },
  {
   "name": "s2",
-  "seed": 387,
-  "prompt": "Ottoman officer in a khaki wool tunic and khaki cloth wrapped brimless headgear seen from far behind, leading a column of soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees up a barren hill under shell smoke, 1915"
+  "seed": 5414,
+  "prompt": "Gallipoli hilltop at dawn, a lone figure in a long dark coat with binoculars seen as a tiny backlit silhouette from far behind on the summit, haze and smoke, 1915"
  },
  {
   "name": "s3",
-  "seed": 394,
-  "prompt": "Ottoman officer seen from behind raising his arm on a hilltop as soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees fix bayonets in front of him, smoke and dust, 1915, dramatic light"
+  "seed": 5421,
+  "prompt": "barren hilltop at dawn with dust and smoke, a single tiny backlit silhouette raising an arm on the summit, a few tiny distant dark silhouettes of soldiers seen from behind below, 1915, dramatic light"
  },
  {
   "name": "s4",
-  "seed": 401,
-  "prompt": "silhouettes of Ottoman soldiers in khaki wool tunics, khaki cloth wrapped brimless headgear and puttees seen from behind kneeling on a ridge at dusk, long shadows, somber light, 1915, classical oil painting"
+  "seed": 5428,
+  "prompt": "empty barren ridge at dusk with rifles stuck bayonet-down in the ground, long shadows, somber light, 1915, classical oil painting"
  },
  {
   "name": "s5",

@@ -1,28 +1,28 @@
 [
  {
   "name": "s0",
-  "seed": 429,
-  "prompt": "Ottoman soldiers in long khaki wool greatcoats and khaki cloth wrapped brimless headgear seen from behind marching in a long column through deep snow in a pine forest, December 1914"
+  "seed": 5607,
+  "prompt": "deep snow in a pine forest at dawn, a thin line of tiny distant dark silhouettes of soldiers seen from behind far away between the trees, mist, December 1914"
  },
  {
   "name": "s1",
-  "seed": 436,
-  "prompt": "Ottoman general in a khaki wool greatcoat and khaki wrapped brimless headgear seen from behind studying a map on a table at a snowy mountain camp, 1914, soft grey daylight"
+  "seed": 5614,
+  "prompt": "map and brass compass on a wooden table in a snowy mountain camp tent, soft grey daylight, hands resting on the map, no faces, 1914"
  },
  {
   "name": "s2",
-  "seed": 443,
-  "prompt": "line of soldiers in thin khaki coats and wrapped brimless headgear seen from behind climbing a steep snowy mountain pass in a blizzard, 1914, grey light"
+  "seed": 5621,
+  "prompt": "steep snowy mountain pass in a blizzard, a faint line of tiny tiny distant dark silhouettes of soldiers seen from behind far up the slope, grey light, 1914"
  },
  {
   "name": "s3",
-  "seed": 165,
-  "prompt": "snow-covered mountain slope at dusk with dark silhouettes of resting soldiers huddled in the snow, somber light, 1915"
+  "seed": 5628,
+  "prompt": "snow-covered mountain slope at dawn with scattered dark rocks, silent and empty, soft pink light, 1915"
  },
  {
   "name": "s4",
-  "seed": 172,
-  "prompt": "frozen mountain valley with abandoned wooden carts and a few soldiers seen from behind walking away, snow, grey sky, 1915"
+  "seed": 5635,
+  "prompt": "frozen mountain valley with abandoned wooden carts half buried in snow, grey sky, no people, 1915"
  },
  {
   "name": "s5",

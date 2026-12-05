@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 131,
-  "prompt": "15th century Istanbul street with a freshly conquered city, merchants in turbans and robes seen from behind, wooden stalls, morning light, classical oil painting"
+  "prompt": "low one-storey 15th century wooden and stone shopfronts along a street of freshly conquered Istanbul, merchants in turbans and robes seen from behind, wooden stalls, morning light, classical oil painting"
  },
  {
   "name": "s1",
@@ -12,12 +12,12 @@
  {
   "name": "s2",
   "seed": 145,
-  "prompt": "covered Ottoman bazaar street with stone arches, merchants in turbans arranging carpets and copper pots, lantern light"
+  "prompt": "covered Ottoman bazaar street with stone arches, merchants in turbans arranging carpets and copper pots, daylight from dome openings only"
  },
  {
   "name": "s3",
   "seed": 152,
-  "prompt": "busy covered Ottoman bazaar with hundreds of small shops, hanging lamps, colorful carpets, copper and jewelry, crowd seen from behind"
+  "prompt": "busy covered Ottoman bazaar with hundreds of small shops, colorful carpets, copper and jewelry, crowd seen from behind, daylight from dome openings only"
  },
  {
   "name": "s4",

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 869,
+  "prompt": "fleet of sailing ships and galleys anchored near a low sandy island with palm trees and a small stone fort, 1560, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 906,
+  "prompt": "Ottoman admiral in a turban and rich kaftan seen from behind on the stern of a galley, large fleet of galleys following under oars, 1560, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 43,
+  "prompt": "Ottoman galleys bursting out of a morning haze toward anchored ships, cannon smoke and shouting sailors, 1560, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 80,
+  "prompt": "burning wooden ships and captured vessels in a sandy bay with Ottoman sailors boarding, thick smoke, 1560, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 117,
+  "prompt": "Ottoman galleys with raised oars at anchor near a sandy island at sunset, victory mood, 1560, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 154,
+  "prompt": "calm sea with a low island on the horizon at sunset, classical oil painting"
+ }
+]

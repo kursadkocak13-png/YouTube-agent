@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 339,
+  "prompt": "fortified harbor town on an island with thick stone walls and round towers beside a blue sea, Ottoman galleys approaching, 1522, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 376,
+  "prompt": "Ottoman fleet of many galleys with oars and sails anchored off an island coast, morning, 1522, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 413,
+  "prompt": "bronze cannons firing at thick sea-side stone walls with smoke and dust, Ottoman gunners in turbans, 1522, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 450,
+  "prompt": "Ottoman officer in a turban and knights in dark robes with white crosses seen from behind negotiating at a tent in winter light, 1522, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 487,
+  "prompt": "knights in dark mantles with white crosses boarding wooden ships in a harbor at dawn, 1523, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 524,
+  "prompt": "calm sea and an island fortress at sunset, golden light, classical oil painting"
+ }
+]

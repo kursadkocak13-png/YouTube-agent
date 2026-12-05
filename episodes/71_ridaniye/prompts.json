@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 393,
+  "prompt": "Ottoman army with cannons and horsemen near the edge of a sandy plain with the skyline of old Cairo domes and minarets in the distance, winter morning, 1517, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 430,
+  "prompt": "Mamluk horsemen in chain mail and turbans galloping through a narrow street of an old stone city with arched doorways, dust, 1517, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 467,
+  "prompt": "narrow street of old Cairo with high stone houses and wooden lattice windows, soldiers advancing through smoke, 1517, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 504,
+  "prompt": "city gate of old Cairo with arched stone towers and Ottoman soldiers in white caps at the entrance, golden light, 1517, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 541,
+  "prompt": "old Cairo skyline with domes and minarets beside the Nile with felucca sailboats, golden evening, 16th century, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 578,
+  "prompt": "Nile river at sunset with date palms and a sailing boat, classical oil painting"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "title": "Sultanahmet Camii'ne neden altı minare yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1616",
+   "sub": "SULTANAHMET",
+   "move": "push"
+  },
+  {
+   "title": "MİMAR",
+   "sub": "SEDEFKÂR MEHMED",
+   "move": "panR"
+  },
+  {
+   "title": "ALTI MİNARE",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "ALTIN MI, ALTI MI?",
+   "move": "pull"
+  },
+  {
+   "title": "MAVİ CAMİ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Kanuni Sigetvar'da nasıl öldü?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1566",
+   "sub": "SON SEFER",
+   "move": "push"
+  },
+  {
+   "title": "SİGETVAR",
+   "sub": "KALESİ",
+   "move": "panR"
+  },
+  {
+   "title": "ÇADIRDA",
+   "sub": "ÖLÜM",
+   "move": "rise"
+  },
+  {
+   "title": "SAKLANAN",
+   "sub": "HABER",
+   "move": "pull"
+  },
+  {
+   "title": "SÜLEYMANİYE",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

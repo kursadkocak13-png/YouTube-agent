@@ -1,0 +1,40 @@
+{
+ "title": "Mohaç'tan sonra Macaristan'a ne oldu? Part 2",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "BUDİN",
+   "sub": "1526",
+   "move": "push"
+  },
+  {
+   "title": "İKİ ADAY",
+   "sub": "TAÇ İÇİN",
+   "move": "panR"
+  },
+  {
+   "title": "ZÁPOLYA",
+   "sub": "DESTEK",
+   "move": "rise"
+  },
+  {
+   "title": "1541",
+   "sub": "BUDİN EYALETİ",
+   "move": "pull"
+  },
+  {
+   "title": "ÜÇ PARÇA",
+   "sub": "MACARİSTAN",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

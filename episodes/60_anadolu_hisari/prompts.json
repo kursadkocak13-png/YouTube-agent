@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 710,
+  "prompt": "small square stone fortress with a tall tower on the Asian shore of the Bosphorus, narrow blue water and wooden fishing boats, morning light, 1390s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 747,
+  "prompt": "Ottoman sultan in a turban and dark armor seen from behind on a hilltop overlooking the Bosphorus and the walls of a distant city, 1390s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 784,
+  "prompt": "stone masons building thick walls on a steep shore beside a narrow strait, wooden scaffolding and oxen, 1390s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 821,
+  "prompt": "two stone fortresses facing each other across a narrow strait, one older and square, the other larger with three round towers, golden evening, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 858,
+  "prompt": "narrow strait between two fortified shores with wooden sailing boats passing, calm blue water, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 895,
+  "prompt": "Bosphorus at sunset with stone fortress walls on a green hill, classical oil painting"
+ }
+]

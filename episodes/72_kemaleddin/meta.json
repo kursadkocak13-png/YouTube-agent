@@ -1,0 +1,40 @@
+{
+ "title": "Mimar Kemaleddin İstanbul'u nasıl değiştirdi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1870",
+   "sub": "MİMAR KEMALEDDİN",
+   "move": "push"
+  },
+  {
+   "title": "ALMANYA",
+   "sub": "EĞİTİM",
+   "move": "panR"
+  },
+  {
+   "title": "ULUSAL",
+   "sub": "MİMARLIK AKIMI",
+   "move": "rise"
+  },
+  {
+   "title": "BEBEK CAMİİ",
+   "sub": "VAKIF HANLAR",
+   "move": "pull"
+  },
+  {
+   "title": "1927",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

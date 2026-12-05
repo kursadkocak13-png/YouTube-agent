@@ -1,0 +1,40 @@
+{
+ "title": "Matrakçı Nasuh şehirleri nasıl resmetti?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "MATRAKÇI",
+   "sub": "NASUH",
+   "move": "push"
+  },
+  {
+   "title": "MATRAK",
+   "sub": "OYUNU",
+   "move": "panR"
+  },
+  {
+   "title": "IRAK SEFERİ",
+   "sub": "RESİMLİ KİTAP",
+   "move": "rise"
+  },
+  {
+   "title": "KUŞ BAKIŞI",
+   "sub": "ŞEHİRLER",
+   "move": "pull"
+  },
+  {
+   "title": "NADİR",
+   "sub": "BELGELER",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

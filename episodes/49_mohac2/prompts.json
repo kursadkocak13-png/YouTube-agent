@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 127,
+  "prompt": "hilltop stone castle above the Danube with Ottoman soldiers in turbans approaching along the river bank, autumn, 1526, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 164,
+  "prompt": "two noblemen in fur-trimmed robes seen from behind arguing before a golden crown on a velvet cushion in a stone hall, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 201,
+  "prompt": "Hungarian nobleman in a fur cap and embroidered coat seen from behind riding a horse on a hilltop road, 1520s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 238,
+  "prompt": "Ottoman pasha in a large white turban and kaftan seen from behind on a terrace overlooking the Danube and a hilltop citadel, 1541, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 275,
+  "prompt": "old map of the Danube lands divided into three regions with a quill and brass compass on a wooden table, daylight, sepia"
+ },
+ {
+  "name": "s5",
+  "seed": 312,
+  "prompt": "Danube river valley at dusk with distant hills and a stone fortress on a ridge, soft mist, classical oil painting"
+ }
+]

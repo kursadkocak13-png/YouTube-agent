@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 21,
+  "prompt": "wide plain with two armies facing each other at late summer afternoon, Hungarian knights in steel plate armor on the left and Ottoman sipahis in turbans on the right, dust in the air, 1526, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 58,
+  "prompt": "Hungarian heavy cavalry in full steel plate armor with long lances charging across a flat plain, dust clouds, afternoon sun, 1526, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 95,
+  "prompt": "line of Ottoman bronze cannons and janissaries in tall white felt caps firing long muskets in thick white smoke, 1526, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 132,
+  "prompt": "fallen armored horses and broken lances on a marshy plain at dusk, drifting smoke, quiet after battle, 1526, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 169,
+  "prompt": "Ottoman horsemen and soldiers advancing along the Danube toward distant hills at dawn, 1526, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 206,
+  "prompt": "plain at sunset with scattered lances and helmets on green grass, red sky, 1526, classical oil painting"
+ }
+]

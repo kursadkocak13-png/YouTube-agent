@@ -1,0 +1,40 @@
+{
+ "title": "Turgut Reis Trablus'a nasıl vali oldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "BODRUM",
+   "sub": "DOĞUM YERİ",
+   "move": "push"
+  },
+  {
+   "title": "DENİZCİ",
+   "sub": "BARBAROS'LA",
+   "move": "panR"
+  },
+  {
+   "title": "1551",
+   "sub": "TRABLUS",
+   "move": "rise"
+  },
+  {
+   "title": "1556",
+   "sub": "BEYLERBEYİ",
+   "move": "pull"
+  },
+  {
+   "title": "1565",
+   "sub": "MALTA",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

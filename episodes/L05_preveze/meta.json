@@ -1,0 +1,251 @@
+{
+ "title": "Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi?",
+ "mood": "epic",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "Topkapı Sarayı'nda Hayat"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "EYLÜL 1538",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "BÖLÜM 1|BARBAROS'UN YÜKSELİŞİ",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "",
+   "label": "MİDİLLİ · ORUÇ REİS",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "CEZAYİR",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "1533 · KAPTAN-I DERYA",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "",
+   "label": "1534 · TUNUS",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "BÖLÜM 2|HAÇLI İTTİFAKI",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 11,
+   "chapter": "",
+   "label": "1537 · EGE ADALARI",
+   "move": "panR"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "KORFU",
+   "move": "pull"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "1538 · KUTSAL İTTİFAK",
+   "move": "panL"
+  },
+  {
+   "frm": 14,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "ANDREA DORIA",
+   "move": "push"
+  },
+  {
+   "frm": 16,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 17,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 18,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 19,
+   "chapter": "BÖLÜM 3|PREVEZE",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 21,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "KADIRGALAR",
+   "move": "pull"
+  },
+  {
+   "frm": 23,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 25,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "AKŞAM",
+   "move": "panR"
+  },
+  {
+   "frm": 27,
+   "chapter": "BÖLÜM 4|SONUÇ VE MİRAS",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 29,
+   "chapter": "",
+   "label": "VENEDİK · 1540",
+   "move": "rise"
+  },
+  {
+   "frm": 30,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "1543 · TOULON",
+   "move": "panR"
+  },
+  {
+   "frm": 32,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "BEŞİKTAŞ · TÜRBE",
+   "move": "panL"
+  },
+  {
+   "frm": 34,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "1571 · İNEBAHTI",
+   "move": "push"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 37,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 39,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  }
+ ]
+}

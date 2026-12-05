@@ -1,0 +1,40 @@
+{
+ "title": "Ridaniye'de Mısır nasıl Osmanlı'ya geçti?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1517",
+   "sub": "RİDANİYE",
+   "move": "push"
+  },
+  {
+   "title": "TOMANBAY",
+   "sub": "SON SULTAN",
+   "move": "panR"
+  },
+  {
+   "title": "KAHİRE",
+   "sub": "SOKAK SAVAŞI",
+   "move": "rise"
+  },
+  {
+   "title": "MEMLÛK",
+   "sub": "DEVLETİ SONA ERDİ",
+   "move": "pull"
+  },
+  {
+   "title": "MISIR",
+   "sub": "OSMANLI EYALETİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

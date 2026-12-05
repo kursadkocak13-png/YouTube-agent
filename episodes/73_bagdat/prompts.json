@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 499,
+  "prompt": "old walled city of Baghdad on the Tigris river with brick walls, round towers and domed buildings, morning mist, 1620s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 536,
+  "prompt": "young sultan in a white turban and dark armor with a plume seen from behind riding at the head of a large marching army across a desert plain, 1638, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 573,
+  "prompt": "bronze cannons firing at the thick brick walls of a city beside a wide river, Ottoman soldiers in turbans and smoke, 1638, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 610,
+  "prompt": "Ottoman soldiers entering a city gate with pointed arches at dusk, long shadows, 1638, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 647,
+  "prompt": "two statesmen in turbans seen from behind signing a treaty at a low table in a tent, scrolls and ink, 1639, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 684,
+  "prompt": "Tigris river at sunset with palm trees and a distant city, classical oil painting"
+ }
+]

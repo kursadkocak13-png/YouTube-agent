@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 340,
+  "prompt": "painter in a dark frock coat and red fez seen from behind at an easel in a bright studio with a window, 1890s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 377,
+  "prompt": "excavation of old stone ruins with workers in simple robes and a gentleman in a red fez directing, desert hills, 1880s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 414,
+  "prompt": "large carved marble sarcophagi in a rocky tomb chamber with workers lowering them on ropes, 1880s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 451,
+  "prompt": "old man in a dervish robe and tall felt hat seen from behind sitting on a garden path with a flute, small tortoises around him, tiled mosque wall, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 488,
+  "prompt": "row of small tortoises walking on a flagstone courtyard with a tiled wall behind, soft light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 525,
+  "prompt": "quiet tiled courtyard with a fountain at sunset, classical oil painting"
+ }
+]

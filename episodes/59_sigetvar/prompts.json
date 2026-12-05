@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 657,
+  "prompt": "elderly sultan in a white turban and heavy fur-trimmed kaftan seen from behind riding at the head of a marching Ottoman army, autumn light, 1566, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 694,
+  "prompt": "stone fortress on an island in a marsh surrounded by water and reeds, Ottoman siege camp on the shore, 1566, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 731,
+  "prompt": "large royal silk tent with an embroidered entrance at dusk, guards in tall caps standing silent outside, 1566, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 768,
+  "prompt": "grand vizier in a white turban and dark kaftan seen from behind giving quiet orders to officers outside a tent at night, moonlight, 1566, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 805,
+  "prompt": "funeral procession of Ottoman soldiers carrying a covered bier along a road toward Istanbul with domes ahead, grey autumn light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 842,
+  "prompt": "Suleymaniye Mosque domes and minarets on a hill at dusk, classical oil painting"
+ }
+]

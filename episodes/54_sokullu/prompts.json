@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 392,
+  "prompt": "young boy in a simple robe seen from behind walking along a mountain road with green hills in Bosnia, 16th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 429,
+  "prompt": "grand vizier in a tall white turban and dark brocade kaftan seen from behind in a domed council hall, viziers seated around, 1560s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 466,
+  "prompt": "grand vizier at a desk with scrolls and a map of the empire, seen from behind, tall turban, soft window light, 1570s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 503,
+  "prompt": "palace corridor with tiled walls and a stone arch, shadowy and tense, a figure in a kaftan seen from behind, 1579, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 540,
+  "prompt": "Topkapı palace gate under a dusk sky with cypress trees and long shadows, 16th century, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 577,
+  "prompt": "old stone fountain in a quiet palace courtyard at dusk, classical oil painting"
+ }
+]

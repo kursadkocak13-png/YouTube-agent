@@ -1,0 +1,40 @@
+{
+ "title": "Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "RODOS",
+   "sub": "1522",
+   "move": "push"
+  },
+  {
+   "title": "FATİH'İN",
+   "sub": "ALAMADIĞI ADA",
+   "move": "panR"
+  },
+  {
+   "title": "KUŞATMA",
+   "sub": "AYLARCA",
+   "move": "rise"
+  },
+  {
+   "title": "ARALIK",
+   "sub": "ANLAŞMA",
+   "move": "pull"
+  },
+  {
+   "title": "1523",
+   "sub": "ADADAN AYRILDILAR",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

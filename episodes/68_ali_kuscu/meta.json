@@ -1,0 +1,40 @@
+{
+ "title": "Ali Kuşçu neden İstanbul'a geldi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "SEMERKANT",
+   "sub": "RASATHANE",
+   "move": "push"
+  },
+  {
+   "title": "ELÇİ",
+   "sub": "UZUN HASAN'IN",
+   "move": "panR"
+  },
+  {
+   "title": "FATİH",
+   "sub": "DAVET",
+   "move": "rise"
+  },
+  {
+   "title": "MEDRESE",
+   "sub": "AYASOFYA",
+   "move": "pull"
+  },
+  {
+   "title": "1474",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 234,
+  "prompt": "astronomer in a turban and long robe seen from behind observing the night sky through a large stone sextant arc in a Central Asian observatory, 1440s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 271,
+  "prompt": "envoy in a turban and traveling cloak seen from behind riding a horse on a mountain road toward a distant city with domes, 1470s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 308,
+  "prompt": "scholar in a robe bowing before a seated sultan seen from behind in a palace chamber, 1470s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 345,
+  "prompt": "madrasa courtyard with a stone arcade and students in turbans sitting around a teacher, afternoon light, 15th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 382,
+  "prompt": "old astronomy tools and a brass astrolabe on a wooden table with parchment, soft window light, sepia"
+ },
+ {
+  "name": "s5",
+  "seed": 419,
+  "prompt": "Istanbul hills and domes at dusk with the first stars, 15th century, classical oil painting"
+ }
+]

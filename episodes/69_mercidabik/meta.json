@@ -1,0 +1,40 @@
+{
+ "title": "Mercidabık'ta Memlûk ordusu nasıl bozuldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1516",
+   "sub": "MERCİDABIK",
+   "move": "push"
+  },
+  {
+   "title": "MEMLÛK",
+   "sub": "SÜVARİLERİ",
+   "move": "panR"
+  },
+  {
+   "title": "SAFLAR",
+   "sub": "DEĞİŞTİ",
+   "move": "rise"
+  },
+  {
+   "title": "KANSU GAVRİ",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "SURİYE",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 128,
+  "prompt": "scholar in a turban and dark robe seen from behind at a low desk with books and a brass globe in a study with arched window, 17th century Istanbul, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 165,
+  "prompt": "scribe in a turban sitting cross-legged writing in a ledger in an Ottoman council hall with viziers seen from behind, 1630s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 202,
+  "prompt": "old hand-drawn world map with continents and compass rose lying open on a wooden table beside a brass astrolabe, daylight, sepia"
+ },
+ {
+  "name": "s3",
+  "seed": 239,
+  "prompt": "tall wooden shelves filled with old leather-bound manuscripts in an Ottoman library, soft light from a window, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 276,
+  "prompt": "quill pen and open book on a wooden desk by a window with a view of domes and cypress trees at dusk, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 313,
+  "prompt": "Istanbul hills with domes and minarets at sunset, 17th century, classical oil painting"
+ }
+]

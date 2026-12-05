@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 552,
+  "prompt": "small stone tower on a tiny rocky islet in the Bosphorus with Istanbul domes and minarets across the water, morning haze, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 589,
+  "prompt": "old stone tower on a small islet with a stone wall around its base, wooden sailing boats nearby, medieval Byzantine era, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 626,
+  "prompt": "stone tower on a rocky islet with a wooden-railed platform at its top, Ottoman wooden boats passing at dusk, 18th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 663,
+  "prompt": "king-like sultan in a turban seen from behind speaking with a fortune teller in a robe in a palace room, young princess in a long gown beside, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 700,
+  "prompt": "young woman in a long gown seen from behind on a stone tower balcony holding a basket of fruit, sea behind her, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 737,
+  "prompt": "stone tower on a small islet at sunset with a pink sky over the Bosphorus, classical oil painting"
+ }
+]

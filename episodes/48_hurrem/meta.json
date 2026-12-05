@@ -1,0 +1,40 @@
+{
+ "title": "Hürrem Sultan Kanuni'nin gözdesi nasıl oldu?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "RİVAYET",
+   "sub": "HÜRREM",
+   "move": "push"
+  },
+  {
+   "title": "GÖZDE",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "EVLİLİK",
+   "sub": "ANLATILIR",
+   "move": "rise"
+  },
+  {
+   "title": "MEKTUPLAR",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "HASEKİ",
+   "sub": "KÜLLİYESİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

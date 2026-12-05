@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 445,
+  "prompt": "Ottoman army with horsemen and cannon carts marching along a river toward a walled city on the horizon, autumn, 1529, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 482,
+  "prompt": "Ottoman soldiers pushing heavy cannons through deep mud under heavy rain and dark clouds, 1529, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 519,
+  "prompt": "walled European city with thick stone ramparts and round bastions on a plain, Ottoman tents in the distance, autumn mist, 1529, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 556,
+  "prompt": "Ottoman army tents in cold grey weather with first snow falling, horsemen packing up, 1529, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 593,
+  "prompt": "long column of Ottoman soldiers and pack animals heading away along a muddy road, grey autumn sky, 1529, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 630,
+  "prompt": "walled city on a plain at sunset with fading red sky, classical oil painting"
+ }
+]

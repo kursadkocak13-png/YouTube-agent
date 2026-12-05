@@ -1,0 +1,40 @@
+{
+ "title": "Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1390'LAR",
+   "sub": "ANADOLU HİSARI",
+   "move": "push"
+  },
+  {
+   "title": "BAYEZİD",
+   "sub": "İSTANBUL'A BASKI",
+   "move": "panR"
+  },
+  {
+   "title": "BOĞAZ",
+   "sub": "ANADOLU YAKASI",
+   "move": "rise"
+  },
+  {
+   "title": "RUMELİ",
+   "sub": "HİSARI",
+   "move": "pull"
+  },
+  {
+   "title": "İKİ HİSAR",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

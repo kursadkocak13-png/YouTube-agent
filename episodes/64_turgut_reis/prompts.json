@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 22,
+  "prompt": "Aegean coastal village with a stone castle on a peninsula and fishing boats in a bay, 1480s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 59,
+  "prompt": "young sailor in a turban and short vest seen from behind pulling a long oar on a galley deck beside an older bearded captain, 1510s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 96,
+  "prompt": "Ottoman galleys anchored before a walled North African port with sandy shore and palm trees, soldiers landing, 1551, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 133,
+  "prompt": "admiral in a white turban and rich kaftan seen from behind on a terrace overlooking a walled harbor town and the sea, 1556, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 170,
+  "prompt": "elderly bearded admiral in a turban seen from behind looking at an island fortress from a galley deck, 1565, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 207,
+  "prompt": "North African harbor town at sunset with galleys and white stone walls, classical oil painting"
+ }
+]

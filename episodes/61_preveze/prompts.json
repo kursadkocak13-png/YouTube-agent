@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 763,
+  "prompt": "Ottoman galleys under oars and large sailing ships facing each other off a rocky Ionian coast at morning, smoke on the horizon, 1538, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 800,
+  "prompt": "elderly seafarer with a long reddish-grey beard in a turban and fur-trimmed kaftan seen from behind on the high stern of a galley, fleet ahead, 1538, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 837,
+  "prompt": "long Ottoman galleys with rows of oars and tall prows charging across calm water toward tall sailing ships, foam and smoke, 1538, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 874,
+  "prompt": "tall sailing ships breaking formation with cannon smoke and scattered wooden debris on the sea, 1538, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 11,
+  "prompt": "Ottoman galleys with rows of raised oars on a golden evening sea, victorious, 1538, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 48,
+  "prompt": "lone galley on open sea at sunset with deep orange sky, classical oil painting"
+ }
+]

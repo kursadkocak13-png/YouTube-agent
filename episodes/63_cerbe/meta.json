@@ -1,0 +1,40 @@
+{
+ "title": "Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1560",
+   "sub": "CERBE",
+   "move": "push"
+  },
+  {
+   "title": "PİYALE PAŞA",
+   "sub": "DONANMA",
+   "move": "panR"
+  },
+  {
+   "title": "MAYIS",
+   "sub": "BASKIN",
+   "move": "rise"
+  },
+  {
+   "title": "ELE GEÇEN",
+   "sub": "GEMİLER",
+   "move": "pull"
+  },
+  {
+   "title": "AKDENİZ",
+   "sub": "ÜSTÜNLÜĞÜ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

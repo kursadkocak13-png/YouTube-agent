@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 551,
+  "prompt": "Ottoman fleet of galleys with oars approaching a rocky island with star-shaped stone forts at sunrise, 1565, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 588,
+  "prompt": "small stone fort on a rocky headland under heavy cannon fire with smoke and sparks, Ottoman gunners in turbans, 1565, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 625,
+  "prompt": "elderly admiral with a white beard in a turban and dark kaftan seen from behind on a galley deck looking toward an island fortress, 1565, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 662,
+  "prompt": "stone fortress walls on a harbor with defenders in dark armor and white-cross mantles firing from the ramparts, summer heat haze, 1565, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 699,
+  "prompt": "Ottoman galleys rowing away from an island fortress at dusk, grey sea, 1565, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 736,
+  "prompt": "fortified island under a stormy sunset sky, classical oil painting"
+ }
+]

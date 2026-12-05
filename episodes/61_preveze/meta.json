@@ -1,0 +1,40 @@
+{
+ "title": "Preveze'de Barbaros Haçlı donanmasını nasıl yendi?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1538",
+   "sub": "PREVEZE",
+   "move": "push"
+  },
+  {
+   "title": "BARBAROS",
+   "sub": "ANDREA DORIA",
+   "move": "panR"
+  },
+  {
+   "title": "KADIRGALAR",
+   "sub": "SALDIRDI",
+   "move": "rise"
+  },
+  {
+   "title": "HAÇLI",
+   "sub": "DONANMASI DAĞILDI",
+   "move": "pull"
+  },
+  {
+   "title": "AKDENİZ",
+   "sub": "ÜSTÜNLÜĞÜ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

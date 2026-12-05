@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 180,
+  "prompt": "grand vizier in a tall white turban and fur-lined crimson kaftan seen from behind beside a young sultan in a palace garden with cypress trees, 1520s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 217,
+  "prompt": "grand vizier in a large white turban and brocade kaftan seen from behind in a domed council hall, viziers seated around, 1520s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 254,
+  "prompt": "Ottoman army encampment with large silk tents and horsemen at sunrise, grand vizier's tent in the center, 1530s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 291,
+  "prompt": "empty palace courtyard with a stone gate and cypress trees at dusk, long shadows, heavy mood, 1536, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 328,
+  "prompt": "Ottoman palace corridor with tiled walls and an open window, a lone figure in a kaftan seen from behind, dusk, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 365,
+  "prompt": "Topkapı palace gate and cypress trees under a grey evening sky, 16th century, classical oil painting"
+ }
+]

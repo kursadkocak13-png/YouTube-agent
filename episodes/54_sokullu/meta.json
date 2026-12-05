@@ -1,0 +1,40 @@
+{
+ "title": "Sokullu Mehmed Paşa nasıl öldürüldü?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "BOSNA",
+   "sub": "DEVŞİRME",
+   "move": "push"
+  },
+  {
+   "title": "3 PADİŞAH",
+   "sub": "SADRAZAM",
+   "move": "panR"
+  },
+  {
+   "title": "14 YIL",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1579",
+   "sub": "İSTANBUL",
+   "move": "pull"
+  },
+  {
+   "title": "ANLATILAR",
+   "sub": "FARKLI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

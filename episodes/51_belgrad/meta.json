@@ -1,0 +1,40 @@
+{
+ "title": "Kanuni Belgrad'ı nasıl aldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1521",
+   "sub": "BELGRAD",
+   "move": "push"
+  },
+  {
+   "title": "FATİH'İN",
+   "sub": "ALAMADIĞI KALE",
+   "move": "panR"
+  },
+  {
+   "title": "KARADAN",
+   "sub": "NEHİRDEN",
+   "move": "rise"
+  },
+  {
+   "title": "TOPLAR",
+   "sub": "SURLARI YORDU",
+   "move": "pull"
+  },
+  {
+   "title": "MACARİSTAN",
+   "sub": "YOLU",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

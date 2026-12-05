@@ -1,0 +1,40 @@
+{
+ "title": "Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1842",
+   "sub": "OSMAN HAMDİ",
+   "move": "push"
+  },
+  {
+   "title": "RESSAM",
+   "sub": "ARKEOLOG",
+   "move": "panR"
+  },
+  {
+   "title": "SAYDA",
+   "sub": "LAHİTLER",
+   "move": "rise"
+  },
+  {
+   "title": "1906",
+   "sub": "KAPLUMBAĞA TERBİYECİSİ",
+   "move": "pull"
+  },
+  {
+   "title": "YORUM",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

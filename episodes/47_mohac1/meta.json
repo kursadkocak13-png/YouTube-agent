@@ -1,0 +1,40 @@
+{
+ "title": "Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1526",
+   "sub": "MOHAÇ",
+   "move": "push"
+  },
+  {
+   "title": "KRAL LAJOS",
+   "sub": "ZIRHLI SÜVARİ",
+   "move": "panR"
+  },
+  {
+   "title": "TOPLAR",
+   "sub": "YENİÇERİ TÜFEKLERİ",
+   "move": "rise"
+  },
+  {
+   "title": "İKİ SAAT",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "BUDİN YOLU",
+   "sub": "AÇILDI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

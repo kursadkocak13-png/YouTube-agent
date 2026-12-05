@@ -1,0 +1,40 @@
+{
+ "title": "Katip Çelebi dünyayı nasıl anlattı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1609",
+   "sub": "KATİP ÇELEBİ",
+   "move": "push"
+  },
+  {
+   "title": "DİVAN",
+   "sub": "KÂTİBİ",
+   "move": "panR"
+  },
+  {
+   "title": "CİHANNÜMA",
+   "sub": "COĞRAFYA",
+   "move": "rise"
+  },
+  {
+   "title": "KEŞFÜZZÜNUN",
+   "sub": "BİNLERCE KİTAP",
+   "move": "pull"
+  },
+  {
+   "title": "1657",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

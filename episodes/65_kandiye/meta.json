@@ -1,0 +1,40 @@
+{
+ "title": "Kandiye neden yıllarca alınamadı?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1645",
+   "sub": "GİRİT SEFERİ",
+   "move": "push"
+  },
+  {
+   "title": "KANDİYE",
+   "sub": "KALESİ DİRENDİ",
+   "move": "panR"
+  },
+  {
+   "title": "21 YIL",
+   "sub": "KUŞATMA",
+   "move": "rise"
+  },
+  {
+   "title": "VENEDİK",
+   "sub": "DENİZ DESTEĞİ",
+   "move": "pull"
+  },
+  {
+   "title": "1669",
+   "sub": "TESLİM",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

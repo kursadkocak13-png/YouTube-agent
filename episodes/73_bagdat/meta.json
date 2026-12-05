@@ -1,0 +1,40 @@
+{
+ "title": "IV. Murad Bağdat'ı nasıl geri aldı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1623",
+   "sub": "BAĞDAT KAYBEDİLDİ",
+   "move": "push"
+  },
+  {
+   "title": "1638",
+   "sub": "MURAD SEFERDE",
+   "move": "panR"
+  },
+  {
+   "title": "KUŞATMA",
+   "sub": "TOPLAR",
+   "move": "rise"
+  },
+  {
+   "title": "ARALIK",
+   "sub": "TESLİM",
+   "move": "pull"
+  },
+  {
+   "title": "1639",
+   "sub": "KASR-I ŞİRİN",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

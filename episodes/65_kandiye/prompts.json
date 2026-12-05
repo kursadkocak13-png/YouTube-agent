@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 75,
+  "prompt": "Ottoman galleys landing soldiers on a rocky island beach with mountains behind, 1645, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 112,
+  "prompt": "massive star-shaped stone fortress with thick walls beside a harbor on an island, Ottoman tents in the distance, 17th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 149,
+  "prompt": "long siege trenches and earthworks before thick stone walls, Ottoman soldiers in turbans and bronze cannons, grey weather, 17th century, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 186,
+  "prompt": "tall sailing ships and galleys of Venice supplying a fortified harbor, sunlit sea, 17th century, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 223,
+  "prompt": "grand vizier in a large white turban and fur-lined kaftan seen from behind watching a fortress gate open, soldiers lined up, 1669, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 260,
+  "prompt": "fortress walls above a quiet harbor at dusk, classical oil painting"
+ }
+]

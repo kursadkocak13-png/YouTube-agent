@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 181,
+  "prompt": "wide high plain with two armies facing each other, Ottoman janissaries and cannons on one side and mounted archers in red caps on the other, dust haze, 1514, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 218,
+  "prompt": "fast cavalry in tall red caps with curved swords charging across a dry plain, dust and sunlight, 1514, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 255,
+  "prompt": "bronze cannons and janissaries in white caps firing muskets in dense smoke, charging horsemen falling back, 1514, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 292,
+  "prompt": "Ottoman army entering a city with blue-tiled domes and tall minarets on a plain, 1514, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 329,
+  "prompt": "grand Ottoman ruler in a tall turban and dark fur-lined kaftan seen from behind overlooking a mountain valley at sunset, 1514, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 366,
+  "prompt": "high mountain plain at sunset with long shadows, classical oil painting"
+ }
+]

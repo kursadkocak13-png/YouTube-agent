@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 498,
+  "prompt": "grand Ottoman mosque with a cascade of domes and six slender minarets seen across a garden with cypress trees, golden morning light, 17th century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 535,
+  "prompt": "young sultan in a white turban and kaftan and an architect in a dark robe seen from behind studying a wooden model of a domed mosque, 1600s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 572,
+  "prompt": "six slender pencil-shaped minarets rising beside a huge cascade of domes against a clear evening sky, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 609,
+  "prompt": "sultan on a cushioned seat and an architect with scrolls bowing, seen from behind, ornate palace room with blue tiles, 1600s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 646,
+  "prompt": "mosque interior with thousands of blue and turquoise tiles and a high central dome, soft light through arched windows, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 683,
+  "prompt": "domed mosque with six minarets reflected in a pool at dusk, classical oil painting"
+ }
+]

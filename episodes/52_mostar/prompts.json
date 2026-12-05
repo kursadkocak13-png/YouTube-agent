@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 286,
+  "prompt": "single high arch stone bridge over a turquoise river gorge with small old stone houses on both banks, morning light, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 323,
+  "prompt": "master builder in a turban and plain robe seen from behind studying stone block plans beside a river, wooden scaffolding, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 360,
+  "prompt": "pale stone bridge with a single arch reflected in calm green water, townspeople in long robes and turbans crossing, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 397,
+  "prompt": "ruined stone arch fragments and mist over a river gorge at dawn, somber mood, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 434,
+  "prompt": "stonemasons lifting carved pale stone blocks with ropes and wooden cranes beside a river, careful reconstruction, golden light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 471,
+  "prompt": "arched stone bridge over a river at sunset with warm lights on stone houses, classical oil painting"
+ }
+]

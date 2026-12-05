@@ -1,0 +1,40 @@
+{
+ "title": "Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "MİDİLLİ",
+   "sub": "DOĞUM YERİ",
+   "move": "push"
+  },
+  {
+   "title": "ORUÇ REİS",
+   "sub": "KARDEŞ",
+   "move": "panR"
+  },
+  {
+   "title": "CEZAYİR",
+   "sub": "OSMANLI HİMAYESİ",
+   "move": "rise"
+  },
+  {
+   "title": "1533",
+   "sub": "KAPTAN-I DERYA",
+   "move": "pull"
+  },
+  {
+   "title": "1546",
+   "sub": "BEŞİKTAŞ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

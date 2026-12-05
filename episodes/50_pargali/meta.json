@@ -1,0 +1,40 @@
+{
+ "title": "Pargalı İbrahim Paşa neden idam edildi?",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "1523",
+   "sub": "SADRAZAM",
+   "move": "push"
+  },
+  {
+   "title": "YAKIN DOST",
+   "sub": "KANUNİ",
+   "move": "panR"
+  },
+  {
+   "title": "GENİŞ YETKİ",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1536",
+   "sub": "İDAM",
+   "move": "pull"
+  },
+  {
+   "title": "NEDENİ",
+   "sub": "TARTIŞMALI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Çaldıran'da Yavuz Safevi ordusunu nasıl yendi?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1514",
+   "sub": "ÇALDIRAN",
+   "move": "push"
+  },
+  {
+   "title": "SAFEVİ",
+   "sub": "SÜVARİLERİ",
+   "move": "panR"
+  },
+  {
+   "title": "TOP VE TÜFEK",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "TEBRİZ",
+   "sub": "OSMANLI GİRDİ",
+   "move": "pull"
+  },
+  {
+   "title": "DOĞU ANADOLU",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

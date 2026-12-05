@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 604,
+  "prompt": "miniature painter in a turban and plain robe seen from behind at a low desk with brushes and pigments, 16th century Ottoman workshop, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 641,
+  "prompt": "two men in turbans playing a sword-and-shield game with wooden sticks in a courtyard, onlookers in robes, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 678,
+  "prompt": "Ottoman army column with tents riding across a dry plain, a scribe in a turban on horseback seen from behind with a book, 1530s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 715,
+  "prompt": "bird's-eye view painting of a walled city with domes and minarets beside a river, flat colorful miniature style, 16th century"
+ },
+ {
+  "name": "s4",
+  "seed": 752,
+  "prompt": "pages of an old illuminated manuscript with painted cities, gold borders and paints, on a wooden table, soft daylight"
+ },
+ {
+  "name": "s5",
+  "seed": 789,
+  "prompt": "bird's-eye view of a walled Ottoman city at sunset, miniature style, gold and blue, 16th century"
+ }
+]

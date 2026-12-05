@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 446,
+  "prompt": "architect in a dark frock coat and red fez seen from behind at a drafting table with large plans and rolled papers, 1900s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 483,
+  "prompt": "architect in a dark coat and fez seen from behind studying a tall stone building from a street corner in a European city, 1890s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 520,
+  "prompt": "large stone building with pointed arches, tile bands and a central dome in a neo-Ottoman style, afternoon light, 1910s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 557,
+  "prompt": "small mosque with a dome and a single slender minaret on the Bosphorus waterfront with fishing boats, morning light, 1910s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 594,
+  "prompt": "rolled architectural plans and a compass on a wooden desk by a window with a view of domes, soft light, sepia"
+ },
+ {
+  "name": "s5",
+  "seed": 631,
+  "prompt": "Istanbul skyline with domes and minarets at sunset, 1920s, classical oil painting"
+ }
+]

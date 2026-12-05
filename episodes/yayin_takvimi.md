@@ -49,6 +49,34 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 44 | 44_rumeli_hisari.mp4 | Rumeli Hisarı dört ayda nasıl yapıldı? | 22 Ara 21:00 | 2026-12-22T18:00Z | hazırlanıyor |
 | 45 | 45_medine.mp4 | Fahreddin Paşa Medine'yi neden teslim etmedi? | 23 Ara 16:00 | 2026-12-23T13:00Z | hazırlanıyor |
 | 46 | 46_hicaz_demiryolu.mp4 | Hicaz Demiryolu çölde nasıl yapıldı? | 23 Ara 21:00 | 2026-12-23T18:00Z | hazırlanıyor |
+| 47 | 47_mohac1.mp4 | Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1 | 24 Ara 16:00 | 2026-12-24T13:00Z | hazırlanıyor |
+| 48 | 48_hurrem.mp4 | Hürrem Sultan Kanuni'nin gözdesi nasıl oldu? | 24 Ara 21:00 | 2026-12-24T18:00Z | hazırlanıyor |
+| 49 | 49_mohac2.mp4 | Mohaç'tan sonra Macaristan'a ne oldu? Part 2 | 25 Ara 16:00 | 2026-12-25T13:00Z | hazırlanıyor |
+| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | hazırlanıyor |
+| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | hazırlanıyor |
+| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | hazırlanıyor |
+| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | hazırlanıyor |
+| 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | hazırlanıyor |
+| 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | hazırlanıyor |
+| 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | hazırlanıyor |
+| 57 | 57_malta.mp4 | Malta Kuşatması neden başarısız oldu? | 29 Ara 16:00 | 2026-12-29T13:00Z | hazırlanıyor |
+| 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | hazırlanıyor |
+| 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | hazırlanıyor |
+| 60 | 60_anadolu_hisari.mp4 | Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı? | 30 Ara 21:00 | 2026-12-30T18:00Z | hazırlanıyor |
+| 61 | 61_preveze.mp4 | Preveze'de Barbaros Haçlı donanmasını nasıl yendi? | 31 Ara 16:00 | 2026-12-31T13:00Z | hazırlanıyor |
+| 62 | 62_barbaros.mp4 | Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu? | 31 Ara 21:00 | 2026-12-31T18:00Z | hazırlanıyor |
+| 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | hazırlanıyor |
+| 64 | 64_turgut_reis.mp4 | Turgut Reis Trablus'a nasıl vali oldu? | 1 Oca 21:00 | 2027-01-01T18:00Z | hazırlanıyor |
+| 65 | 65_kandiye.mp4 | Kandiye neden yıllarca alınamadı? | 2 Oca 16:00 | 2027-01-02T13:00Z | hazırlanıyor |
+| 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | hazırlanıyor |
+| 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | hazırlanıyor |
+| 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | hazırlanıyor |
+| 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | hazırlanıyor |
+| 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | hazırlanıyor |
+| 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | hazırlanıyor |
+| 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | hazırlanıyor |
+| 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | hazırlanıyor |
+| 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | hazırlanıyor |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
@@ -56,3 +84,5 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
 | L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | hazırlanıyor |
+| L4 | L04_mohac.mp4 | Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu? | 25 Ara 20:00 | 2026-12-25T17:00Z | hazırlanıyor |
+| L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | hazırlanıyor |

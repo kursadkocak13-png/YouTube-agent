@@ -1,0 +1,40 @@
+{
+ "title": "Kanuni Viyana'yı neden alamadı?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1529",
+   "sub": "VİYANA",
+   "move": "push"
+  },
+  {
+   "title": "YAĞMUR",
+   "sub": "ÇAMUR",
+   "move": "panR"
+  },
+  {
+   "title": "ŞEHİR",
+   "sub": "DİRENDİ",
+   "move": "rise"
+  },
+  {
+   "title": "KIŞ",
+   "sub": "GERİ ÇEKİLİŞ",
+   "move": "pull"
+  },
+  {
+   "title": "1683",
+   "sub": "YENİDEN",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

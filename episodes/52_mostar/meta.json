@@ -1,0 +1,40 @@
+{
+ "title": "Mostar Köprüsü neden yıkıldı ve yeniden yapıldı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "1566",
+   "sub": "MOSTAR KÖPRÜSÜ",
+   "move": "push"
+  },
+  {
+   "title": "MİMAR",
+   "sub": "HAYREDDİN",
+   "move": "panR"
+  },
+  {
+   "title": "TEK KEMER",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "1993",
+   "sub": "YIKILDI",
+   "move": "pull"
+  },
+  {
+   "title": "2004",
+   "sub": "YENİDEN AÇILDI",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 74,
+  "prompt": "young woman in a long embroidered robe and a light headscarf seen from behind walking along a palace colonnade with a marble fountain, 16th century Ottoman palace, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 111,
+  "prompt": "sultan in a white turban and rich kaftan seen from behind speaking with a young woman in an embroidered gown in an Ottoman palace room with blue tiles, 1520s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 148,
+  "prompt": "Ottoman palace garden with cypress trees and a pavilion with tiled walls, two figures in rich robes seen from behind, 1530s, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 185,
+  "prompt": "hand writing a letter with a reed pen on cream paper at a low wooden desk, ink pot, embroidered cushion, soft window light, 16th century Ottoman, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 222,
+  "prompt": "Ottoman complex of domed stone buildings with a courtyard and fountain, 16th century, afternoon light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 259,
+  "prompt": "Istanbul skyline with domes and cypress trees on a hill above the water, golden evening, 16th century, classical oil painting"
+ }
+]

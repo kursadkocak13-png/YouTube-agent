@@ -1,0 +1,40 @@
+{
+ "title": "Malta Kuşatması neden başarısız oldu?",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "1565",
+   "sub": "MALTA",
+   "move": "push"
+  },
+  {
+   "title": "AZİZ ELMO",
+   "sub": "KALESİ",
+   "move": "panR"
+  },
+  {
+   "title": "TURGUT REİS",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "DİRENİŞ",
+   "sub": "TAKVİYE",
+   "move": "pull"
+  },
+  {
+   "title": "ÇEKİLİŞ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Dönüm Noktaları"
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 233,
+  "prompt": "Ottoman army with horsemen and janissaries marching along a dusty road toward a hill fortress, 1521, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 270,
+  "prompt": "massive stone fortress on a cliff at the meeting of two wide rivers, mist and morning light, 16th century, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 307,
+  "prompt": "Ottoman soldiers and wooden river boats surrounding a stone fortress on a cliff, tents on the shore, 1521, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 344,
+  "prompt": "bronze cannons firing at thick stone walls, smoke and flying stone fragments, Ottoman gunners in turbans, 1521, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 381,
+  "prompt": "Ottoman soldiers entering a fortress gate at sunset, long shadows, 1521, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 418,
+  "prompt": "wide plain beyond a river with distant hills, golden evening, classical oil painting"
+ }
+]

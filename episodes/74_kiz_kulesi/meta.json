@@ -1,0 +1,40 @@
+{
+ "title": "Kız Kulesi'nin efsanesi nereden çıktı?",
+ "mood": "warm",
+ "scenes": [
+  {
+   "title": "KIZ KULESİ",
+   "sub": "ÜSKÜDAR",
+   "move": "push"
+  },
+  {
+   "title": "BİZANS",
+   "sub": "DÖNEMİ",
+   "move": "panR"
+  },
+  {
+   "title": "FENER",
+   "sub": "KULESİ",
+   "move": "rise"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "KEHANET",
+   "move": "pull"
+  },
+  {
+   "title": "MEYVE",
+   "sub": "SEPETİ",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Yapılar ve İsimler"
+ ]
+}

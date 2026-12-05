@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 816,
+  "prompt": "island coast with olive trees and old stone houses beside a blue bay, small wooden fishing boats, 1480s, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 853,
+  "prompt": "two bearded seafarers in turbans and short jackets seen from behind on the deck of a galley, bright sea, 1510s, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 890,
+  "prompt": "white stone North African port town with a walled harbor and Ottoman galleys, afternoon light, 1519, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 27,
+  "prompt": "sultan in a white turban seated on a throne seen from behind giving a kaftan to a kneeling bearded admiral, palace hall, 1533, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 64,
+  "prompt": "small domed stone tomb on a quiet waterfront square with plane trees beside the Bosphorus, evening light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 101,
+  "prompt": "Ottoman galley sailing on the Bosphorus at sunset with Istanbul hills behind, classical oil painting"
+ }
+]

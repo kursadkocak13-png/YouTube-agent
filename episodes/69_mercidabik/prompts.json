@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 287,
+  "prompt": "wide dry plain near Aleppo with two armies facing each other, Ottoman janissaries and cannons against Mamluk horsemen in turbans and chain mail, dust haze, 1516, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 324,
+  "prompt": "Mamluk cavalry in chain mail and conical helmets charging with curved swords across a dusty plain, 1516, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 361,
+  "prompt": "Ottoman gunners and janissaries firing muskets and bronze cannons in dense smoke, 1516, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 398,
+  "prompt": "elderly Mamluk sultan in a tall turban and green robe seen from behind on a hilltop watching the battle, 1516, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 435,
+  "prompt": "ancient walled city of Aleppo with a citadel on a hill beside a desert plain, morning light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 472,
+  "prompt": "Syrian desert plain with distant hills at sunset, classical oil painting"
+ }
+]

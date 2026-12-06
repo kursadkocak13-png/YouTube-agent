@@ -42,3 +42,5 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 
 ## Instagram normal Reel (kanuni)
 - 10. bölüm Kanuni (normal Reel, trialParams yok): 5 Ara 2026, permalink https://www.instagram.com/reel/Dgk3E5EAZDZ/ (mediaId 18140142472657718)
+- 11. bölüm Selim II (normal Reel): 6 Ara 2026 akşam turu, https://www.instagram.com/reel/Dgni89MJj2-/ (mediaId 18135603724766773)
+- 12. bölüm III. Murad (normal Reel): 6 Ara 2026 akşam turu, https://www.instagram.com/reel/Dgni9rLSnaI/ (mediaId 17929671807205305)

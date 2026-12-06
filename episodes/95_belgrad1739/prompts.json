@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 235,
-  "prompt": "massive stone fortress on a cliff at the meeting of two wide rivers with Habsburg soldiers in white coats on the ramparts, 1717, classical oil painting"
+  "prompt": "thick stone ramparts with white-coated Habsburg soldiers as tiny distant figures on top, two rivers glinting far below, 1717, classical oil painting"
  },
  {
   "name": "s1",
@@ -17,7 +17,7 @@
  {
   "name": "s3",
   "seed": 346,
-  "prompt": "Ottoman cannons firing at the stone walls of a fortress above a river, thick white smoke, 1739, classical oil painting"
+  "prompt": "Ottoman cannons firing at thick stone walls, thick white smoke, 1739, classical oil painting"
  },
  {
   "name": "s4",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 420,
-  "prompt": "stone fortress above a wide river under a golden sunrise, classical oil painting"
+  "prompt": "stone rampart under a golden sunrise, wide river glinting behind, classical oil painting"
  }
 ]

@@ -7,7 +7,7 @@
  {
   "name": "s1",
   "seed": 741,
-  "prompt": "walled city under cannon smoke with Ottoman tents and horsetail standards all around it, 1683, classical oil painting"
+  "prompt": "stone city wall under cannon smoke with Ottoman tents and horsetail standards all around, 1683, classical oil painting"
  },
  {
   "name": "s2",
@@ -27,7 +27,7 @@
  {
   "name": "s5",
   "seed": 905,
-  "prompt": "border fortress on a green hill with Habsburg soldiers in steel helmets and Ottoman horsemen watching each other across a river, 1670s, classical oil painting"
+  "prompt": "stone border tower on a green hill with Habsburg soldiers in steel helmets and Ottoman horsemen far apart as tiny distant figures, 1670s, classical oil painting"
  },
  {
   "name": "s6",
@@ -67,7 +67,7 @@
  {
   "name": "s13",
   "seed": 1233,
-  "prompt": "Habsburg commander in a steel breastplate and long powdered wig seen from behind on a city bastion looking toward a distant army, 1683, classical oil painting"
+  "prompt": "Habsburg commander in a steel breastplate and long powdered wig seen from behind on a stone rampart, looking toward distant tents, 1683, classical oil painting"
  },
  {
   "name": "s14",
@@ -82,7 +82,7 @@
  {
   "name": "s16",
   "seed": 1356,
-  "prompt": "thin plumes of smoke over burning wooden houses outside a stone city wall, defenders watching from the ramparts, 1683, classical oil painting"
+  "prompt": "thin plumes of smoke over burnt wooden beams and ash outside a stone rampart, 1683, classical oil painting"
  },
  {
   "name": "s17",
@@ -97,7 +97,7 @@
  {
   "name": "s19",
   "seed": 1479,
-  "prompt": "narrow city street with tired townspeople in coats and caps seen from behind and shuttered shops, grey light, 1683, classical oil painting"
+  "prompt": "empty cobbled lane with closed wooden shutters and a lone grey cat, grey light, 1683, classical oil painting"
  },
  {
   "name": "s20",
@@ -117,7 +117,7 @@
  {
   "name": "s23",
   "seed": 1643,
-  "prompt": "wooded hills above a wide river valley with a distant walled city, European cavalry on a ridge, early morning, 1683, classical oil painting"
+  "prompt": "wooded hills above a wide river valley with European cavalry on a ridge, early morning, 1683, classical oil painting"
  },
  {
   "name": "s24",
@@ -177,7 +177,7 @@
  {
   "name": "s35",
   "seed": 2135,
-  "prompt": "old European city with stone bastions, a wide boulevard and a tall stone monument in a sunny park, 19th century, classical oil painting"
+  "prompt": "tall stone monument with carved reliefs in a sunny park, 19th century, classical oil painting"
  },
  {
   "name": "s36",
@@ -187,12 +187,12 @@
  {
   "name": "s37",
   "seed": 2217,
-  "prompt": "tall stone city walls with a battered gate and cannon marks, hazy golden light, classical oil painting"
+  "prompt": "thick stone rampart with a battered arch and cannon marks, hazy golden light, classical oil painting"
  },
  {
   "name": "s38",
   "seed": 2258,
-  "prompt": "empty plain before a walled city with distant tents at sunrise, classical oil painting"
+  "prompt": "empty plain at sunrise with distant tents and a single horsetail standard, classical oil painting"
  },
  {
   "name": "s39",

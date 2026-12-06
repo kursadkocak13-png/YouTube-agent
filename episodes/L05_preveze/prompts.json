@@ -1,202 +1,202 @@
 [
-  {
-    "name": "s0",
-    "seed": 197,
-    "prompt": "long wooden oar tips striking foaming water beside iron cannon muzzles, drifting smoke, 1538, classical oil painting"
-  },
-  {
-    "name": "s1",
-    "seed": 238,
-    "prompt": "rows of long wooden oars with tall carved prow ornament rising from a morning sea, 1538, classical oil painting"
-  },
-  {
-    "name": "s2",
-    "seed": 279,
-    "prompt": "old sea map of the Mediterranean on a wooden table with a brass compass, daylight from a window, sepia"
-  },
-  {
-    "name": "s3",
-    "seed": 320,
-    "prompt": "elderly seafarer with a long reddish-grey beard in a turban and fur-trimmed kaftan seen from behind, hand resting on a carved stern rail, 1530s, classical oil painting"
-  },
-  {
-    "name": "s4",
-    "seed": 361,
-    "prompt": "island coast with olive trees and old stone houses beside a blue bay, nets and clay jars on a stone quay, 1480s, classical oil painting"
-  },
-  {
-    "name": "s5",
-    "seed": 402,
-    "prompt": "two bearded seafarers in turbans and short jackets seen from behind gripping long wooden oars, bright sea light, 1510s, classical oil painting"
-  },
-  {
-    "name": "s6",
-    "seed": 443,
-    "prompt": "white stone walls and a round tower of a North African port in afternoon light, 1510s, classical oil painting"
-  },
-  {
-    "name": "s7",
-    "seed": 484,
-    "prompt": "sultan in a white turban seated on a throne seen from behind giving a kaftan to a kneeling bearded admiral, palace hall, 1533, classical oil painting"
-  },
-  {
-    "name": "s8",
-    "seed": 525,
-    "prompt": "carpenters shaping long curved timber ribs with axes and adzes in a wooden workshop on the Golden Horn shore, wood shavings, 1530s, classical oil painting"
-  },
-  {
-    "name": "s9",
-    "seed": 566,
-    "prompt": "white stone walls and arched gate of a North African coastal city with palm trees, 1534, classical oil painting"
-  },
-  {
-    "name": "s10",
-    "seed": 607,
-    "prompt": "long wooden oars lifting out of the water at dawn, droplets glittering, 1537, classical oil painting"
-  },
-  {
-    "name": "s11",
-    "seed": 648,
-    "prompt": "old parchment map of the Aegean islands with ink-drawn coastlines and small island outlines, brass dividers and a compass on a wooden table, 1537, classical oil painting"
-  },
-  {
-    "name": "s12",
-    "seed": 689,
-    "prompt": "old fortress on a rocky promontory by the sea besieged by cannons, thick stone walls, 1537, classical oil painting"
-  },
-  {
-    "name": "s13",
-    "seed": 730,
-    "prompt": "pope in white robes and a tall tiara seen from behind in a marble hall addressing envoys, 1538, classical oil painting"
-  },
-  {
-    "name": "s14",
-    "seed": 771,
-    "prompt": "ambassadors in rich velvet robes seated around a table with sea maps in a Renaissance hall, seen from behind, 1538, classical oil painting"
-  },
-  {
-    "name": "s15",
-    "seed": 812,
-    "prompt": "red wax seal with a Genoese cross stamped on an old parchment scroll, quill pen and brass inkwell on a dark wooden table, candlelight, 1538, classical oil painting"
-  },
-  {
-    "name": "s16",
-    "seed": 853,
-    "prompt": "imposing admiral in a dark cloak seen from behind, holding a rolled chart beside a brass compass, 1530s, classical oil painting"
-  },
-  {
-    "name": "s17",
-    "seed": 894,
-    "prompt": "old parchment map with ink-drawn coastlines and small wax figures lined up on a wooden table, brass compass, 1538, classical oil painting"
-  },
-  {
-    "name": "s18",
-    "seed": 35,
-    "prompt": "old chart of a coastline pinned on a wooden table with brass dividers in soft window light, morning, 1538, classical oil painting"
-  },
-  {
-    "name": "s19",
-    "seed": 76,
-    "prompt": "low green shores of a gulf at sunrise, long wooden oar tips breaking the water in the foreground, 1538, classical oil painting"
-  },
-  {
-    "name": "s20",
-    "seed": 117,
-    "prompt": "white canvas sail cloth and thick ropes with wooden blocks in calm morning light, close view, 1538, classical oil painting"
-  },
-  {
-    "name": "s21",
-    "seed": 158,
-    "prompt": "close-up of a plain deep red Ottoman standard with a white crescent twisting in strong gusty wind against a stormy grey sky, drifting gunsmoke, 1538, classical oil painting"
-  },
-  {
-    "name": "s22",
-    "seed": 199,
-    "prompt": "long wooden oars pulled swiftly through foaming water, spray, 1538, classical oil painting"
-  },
-  {
-    "name": "s23",
-    "seed": 240,
-    "prompt": "elderly Ottoman admiral seen from behind in a long dark red caftan and large white turban, standing on a wooden deck rail looking at the sea, 1538, classical oil painting"
-  },
-  {
-    "name": "s24",
-    "seed": 281,
-    "prompt": "iron cannon muzzles firing with bursts of fire and thick smoke over a dark sea, 1538, classical oil painting"
-  },
-  {
-    "name": "s25",
-    "seed": 322,
-    "prompt": "burning wooden planks and a scorched banner cloth with swords and iron cannonballs on a wooden deck, 1538, classical oil painting"
-  },
-  {
-    "name": "s26",
-    "seed": 363,
-    "prompt": "deep red sunset sea with dark drifting smoke and a few oar tips on the horizon, 1538, classical oil painting"
-  },
-  {
-    "name": "s27",
-    "seed": 404,
-    "prompt": "raised wooden oars at rest in calm evening light with a crimson banner cloth, after the battle, 1538, classical oil painting"
-  },
-  {
-    "name": "s28",
-    "seed": 445,
-    "prompt": "top-down view of calm grey-blue water surface with floating broken wooden planks, coiled rope and torn red cloth, morning haze, classical oil painting"
-  },
-  {
-    "name": "s29",
-    "seed": 486,
-    "prompt": "Venetian envoy in red velvet robes bowing in an Ottoman divan hall with viziers, seen from behind, 1540, classical oil painting"
-  },
-  {
-    "name": "s30",
-    "seed": 527,
-    "prompt": "many long wooden oars rising together over a wide blue sea, 1540s, classical oil painting"
-  },
-  {
-    "name": "s31",
-    "seed": 568,
-    "prompt": "rough whitewashed stone wall close-up with a crimson Ottoman standard bearing a white crescent hanging beside it, bright daylight, 1543, classical oil painting"
-  },
-  {
-    "name": "s32",
-    "seed": 609,
-    "prompt": "elderly man in a long red caftan and large white turban seen from behind in a plain stone room, candle glow on bare walls, 1546, classical oil painting"
-  },
-  {
-    "name": "s33",
-    "seed": 650,
-    "prompt": "small domed stone tomb on a quiet waterfront square with plane trees beside the Bosphorus, evening light, classical oil painting"
-  },
-  {
-    "name": "s34",
-    "seed": 691,
-    "prompt": "a single raised wooden oar tip over calm water at dawn, quiet commemorative mood, classical oil painting"
-  },
-  {
-    "name": "s35",
-    "seed": 732,
-    "prompt": "iron cannon muzzles with thick drifting smoke and splintered oar blades and torn banner cloth, close view, 1571, classical oil painting"
-  },
-  {
-    "name": "s36",
-    "seed": 773,
-    "prompt": "two crimson and white banners facing each other across dark water under a dramatic sunset sky, smoke, classical oil painting"
-  },
-  {
-    "name": "s37",
-    "seed": 814,
-    "prompt": "old sea map with brass compass and hourglass on a wooden table, daylight, sepia"
-  },
-  {
-    "name": "s38",
-    "seed": 855,
-    "prompt": "single wooden oar blade cutting deep waves at sunset, classical oil painting"
-  },
-  {
-    "name": "s39",
-    "seed": 896,
-    "prompt": "Topkapı Palace courtyard with a stone gate and cypress trees, courtiers in turbans seen from behind, afternoon, classical oil painting"
-  }
+ {
+  "name": "s0",
+  "seed": 197,
+  "prompt": "long wooden oar tips striking foaming water beside iron cannon muzzles, drifting smoke, 1538, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 238,
+  "prompt": "rows of long wooden oars with tall carved prow ornament rising from a morning sea, 1538, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 279,
+  "prompt": "old sea map of the Mediterranean on a wooden table with a brass compass, daylight from a window, sepia"
+ },
+ {
+  "name": "s3",
+  "seed": 320,
+  "prompt": "elderly seafarer with a long reddish-grey beard in a turban and fur-trimmed kaftan seen from behind, hand resting on a carved stern rail, 1530s, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 361,
+  "prompt": "parchment map of the island of Lesbos and the Aegean coast drawn in brown ink with a small compass rose, aged paper, 16th century, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 402,
+  "prompt": "close-up of strong weathered hands gripping a long wooden oar, sleeves of rough linen, sea spray, warm sunlight, 1510s, classical oil painting"
+ },
+ {
+  "name": "s6",
+  "seed": 443,
+  "prompt": "white stone walls and a round tower of a North African port in afternoon light, 1510s, classical oil painting"
+ },
+ {
+  "name": "s7",
+  "seed": 484,
+  "prompt": "sultan in a white turban seated on a throne seen from behind giving a kaftan to a kneeling bearded admiral, palace hall, 1533, classical oil painting"
+ },
+ {
+  "name": "s8",
+  "seed": 525,
+  "prompt": "carpenters shaping long curved timber ribs with axes and adzes in a wooden workshop on the Golden Horn shore, wood shavings, 1530s, classical oil painting"
+ },
+ {
+  "name": "s9",
+  "seed": 566,
+  "prompt": "white stone walls and arched gate of a North African coastal city with palm trees, 1534, classical oil painting"
+ },
+ {
+  "name": "s10",
+  "seed": 607,
+  "prompt": "long wooden oars lifting out of the water at dawn, droplets glittering, 1537, classical oil painting"
+ },
+ {
+  "name": "s11",
+  "seed": 648,
+  "prompt": "old parchment map of the Aegean islands with ink-drawn coastlines and small island outlines, brass dividers and a compass on a wooden table, 1537, classical oil painting"
+ },
+ {
+  "name": "s12",
+  "seed": 689,
+  "prompt": "old fortress on a rocky promontory by the sea besieged by cannons, thick stone walls, 1537, classical oil painting"
+ },
+ {
+  "name": "s13",
+  "seed": 730,
+  "prompt": "pope in white robes and a tall tiara seen from behind in a marble hall addressing envoys, 1538, classical oil painting"
+ },
+ {
+  "name": "s14",
+  "seed": 771,
+  "prompt": "ambassadors in rich velvet robes seated around a table with sea maps in a Renaissance hall, seen from behind, 1538, classical oil painting"
+ },
+ {
+  "name": "s15",
+  "seed": 812,
+  "prompt": "red wax seal with a Genoese cross stamped on an old parchment scroll, quill pen and brass inkwell on a dark wooden table, candlelight, 1538, classical oil painting"
+ },
+ {
+  "name": "s16",
+  "seed": 853,
+  "prompt": "imposing admiral in a dark cloak seen from behind, holding a rolled chart beside a brass compass, 1530s, classical oil painting"
+ },
+ {
+  "name": "s17",
+  "seed": 894,
+  "prompt": "old parchment map with ink-drawn coastlines and small wax figures lined up on a wooden table, brass compass, 1538, classical oil painting"
+ },
+ {
+  "name": "s18",
+  "seed": 35,
+  "prompt": "old chart of a coastline pinned on a wooden table with brass dividers in soft window light, morning, 1538, classical oil painting"
+ },
+ {
+  "name": "s19",
+  "seed": 76,
+  "prompt": "low green shores of a gulf at sunrise, long wooden oar tips breaking the water in the foreground, 1538, classical oil painting"
+ },
+ {
+  "name": "s20",
+  "seed": 117,
+  "prompt": "white canvas sail cloth and thick ropes with wooden blocks in calm morning light, close view, 1538, classical oil painting"
+ },
+ {
+  "name": "s21",
+  "seed": 158,
+  "prompt": "wind-bent pine trees on a rocky hilltop under dark swirling storm clouds, heavy slanting rain, dramatic light, 1538, classical oil painting"
+ },
+ {
+  "name": "s22",
+  "seed": 199,
+  "prompt": "long wooden oars pulled swiftly through foaming water, spray, 1538, classical oil painting"
+ },
+ {
+  "name": "s23",
+  "seed": 240,
+  "prompt": "elderly Ottoman admiral seen from behind in a long dark red caftan and large white turban, standing on a wooden deck rail looking at the sea, 1538, classical oil painting"
+ },
+ {
+  "name": "s24",
+  "seed": 281,
+  "prompt": "iron cannon muzzles firing with bursts of fire and thick smoke over a dark sea, 1538, classical oil painting"
+ },
+ {
+  "name": "s25",
+  "seed": 322,
+  "prompt": "burning wooden planks and a scorched banner cloth with swords and iron cannonballs on a wooden deck, 1538, classical oil painting"
+ },
+ {
+  "name": "s26",
+  "seed": 363,
+  "prompt": "deep red sunset sea with dark drifting smoke and a few oar tips on the horizon, 1538, classical oil painting"
+ },
+ {
+  "name": "s27",
+  "seed": 404,
+  "prompt": "raised wooden oars at rest in calm evening light with a crimson banner cloth, after the battle, 1538, classical oil painting"
+ },
+ {
+  "name": "s28",
+  "seed": 445,
+  "prompt": "top-down view of calm grey-blue water surface with floating broken wooden planks, coiled rope and torn red cloth, morning haze, classical oil painting"
+ },
+ {
+  "name": "s29",
+  "seed": 486,
+  "prompt": "Venetian envoy in red velvet robes bowing in an Ottoman divan hall with viziers, seen from behind, 1540, classical oil painting"
+ },
+ {
+  "name": "s30",
+  "seed": 527,
+  "prompt": "many long wooden oars rising together over a wide blue sea, 1540s, classical oil painting"
+ },
+ {
+  "name": "s31",
+  "seed": 568,
+  "prompt": "rough whitewashed stone wall close-up with a crimson Ottoman standard bearing a white crescent hanging beside it, bright daylight, 1543, classical oil painting"
+ },
+ {
+  "name": "s32",
+  "seed": 609,
+  "prompt": "elderly man in a long red caftan and large white turban seen from behind in a plain stone room, candle glow on bare walls, 1546, classical oil painting"
+ },
+ {
+  "name": "s33",
+  "seed": 650,
+  "prompt": "small domed stone tomb on a quiet waterfront square with plane trees beside the Bosphorus, evening light, classical oil painting"
+ },
+ {
+  "name": "s34",
+  "seed": 691,
+  "prompt": "a single raised wooden oar tip over calm water at dawn, quiet commemorative mood, classical oil painting"
+ },
+ {
+  "name": "s35",
+  "seed": 732,
+  "prompt": "close-up of a bronze cannon barrel and a pile of iron cannonballs on rough planks, thick grey gunsmoke, splintered oar blade, 1571, classical oil painting"
+ },
+ {
+  "name": "s36",
+  "seed": 773,
+  "prompt": "two crimson and white banners facing each other across dark water under a dramatic sunset sky, smoke, classical oil painting"
+ },
+ {
+  "name": "s37",
+  "seed": 814,
+  "prompt": "old sea map with brass compass and hourglass on a wooden table, daylight, sepia"
+ },
+ {
+  "name": "s38",
+  "seed": 855,
+  "prompt": "single wooden oar blade cutting deep waves at sunset, classical oil painting"
+ },
+ {
+  "name": "s39",
+  "seed": 896,
+  "prompt": "Topkapı Palace courtyard with a stone gate and cypress trees, courtiers in turbans seen from behind, afternoon, classical oil painting"
+ }
 ]

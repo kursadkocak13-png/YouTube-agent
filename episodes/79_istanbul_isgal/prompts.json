@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 34,
-  "prompt": "Istanbul skyline with domes and slender minarets above the empty Bosphorus, thin grey smoke columns on the horizon, hazy daylight, 1918, classical oil painting"
+  "prompt": "rooftops of old Istanbul wooden houses and stone domes with slender minarets seen from a hilltop, thin grey smoke columns in a hazy sky, 1918, classical oil painting"
  },
  {
   "name": "s1",
@@ -27,6 +27,6 @@
  {
   "name": "s5",
   "seed": 212,
-  "prompt": "Istanbul skyline with domes and slender minarets under heavy clouds, grey sea in the foreground, classical oil painting"
+  "prompt": "close-up of a large mosque dome and a slender minaret against heavy grey storm clouds, 1918, classical oil painting"
  }
 ]

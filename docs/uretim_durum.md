@@ -45,3 +45,4 @@
 - 52_mostar: QA kaldı (6 Ara, 4. deneme): s0 hâlâ kuleli taş kasaba + çift kemer + kiremit çatı; s5 çok kemerli sütunlu taş arkad (tek kemer değil). s2-s4 temiz
 - 61_preveze: QA kaldı (6 Ara, yeniden): s0 harita ve s2 kürek temiz; s4 çok direkli halatlı yelkenli gemi (kadırga değil), s5 pencere arkasında 3 direkli gemi. İstem: s4 "single Ottoman galley, long oars, one lateen sail, no ship rigging"; s5 pencerede gemi yok, sadece deniz ufku
 - 62_barbaros, 64_turgut_reis: QA geçti (6 Ara; 1080x1920, 28.8/29.4 sn; altyazı, TAKİP ET kartı, numara yok, 62 s2 harita ve s5 tek yelkenli kayık temiz, 64 modern nesne yok; kapanışlar 62->63, 64->65 takvimle uyumlu; slotlar 31 Ara 21:00 / 1 Oca 21:00 doğru) -> indir/<ep>.mp4 + indir/tt/<ep>.mp4. Not: 62 s5 tekne kadırga değil tek yelkenli, küçük kusur, geçildi; 61 hâlâ QA bekliyor
+- Son onay hatırlatması: 6 Ara 2026 09:30 TR (sohbette) — 48–51, 53–60, 62–64 + L04.

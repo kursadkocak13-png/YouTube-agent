@@ -1,32 +1,32 @@
 [
- {
-  "name": "s0",
-  "seed": 763,
-  "prompt": "aged parchment map of the Gulf of Preveze and the Greek coast on a wooden table, ink coastlines, red wax seal, brass compass, candle-lit warm tone, 1538, classical oil painting"
- },
- {
-  "name": "s1",
-  "seed": 800,
-  "prompt": "elderly seafarer with a long reddish-grey beard in a turban and fur-trimmed kaftan seen from behind on the high stern of a galley, fleet ahead, 1538, classical oil painting"
- },
- {
-  "name": "s2",
-  "seed": 837,
-  "prompt": "close-up of long wooden oar blades dipping into foaming blue water in a rhythmic row, spray and white foam, strong morning light, 1538, classical oil painting"
- },
- {
-  "name": "s3",
-  "seed": 874,
-  "prompt": "tall sailing ships breaking formation with cannon smoke and scattered wooden debris on the sea, 1538, classical oil painting"
- },
- {
-  "name": "s4",
-  "seed": 11,
-  "prompt": "close-up of a large crimson banner cloth with a golden crescent fluttering in the wind, grey cannon smoke drifting over a golden evening sea behind, 1538, classical oil painting"
- },
- {
-  "name": "s5",
-  "seed": 48,
-  "prompt": "sea chart table with a brass astrolabe, compass and rolled maps lit by deep orange sunset light through a window, 1538, classical oil painting"
- }
+  {
+    "name": "s0",
+    "seed": 763,
+    "prompt": "aged parchment map of the Gulf of Preveze and the Greek coast on a wooden table, ink coastlines, red wax seal, brass compass, candle-lit warm tone, 1538, classical oil painting"
+  },
+  {
+    "name": "s1",
+    "seed": 800,
+    "prompt": "elderly seafarer with a long reddish-grey beard in a turban and fur-trimmed kaftan seen from behind on the high stern of a galley, fleet ahead, 1538, classical oil painting"
+  },
+  {
+    "name": "s2",
+    "seed": 837,
+    "prompt": "close-up of long wooden oar blades dipping into foaming blue water in a rhythmic row, spray and white foam, strong morning light, 1538, classical oil painting"
+  },
+  {
+    "name": "s3",
+    "seed": 874,
+    "prompt": "tall sailing ships breaking formation with cannon smoke and scattered wooden debris on the sea, 1538, classical oil painting"
+  },
+  {
+    "name": "s4",
+    "seed": 11,
+    "prompt": "close-up of a red silk banner with a white crescent fluttering in thick grey cannon smoke, dramatic light, 1538, classical oil painting"
+  },
+  {
+    "name": "s5",
+    "seed": 48,
+    "prompt": "close-up of a brass astrolabe and a quill resting on an old sea chart on a wooden table, candlelight, 1538, classical oil painting"
+  }
 ]

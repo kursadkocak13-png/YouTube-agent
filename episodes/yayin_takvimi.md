@@ -42,8 +42,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 5 Ara yüklendi, ID gH3yRnv-hJ8 |
 | 38 | 38_piri_reis.mp4 | Piri Reis dünya haritasını nasıl çizdi? | 19 Ara 21:00 | 2026-12-19T18:00Z | 5 Ara yüklendi, ID 2452fHQ2KkM |
 | 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | 5 Ara yüklendi, ID 03wtK1K1fvY |
-| 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | 6 Ara yüklendi, ID L01oUuUIq3k (vidIQ post 1dac03d7, scheduledFor boş: gizlilik/yayın saati Studio'da kontrol edilmeli) |
-| 41 | 41_kut.mp4 | Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu? | 21 Ara 16:00 | 2026-12-21T13:00Z | hazırlanıyor |
+| 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | 6 Ara yüklendi, ID L01oUuUIq3k · private + publishAt ayarlandı (vidIQ update, doğrulandı) |
+| 41 | 41_kut.mp4 | Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu? | 21 Ara 16:00 | 2026-12-21T13:00Z | 6 Ara yüklendi, ID -TIhsfCmwag · private + publishAt doğrulandı |
 | 42 | 42_kapalicarsi.mp4 | Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü? | 21 Ara 21:00 | 2026-12-21T18:00Z | hazırlanıyor |
 | 43 | 43_sarikamis.mp4 | Sarıkamış'ta ordu neden soğukta eridi? | 22 Ara 16:00 | 2026-12-22T13:00Z | hazırlanıyor |
 | 44 | 44_rumeli_hisari.mp4 | Rumeli Hisarı dört ayda nasıl yapıldı? | 22 Ara 21:00 | 2026-12-22T18:00Z | hazırlanıyor |

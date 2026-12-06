@@ -18,9 +18,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 13 | 13_mehmed3.mp4 | Kanuni'den sonra sefere çıkan ilk padişah: III. Mehmed | 7 Ara 16:00 | 2026-12-07T13:00Z | 3 Ara yüklendi, ID Uh0LXGQzPs8 · TT: post df72115b 6 Ara 16:00 |
 | 14 | 14_mustafa1.mp4 | İki kez tahta çıkıp iki kez indirilen padişah: I. Mustafa | 7 Ara 21:00 | 2026-12-07T18:00Z | 3 Ara yüklendi, ID r-D0Hzfd0Q4 · TT: post 83b10f2a 6 Ara 21:30 |
 | 15 | 15_ibrahim.mp4 | Hanedanın tek erkek varisi olarak tahta çıkan padişah: Sultan İbrahim | 8 Ara 16:00 | 2026-12-08T13:00Z | 3 Ara yüklendi, ID m0IaG5TY5cY · TT: post e192be9f 7 Ara 08:00 |
-| 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 8 Ara 21:00 | 2026-12-08T18:00Z | 3 Ara yüklendi, ID P4sH18n_Aro |
-| 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k |
-| 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 9 Ara 21:00 | 2026-12-09T18:00Z | 3 Ara yüklendi, ID umS9F8rI_rI |
+| 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 8 Ara 21:00 | 2026-12-08T18:00Z | 3 Ara yüklendi, ID P4sH18n_Aro · TT: post 2390b426 7 Ara 16:00 |
+| 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k · TT: post 6aef3ca2 7 Ara 21:30 |
+| 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 9 Ara 21:00 | 2026-12-09T18:00Z | 3 Ara yüklendi, ID umS9F8rI_rI · TT: post 2dbc8236 8 Ara 08:00 |
 | 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
 | 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 10 Ara 21:00 | 2026-12-10T18:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
 | 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | 4 Ara yüklendi, ID iUTBBL4G5KM |

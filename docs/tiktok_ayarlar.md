@@ -36,6 +36,9 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 | 13 | 6 Ara 16:00 (13:00Z) | df72115b-68c1-483f-8b51-f415e6513f3d (scheduled) |
 | 14 | 6 Ara 21:30 (18:30Z) | 83b10f2a-95a0-43b7-a46c-38a1dc77c0fc (scheduled) |
 | 15 | 7 Ara 08:00 (05:00Z) | e192be9f-9ff2-4735-8c9b-797441774694 (scheduled) |
+| 16 | 7 Ara 16:00 (13:00Z) | 2390b426-9bbd-4262-910f-fcea9ceacdb1 (scheduled) |
+| 17 | 7 Ara 21:30 (18:30Z) | 6aef3ca2-acee-4fcc-bf10-4157cefb12df (scheduled) |
+| 18 | 8 Ara 08:00 (05:00Z) | 2dbc8236-25cd-4cc8-a623-c58c510d0f3d (scheduled) |
 
 ## Instagram normal Reel (kanuni)
 - 10. bölüm Kanuni (normal Reel, trialParams yok): 5 Ara 2026, permalink https://www.instagram.com/reel/Dgk3E5EAZDZ/ (mediaId 18140142472657718)

@@ -44,18 +44,18 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | 5 Ara yüklendi, ID 03wtK1K1fvY |
 | 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | 6 Ara yüklendi, ID L01oUuUIq3k · private + publishAt ayarlandı (vidIQ update, doğrulandı) |
 | 41 | 41_kut.mp4 | Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu? | 21 Ara 16:00 | 2026-12-21T13:00Z | 6 Ara yüklendi, ID -TIhsfCmwag · private + publishAt doğrulandı |
-| 42 | 42_kapalicarsi.mp4 | Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü? | 21 Ara 21:00 | 2026-12-21T18:00Z | hazırlanıyor |
-| 43 | 43_sarikamis.mp4 | Sarıkamış'ta ordu neden soğukta eridi? | 22 Ara 16:00 | 2026-12-22T13:00Z | hazırlanıyor |
-| 44 | 44_rumeli_hisari.mp4 | Rumeli Hisarı dört ayda nasıl yapıldı? | 22 Ara 21:00 | 2026-12-22T18:00Z | hazırlanıyor |
-| 45 | 45_medine.mp4 | Fahreddin Paşa Medine'yi neden teslim etmedi? | 23 Ara 16:00 | 2026-12-23T13:00Z | hazırlanıyor |
-| 46 | 46_hicaz_demiryolu.mp4 | Hicaz Demiryolu çölde nasıl yapıldı? | 23 Ara 21:00 | 2026-12-23T18:00Z | hazırlanıyor |
-| 47 | 47_mohac1.mp4 | Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1 | 24 Ara 16:00 | 2026-12-24T13:00Z | hazırlanıyor |
-| 48 | 48_hurrem.mp4 | Hürrem Sultan Kanuni'nin gözdesi nasıl oldu? | 24 Ara 21:00 | 2026-12-24T18:00Z | hazırlanıyor |
-| 49 | 49_mohac2.mp4 | Mohaç'tan sonra Macaristan'a ne oldu? Part 2 | 25 Ara 16:00 | 2026-12-25T13:00Z | hazırlanıyor |
-| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | hazırlanıyor |
-| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | hazırlanıyor |
-| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | hazırlanıyor |
-| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | hazırlanıyor |
+| 42 | 42_kapalicarsi.mp4 | Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü? | 21 Ara 21:00 | 2026-12-21T18:00Z | 6 Ara yüklendi, ID niHF29CIdYs (publishAt istekte verildi) |
+| 43 | 43_sarikamis.mp4 | Sarıkamış'ta ordu neden soğukta eridi? | 22 Ara 16:00 | 2026-12-22T13:00Z | 6 Ara yüklendi, ID 3KyXRkmBFmw (publishAt istekte verildi) |
+| 44 | 44_rumeli_hisari.mp4 | Rumeli Hisarı dört ayda nasıl yapıldı? | 22 Ara 21:00 | 2026-12-22T18:00Z | 6 Ara yüklendi, ID ekVF_ke6lsE (publishAt istekte verildi) |
+| 45 | 45_medine.mp4 | Fahreddin Paşa Medine'yi neden teslim etmedi? | 23 Ara 16:00 | 2026-12-23T13:00Z | 6 Ara yüklendi, ID eB3jD8fJO_g (publishAt istekte verildi) |
+| 46 | 46_hicaz_demiryolu.mp4 | Hicaz Demiryolu çölde nasıl yapıldı? | 23 Ara 21:00 | 2026-12-23T18:00Z | 6 Ara yüklendi, ID u9EKhpabH2A (publishAt istekte verildi) |
+| 47 | 47_mohac1.mp4 | Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1 | 24 Ara 16:00 | 2026-12-24T13:00Z | 6 Ara yüklendi, ID bO9pngVNXo8 (publishAt istekte verildi) |
+| 48 | 48_hurrem.mp4 | Hürrem Sultan Kanuni'nin gözdesi nasıl oldu? | 24 Ara 21:00 | 2026-12-24T18:00Z | 6 Ara yüklendi, ID ziPudD5BJCk (publishAt istekte verildi) |
+| 49 | 49_mohac2.mp4 | Mohaç'tan sonra Macaristan'a ne oldu? Part 2 | 25 Ara 16:00 | 2026-12-25T13:00Z | 6 Ara yüklendi, ID h6DzIHjnhhU (publishAt istekte verildi) |
+| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
+| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
+| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
+| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
 | 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | hazırlanıyor |
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | hazırlanıyor |
 | 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | hazırlanıyor |
@@ -111,7 +111,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
-| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | hazırlanıyor |
+| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | hazırlanıyor — yüklenmedi: istekteki 18:00Z takvimle çelişiyor (takvim 17:00Z), teyit bekleniyor |
 | L4 | L04_mohac.mp4 | Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu? | 25 Ara 20:00 | 2026-12-25T17:00Z | hazırlanıyor |
 | L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | hazırlanıyor |
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | hazırlanıyor |

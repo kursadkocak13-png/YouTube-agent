@@ -2,7 +2,7 @@
  {
   "name": "s0",
   "seed": 763,
-  "prompt": "Ottoman galleys under oars and large sailing ships facing each other off a rocky Ionian coast at morning, smoke on the horizon, 1538, classical oil painting"
+  "prompt": "aged parchment map of the Gulf of Preveze and the Greek coast on a wooden table, ink coastlines, red wax seal, brass compass, candle-lit warm tone, 1538, classical oil painting"
  },
  {
   "name": "s1",
@@ -12,7 +12,7 @@
  {
   "name": "s2",
   "seed": 837,
-  "prompt": "long Ottoman galleys with rows of oars and tall prows charging across calm water toward tall sailing ships, foam and smoke, 1538, classical oil painting"
+  "prompt": "close-up of long wooden oar blades dipping into foaming blue water in a rhythmic row, spray and white foam, strong morning light, 1538, classical oil painting"
  },
  {
   "name": "s3",
@@ -22,11 +22,11 @@
  {
   "name": "s4",
   "seed": 11,
-  "prompt": "Ottoman galleys with rows of raised oars on a golden evening sea, victorious, 1538, classical oil painting"
+  "prompt": "close-up of a large crimson banner cloth with a golden crescent fluttering in the wind, grey cannon smoke drifting over a golden evening sea behind, 1538, classical oil painting"
  },
  {
   "name": "s5",
   "seed": 48,
-  "prompt": "lone galley on open sea at sunset with deep orange sky, classical oil painting"
+  "prompt": "sea chart table with a brass astrolabe, compass and rolled maps lit by deep orange sunset light through a window, 1538, classical oil painting"
  }
 ]

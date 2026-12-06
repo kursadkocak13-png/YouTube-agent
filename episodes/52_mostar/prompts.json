@@ -2,7 +2,7 @@
   {
     "name": "s0",
     "seed": 286,
-    "prompt": "Mostar Old Bridge 1566, one single tall pointed stone arch spanning the Neretva river in a single leap, a stone tower at each end of the bridge, turquoise river below, small Ottoman stone houses on the banks, morning light, classical oil painting"
+    "prompt": "low angle view from the river of one single tall pointed stone arch of the Mostar Old Bridge 1566, pale carved stone, rocky green gorge, turquoise Neretva water, soft morning light, classical oil painting"
   },
   {
     "name": "s1",
@@ -26,7 +26,7 @@
   },
   {
     "name": "s5",
-    "seed": 286,
-    "prompt": "Mostar Old Bridge 1566, one single tall pointed stone arch spanning the Neretva river in a single leap, a stone tower at each end of the bridge, turquoise river below, small Ottoman stone houses on the banks, warm afternoon light, classical oil painting"
+    "seed": 641,
+    "prompt": "close-up of the carved pale stone blocks and the keystone at the crown of the pointed bridge arch, turquoise water far below, bright daylight, classical oil painting"
   }
 ]

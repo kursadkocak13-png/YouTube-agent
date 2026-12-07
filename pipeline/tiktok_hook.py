@@ -1,5 +1,6 @@
 # TikTok/IG yeni format (7 Ara): ilk 3 sn ekranda büyük şok cümle + süre ≤30 sn (cümle arasındaki sessizlikte kırpar).
 # Kullanım: python3 tiktok_hook.py in.mp4 "Şok cümle" out.mp4 [maks_sn=30] [kanca_sn=3]
+# Süre: maks'ı aşarsa önce 26 sn sonrası bir cümle arası sessizlikte keser; yoksa hızı en fazla %6 artırıp sığdırır; o da olmazsa hata verir.
 import sys, subprocess, textwrap, os, re
 from PIL import Image, ImageDraw, ImageFont
 
@@ -18,22 +19,26 @@ def duration(path):
 
 def pick_cut(path, maxs):
     """Sessizlik ortasını bul: maxs'tan önceki en geç sessizlik başlangıcı (cümle sınırı)."""
-    r = subprocess.run(['ffmpeg', '-i', path, '-af', 'silencedetect=n=-32dB:d=0.18',
+    r = subprocess.run(['ffmpeg', '-i', path, '-af', 'silencedetect=n=-30dB:d=0.12',
                         '-f', 'null', '-'], capture_output=True, text=True)
     starts = [float(m) for m in re.findall(r'silence_start: ([0-9.]+)', r.stderr)]
     ends = [float(m) for m in re.findall(r'silence_end: ([0-9.]+)', r.stderr)]
-    cands = [s for s, e in zip(starts, ends) if 18.0 <= s + 0.05 and s + 0.25 <= maxs]
-    return (cands[-1] + 0.1) if cands else None
+    cands = [s for s, e in zip(starts, ends) if 24.0 <= s and s + 0.12 <= maxs]
+    return (cands[-1] + 0.05) if cands else None
 
 
 dur = duration(src)
 cut = None
+speed = 1.0
 if dur > MAXS:
-    cut = pick_cut(src, MAXS - 0.3)
-    if cut is None:
-        cut = MAXS - 0.3  # sessizlik yoksa sert kesim (kullanıcıya raporlanır)
-        print('UYARI: sessizlik bulunamadı, sert kesim', round(cut, 2))
-    print('kesim', round(cut, 2), 's (kaynak', round(dur, 2), 's)')
+    cut = pick_cut(src, MAXS - 0.2)
+    if cut is not None:
+        print('kesim', round(cut, 2), 's (kaynak', round(dur, 2), 's)')
+    elif dur / (MAXS - 0.2) <= 1.06:
+        speed = dur / (MAXS - 0.2)
+        print('hiz', round(speed, 3), 'x (kaynak', round(dur, 2), 's)')
+    else:
+        sys.exit(f'HATA: {dur:.1f} sn, uygun cümle arası yok ve hızlandırma sınırı aşılıyor; elle kırp')
 
 tu = lambda s: s.replace('i', 'İ').replace('ı', 'I').upper()
 lines = textwrap.wrap(tu(hook), 14)
@@ -54,7 +59,9 @@ im.save(png)
 cmd = ['ffmpeg', '-v', 'error', '-y', '-i', src, '-i', png]
 if cut is not None:
     cmd += ['-t', f'{cut:.2f}']
-cmd += ['-filter_complex', f"[0:v][1:v]overlay=0:0:enable='lt(t,{HOOKS})'",
+vf = f"[0:v]{'setpts=PTS/%.5f,' % speed if speed != 1.0 else ''}null[v0];[v0][1:v]overlay=0:0:enable='lt(t,{HOOKS})'[vo]"
+af = f"[0:a]atempo={speed:.5f}[ao]" if speed != 1.0 else "[0:a]anull[ao]"
+cmd += ['-filter_complex', vf + ';' + af, '-map', '[vo]', '-map', '[ao]',
         '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k',
         '-movflags', '+faststart', out]
 subprocess.run(cmd, check=True)

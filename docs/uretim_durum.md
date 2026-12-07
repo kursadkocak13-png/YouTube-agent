@@ -89,3 +89,4 @@
 - 7 Ara 2026: L05_preveze yüklendi, videoId ld4fgVA78Bo, publishAt 1 Oca 17:00Z (vidIQ postId 69e28aa9-02a2-4213-8bed-f2d30a3ff525).
 - 7 Ara 2026: L06_topkapi yüklendi, videoId gCEeKhs5D3o, publishAt 8 Oca 17:00Z (vidIQ postId 132953a3-63c8-42a8-963b-0f4c05940a02).
 - 7 Ara 2026: 54_sokullu yüklendi, videoId r2UQrvmao9o, publishAt 27 Ara 18:00Z (postId 001d97b7-83cd-4e88-944f-619710d038e7).
+- 7 Ara 2026: 55_viyana1529 yüklendi, videoId RMGIwYrzyBk, publishAt 28 Ara 13:00Z (postId 90444d60-8789-46de-8136-04eb3808ff38).

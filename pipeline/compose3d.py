@@ -70,10 +70,12 @@ if __name__=='__main__':
     if os.environ.get('MUSIC'):
         sf.write(OUT+'.v.wav',v,sr)
         mg=os.environ.get('MUSIC_DB','-17')
-        subprocess.run(['ffmpeg','-v','error','-y','-i',OUT+'.v.wav','-i',os.environ['MUSIC'],'-filter_complex',
-          f"[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit=2[v][sc];[1:a]aresample=44100,volume={mg}dB[m];"
+        SFXF=os.environ.get('SFX'); fxin=['-i',SFXF] if SFXF else []
+        fxf=f"[2:a]aresample=44100,aformat=channel_layouts=stereo,volume={os.environ.get('SFX_DB','-14')}dB[fx];" if SFXF else ""
+        subprocess.run(['ffmpeg','-v','error','-y','-i',OUT+'.v.wav','-i',os.environ['MUSIC']]+fxin+['-filter_complex',
+          f"[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit=2[v][sc];[1:a]aresample=44100,volume={mg}dB[m];"+fxf+
           "[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=600:makeup=1[md];"
-          "[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1:LRA=9",'-ar','48000',OUT+'.wav'],check=True)
+          +("[v][md][fx]amix=inputs=3" if SFXF else "[v][md]amix=inputs=2")+":duration=first:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1:LRA=9",'-ar','48000',OUT+'.wav'],check=True)
     else:
         mix=v*0.95+music(n)*0.13; sf.write(OUT+'.wav',mix/np.abs(mix).max()*0.95,sr)
     ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{FW}x{FH}','-r',str(FPS),'-i','-','-i',OUT+'.wav','-vf',f'scale={FW}:{FH}:flags=lanczos',

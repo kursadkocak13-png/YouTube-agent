@@ -73,3 +73,35 @@ def render_cyprus(t,d,bg):
     label(c,"TÜRKİYE'DEN",sx+14,sy+40,24,(0.3,0.15,0.05),1,False)
     LON0,LON1,LAT0,LAT1=save
     arr=np.ndarray((H,W,4),np.uint8,surf.get_data()); return arr[:,:,[2,1,0]].astype(np.float32)
+
+# ---- Hikâye Reel: generic route map (sade parşömen, noktalı rota) ----
+def render_route(t,d,bg,route):
+    surf=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H); c=cairo.Context(surf)
+    img=np.zeros((H,W,4),np.uint8); img[...,2]=bg[...,0]; img[...,1]=bg[...,1]; img[...,0]=bg[...,2]
+    c.set_source_surface(cairo.ImageSurface.create_for_data(img,cairo.FORMAT_RGB24,W,H)); c.paint()
+    z=1+0.05*ease(t/d); c.translate(W/2,H/2); c.scale(z,z); c.translate(-W/2,-H/2)
+    la0=sum(p[1] for p in route)/len(route); k=math.cos(math.radians(la0))
+    xs=[p[0]*k for p in route]; ys=[p[1] for p in route]
+    x0,x1,y0,y1=min(xs),max(xs),min(ys),max(ys); sc=min(560/max(x1-x0,1e-3),560/max(y1-y0,1e-3),9999)
+    cx0,cy0=(x0+x1)/2,(y0+y1)/2
+    pts=[(W/2+(x*1-cx0)*sc,H/2-(y-cy0)*sc) for x,y in zip(xs,ys)]
+    seg=[math.dist(pts[i],pts[i+1]) for i in range(len(pts)-1)]; tot=sum(seg) or 1
+    g=ease((t-0.4)/(d*0.8))*tot
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgba(0.55,0.05,0.05,0.92); c.set_line_width(6); c.set_dash([1,16])
+    run=0; head=pts[0]
+    c.move_to(*pts[0])
+    for i,s in enumerate(seg):
+        if run+s<=g: c.line_to(*pts[i+1]); head=pts[i+1]
+        else:
+            f=max(0,(g-run)/s); head=(pts[i][0]+(pts[i+1][0]-pts[i][0])*f,pts[i][1]+(pts[i+1][1]-pts[i][1])*f); c.line_to(*head); break
+        run+=s
+    c.stroke(); c.set_dash([])
+    run=0
+    for i,p in enumerate(pts):
+        if i>0: run+=seg[i-1]
+        if g>=run-1:
+            c.set_source_rgba(0.2,0.08,0.04,1); c.arc(*p,11 if i in(0,len(pts)-1) else 8,0,2*math.pi); c.fill()
+            c.set_source_rgba(0.95,0.85,0.6,1); c.arc(*p,4,0,2*math.pi); c.fill()
+    if g<tot:
+        c.set_source_rgba(0.75,0.08,0.05,0.5); c.arc(*head,16*(1+0.25*math.sin(t*8)),0,2*math.pi); c.fill()
+    arr=np.ndarray((H,W,4),np.uint8,surf.get_data()); return arr[:,:,[2,1,0]].astype(np.float32)

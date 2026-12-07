@@ -66,7 +66,21 @@
    "title": "SON KAÇIŞ",
    "sub": "AVRUPA",
    "move": "push",
-   "tag": "AKDENİZ • 1450'LER"
+   "tag": "AKDENİZ • 1450'LER",
+   "route": [
+    [
+     24.0,
+     46.0
+    ],
+    [
+     28.98,
+     41.01
+    ],
+    [
+     12.5,
+     41.9
+    ]
+   ]
   },
   {
    "title": "ROMA",

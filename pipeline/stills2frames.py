@@ -14,7 +14,13 @@ import map_anim, fx
 D={}
 for p in P:
     if p['set']=='map':
-        bg=np.asarray(Image.open(f"{SHOTS}/parch.png" if os.path.exists(f"{SHOTS}/parch.png") else f"{SHOTS}/map.png").convert('RGB').resize((720,1280),Image.LANCZOS),np.uint8); D['map']=(bg,None); continue
+        pf=[f"{SHOTS}/{n}.png" for n in ("parch","map") if os.path.exists(f"{SHOTS}/{n}.png")]
+        if pf: bg=np.asarray(Image.open(pf[0]).convert('RGB').resize((720,1280),Image.LANCZOS),np.uint8)
+        else:   # prosedürel parşömen (Hikâye Reel rota sahnesi)
+            r=np.random.default_rng(4); n=np.asarray(Image.fromarray((r.random((16,9))*255).astype(np.uint8)).resize((720,1280),Image.BICUBIC),np.float32)/255
+            yy,xx=np.mgrid[0:1280,0:720]; v=1-0.45*(((xx-360)/420)**2+((yy-640)/760)**2)
+            bg=np.clip(np.stack([226,205,160],-1)[None,None,:]*(0.86+0.14*n[...,None])*v[...,None],0,255).astype(np.uint8)
+        D['map']=(bg,None); continue
     if p['set'] not in D:
         im=Image.open(f"{SHOTS}/{p['set']}.png").convert("RGB").resize((OW,OH),Image.LANCZOS); D[p['set']]=(np.asarray(im,np.float32),depth(im))
 def bil(a,x,y):
@@ -27,7 +33,7 @@ MOVES={"push":(1.04,1.16,0,0),"pull":(1.18,1.05,0,0),"panL":(1.12,1.14,0.04,-0.0
 rng=np.random.default_rng(1); DUST=rng.random((70,4))
 def shot_frame(p,t):
     if p['set']=='map':
-        m=np.asarray((map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0]))
+        m=np.asarray(map_anim.render_route(t,p['end']-p['start'],D['map'][0],p['route']) if p.get('route') else (map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0]))
         return np.asarray(Image.fromarray(m.astype(np.uint8)).resize((OW,OH),Image.LANCZOS),np.float32) if SC!=1 else m
     img,d=D[p['set']]; dur=p['end']-p['start']; q=ease(min(1,max(0,t/dur)))
     z0,z1,x0,x1=MOVES[p.get('move','push')]; z=z0+(z1-z0)*q; cx=0.5+x0+(x1-x0)*q; cy=0.5-(0.03*q if p.get('move')=='rise' else 0)

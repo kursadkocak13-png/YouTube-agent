@@ -5,7 +5,7 @@ META=json.load(open(os.environ['EPISODE_META']))
 SC=META['scenes']
 def plan(SEG,total):
     st=[0 if i==0 else SEG[i]['start']-0.15 for i in range(len(SC))]+[total]
-    return [dict(start=st[k],end=st[k+1],set=f"s{k}",move=sc.get('move','push'),mode=None,dust=(k%3==0)) for k,sc in enumerate(SC)]
+    return [dict(start=st[k],end=st[k+1],set=('map' if sc.get('route') else f"s{k}"),k=k,route=sc.get('route'),move=sc.get('move','push'),mode=None,dust=(k%3==0)) for k,sc in enumerate(SC)]
 NO_CAPTION=set()
 def _wrap(ctx,s,size,maxw):
     ctx.select_font_face("DejaVu Sans",cairo.FONT_SLANT_NORMAL,cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
@@ -22,7 +22,7 @@ def pill(ctx,s,y,a):
     rrect(ctx,W/2-w/2,y,w,h,h/2); rgb(ctx,PAL['gold'],0.7*a); ctx.set_line_width(2); ctx.stroke()
     ctx.set_font_size(size); x=ctx.text_extents(s); ctx.move_to(W/2-x.x_advance/2,y+h/2+size*0.36); rgb(ctx,PAL['cream'],a); ctx.show_text(s)
 def overlay(ctx,p,t,d):
-    k=int(p['set'][1:]); sc=SC[k]; last=k==len(SC)-1
+    k=p['k']; sc=SC[k]; last=k==len(SC)-1
     # sahne geçişi: kısa kaydırma + ışık şeridi
     if k>0 and t<0.28:
         u=t/0.28; x=lerp(-W*0.3,W*1.3,u); g=cairo.LinearGradient(x-160,0,x+160,0)

@@ -60,7 +60,21 @@
    "title": "İSTANBUL",
    "sub": "1730",
    "move": "panL",
-   "tag": "İSTANBUL • 1730"
+   "tag": "İSTANBUL • 1730",
+   "route": [
+    [
+     2.35,
+     48.86
+    ],
+    [
+     16.37,
+     48.21
+    ],
+    [
+     28.98,
+     41.01
+    ]
+   ]
   },
   {
    "title": "AHMED",

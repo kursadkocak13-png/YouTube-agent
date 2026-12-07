@@ -78,7 +78,25 @@
    "title": "BUHARA",
    "sub": "SEMERKANT",
    "move": "rise",
-   "tag": "BUHARA • 1863"
+   "tag": "BUHARA • 1863",
+   "route": [
+    [
+     51.39,
+     35.69
+    ],
+    [
+     60.36,
+     41.38
+    ],
+    [
+     64.42,
+     39.77
+    ],
+    [
+     66.96,
+     39.65
+    ]
+   ]
   },
   {
    "title": "GİZLİ NOTLAR",

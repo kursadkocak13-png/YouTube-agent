@@ -80,3 +80,5 @@
 - 87_sivas: QA kaldı (7 Ara; 1080x1920, 30.5 sn; altyazı, TAKİP ET kartı "Dönüm Noktaları", numara yok, slot 13 Oca 16:00 doğru, 86 sırada). Sorun s0 (1919 SİVAS): gotik sivri kemerli kapı ve fener/lamba; s2 (BİRLEŞME): sıralı sıralı kilise içi, sunak ve gotik vitray (kilise). İstem s0: "Sivas 1919, Seljuk stone portal of Gok Medrese with twin minarets, autumn, no gothic arch, no lantern, no lamp, oil painting"; s2: "1919 Ottoman congress hall in a school building, plain whitewashed walls, wooden desks, delegates seated, no pews, no altar, no gothic windows, no church"
 - Onay: 7 Ara 2026 — L06, 74, 77–86 YouTube yüklemesi onaylandı (yükleme turuna eklendi). 87+ ve L07 onaysız.
 - 7 Ara 2026: Kullanıcı YouTube telefon doğrulamasını yaptı (günlük yükleme limiti artabilir). 8 Ara 08:30Z turunda limit gözlenecek.
+- 7 Ara 12:32Z kontrol: 88, 89 QA geçti (indir/ + tt). 87 s1–s3 düzeltildi, yeniden render bekliyor. L07 5 sahne düzeltildi, yeniden render sürüyor.
+- Hatırlatma: 7 Ara 2026 15:32 TR (push) — 88, 89 onay bekliyor.

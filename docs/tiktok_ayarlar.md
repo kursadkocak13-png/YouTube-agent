@@ -57,7 +57,9 @@ Kanca kaynağı: docs/tt_hooks.json. Videolar: indir/tt/<ep>.mp4 (pipeline/tikto
 |---|---|---|
 | 25 | 10 Ara 12:00 (09:00Z) | d47deedf-0436-4558-a233-ded74a2a85a3 (scheduled) |
 | 26 | 10 Ara 16:00 (13:00Z) | 0e910abb-09a1-482b-b118-f9687e1f096f (scheduled) |
-Not: 20 (8 Ara 21:30) ve 23 (9 Ara 21:30) eski formatta, 21:00 Hikâye Reel penceresine yakın; kullanıcı kararı bekleniyor.
+| 20 (yeni format) | 8 Ara 17:30 (14:30Z) | eb030bbf-5d0a-4918-b125-db603fcab81a (scheduled, 7 Ara taşındı) |
+| 23 (yeni format) | 9 Ara 17:30 (14:30Z) | 7786597e-6145-4800-bd77-86224bbd5a6b (scheduled, 7 Ara taşındı) |
+Not: 27 ve 28 için 8 Ara 11:00/14:00 slotu EKLENMEDİ: Hikâye günlerinde platform başına günde 2–3 sınırı (8 Ara'da zaten 18, 19, 20 var) aşılıyor; karar bekliyor.
 
 ## Instagram stok (8–10 Ara, yeni format, 21:00 Hikâye Reel penceresi dışı)
 | IG bölüm | Slot (TR) | Post |

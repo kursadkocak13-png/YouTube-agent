@@ -1,0 +1,124 @@
+{
+ "title": "Osmanlı elçisi Paris'i nasıl Türk modasına boğdu?",
+ "mood": "dramatic",
+ "scenes": [
+  {
+   "title": "OSMANLI ELÇİSİ",
+   "sub": "ÇOCUK KRAL",
+   "move": "push",
+   "tag": "PARİS • 1720"
+  },
+  {
+   "title": "YİRMİ SEKİZ",
+   "sub": "MEHMED ÇELEBİ",
+   "move": "panR",
+   "tag": "İSTANBUL • 1710'LAR"
+  },
+  {
+   "title": "FRANSA'YA",
+   "sub": "ELÇİ",
+   "move": "rise",
+   "tag": "İSTANBUL • 1720"
+  },
+  {
+   "title": "OĞLU SAID",
+   "sub": "YANINDA",
+   "move": "pull",
+   "tag": "İSTANBUL • 1720"
+  },
+  {
+   "title": "UZUN YOL",
+   "sub": "MERAKLA KARŞILANDI",
+   "move": "panL",
+   "tag": "FRANSA • 1720"
+  },
+  {
+   "title": "PARİS'E",
+   "sub": "GİRİŞ",
+   "move": "push",
+   "tag": "PARİS • 1720"
+  },
+  {
+   "title": "ON YAŞINDA",
+   "sub": "KRAL",
+   "move": "panR",
+   "tag": "PARİS • 1720"
+  },
+  {
+   "title": "MEKTUP",
+   "sub": "SUNULDU",
+   "move": "rise",
+   "tag": "PARİS • 1720"
+  },
+  {
+   "title": "FISKİYELER",
+   "sub": "VERSAILLES",
+   "move": "pull",
+   "tag": "VERSAILLES • 1721"
+  },
+  {
+   "title": "OPERA",
+   "sub": "MERAK",
+   "move": "panL",
+   "tag": "PARİS • 1721"
+  },
+  {
+   "title": "NOTLAR",
+   "sub": "ATÖLYE",
+   "move": "push",
+   "tag": "PARİS • 1721"
+  },
+  {
+   "title": "TÜRK MODASI",
+   "sub": "PARİS",
+   "move": "panR",
+   "tag": "PARİS • 1720'LER"
+  },
+  {
+   "title": "İTTİFAK YOK",
+   "sub": "KÜLTÜR VAR",
+   "move": "rise",
+   "tag": "PARİS • 1721"
+  },
+  {
+   "title": "KİTAP",
+   "sub": "SEFARETNAME",
+   "move": "pull",
+   "tag": "İSTANBUL • 1721"
+  },
+  {
+   "title": "MERAKLI",
+   "sub": "ANLATIM",
+   "move": "panL",
+   "tag": "İSTANBUL • 1720'LER"
+  },
+  {
+   "title": "İLK MATBAA",
+   "sub": "SAİD",
+   "move": "push",
+   "tag": "İSTANBUL • 1727"
+  },
+  {
+   "title": "ETKİ",
+   "sub": "FRANSA'DAN",
+   "move": "pull",
+   "tag": "İSTANBUL • 1720'LER"
+  },
+  {
+   "title": "TÜRK MARŞI",
+   "sub": "MOZART",
+   "move": "rise",
+   "tag": "AVRUPA • 1780'LER"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1720'LER"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Hikâye Reel"
+ ]
+}

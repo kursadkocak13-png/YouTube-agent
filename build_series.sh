@@ -19,6 +19,7 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
   if [ -f "$UPW" ]; then /tmp/sdenv/bin/python $P/upscale.py img img_hd "$UPW" >> img.log 2>&1 || exit 1; SH=img_hd; fi
   if [ ! -f $OUTDIR/$E.mp4 ]; then
     export PYTHONPATH="$EP:$P"; rm -rf frames
+    case $E in H*) [ -f $EP/episode.py ] || { export EPISODE_META=$EP/meta.json; mkdir -p $W/shim; echo "from episode_hikaye import *" > $W/shim/episode.py; export PYTHONPATH="$W/shim:$EP:$P"; } ;; esac
     python3 $P/align_words.py voice.wav voice.json words.json
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
     python3 $P/stills2frames.py plan.json $SH $MODELS/da2s.onnx frames

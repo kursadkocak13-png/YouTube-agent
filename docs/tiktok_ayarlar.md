@@ -19,7 +19,7 @@ tiktokcu Instagram'a da 10. bölümden itibaren YouTube saatiyle koyar.
 
 ## Instagram büyüme (5 Ara)
 - Normal Reels (5 Ara'dan itibaren; Trial Reel Meta izin hatası 2207081): 10. bölümden itibaren her gün akşam turu (20:4x TR).
-- Carousel: haftalık; ilki "Çocuk yaşta tahta çıkan 3 padişah" 8 Ara 18:00 TR (post 652f326a).
+- Carousel: haftalık; ilki "Çocuk yaşta tahta çıkan 3 padişah" 8 Ara 18:00 TR (post 652f326a, 5 görsel, zaten zamanlı; 7 Ara kontrolünde yeniden hazırlanmadı).
 - Yorumlar: IG/TikTok'ta cevap aracı yok; yorumcu haftalık hazır cevap önerir.
 
 ## TikTok takvimi (5 Ara, kullanıcı: "etkileşim saatlerine göre paylaşım sayısını arttır")
@@ -39,6 +39,12 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 | 16 | 7 Ara 16:00 (13:00Z) | 2390b426-9bbd-4262-910f-fcea9ceacdb1 (scheduled) |
 | 17 | 7 Ara 21:30 (18:30Z) | 6aef3ca2-acee-4fcc-bf10-4157cefb12df (scheduled) |
 | 18 | 8 Ara 08:00 (05:00Z) | 2dbc8236-25cd-4cc8-a623-c58c510d0f3d (scheduled) |
+| 19 | 8 Ara 16:00 (13:00Z) | c741253a-5fd2-4290-aeae-daf6fc945b3c (scheduled) |
+| 20 | 8 Ara 21:30 (18:30Z) | eb030bbf-5d0a-4918-b125-db603fcab81a (scheduled) |
+| 21 | 9 Ara 08:00 (05:00Z) | 208c9f77-6df8-4431-a764-d0f1da427709 (scheduled) |
+| 22 | 9 Ara 16:00 (13:00Z) | 3b3a96a4-62ad-4bd3-bc00-49e6b2f16ead (scheduled) |
+| 23 | 9 Ara 21:30 (18:30Z) | 7786597e-6145-4800-bd77-86224bbd5a6b (scheduled) |
+| 24 | 10 Ara 08:00 (05:00Z) | 7aa0a61f-3e25-4481-87ed-e5e942714471 (scheduled) |
 
 ## Instagram normal Reel (kanuni)
 - 10. bölüm Kanuni (normal Reel, trialParams yok): 5 Ara 2026, permalink https://www.instagram.com/reel/Dgk3E5EAZDZ/ (mediaId 18140142472657718)

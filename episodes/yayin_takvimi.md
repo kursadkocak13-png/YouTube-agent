@@ -21,12 +21,12 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 16 | 16_mehmed4.mp4 | 6 yaşında tahta çıkan padişah: Avcı Mehmed | 8 Ara 21:00 | 2026-12-08T18:00Z | 3 Ara yüklendi, ID P4sH18n_Aro · TT: post 2390b426 7 Ara 16:00 |
 | 17 | 17_suleyman2.mp4 | Neredeyse 40 yıl sarayda kapalı yaşayan padişah: II. Süleyman | 9 Ara 16:00 | 2026-12-09T13:00Z | 3 Ara yüklendi, ID pI87RdVfN9k · TT: post 6aef3ca2 7 Ara 21:30 |
 | 18 | 18_ahmed2.mp4 | Savaşla geçen 4 yıllık saltanat: II. Ahmed | 9 Ara 21:00 | 2026-12-09T18:00Z | 3 Ara yüklendi, ID umS9F8rI_rI · TT: post 2dbc8236 8 Ara 08:00 |
-| 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc |
-| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 10 Ara 21:00 | 2026-12-10T18:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos |
-| 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | 4 Ara yüklendi, ID iUTBBL4G5KM |
-| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 11 Ara 21:00 | 2026-12-11T18:00Z | 4 Ara yüklendi, ID UvK5J0uLijk |
-| 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | 4 Ara yüklendi, ID 1F2Y5X7Wmbo |
-| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 12 Ara 21:00 | 2026-12-12T18:00Z | 4 Ara yüklendi, ID 437V7EJeZvA |
+| 19 | 19_mustafa2.mp4 | Osmanlı'nın ilk büyük toprak kaybını yaşayan padişah: II. Mustafa | 10 Ara 16:00 | 2026-12-10T13:00Z | 3 Ara yüklendi, ID LJ06-dCrlbc · TT: post c741253a 8 Ara 16:00 |
+| 20 | 20_mahmud1.mp4 | Bir isyanın ardından tahta çıkan padişah: I. Mahmud | 10 Ara 21:00 | 2026-12-10T18:00Z | 3 Ara yüklendi, ID Y_xFgvCAMos · TT: post eb030bbf 8 Ara 21:30 |
+| 21 | 21_osman3.mp4 | Padişah ayakkabısına neden demir çivi çaktırdı? III. Osman | 11 Ara 16:00 | 2026-12-11T13:00Z | 4 Ara yüklendi, ID iUTBBL4G5KM · TT: post 208c9f77 9 Ara 08:00 |
+| 22 | 22_mustafa3.mp4 | Çeşme'de donanma nasıl yandı? III. Mustafa | 11 Ara 21:00 | 2026-12-11T18:00Z | 4 Ara yüklendi, ID UvK5J0uLijk · TT: post 3b3a96a4 9 Ara 16:00 |
+| 23 | 23_abdulhamid1.mp4 | Kırım Osmanlı'dan nasıl koptu? I. Abdülhamid | 12 Ara 16:00 | 2026-12-12T13:00Z | 4 Ara yüklendi, ID 1F2Y5X7Wmbo · TT: post 7786597e 9 Ara 21:30 |
+| 24 | 24_selim3.mp4 | Yeniçeriler III. Selim'i neden tahttan indirdi? | 12 Ara 21:00 | 2026-12-12T18:00Z | 4 Ara yüklendi, ID 437V7EJeZvA · TT: post 7aa0a61f 10 Ara 08:00 |
 | 25 | 25_mustafa4.mp4 | Selim'i öldürten padişah neden 14 ayda düştü? IV. Mustafa | 13 Ara 16:00 | 2026-12-13T13:00Z | 4 Ara yüklendi, ID t1E-002tPV4 |
 | 26 | 26_mahmud2.mp4 | Yeniçeri Ocağı nasıl kaldırıldı? II. Mahmud | 13 Ara 21:00 | 2026-12-13T18:00Z | 4 Ara yüklendi, ID i3w8GCqvhV0 |
 | 27 | 27_abdulmecid.mp4 | Gülhane'de okunan ferman neyi değiştirdi? Abdülmecid | 14 Ara 16:00 | 2026-12-14T13:00Z | 4 Ara yüklendi, ID m4EH7-_hNQk |

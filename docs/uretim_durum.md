@@ -90,3 +90,4 @@
 - 7 Ara 2026: L06_topkapi yüklendi, videoId gCEeKhs5D3o, publishAt 8 Oca 17:00Z (vidIQ postId 132953a3-63c8-42a8-963b-0f4c05940a02).
 - 7 Ara 2026: 54_sokullu yüklendi, videoId r2UQrvmao9o, publishAt 27 Ara 18:00Z (postId 001d97b7-83cd-4e88-944f-619710d038e7).
 - 7 Ara 2026: 55_viyana1529 yüklendi, videoId RMGIwYrzyBk, publishAt 28 Ara 13:00Z (postId 90444d60-8789-46de-8136-04eb3808ff38).
+- 7 Ara 2026 (~14:5xZ): YouTube günlük limit doldu (uploadLimitExceeded). Bu turda yüklenen: L04 gxblk2aWWvE, L05 ld4fgVA78Bo, L06 gCEeKhs5D3o, 54 r2UQrvmao9o, 55 RMGIwYrzyBk. 56 vidIQ kuyruğunda (postId 7d35dd22-2298-492a-b1e2-019ddce4c8df, waitingUntil 8 Ara 11:01Z). Sıra: 57 ve sonrası onaylı, L07/88/89 onaylı ama kuyrukta değil; 8 Ara turunda 56'dan devam.

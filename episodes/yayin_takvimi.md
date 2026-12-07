@@ -58,7 +58,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | vidIQ kuyruğunda, postId a17a5516-6e78-4ec3-90cb-bd0edfe2c3d4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
 | 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | 7 Ara yüklendi, ID r2UQrvmao9o |
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | 7 Ara yüklendi, ID RMGIwYrzyBk |
-| 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | hazırlanıyor |
+| 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | 7 Ara vidIQ kuyruğunda, postId 7d35dd22-2298-492a-b1e2-019ddce4c8df, publishAt 28 Ara 18:00Z, uploadLimitExceeded (7 Ara); waitingUntil 8 Ara 11:01Z; videoId yok |
 | 57 | 57_malta.mp4 | Malta Kuşatması neden başarısız oldu? | 29 Ara 16:00 | 2026-12-29T13:00Z | hazırlanıyor |
 | 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | hazırlanıyor |
 | 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | hazırlanıyor |

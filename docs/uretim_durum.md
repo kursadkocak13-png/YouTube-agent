@@ -85,3 +85,4 @@
 - L07 QA 2. tur: GEÇTİ (s13 Starhemberg = Avusturyalı savunucu, Batılı kıyafet doğru; genel müdür kararı). indir/ kopyalandı. Hatırlatma: 7 Ara 16:15 TR (sohbette) — L07, 88, 89 onay bekliyor.
 - ONAY (kullanıcı, 7 Ara ~16:20 TR): L07_viyana1683, 88_sirkeci, 89_viyana1683_1.
 - QA: 87 (2. tur) ve 91 GEÇTİ → indir/+tt. 90 s4–s5 istem düzeltildi, yeniden render bekliyor.
+- 7 Ara 2026 14:5xZ: L04_mohac yüklendi, videoId gxblk2aWWvE, publishAt 25 Ara 17:00Z (kota açıktı; L03 de tamamlandı: Ck2ELZrZS4c).

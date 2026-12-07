@@ -52,10 +52,10 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 47 | 47_mohac1.mp4 | Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1 | 24 Ara 16:00 | 2026-12-24T13:00Z | 6 Ara yüklendi, ID bO9pngVNXo8 (publishAt istekte verildi) |
 | 48 | 48_hurrem.mp4 | Hürrem Sultan Kanuni'nin gözdesi nasıl oldu? | 24 Ara 21:00 | 2026-12-24T18:00Z | 6 Ara yüklendi, ID ziPudD5BJCk (publishAt istekte verildi) |
 | 49 | 49_mohac2.mp4 | Mohaç'tan sonra Macaristan'a ne oldu? Part 2 | 25 Ara 16:00 | 2026-12-25T13:00Z | 6 Ara yüklendi, ID h6DzIHjnhhU (publishAt istekte verildi) |
-| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
-| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
-| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
-| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | 6 Ara vidIQ kuyruğunda, YouTube günlük limit (06 Ara 17:26Z'de yüklenecek), publishAt istekte verildi |
+| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | vidIQ kuyruğunda, postId cc3d1bb9-88c8-42c2-912b-fe4b3e5939e2, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
+| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | vidIQ kuyruğunda, postId 4079d500-203d-4c2a-bc0f-8c0511c4f9f4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
+| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | vidIQ kuyruğunda, postId b248af72-7c23-423f-a9be-42f291821cdb, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
+| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | vidIQ kuyruğunda, postId a17a5516-6e78-4ec3-90cb-bd0edfe2c3d4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
 | 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | hazırlanıyor |
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | hazırlanıyor |
 | 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | hazırlanıyor |

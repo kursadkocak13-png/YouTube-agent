@@ -1,0 +1,130 @@
+{
+ "title": "Fransız kont Osmanlı'da paşa nasıl oldu?",
+ "mood": "dramatic",
+ "scenes": [
+  {
+   "title": "FRANSIZ KONT",
+   "sub": "OSMANLI PAŞASI",
+   "move": "push",
+   "tag": "İSTANBUL • 1730"
+  },
+  {
+   "title": "BONNEVAL",
+   "sub": "SOYLU DOĞUM",
+   "move": "panR",
+   "tag": "FRANSA • 1675"
+  },
+  {
+   "title": "ORDUYA",
+   "sub": "KATILDI",
+   "move": "rise",
+   "tag": "FRANSA • 1690'LAR"
+  },
+  {
+   "title": "KAVGA",
+   "sub": "AYRILIK",
+   "move": "pull",
+   "tag": "FRANSA • 1700'LER"
+  },
+  {
+   "title": "PRENS EUGEN",
+   "sub": "YANINDA",
+   "move": "panL",
+   "tag": "AVUSTURYA • 1700'LER"
+  },
+  {
+   "title": "OSMANLIYA",
+   "sub": "KARŞI",
+   "move": "push",
+   "tag": "BALKANLAR • 1710'LAR"
+  },
+  {
+   "title": "SERT MİZAÇ",
+   "sub": "BAŞA BELA",
+   "move": "panR",
+   "tag": "VİYANA • 1720'LER"
+  },
+  {
+   "title": "MAHKÛMİYET",
+   "sub": "KARAR",
+   "move": "rise",
+   "tag": "VİYANA • 1720'LER"
+  },
+  {
+   "title": "SIĞINMA",
+   "sub": "OSMANLI SINIRI",
+   "move": "pull",
+   "tag": "BOSNA • 1729"
+  },
+  {
+   "title": "İSTANBUL",
+   "sub": "1730",
+   "move": "panL",
+   "tag": "İSTANBUL • 1730"
+  },
+  {
+   "title": "AHMED",
+   "sub": "YENİ ADI",
+   "move": "push",
+   "tag": "İSTANBUL • 1730"
+  },
+  {
+   "title": "HUMBARACI",
+   "sub": "OCAĞI",
+   "move": "panR",
+   "tag": "İSTANBUL • 1730'LAR"
+  },
+  {
+   "title": "YENİ USUL",
+   "sub": "EĞİTİM",
+   "move": "rise",
+   "tag": "İSTANBUL • 1730'LAR"
+  },
+  {
+   "title": "ESKİ DOST",
+   "sub": "DÜŞMAN",
+   "move": "pull",
+   "tag": "AVUSTURYA CEPHESİ • 1737"
+  },
+  {
+   "title": "SÜRGÜN",
+   "sub": "KASTAMONU",
+   "move": "panL",
+   "tag": "KASTAMONU • 1730'LAR"
+  },
+  {
+   "title": "ÖLÜMÜ",
+   "sub": "1747",
+   "move": "push",
+   "tag": "İSTANBUL • 1747"
+  },
+  {
+   "title": "MEZARI",
+   "sub": "GALATA",
+   "move": "panR",
+   "tag": "GALATA • 1747"
+  },
+  {
+   "title": "CASANOVA",
+   "sub": "ANILARDA",
+   "move": "rise",
+   "tag": "İSTANBUL • 1744"
+  },
+  {
+   "title": "İKİ YÜZ",
+   "sub": "ASKER VE HUYSUZ",
+   "move": "pull",
+   "tag": "İSTANBUL • 1740'LAR"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1740'LAR"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Hikâye Reel"
+ ]
+}

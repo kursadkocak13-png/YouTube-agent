@@ -1,0 +1,124 @@
+{
+ "title": "Yirmi yıl Osmanlı'da esir kalan genç nasıl kurtuldu?",
+ "mood": "dramatic",
+ "scenes": [
+  {
+   "title": "ESİR KİTAP",
+   "sub": "YAZDI",
+   "move": "push",
+   "tag": "ROMA • 1481"
+  },
+  {
+   "title": "GEORGIUS",
+   "sub": "TRANSİLVANYA",
+   "move": "panR",
+   "tag": "TRANSİLVANYA • 1420'LER"
+  },
+  {
+   "title": "AKIN",
+   "sub": "1438",
+   "move": "rise",
+   "tag": "TRANSİLVANYA • 1438"
+  },
+  {
+   "title": "ESİRLER",
+   "sub": "YOLDA",
+   "move": "pull",
+   "tag": "TRANSİLVANYA • 1438"
+  },
+  {
+   "title": "GENÇ ESİR",
+   "sub": "GEORGIUS",
+   "move": "panL",
+   "tag": "TRANSİLVANYA • 1438"
+  },
+  {
+   "title": "PAZAR",
+   "sub": "EL DEĞİŞTİRDİ",
+   "move": "push",
+   "tag": "OSMANLI • 1440'LAR"
+  },
+  {
+   "title": "AĞIR İŞ",
+   "sub": "TÜRKÇE",
+   "move": "panR",
+   "tag": "ANADOLU • 1440'LAR"
+  },
+  {
+   "title": "KAÇIŞ",
+   "sub": "DENEMELERİ",
+   "move": "rise",
+   "tag": "ANADOLU • 1440'LAR"
+  },
+  {
+   "title": "YAKALANDI",
+   "sub": "CEZA",
+   "move": "pull",
+   "tag": "ANADOLU • 1450'LER"
+  },
+  {
+   "title": "YİRMİ YIL",
+   "sub": "ESARET",
+   "move": "panL",
+   "tag": "ANADOLU • 1450'LER"
+  },
+  {
+   "title": "SON KAÇIŞ",
+   "sub": "AVRUPA",
+   "move": "push",
+   "tag": "AKDENİZ • 1450'LER"
+  },
+  {
+   "title": "ROMA",
+   "sub": "RAHİP OLDU",
+   "move": "panR",
+   "tag": "ROMA • 1450'LER"
+  },
+  {
+   "title": "KİTABI",
+   "sub": "LATİNCE",
+   "move": "rise",
+   "tag": "ROMA • 1480"
+  },
+  {
+   "title": "BASKI",
+   "sub": "1481",
+   "move": "pull",
+   "tag": "ROMA • 1481"
+  },
+  {
+   "title": "İKİ YÖNLÜ",
+   "sub": "GÖZLEM",
+   "move": "panL",
+   "tag": "ROMA • 1480'LER"
+  },
+  {
+   "title": "KAYNAK",
+   "sub": "AVRUPA'DA",
+   "move": "push",
+   "tag": "AVRUPA • 1400'LER SONU"
+  },
+  {
+   "title": "LUTHER",
+   "sub": "YENİDEN BASKI",
+   "move": "panR",
+   "tag": "ALMANYA • 1530"
+  },
+  {
+   "title": "TEK KAYNAK",
+   "sub": "KENDİ SÖZÜ",
+   "move": "rise",
+   "tag": "ROMA • 1480'LER"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ROMA • 1480'LER"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Hikâye Reel"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "title": "Derviş kılığında Semerkant'a giden Macar kimdi?",
+ "mood": "dramatic",
+ "scenes": [
+  {
+   "title": "DERVİŞ KILIĞI",
+   "sub": "SEMERKANT",
+   "move": "push",
+   "tag": "SEMERKANT • 1863"
+  },
+  {
+   "title": "VÁMBÉRY",
+   "sub": "YOKSUL DOĞUM",
+   "move": "panR",
+   "tag": "MACARİSTAN • 1832"
+  },
+  {
+   "title": "TOPAL",
+   "sub": "ÇOCUK",
+   "move": "rise",
+   "tag": "MACARİSTAN • 1830'LAR"
+  },
+  {
+   "title": "DİL AŞKI",
+   "sub": "ÖZEL DERS",
+   "move": "pull",
+   "tag": "MACARİSTAN • 1840'LAR"
+  },
+  {
+   "title": "İSTANBUL",
+   "sub": "1857",
+   "move": "panL",
+   "tag": "İSTANBUL • 1857"
+  },
+  {
+   "title": "TÜRKÇE",
+   "sub": "ÖĞRENDİ",
+   "move": "push",
+   "tag": "İSTANBUL • 1850'LER"
+  },
+  {
+   "title": "HAYAL",
+   "sub": "ORTA ASYA",
+   "move": "panR",
+   "tag": "İSTANBUL • 1850'LER"
+  },
+  {
+   "title": "İRAN",
+   "sub": "1861",
+   "move": "rise",
+   "tag": "İRAN • 1861"
+  },
+  {
+   "title": "KAFİLE",
+   "sub": "DERVİŞLERLE",
+   "move": "pull",
+   "tag": "TAHRAN • 1863"
+  },
+  {
+   "title": "REŞİD EFENDİ",
+   "sub": "YENİ KİMLİK",
+   "move": "panL",
+   "tag": "ORTA ASYA • 1863"
+  },
+  {
+   "title": "ÇÖL",
+   "sub": "KORKU",
+   "move": "push",
+   "tag": "KARAKUM • 1863"
+  },
+  {
+   "title": "HİVE",
+   "sub": "VARIŞ",
+   "move": "panR",
+   "tag": "HİVE • 1863"
+  },
+  {
+   "title": "BUHARA",
+   "sub": "SEMERKANT",
+   "move": "rise",
+   "tag": "BUHARA • 1863"
+  },
+  {
+   "title": "GİZLİ NOTLAR",
+   "sub": "DEFTER",
+   "move": "pull",
+   "tag": "SEMERKANT • 1863"
+  },
+  {
+   "title": "DÖNÜŞ",
+   "sub": "1864",
+   "move": "panL",
+   "tag": "AVRUPA • 1864"
+  },
+  {
+   "title": "KİTABI",
+   "sub": "LONDRA",
+   "move": "push",
+   "tag": "LONDRA • 1864"
+  },
+  {
+   "title": "PROFESÖR",
+   "sub": "BUDAPEŞTE",
+   "move": "panR",
+   "tag": "BUDAPEŞTE • 1865"
+  },
+  {
+   "title": "İKİ TARAFLI",
+   "sub": "DANIŞMAN",
+   "move": "rise",
+   "tag": "İSTANBUL • 1880'LER"
+  },
+  {
+   "title": "GERÇEK",
+   "sub": "VE ABARTI",
+   "move": "pull",
+   "tag": "BUDAPEŞTE • 1900'LER"
+  },
+  {
+   "title": "DRACULA",
+   "sub": "BAĞLANTISI",
+   "move": "panL",
+   "tag": "LONDRA • 1890"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "LONDRA • 1890"
+  }
+ ],
+ "end": [
+  "TAKİP ET",
+  "Hikâye Reel"
+ ]
+}

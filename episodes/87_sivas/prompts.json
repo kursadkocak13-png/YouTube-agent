@@ -1,1 +1,32 @@
-[{"name": "s0", "seed": 131, "prompt": "old stone school doorway with a tall arched window and a slender minaret above it, early autumn, 1919, classical oil painting"}, {"name": "s1", "seed": 168, "prompt": "dusty road with horse-drawn carts and riders in fezzes and long coats seen from behind heading toward a town, early autumn, 1919, classical oil painting"}, {"name": "s2", "seed": 205, "prompt": "telegraph office with a wooden desk and a Morse key, rolled paper on a table, daylight through a window, 1919, classical oil painting"}, {"name": "s3", "seed": 242, "prompt": "assembly hall of a stone school with rows of delegates in fezzes and papakhas seen from behind, daylight, 1919, classical oil painting"}, {"name": "s4", "seed": 279, "prompt": "two paper banners linked by a rope above a wooden table with documents in a school hall, daylight, 1919, classical oil painting"}, {"name": "s5", "seed": 316, "prompt": "Anatolian plain at sunrise with a dusty road, soft golden light, classical oil painting"}]
+[
+ {
+  "name": "s0",
+  "seed": 131,
+  "prompt": "close-up of carved Seljuk stone muqarnas and geometric star patterns on an old portal, warm autumn light, 1919, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 168,
+  "prompt": "dusty road with horse-drawn carts and riders in fezzes and long coats seen from behind heading toward a town, early autumn, 1919, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 205,
+  "prompt": "close-up of a plain wooden school desk with handwritten papers, an inkwell and a red fez, whitewashed wall behind, autumn daylight, 1919, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 242,
+  "prompt": "assembly hall of a stone school with rows of delegates in fezzes and papakhas seen from behind, daylight, 1919, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 279,
+  "prompt": "two paper banners linked by a rope above a wooden table with documents in a school hall, daylight, 1919, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 316,
+  "prompt": "Anatolian plain at sunrise with a dusty road, soft golden light, classical oil painting"
+ }
+]

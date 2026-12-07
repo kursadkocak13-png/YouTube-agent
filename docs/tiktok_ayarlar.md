@@ -71,3 +71,17 @@ Not: 27 ve 28 için 8 Ara 11:00/14:00 slotu EKLENMEDİ: Hikâye günlerinde plat
 | 17 | 10 Ara 13:00 | e0af8ba0-07c6-4749-87d4-29d3b1587d56 (scheduled) |
 | 18 | 10 Ara 16:00 | d682221c-e1c0-4af5-a462-06cfc26c0d23 (scheduled) |
 Akşam IG otomatik görevi (20:47) bu bölümleri (13–18) ATLASIN; 8–10 Ara'da stok Reel atmasın.
+
+## Eski formattan yeni formata geçen TikTok (7 Ara 17:xx UTC, saatler aynı)
+Yeni taslak tam ayarla zamanlandı, eski gönderi replaceScheduled ile taslağa çevrildi (zamanlı değil). Eski id'ler: 6aef3ca2, 2dbc8236, c741253a, 208c9f77, 3b3a96a4, 7aa0a61f (vidIQ'da taslak kaldı, yayınlamayın).
+| Bölüm | Slot (TR) | Yeni post |
+|---|---|---|
+| 17 | 7 Ara 21:30 | f5133edd-5f11-4f9c-8602-8462fef5e098 |
+| 18 | 8 Ara 08:00 | 5f0eaa3a-cbc3-4828-a13f-8e00051abb93 |
+| 19 | 8 Ara 16:00 | ea8412fc-c48f-46cb-a2fe-a11b7e050c34 |
+| 20 | 8 Ara 17:30 | eb030bbf-5d0a-4918-b125-db603fcab81a |
+| 21 | 9 Ara 08:00 | 2e8ba73c-790b-4754-9652-dac82be2bb3c |
+| 22 | 9 Ara 16:00 | f25983b1-8cfe-4858-b415-4a10c4568eef |
+| 23 | 9 Ara 17:30 | 7786597e-6145-4800-bd77-86224bbd5a6b |
+| 24 | 10 Ara 08:00 | 2254cb49-3992-4e0f-9035-5c8583d5bbb3 |
+Doğrulama: social_post_list 7–11 Ara (TIKTOK 10, IG 7 scheduled) ile eşleşti. 27–28 hâlâ eklenmedi (8 Ara sınırı).

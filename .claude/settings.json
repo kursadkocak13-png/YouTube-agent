@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__vidIQ__vidiq_social_post_draft_create",
+      "mcp__vidIQ__vidiq_social_post_draft_update",
+      "mcp__vidIQ__vidiq_social_post_draft_get",
+      "mcp__vidIQ__vidiq_social_post_publish",
+      "mcp__vidIQ__vidiq_social_post_status",
+      "mcp__vidIQ__vidiq_social_post_list",
+      "mcp__vidIQ__vidiq_social_account_list",
+      "mcp__vidIQ__vidiq_instagram_publish_reel",
+      "mcp__vidIQ__vidiq_job_poll",
+      "mcp__vidIQ__vidiq_balance",
+      "mcp__vidIQ__vidiq_tiktok_my_account_analytics",
+      "mcp__vidIQ__vidiq_tiktok_my_post_analytics",
+      "mcp__vidIQ__vidiq_tiktok_comment_list",
+      "mcp__vidIQ__vidiq_instagram_my_account_analytics",
+      "mcp__vidIQ__vidiq_instagram_my_post_analytics",
+      "mcp__vidIQ__vidiq_instagram_comment_list",
+      "mcp__vidIQ__vidiq_instagram_tiktok_outlier_search",
+      "mcp__vidIQ__vidiq_video_comments",
+      "mcp__vidIQ__vidiq_reply_to_comment",
+      "mcp__vidIQ__vidiq_channel_analytics",
+      "mcp__vidIQ__vidiq_user_videos",
+      "mcp__vidIQ__vidiq_ig_profile",
+      "mcp__vidIQ__vidiq_ig_profile_reels"
+    ]
+  }
+}

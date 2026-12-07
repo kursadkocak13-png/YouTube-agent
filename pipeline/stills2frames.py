@@ -12,7 +12,21 @@ def depth(im):
     return np.asarray(Image.fromarray((d*255).astype(np.uint8)).resize(im.size,Image.BICUBIC).filter(ImageFilter.GaussianBlur(4)),np.float32)/255
 import map_anim, fx
 D={}
+# Hikâye Reel: clips.json (çalışma klasöründe) {"sN": "klip.mp4"} varsa o sahne gerçek animasyon klibinden alınır
+CLIPS=json.load(open('clips.json')) if os.path.exists('clips.json') else {}
+CF={}
+def _load_clip(path):
+    import subprocess
+    w,h=[int(v) for v in subprocess.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',path],capture_output=True,text=True).stdout.strip().split(',')[:2]]
+    raw=subprocess.run(['ffmpeg','-v','error','-i',path,'-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout
+    return np.frombuffer(raw,np.uint8).reshape(-1,h,w,3)
+for k,v in CLIPS.items(): CF[k]=_load_clip(v)
+def clip_frame(name,t,dur):
+    fr=CF[name]; n=len(fr); i=min(n-1,max(0,int(t*min(1.0,(n/24.0)/max(dur,1e-3))*24)))   # sahne uzunsa klip yavaşlatılır
+    im=Image.fromarray(fr[i]); w,h=im.size; s=max(OW/w,OH/h); im=im.resize((int(w*s+0.5),int(h*s+0.5)),Image.LANCZOS)
+    L=(im.width-OW)//2; T=(im.height-OH)//2; return np.asarray(im.crop((L,T,L+OW,T+OH)),np.float32)
 for p in P:
+    if p['set'] in CF: continue
     if p['set']=='map':
         pf=[f"{SHOTS}/{n}.png" for n in ("parch","map") if os.path.exists(f"{SHOTS}/{n}.png")]
         if pf: bg=np.asarray(Image.open(pf[0]).convert('RGB').resize((720,1280),Image.LANCZOS),np.uint8)
@@ -32,6 +46,7 @@ ease=lambda t: t*t*(3-2*t)
 MOVES={"push":(1.04,1.16,0,0),"pull":(1.18,1.05,0,0),"panL":(1.12,1.14,0.04,-0.04),"panR":(1.12,1.14,-0.04,0.04),"rise":(1.10,1.16,0,0)}
 rng=np.random.default_rng(1); DUST=rng.random((70,4))
 def shot_frame(p,t):
+    if p['set'] in CF: return clip_frame(p['set'],t,p['end']-p['start'])
     if p['set']=='map':
         m=np.asarray(map_anim.render_route(t,p['end']-p['start'],D['map'][0],p['route']) if p.get('route') else (map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0]))
         return np.asarray(Image.fromarray(m.astype(np.uint8)).resize((OW,OH),Image.LANCZOS),np.float32) if SC!=1 else m

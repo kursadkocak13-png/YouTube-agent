@@ -1,1 +1,32 @@
-[{"name": "s0", "seed": 170, "prompt": "viziers in tall turbans seen from behind sitting on low cushions around an empty cushion in a tiled chamber, 1656, classical oil painting"}, {"name": "s1", "seed": 207, "prompt": "elderly Ottoman statesman with a long white beard and a large white turban seen from behind walking toward a young sultan seated on a cushioned throne, 1656, classical oil painting"}, {"name": "s2", "seed": 244, "prompt": "elderly pasha in a large white turban seen from behind standing before a seated young sultan in a domed chamber, formal audience, 1656, classical oil painting"}, {"name": "s3", "seed": 281, "prompt": "Ottoman horsemen in kaftans riding across a dusty courtyard where rebels scatter, dust and smoke, 17th century, classical oil painting"}, {"name": "s4", "seed": 318, "prompt": "carved wooden gilded ornaments and a row of long oars above rippling water, afternoon sun, 1657, classical oil painting"}, {"name": "s5", "seed": 355, "prompt": "old wooden desk with a sealed decree, an inkwell and a seal, daylight from a window, 17th century, classical oil painting"}]
+[
+  {
+    "name": "s0",
+    "seed": 170,
+    "prompt": "viziers in tall turbans seen from behind sitting on low cushions around an empty cushion in a tiled chamber, 1656, classical oil painting"
+  },
+  {
+    "name": "s1",
+    "seed": 207,
+    "prompt": "elderly Ottoman statesman with a long white beard and a large white turban seen from behind walking toward a young sultan seated on a cushioned throne, 1656, classical oil painting"
+  },
+  {
+    "name": "s2",
+    "seed": 244,
+    "prompt": "elderly pasha in a large white turban seen from behind standing before a seated young sultan in a domed chamber, formal audience, 1656, classical oil painting"
+  },
+  {
+    "name": "s3",
+    "seed": 281,
+    "prompt": "Ottoman horsemen in kaftans riding across a dusty courtyard where rebels scatter, dust and smoke, 17th century, classical oil painting"
+  },
+  {
+    "name": "s4",
+    "seed": 318,
+    "prompt": "top-down close-up of an aged parchment map of a narrow strait with small hand-drawn ships in brown ink, a broken red wax seal and a brass compass beside it, 1657, classical oil painting"
+  },
+  {
+    "name": "s5",
+    "seed": 355,
+    "prompt": "close-up of a sealed Ottoman decree with gold tughra calligraphy resting on a carved wooden rahle book stand on a red carpet, a brass inkwell and reed pen beside it, 17th century, classical oil painting"
+  }
+]

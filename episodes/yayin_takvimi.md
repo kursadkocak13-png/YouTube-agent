@@ -113,6 +113,6 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
 | L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 7 Ara vidIQ kuyruğunda, postId 2ab5195b-1591-471e-9b2f-2300bab983a6, private + publishAt 17:00Z istekte verildi, uploadLimitExceeded; videoId yok |
 | L4 | L04_mohac.mp4 | Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu? | 25 Ara 20:00 | 2026-12-25T17:00Z | 7 Ara yüklendi, ID gxblk2aWWvE |
-| L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | hazırlanıyor |
+| L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | hazırlanıyor |
 | L7 | L07_viyana1683.mp4 | İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu? | 15 Oca 20:00 | 2027-01-15T17:00Z | hazırlanıyor |

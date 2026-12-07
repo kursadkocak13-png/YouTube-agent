@@ -86,3 +86,4 @@
 - ONAY (kullanıcı, 7 Ara ~16:20 TR): L07_viyana1683, 88_sirkeci, 89_viyana1683_1.
 - QA: 87 (2. tur) ve 91 GEÇTİ → indir/+tt. 90 s4–s5 istem düzeltildi, yeniden render bekliyor.
 - 7 Ara 2026 14:5xZ: L04_mohac yüklendi, videoId gxblk2aWWvE, publishAt 25 Ara 17:00Z (kota açıktı; L03 de tamamlandı: Ck2ELZrZS4c).
+- 7 Ara 2026: L05_preveze yüklendi, videoId ld4fgVA78Bo, publishAt 1 Oca 17:00Z (vidIQ postId 69e28aa9-02a2-4213-8bed-f2d30a3ff525).

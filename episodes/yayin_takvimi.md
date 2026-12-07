@@ -56,7 +56,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | vidIQ kuyruğunda, postId 4079d500-203d-4c2a-bc0f-8c0511c4f9f4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
 | 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | vidIQ kuyruğunda, postId b248af72-7c23-423f-a9be-42f291821cdb, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
 | 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | vidIQ kuyruğunda, postId a17a5516-6e78-4ec3-90cb-bd0edfe2c3d4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
-| 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | hazırlanıyor |
+| 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | 7 Ara yüklendi, ID r2UQrvmao9o |
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | hazırlanıyor |
 | 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | hazırlanıyor |
 | 57 | 57_malta.mp4 | Malta Kuşatması neden başarısız oldu? | 29 Ara 16:00 | 2026-12-29T13:00Z | hazırlanıyor |

@@ -86,8 +86,8 @@ def render_route(t,d,bg,route):
     cx0,cy0=(x0+x1)/2,(y0+y1)/2
     pts=[(W/2+(x*1-cx0)*sc,H/2-(y-cy0)*sc) for x,y in zip(xs,ys)]
     seg=[math.dist(pts[i],pts[i+1]) for i in range(len(pts)-1)]; tot=sum(seg) or 1
-    g=ease((t-0.4)/(d*0.8))*tot
-    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgba(0.55,0.05,0.05,0.92); c.set_line_width(6); c.set_dash([1,16])
+    g=ease((t-0.1)/(d*0.55))*tot
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgba(0.55,0.05,0.05,0.92); c.set_line_width(9); c.set_dash([1,20])
     run=0; head=pts[0]
     c.move_to(*pts[0])
     for i,s in enumerate(seg):

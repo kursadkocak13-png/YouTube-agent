@@ -23,3 +23,5 @@ Instagram (normal Reels — 5 Ara: Trial Reel izni Meta'da reddedildi, kullanıc
 - Caption kancası: ilk satır gizem/soru ("…gerçek miydi?", "…neden?"), sonra 1 satır özet, soru + "Yorumlara yaz 👇", 4–5 hashtag. Part 2 en az 24 saat sonra, açıklamada Part 1'i an.
 - Dönen IN_PROGRESS/inprogress için containerId/mcpJobId ile devam et; hata olursa tekrar deneme, raporla.
 Carousel (haftalık, pazartesi): pipeline/carousel.py ile 5 kare (kapak, 3 padişah, kapanış), konu = son haftanın bölümlerinden ortak tema; bilgiler sadece episodes/*/metin.txt'ten. vidiq_upload_image (PUT mcp.vidiq.com) → draft_create INSTAGRAM images → publish, salı 18:00 TR.
+
+Yeni format (7 Ara kararı, TikTok + IG): ≤30 sn; ilk 3 sn ekranda şok kanca (docs/tt_hooks.json); kırpma words.json ile CTA'yı atar (sessizlik araması yok). Caption: 1. satır kanca, 2. satır "📍 YER • YIL", 3. satır hashtag (3–5), son satır iki seçenekli soru + "Yorumlara yaz." Hikâye Reel slotu 21:00 TR: 8–11 Ara'da o saate stok koyma, 3 saat uzağa yerleştir, platform başına günde 2–3. Zamanlanan her IG gönderisini docs/tiktok_ayarlar.md'ye yaz ki akşam IG görevi atlasın. 11 Ara'ya stok koyma.

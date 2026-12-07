@@ -50,3 +50,22 @@ Not: 33–46 seslendirmesinde "yarın saat dörtte/akşam dokuzda" geçiyor (You
 - 10. bölüm Kanuni (normal Reel, trialParams yok): 5 Ara 2026, permalink https://www.instagram.com/reel/Dgk3E5EAZDZ/ (mediaId 18140142472657718)
 - 11. bölüm Selim II (normal Reel): 6 Ara 2026 akşam turu, https://www.instagram.com/reel/Dgni89MJj2-/ (mediaId 18135603724766773)
 - 12. bölüm III. Murad (normal Reel): 6 Ara 2026 akşam turu, https://www.instagram.com/reel/Dgni9rLSnaI/ (mediaId 17929671807205305)
+
+## Yeni format (7 Ara kararı): TikTok + IG, ≤30 sn, ilk 3 sn şok kanca, caption: kanca / 📍 YER • YIL / hashtag / iki seçenekli soru
+Kanca kaynağı: docs/tt_hooks.json. Videolar: indir/tt/<ep>.mp4 (pipeline/tiktok_hook.py, words.json ile CTA atılır).
+| TikTok bölüm | Slot (TR) | Post |
+|---|---|---|
+| 25 | 10 Ara 12:00 (09:00Z) | d47deedf-0436-4558-a233-ded74a2a85a3 (scheduled) |
+| 26 | 10 Ara 16:00 (13:00Z) | 0e910abb-09a1-482b-b118-f9687e1f096f (scheduled) |
+Not: 20 (8 Ara 21:30) ve 23 (9 Ara 21:30) eski formatta, 21:00 Hikâye Reel penceresine yakın; kullanıcı kararı bekleniyor.
+
+## Instagram stok (8–10 Ara, yeni format, 21:00 Hikâye Reel penceresi dışı)
+| IG bölüm | Slot (TR) | Post |
+|---|---|---|
+| 13 | 8 Ara 13:00 | 0f2e55b9-7d6d-4d5c-9b28-981366e53135 (scheduled) |
+| 14 | 8 Ara 16:00 | 44e5e6d6-9c41-4db0-92ce-4dc169937225 (scheduled) |
+| 15 | 9 Ara 13:00 | 860cd8c9-ee0a-4fd3-82cc-cc8bc2d73239 (scheduled) |
+| 16 | 9 Ara 16:00 | 73e6c2d9-526f-4903-86cd-911b47de9c8f (scheduled) |
+| 17 | 10 Ara 13:00 | e0af8ba0-07c6-4749-87d4-29d3b1587d56 (scheduled) |
+| 18 | 10 Ara 16:00 | d682221c-e1c0-4af5-a462-06cfc26c0d23 (scheduled) |
+Akşam IG otomatik görevi (20:47) bu bölümleri (13–18) ATLASIN; 8–10 Ara'da stok Reel atmasın.

@@ -83,3 +83,4 @@
 - 7 Ara 12:32Z kontrol: 88, 89 QA geçti (indir/ + tt). 87 s1–s3 düzeltildi, yeniden render bekliyor. L07 5 sahne düzeltildi, yeniden render sürüyor.
 - Hatırlatma: 7 Ara 2026 15:32 TR (push) — 88, 89 onay bekliyor.
 - L07 QA 2. tur: GEÇTİ (s13 Starhemberg = Avusturyalı savunucu, Batılı kıyafet doğru; genel müdür kararı). indir/ kopyalandı. Hatırlatma: 7 Ara 16:15 TR (sohbette) — L07, 88, 89 onay bekliyor.
+- ONAY (kullanıcı, 7 Ara ~16:20 TR): L07_viyana1683, 88_sirkeci, 89_viyana1683_1.

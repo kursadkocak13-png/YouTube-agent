@@ -18,4 +18,4 @@ Ana ajan işi dağıtır, kendisi üretmez; ajanlardan ≤6 satır rapor alır, 
 - kapakci (sonnet): uzun video kapağı (yerel üretim + vidIQ puan) · yorumcu (haiku): yorumlar, günlük
 - tiktokcu (haiku): TikTok/Reels kopyası · gelir (sonnet): büyüme+gelir, haftalık · tasarruf (haiku): maliyet, haftalık
 Rutin (zamanlanmış görevler bu oturuma gelir, uygulama kapalıyken de çalışır): günlük 10:2x TR yorum+durum; pazartesi büyüme+tasarruf+haftanın uzun videosunu üretime al; çarşamba kapak.
-Token tasarrufu: rutin işte tek ajan, gereksiz okuma yok, haftalık vidIQ bütçesi 100 kredi.
+Token tasarrufu: rutin işte tek ajan, gereksiz okuma yok, haftalık vidIQ bütçesi 100 kredi. Hız: uzun süren iş yok; QA en fazla 1 tur (pilotlarda), ajan raporu ≤6 satır, tek render kuyruğu. Sabah raporunda tasarruf ajanı 1 satır token/kredi uyarısı verir.

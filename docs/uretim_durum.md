@@ -97,3 +97,5 @@
 - GÜNCELLEME (kullanıcı, 7 Ara): Hikâye Reel denemesi 8 Ara'da başlar, 11 Ara akşamı biter. H01 8 Ara, H02 9 Ara, H03 10 Ara, H04 11 Ara — 21:00 TR TikTok+IG. Stok o günlerde günde 2–3, 21:00'dan uzak saatlerde.
 - 8 Ara 00:33Z: H01 v2, H03, H04 hazır (indir/). 90/92/93/94 render kuyruğunda.
 - 8 Ara 01:30Z: 90/92/93/94 hazır, QA geçti (93'te Eugen miğferi küçük kusur). indir/ + indir/tt/. Üretim görevi kapatıldı.
+- 8 Ara: Yeni format (45 sn, kanca + KRONİK AYAR intro + vidIQ 2D klip). H05 Vámbéry hazır; taslak a21fe10f (TT+IG 16:00Z) onay bekliyor.
+  H06 Bonneval studio_d040e075 plan_c1ff60d0 | H07 Georgius studio_0099afae plan_585e1028 | H08 Mehmed studio_cbe51b35 plan_76e67233 — önizleme 24 kr, kalan 216 kr onay bekliyor.

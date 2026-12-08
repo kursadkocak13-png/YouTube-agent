@@ -1,0 +1,117 @@
+{
+ "title": "",
+ "hook_title": "Osmanlı paşası olan Fransız kont",
+ "mood": "epic",
+ "end": [
+  "TAKİP ET",
+  "Kronik Ayar"
+ ],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "İSTANBUL • 1730",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "FRANSA • 1675",
+   "pfx": [],
+   "card": {
+    "name": "BONNEVAL",
+    "sub": "Humbaracı Ahmed Paşa",
+    "year": "1730"
+   },
+   "anim": "sway"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "FRANSA • 1700'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "AVUSTURYA • 1716",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "VİYANA • 1720'LER",
+   "pfx": [
+    "embers"
+   ],
+   "flicker": true
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "VİYANA • 1725",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1730",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "İSTANBUL • 1730",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1731",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "İSTANBUL • 1730'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "GALATA • 1747",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1740'LAR",
+   "pfx": []
+  }
+ ],
+ "clipmap": {
+  "s0": 1,
+  "s2": 2,
+  "s3": 3,
+  "s5": 4,
+  "s6": 5,
+  "s7": 6,
+  "s8": 7,
+  "s9": 8,
+  "s10": 9,
+  "s11": 10
+ }
+}

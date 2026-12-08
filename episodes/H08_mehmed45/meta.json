@@ -1,0 +1,117 @@
+{
+ "title": "",
+ "hook_title": "Paris'i Türk modasına boğan elçi",
+ "mood": "epic",
+ "end": [
+  "TAKİP ET",
+  "Kronik Ayar"
+ ],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "PARİS • 1721",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1720",
+   "pfx": [],
+   "card": {
+    "name": "MEHMED ÇELEBİ",
+    "sub": "Paris'i büyüleyen elçi",
+    "year": "1720"
+   },
+   "anim": "sway"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "İSTANBUL • 1720",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "AKDENİZ • 1720",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "PARİS • 1721",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "PARİS • 1721",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "VERSAILLES • 1721",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "PARİS • 1721",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "PARİS • 1720'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "İSTANBUL • 1721",
+   "pfx": [
+    "embers"
+   ],
+   "flicker": true
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "İSTANBUL • 1727",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "PARİS • 1721",
+   "pfx": []
+  }
+ ],
+ "clipmap": {
+  "s0": 1,
+  "s2": 2,
+  "s3": 3,
+  "s4": 4,
+  "s5": 5,
+  "s6": 6,
+  "s7": 7,
+  "s8": 8,
+  "s10": 9,
+  "s11": 10
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "title": "",
+ "hook_title": "Yirmi yıl esir kalan genç",
+ "mood": "epic",
+ "end": [
+  "TAKİP ET",
+  "Kronik Ayar"
+ ],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "TRANSİLVANYA • 1438",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "TRANSİLVANYA • 1438",
+   "pfx": [],
+   "card": {
+    "name": "GEORGIUS",
+    "sub": "Yirmi yıl esir kalan genç",
+    "year": "1438"
+   },
+   "anim": "sway"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "TRANSİLVANYA • 1438",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "TRANSİLVANYA • 1438",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "EDİRNE • 1438",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ANADOLU • 1440'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ANADOLU • 1440'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ANADOLU • 1440'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "ANADOLU • 1450'LER",
+   "pfx": [
+    "embers"
+   ],
+   "flicker": true
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ROMA • 1450'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ROMA • 1481",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ROMA • 1480'LER",
+   "pfx": []
+  }
+ ],
+ "clipmap": {
+  "s0": 1,
+  "s2": 2,
+  "s3": 3,
+  "s4": 4,
+  "s5": 5,
+  "s6": 6,
+  "s7": 7,
+  "s9": 8,
+  "s10": 9,
+  "s11": 10
+ }
+}

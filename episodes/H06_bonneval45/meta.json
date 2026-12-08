@@ -6,7 +6,7 @@
   "TAKİP ET",
   "Kronik Ayar"
  ],
- "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "img_style": ", flat 2D vector illustration, clean shapes, muted warm palette, subtle paper texture, no text",
  "scenes": [
   {
    "title": "",
@@ -25,8 +25,7 @@
     "name": "BONNEVAL",
     "sub": "Humbaracı Ahmed Paşa",
     "year": "1730"
-   },
-   "anim": "sway"
+   }
   },
   {
    "title": "",
@@ -101,17 +100,5 @@
    "tag": "İSTANBUL • 1740'LAR",
    "pfx": []
   }
- ],
- "clipmap": {
-  "s0": 1,
-  "s2": 2,
-  "s3": 3,
-  "s5": 4,
-  "s6": 5,
-  "s7": 6,
-  "s8": 7,
-  "s9": 8,
-  "s10": 9,
-  "s11": 10
- }
+ ]
 }

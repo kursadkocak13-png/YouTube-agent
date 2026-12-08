@@ -61,26 +61,9 @@
   {
    "title": "",
    "sub": "",
-   "move": "rise",
-   "tag": "İSTANBUL • 1863",
-   "anim": "breathe",
-   "pfx": []
-  },
-  {
-   "title": "",
-   "sub": "",
    "move": "panR",
-   "tag": "TAHRAN • 1863",
+   "tag": "İSTANBUL • 1863",
    "anim": "walk",
-   "pfx": [
-    "sand"
-   ]
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "push",
-   "tag": "KARAKUM ÇÖLÜ • 1863",
    "pfx": [
     "sand"
    ]
@@ -110,16 +93,6 @@
    "tag": "HİVE • 1863",
    "anim": "breathe",
    "pfx": []
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "push",
-   "tag": "HİVE • 1863",
-   "pfx": [
-    "embers"
-   ],
-   "flicker": true
   },
   {
    "title": "",

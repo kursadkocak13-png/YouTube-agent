@@ -7,7 +7,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from anim_lib import PAL, ease, lerp, text, rgb
 CLIP, TITLE, HV, MUS, MAIN, OUT_ = sys.argv[1:7]
 OW, OH, FPS, S = 1080, 1920, 30, 1.5          # anim_lib 720x1280 koordinatları → 1.5 ölçek
-TH, TI = 2.5, 2.0
+V2 = os.environ.get('KALIP', 'v2') == 'v2'     # v2 (9 Ara tutma raporu): intro kartı yok, logo kancada; outro ana videonun son 2 sn'sine bindirilir
+TH, TI = (2.0, 0.0) if V2 else (2.5, 2.0)
 tmp = tempfile.mkdtemp(dir=os.path.dirname(os.path.abspath(OUT_))); fr = f"{tmp}/f"; os.makedirs(fr)
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', CLIP, '-vf', f'scale={OW}:{OH}:force_original_aspect_ratio=increase,crop={OW}:{OH},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
 CF = np.frombuffer(raw, np.uint8).reshape(-1, OH, OW, 3)
@@ -35,6 +36,7 @@ for k in range(int(TH * FPS)):                 # 1) KANCA
     for j, l in enumerate(lines):
         a = ease((t - 0.15 - j * 0.35) / 0.25); sz = FIT[j] * (1 + 0.25 * (1 - a))
         text(ctx, l, 360, 470 + j * 95, sz, PAL['gold'] if j == 1 else PAL['cream'], serif=True, alpha=a, stroke=9)
+    if V2: text(ctx, 'KRONİK AYAR', 360, 120, 22, PAL['gold'], alpha=ease(t / 0.3), stroke=3, track=6)
     if t > TH - 0.25: rgb(ctx, (1, 0.95, 0.85), ease((t - TH + 0.25) / 0.25) * 0.9); ctx.paint()
     save(sfc, i); i += 1
 for k in range(int(TI * FPS)):                 # 2) INTRO
@@ -55,7 +57,7 @@ for k in range(int(TI * FPS)):                 # 2) INTRO
 NH = i                                          # kanca+intro kare sayısı
 OUT = os.environ.get('OUTRO', '1') == '1'; OV = os.environ.get('OUTRO_VOICE', '/home/user/animasyon/ses/outro_abone.wav')
 TO = (max(3.0, sf.info(OV).duration + 0.65) if os.path.exists(OV) else 3.0) if OUT else 0
-if OUT:
+if OUT and not V2:
     fo = f"{tmp}/o"; os.makedirs(fo)
     for k in range(int(TO * FPS)):                 # 4) OUTRO — intro ile aynı dil
         t = k / FPS; sfc = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(sfc); ctx.scale(S, S)
@@ -89,10 +91,23 @@ def boom():
     n = int(1.2 * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * (55 * np.exp(-t * 6) + 35) * t) * np.exp(-t * 4)
 if os.path.exists(MUS): add(0, load(MUS)[:N], 0.30)
 if HV != '-' and os.path.exists(HV): add(0.15, load(HV), 1.0)
-add(0.0, swish(), 0.6); add(TH - 0.3, swish(0.5), 0.8); add(TH + 0.1, boom(), 0.9)
+add(0.0, swish(), 0.6); add(TH - 0.3, swish(0.5), 0.8); add(TH - 0.1 if V2 else TH + 0.1, boom(), 0.9)
 L = L / max(np.abs(L).max(), 1e-6) * 0.85; sf.write(f"{tmp}/a.wav", L.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', f'{fr}/f%05d.png', '-i', f'{tmp}/a.wav', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-shortest', f'{tmp}/head.mp4'], check=True)
-if OUT:
+if OUT and V2:                                   # outro bindirme: son 2 sn alt bant "ABONE OL • DEVAMI YARIN" (ses yok, döngüyü bozmaz)
+    bs = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(bs); ctx.scale(S, S)
+    g = cairo.LinearGradient(0, 125, 0, 285); g.add_color_stop_rgba(0, 0.02, 0.06, 0.08, 0); g.add_color_stop_rgba(0.25, 0.02, 0.06, 0.08, 0.8); g.add_color_stop_rgba(0.75, 0.02, 0.06, 0.08, 0.8); g.add_color_stop_rgba(1, 0.02, 0.06, 0.08, 0)
+    ctx.set_source(g); ctx.rectangle(0, 125, 720, 160); ctx.fill()
+    ctx.rectangle(190, 168, 340, 2); rgb(ctx, PAL['gold'], 0.9); ctx.fill()
+    text(ctx, os.environ.get('OUTRO_TXT', 'ABONE OL'), 360, 210, 44, PAL['gold'], serif=True, stroke=4, track=6)
+    text(ctx, os.environ.get('OUTRO_SUB', 'DEVAMI YARIN'), 360, 246, 20, PAL['cream'], track=4)
+    b = np.ndarray((OH, OW, 4), np.uint8, bs.get_data()); Image.fromarray(b[..., [2, 1, 0, 3]], 'RGBA').save(f"{tmp}/band.png")
+    MD = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', MAIN], capture_output=True, text=True).stdout)
+    st = max(0, MD - 2.0)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{tmp}/head.mp4', '-i', MAIN, '-loop', '1', '-t', f'{MD:.3f}', '-i', f'{tmp}/band.png', '-filter_complex',
+                f'[1:v]scale={OW}:{OH},fps=30,setsar=1[m0];[2:v]format=rgba,fade=t=in:st={st:.2f}:d=0.35:alpha=1[bd];[m0][bd]overlay=0:0:shortest=1[m];[0:v]setsar=1[h];[1:a]aresample=48000,aformat=channel_layouts=stereo[ma];[h][0:a][m][ma]concat=n=2:v=1:a=1[v][a]',
+                '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '16', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', OUT_], check=True)
+elif OUT:
     NO = int(TO * SR); LO = np.zeros((NO, 2))
     def addo(t0, x, g):
         s0 = int(t0 * SR); n = min(len(x), NO - s0)

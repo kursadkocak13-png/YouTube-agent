@@ -1,14 +1,14 @@
 # hook_intro.py <clip.mp4> <başlık> <hook_ses.wav|-> <music.wav> <ana.mp4> <çıktı.mp4>
 # Videonun başına: (1) 2.5 sn kanca — hareketli klip üstünde büyük başlık, (2) 2 sn "KRONİK AYAR" introsu,
-# (3) ana video. Ses efektleri prosedürel (telifsiz).
+# (3) ana video, (4) OUTRO=1 ise 2.5 sn "ABONE OL" kartı (intro gibi; OUTRO_VOICE ses). Ses efektleri prosedürel (telifsiz).
 import sys, os, subprocess, tempfile, numpy as np, cairo, soundfile as sf
 from PIL import Image
 sys.path.insert(0, os.path.dirname(__file__))
 from anim_lib import PAL, ease, lerp, text, rgb
-CLIP, TITLE, HV, MUS, MAIN, OUT = sys.argv[1:7]
+CLIP, TITLE, HV, MUS, MAIN, OUT_ = sys.argv[1:7]
 OW, OH, FPS, S = 1080, 1920, 30, 1.5          # anim_lib 720x1280 koordinatları → 1.5 ölçek
 TH, TI = 2.5, 2.0
-tmp = tempfile.mkdtemp(dir=os.path.dirname(OUT)); fr = f"{tmp}/f"; os.makedirs(fr)
+tmp = tempfile.mkdtemp(dir=os.path.dirname(os.path.abspath(OUT_))); fr = f"{tmp}/f"; os.makedirs(fr)
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', CLIP, '-vf', f'scale={OW}:{OH}:force_original_aspect_ratio=increase,crop={OW}:{OH},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
 CF = np.frombuffer(raw, np.uint8).reshape(-1, OH, OW, 3)
 def surf_from(arr):
@@ -52,6 +52,26 @@ for k in range(int(TI * FPS)):                 # 2) INTRO
     ctx.set_source(lg); ctx.rectangle(0, 540, 720, 260); ctx.fill()
     if t > TI - 0.2: rgb(ctx, (0, 0, 0), ease((t - TI + 0.2) / 0.2)); ctx.paint()
     save(sfc, i); i += 1
+NH = i                                          # kanca+intro kare sayısı
+OUT = os.environ.get('OUTRO', '1') == '1'; TO = 2.5 if OUT else 0
+if OUT:
+    fo = f"{tmp}/o"; os.makedirs(fo)
+    for k in range(int(TO * FPS)):                 # 4) OUTRO — intro ile aynı dil
+        t = k / FPS; sfc = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(sfc); ctx.scale(S, S)
+        g = cairo.RadialGradient(360, 600, 50, 360, 640, 800); g.add_color_stop_rgb(0, 0.10, 0.22, 0.25); g.add_color_stop_rgb(1, 0.02, 0.04, 0.06); ctx.set_source(g); ctx.paint()
+        rgb(ctx, (0, 0, 0), max(0, 1 - t / 0.25)); ctx.paint()
+        a = ease((t - 0.1) / 0.4); trk = lerp(16, 6, ease((t - 0.1) / 0.8)); w = lerp(0, 520, ease((t - 0.2) / 0.5))
+        for y in (560, 720):
+            ctx.rectangle(360 - w / 2, y, w, 3); rgb(ctx, PAL['gold'], 0.9 * a); ctx.fill()
+        text(ctx, 'KRONİK AYAR', 360, 520, 20, PAL['cream'], alpha=a, track=6)
+        pz = 1 + 0.06 * max(0, __import__('math').sin(max(0, t - 0.9) * 6)) * (t > 0.9)
+        text(ctx, os.environ.get('OUTRO_TXT', 'ABONE OL'), 360, 660, 60 * pz, PAL['gold'], serif=True, alpha=a, stroke=4, track=trk)
+        text(ctx, os.environ.get('OUTRO_SUB', 'DEVAMI İÇİN TAKİPTE KAL'), 360, 775, 24, PAL['cream'], alpha=ease((t - 0.5) / 0.4), track=4)
+        x = lerp(-200, 920, ease((t - 0.6) / 0.7)); lg = cairo.LinearGradient(x - 120, 0, x + 120, 0)
+        lg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0); lg.add_color_stop_rgba(0.5, 1, 0.95, 0.8, 0.45); lg.add_color_stop_rgba(1, 1, 0.95, 0.8, 0)
+        ctx.set_source(lg); ctx.rectangle(0, 540, 720, 260); ctx.fill()
+        if t > TO - 0.25: rgb(ctx, (0, 0, 0), ease((t - TO + 0.25) / 0.25)); ctx.paint()
+        b = np.ndarray((OH, OW, 4), np.uint8, sfc.get_data()); Image.fromarray(b[..., [2, 1, 0]]).save(f"{fo}/f{k:05d}.png", compress_level=1)
 # ses: kanca sesi + müzik + swish/boom
 SR = 48000; N = int((TH + TI) * SR); L = np.zeros((N, 2)); rng = np.random.default_rng(3)
 def add(t0, x, g):
@@ -71,7 +91,24 @@ if HV != '-' and os.path.exists(HV): add(0.15, load(HV), 1.0)
 add(0.0, swish(), 0.6); add(TH - 0.3, swish(0.5), 0.8); add(TH + 0.1, boom(), 0.9)
 L = L / max(np.abs(L).max(), 1e-6) * 0.85; sf.write(f"{tmp}/a.wav", L.astype(np.float32), SR)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', f'{fr}/f%05d.png', '-i', f'{tmp}/a.wav', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-shortest', f'{tmp}/head.mp4'], check=True)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{tmp}/head.mp4', '-i', MAIN, '-filter_complex',
+if OUT:
+    NO = int(TO * SR); LO = np.zeros((NO, 2))
+    def addo(t0, x, g):
+        s0 = int(t0 * SR); n = min(len(x), NO - s0)
+        if n > 0: LO[s0:s0 + n] += (x[:n] if x.ndim == 2 else x[:n, None]) * g
+    if os.path.exists(MUS):
+        m = load(MUS); m = m[-NO:] if len(m) >= NO else m; addo(0, m * np.linspace(1, 0, len(m))[:, None], 0.35)
+    OV = os.environ.get('OUTRO_VOICE', '/home/user/animasyon/ses/outro_abone.wav')
+    if OV and os.path.exists(OV): addo(0.35, load(OV), 1.0)
+    addo(0.0, swish(0.4), 0.5); addo(0.9, boom()[:int(0.8 * SR)], 0.5)
+    LO = LO / max(np.abs(LO).max(), 1e-6) * 0.8; sf.write(f"{tmp}/o.wav", LO.astype(np.float32), SR)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', f'{fo}/f%05d.png', '-i', f'{tmp}/o.wav', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-shortest', f'{tmp}/tail.mp4'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{tmp}/head.mp4', '-i', MAIN, '-i', f'{tmp}/tail.mp4', '-filter_complex',
+                f'[1:v]scale={OW}:{OH},fps=30,setsar=1[m];[0:v]setsar=1[h];[2:v]setsar=1[t];[1:a]aresample=48000,aformat=channel_layouts=stereo[ma];[h][0:a][m][ma][t][2:a]concat=n=3:v=1:a=1[v][a]',
+                '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '16', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', OUT_], check=True)
+else:
+  subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{tmp}/head.mp4', '-i', MAIN, '-filter_complex',
                 f'[1:v]scale={OW}:{OH},fps=30,setsar=1[m];[0:v]setsar=1[h];[1:a]aresample=48000,aformat=channel_layouts=stereo[ma];[h][0:a][m][ma]concat=n=2:v=1:a=1[v][a]',
-                '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '16', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', OUT], check=True)
-print("hook_intro ok", OUT)
+                '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '16', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', OUT_], check=True)
+import shutil; shutil.rmtree(tmp, ignore_errors=True)
+print("hook_intro ok", OUT_)

@@ -6,7 +6,7 @@
   "TAKİP ET",
   "Kronik Ayar"
  ],
- "img_style": ", flat 2D vector illustration, clean shapes, muted warm palette, subtle paper texture, no text",
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
  "scenes": [
   {
    "title": "",
@@ -25,7 +25,8 @@
     "name": "GEORGIUS",
     "sub": "Yirmi yıl esir kalan genç",
     "year": "1438"
-   }
+   },
+   "anim": "sway"
   },
   {
    "title": "",
@@ -100,5 +101,17 @@
    "tag": "ROMA • 1480'LER",
    "pfx": []
   }
- ]
+ ],
+ "clipmap": {
+  "s0": 1,
+  "s2": 2,
+  "s3": 3,
+  "s4": 4,
+  "s5": 5,
+  "s6": 6,
+  "s7": 7,
+  "s9": 8,
+  "s10": 9,
+  "s11": 10
+ }
 }

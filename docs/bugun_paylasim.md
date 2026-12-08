@@ -1,5 +1,5 @@
 # 8 Ara 2026 — yeni format videoların TikTok + IG paylaşımı (kullanıcı: "bugün yaptığın videoları bugün paylaş, sonra eski sıraya devam")
-Eski sıra (TikTok 08:00/16:00/21:30, IG akşam turu) dokunulmadan devam eder. H06–H08 eski çizimli tarza çevrildi (kanca+intro ile).
+Eski sıra (TikTok 08:00/16:00/21:30, IG akşam turu) dokunulmadan devam eder. H06–H08 animasyonlu bitirilir; sonrakiler eski tarz + kanca/intro.
 | Video | Slot TR (Z) | Post |
 |---|---|---|
 | H05 Vámbéry | 19:00 (16:00Z) | a21fe10f (scheduled) |

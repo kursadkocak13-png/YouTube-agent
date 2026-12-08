@@ -30,6 +30,6 @@ Her sahne istemine ortak ek: `flat 2D vector illustration, clean shapes, muted w
 Gerekçe: üçü de tek kişi, belgeli (kendi kitabı/anıları), az bilinen, her biri kimlik veya mekân değiştiriyor; kaynak sınırları metinde "anlatılır" ile açık.
 
 ## 8 Ara kararı (kullanıcı)
-- Animasyonlu (vidIQ klip) tarz bırakıldı; eski çizimli tarz kalır.
+- H05–H08 animasyonlu (vidIQ klip) bitirilir; sonraki videolar eski çizimli tarzda.
 - Her videonun başına: kanca başlığı (2,5 sn, meta.json hook_title) + KRONİK AYAR introsu (2 sn) — pipeline/hook_intro.py. Her yerde (TikTok, IG, ileride YouTube).
 - Öncelik TikTok + Instagram. YouTube kuyruğundaki hazır videolar bitene kadar yeni YouTube planlaması yok.

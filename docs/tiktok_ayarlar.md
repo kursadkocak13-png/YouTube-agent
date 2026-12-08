@@ -100,3 +100,9 @@ TikTok kuyruğu (TR saati 08:00 / 21:30):
 - 12 Ara: III. Selim / IV. Mustafa
 - 13 Ara: II. Mahmud / II. Mustafa
 Instagram değişmedi.
+
+## 8 Ara — Instagram: Mehmed Çelebi yeniden + 1 slot kaydırma (kullanıcı IG'den sildi)
+IG kuyruğu (TR 13:00 / 16:00):
+- 9 Ara: Mehmed Çelebi Paris (fa355f4d) / Deli İbrahim
+- 10 Ara: Osman Ağa / IV. Mehmed
+- 11 Ara: II. Süleyman / II. Ahmed

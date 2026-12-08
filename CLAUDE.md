@@ -7,6 +7,7 @@ Kanal: @kronikayar (YouTube hesap/platformAccountId: UCClPA4B3Nmdd2EK_NhDAG9g). 
 - Görseller döneme ve yaşa uygun; emin değilsen arkadan görünüm. Modern tekne, lamba, bina, kilise kulesi yok.
 - Yayın saatleri: 16:00 ve 21:00 TR (13:00Z, 18:00Z) — abone etkinliği analizi (sabah 0, zirve 21:00–01:00). Cuma uzun video 20:00 TR. Takvim: episodes/yayin_takvimi.md (tek doğru kaynak).
 - Yüklemek için kullanıcının açık onayı gerekir.
+- VİDEO KALIBI (8 Ara, kesin kural, her video): 1) ilk 2–3 sn kanca sorusu (büyük yazı + ses, meta.json hook_title, soru biçiminde), 2) KRONİK AYAR introsu, 3) video (eski çizimli tarz, yerel/ücretsiz). pipeline/hook_intro.py ile. Ücretli üretim (vidIQ klip vb.) yok.
 - Kanalda olan konular tekrar yapılmaz: Osman Gazi, Fatih, Genç Osman, III. Ahmed.
 - Bölüm klasörü: episodes/<NN_ad>/ → metin.txt (seslendirme), meta.json (title, mood, scenes), prompts.json (görsel istemleri).
 - Bitmiş videolar: /home/user/animasyon/<ep>.mp4, kullanıcıya gönderilecek kopya: indir/<ep>.mp4.

@@ -5,6 +5,7 @@ Kanal: @kronikayar (YouTube hesap/platformAccountId: UCClPA4B3Nmdd2EK_NhDAG9g). 
 - Telifli müzik yok; mevcut Hicaz müzik kalsın. Ses ve sırları commit etme.
 - Başlık, açıklama, bitiş kartında bölüm numarası YOK ("2/32" gibi). İki parçalı konular "Part 1 / Part 2".
 - Görseller döneme ve yaşa uygun; emin değilsen arkadan görünüm. Modern tekne, lamba, bina, kilise kulesi yok.
+- HD KURAL (8 Ara, kullanıcı): Her platforma (YouTube/TikTok/IG) yalnızca orijinal 1080x1920 (uzun: 1920x1080) 30fps, CRF≤16 final dosya yüklenir; yeniden sıkıştırma, küçültme, önizleme kopyası yüklemek YOK. Yüklemeden önce ffprobe ile çözünürlük kontrol.
 - Yayın saatleri: 16:00 ve 21:00 TR (13:00Z, 18:00Z) — abone etkinliği analizi (sabah 0, zirve 21:00–01:00). Cuma uzun video 20:00 TR. Takvim: episodes/yayin_takvimi.md (tek doğru kaynak).
 - Yüklemek için kullanıcının açık onayı gerekir.
 - VİDEO KALIBI (8 Ara, kesin kural, her video): 1) ilk 2–3 sn kanca sorusu (büyük yazı + ses, meta.json hook_title, soru biçiminde), 2) KRONİK AYAR introsu, 3) video (eski çizimli tarz, yerel/ücretsiz), 4) ayrı "ABONE OL / DEVAMI YARIN" outro kartı (intro gibi, 3 sn, sesli: "Devamı yarın. Kaçırmamak için abone ol."). Videonun kendi metninde/altyazısında "devamı/abone ol/takip et" yok. pipeline/hook_intro.py ile. Ücretli üretim (vidIQ klip vb.) yok. İstisna (8 Ara, kullanıcı): TikTok/IG için ara ara animasyonlu hikâye yapılabilir — KARMA yöntem: 12 sahneden 4 vidIQ minimax klip (kanca + 3 çarpıcı an, 96 kredi), gerisi ücretsiz çizim; her seferinde konu + kredi tutarını kullanıcıya söyleyip onay al.

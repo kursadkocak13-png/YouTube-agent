@@ -38,3 +38,6 @@ Sence kültür köprüsü müydü, yoksa gösterişli bir seyyah mı? Yorumlara 
 | 23 I. Abdülhamid | TikTok | 14:30 | 7786597e |
 Araç: scratchpad nocta.sh (CTA'sız altyazı yeniden render + hook_intro). Kanca soruları hq_all.tsv.
 Not: replaceScheduled tek-hedefli postlarda paylaşılan metni siliyor; metni ayrıca geri yaz.
+
+## H09 Osman Ağa (KARMA animasyon, 96 kredi) — 9 Ara
+- TikTok 17:30Z (20:30 TR), IG 17:45Z — post 9bbe5ad3, HD 1080x1920, 44.8 sn (ana kısım x1.15 hızlandırıldı), outro var.

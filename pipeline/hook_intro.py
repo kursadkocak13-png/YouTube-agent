@@ -17,12 +17,23 @@ def surf_from(arr):
 def save(sf_, i):
     b = np.ndarray((OH, OW, 4), np.uint8, sf_.get_data()); Image.fromarray(b[..., [2, 1, 0]]).save(f"{fr}/f{i:05d}.png", compress_level=1)
 words = TITLE.split(); i = 0
+def _split(ws, n=3):                            # karakter sayısına göre dengeli 3 satır
+    if len(ws) < n: return [' '.join(ws)]
+    best = None
+    for a in range(1, len(ws) - 1):
+        for b in range(a + 1, len(ws)):
+            L = [' '.join(ws[:a]), ' '.join(ws[a:b]), ' '.join(ws[b:])]
+            m = max(len(x) for x in L)
+            if best is None or m < best[0]: best = (m, L)
+    return best[1]
+LINES = _split(words)
+FIT = [min(64, 64 * 11.5 / max(len(l), 1)) for l in LINES]   # 64 boyutta ~12 karakter sığar
 for k in range(int(TH * FPS)):                 # 1) KANCA
     t = k / FPS; sfc, keep = surf_from(CF[min(k, len(CF) - 1)]); ctx = cairo.Context(sfc); ctx.scale(S, S)
     rgb(ctx, (0, 0, 0), 0.42 * ease(t / 0.3)); ctx.paint()
-    lines = [' '.join(words[:2]), ' '.join(words[2:3]), ' '.join(words[3:])] if len(words) >= 4 else [TITLE]
+    lines = LINES
     for j, l in enumerate(lines):
-        a = ease((t - 0.15 - j * 0.35) / 0.25); sz = 64 * (1 + 0.25 * (1 - a))
+        a = ease((t - 0.15 - j * 0.35) / 0.25); sz = FIT[j] * (1 + 0.25 * (1 - a))
         text(ctx, l, 360, 470 + j * 95, sz, PAL['gold'] if j == 1 else PAL['cream'], serif=True, alpha=a, stroke=9)
     if t > TH - 0.25: rgb(ctx, (1, 0.95, 0.85), ease((t - TH + 0.25) / 0.25) * 0.9); ctx.paint()
     save(sfc, i); i += 1

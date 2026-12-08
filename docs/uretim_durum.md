@@ -95,3 +95,4 @@
 - KARAR (kullanıcı, 7 Ara ~19:05 TR): Hazır stok TikTok/IG'de PAYLAŞILMAYACAK, depoda bekler (tiktokcu durduruldu, akşam IG görevi kapatıldı). Token tasarrufu: üretim (6 saat) ve çarşamba kapak görevleri kapatıldı, haftalık toplantı kısaltıldı. 11 Ara dahil Hikâye Reel formatı (H01–H03) deneniyor. Sabah raporu her gün 07:41 TR (08:00'de hazır).
 - GÜNCELLEME (kullanıcı, 7 Ara ~19:10 TR): Token tasarrufu kapatmaları geri alındı; 11 Ara'ya kadar her şey devam (TikTok/IG stok paylaşımı 10 Ara'ya kadar). 11 Ara akşamı 20:00 TR hatırlatma (trig_011nsmzpsAGdDuYgueJeZmMa) ile durum değerlendirilecek. Sabah raporu 08:00 kalıyor.
 - GÜNCELLEME (kullanıcı, 7 Ara): Hikâye Reel denemesi 8 Ara'da başlar, 11 Ara akşamı biter. H01 8 Ara, H02 9 Ara, H03 10 Ara, H04 11 Ara — 21:00 TR TikTok+IG. Stok o günlerde günde 2–3, 21:00'dan uzak saatlerde.
+- 8 Ara 00:33Z: H01 v2, H03, H04 hazır (indir/). 90/92/93/94 render kuyruğunda.

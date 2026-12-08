@@ -89,3 +89,4 @@ Doğrulama: social_post_list 7–11 Ara (TIKTOK 10, IG 7 scheduled) ile eşleşt
 ## 8 Ara kararı: TikTok günde 2 (08:00/21:30 TR), IG günde 2 (13:00/16:00 TR)
 Yeni sıra — TikTok: 9 Ara 21 (05:00Z) + H09 (17:30Z); 10 Ara 22 f25983b1 (05:00Z), 23 7786597e (18:30Z); 11 Ara 24 2254cb49 (05:00Z), 25 d47deedf (18:30Z); 12 Ara 26 0e910abb (05:00Z). Sonraki boş slot: 12 Ara 18:30Z.
 IG: 9 Ara 15 860cd8c9 (10:00Z) + H09 (17:45Z); 10 Ara 16 73e6c2d9 (10:00Z), II. Süleyman e0af8ba0 (13:00Z); 11 Ara II. Ahmed d682221c (10:00Z). Sonraki boş slot: 11 Ara 13:00Z.
+- 19 II. Mustafa: TikTok 8 Ara 13:00Z'de eski kalıpla çıktı; kullanıcı kaldıracak. Yeni kalıp (indir/ki/19_mustafa2.mp4) 12 Ara 18:30Z — post 19edd6f1.

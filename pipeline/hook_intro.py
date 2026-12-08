@@ -53,7 +53,8 @@ for k in range(int(TI * FPS)):                 # 2) INTRO
     if t > TI - 0.2: rgb(ctx, (0, 0, 0), ease((t - TI + 0.2) / 0.2)); ctx.paint()
     save(sfc, i); i += 1
 NH = i                                          # kanca+intro kare sayısı
-OUT = os.environ.get('OUTRO', '1') == '1'; TO = 3.0 if OUT else 0
+OUT = os.environ.get('OUTRO', '1') == '1'; OV = os.environ.get('OUTRO_VOICE', '/home/user/animasyon/ses/outro_abone.wav')
+TO = (max(3.0, sf.info(OV).duration + 0.65) if os.path.exists(OV) else 3.0) if OUT else 0
 if OUT:
     fo = f"{tmp}/o"; os.makedirs(fo)
     for k in range(int(TO * FPS)):                 # 4) OUTRO — intro ile aynı dil
@@ -98,7 +99,6 @@ if OUT:
         if n > 0: LO[s0:s0 + n] += (x[:n] if x.ndim == 2 else x[:n, None]) * g
     if os.path.exists(MUS):
         m = load(MUS); m = m[-NO:] if len(m) >= NO else m; addo(0, m * np.linspace(1, 0, len(m))[:, None], 0.35)
-    OV = os.environ.get('OUTRO_VOICE', '/home/user/animasyon/ses/outro_abone.wav')
     if OV and os.path.exists(OV): addo(0.35, load(OV), 1.0)
     addo(0.0, swish(0.4), 0.5); addo(0.9, boom()[:int(0.8 * SR)], 0.5)
     LO = LO / max(np.abs(LO).max(), 1e-6) * 0.8; sf.write(f"{tmp}/o.wav", LO.astype(np.float32), SR)

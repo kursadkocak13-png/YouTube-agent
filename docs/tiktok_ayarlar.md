@@ -85,3 +85,7 @@ Yeni taslak tam ayarla zamanlandı, eski gönderi replaceScheduled ile taslağa 
 | 23 | 9 Ara 17:30 | 7786597e-6145-4800-bd77-86224bbd5a6b |
 | 24 | 10 Ara 08:00 | 2254cb49-3992-4e0f-9035-5c8583d5bbb3 |
 Doğrulama: social_post_list 7–11 Ara (TIKTOK 10, IG 7 scheduled) ile eşleşti. 27–28 hâlâ eklenmedi (8 Ara sınırı).
+
+## 8 Ara kararı: TikTok günde 2 (08:00/21:30 TR), IG günde 2 (13:00/16:00 TR)
+Yeni sıra — TikTok: 9 Ara 21 (05:00Z) + H09 (17:30Z); 10 Ara 22 f25983b1 (05:00Z), 23 7786597e (18:30Z); 11 Ara 24 2254cb49 (05:00Z), 25 d47deedf (18:30Z); 12 Ara 26 0e910abb (05:00Z). Sonraki boş slot: 12 Ara 18:30Z.
+IG: 9 Ara 15 860cd8c9 (10:00Z) + H09 (17:45Z); 10 Ara 16 73e6c2d9 (10:00Z), II. Süleyman e0af8ba0 (13:00Z); 11 Ara II. Ahmed d682221c (10:00Z). Sonraki boş slot: 11 Ara 13:00Z.

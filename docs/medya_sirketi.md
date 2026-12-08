@@ -24,7 +24,7 @@ icerik  uretici  kontrolcu  yukleyici  kapakci  tiktokcu  yorumcu  gelir  tasarr
 | **kontrolcu** | sonnet | Yükleme öncesi denetim: dönem hatası, anakronizm, bölüm numarası, altyazı, bitiş kartı, takvim. Geçenlere TikTok hook sürümü. | Her render partisinden sonra |
 | **yukleyici** | haiku | vidIQ ile YouTube'a private + zamanlı yükleme, takvimi günceller. | **Yalnız kullanıcı onayından sonra** |
 | **kapakci** | sonnet | Uzun video kapağı: yerelde 3 varyant, vidIQ ile puanlama, en iyisini yükleme. | Çarşamba |
-| **tiktokcu** | haiku | TikTok (günde 3: 08:00/16:00/21:30 TR) + Instagram normal Reels (akşam turu). | Günlük |
+| **tiktokcu** | haiku | TikTok (günde 2: 08:00/21:30 TR), IG günde 2 + Instagram normal Reels (akşam turu). | Günlük |
 | **yorumcu** | haiku | YouTube yorumlarını okur, basit olanlara kanal ağzıyla cevap, önemlileri raporlar. | Günlük 10:2x TR |
 | **gelir** | sonnet | YPP eşiğine ilerleme, büyüme/gelir fırsatları, haftalık öneri. Para harcamaz. | Pazartesi |
 | **tasarruf** | haiku | Token ve vidIQ kredi denetimi (haftalık bütçe 100 kredi). | Pazartesi |

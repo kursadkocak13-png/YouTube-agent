@@ -3,7 +3,7 @@ Eski sıra (TikTok 08:00/16:00/21:30, IG akşam turu) dokunulmadan devam eder. H
 | Video | Slot TR (Z) | Post |
 |---|---|---|
 | H05 Vámbéry | 19:00 (16:00Z) | a21fe10f (scheduled) |
-| H06 Bonneval | 13:30 (10:30Z) | bekliyor |
+| H06 Bonneval | TT 13:30 (10:30Z), IG 14:00 (11:00Z) | 043e5442 (scheduled) |
 | H07 Georgius | 14:45 (11:45Z) | bekliyor |
 | H08 Mehmed Çelebi | 20:15 (17:15Z) | bekliyor |
 

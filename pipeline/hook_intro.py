@@ -53,7 +53,7 @@ for k in range(int(TI * FPS)):                 # 2) INTRO
     if t > TI - 0.2: rgb(ctx, (0, 0, 0), ease((t - TI + 0.2) / 0.2)); ctx.paint()
     save(sfc, i); i += 1
 NH = i                                          # kanca+intro kare sayısı
-OUT = os.environ.get('OUTRO', '1') == '1'; TO = 2.5 if OUT else 0
+OUT = os.environ.get('OUTRO', '1') == '1'; TO = 3.0 if OUT else 0
 if OUT:
     fo = f"{tmp}/o"; os.makedirs(fo)
     for k in range(int(TO * FPS)):                 # 4) OUTRO — intro ile aynı dil
@@ -66,7 +66,7 @@ if OUT:
         text(ctx, 'KRONİK AYAR', 360, 520, 20, PAL['cream'], alpha=a, track=6)
         pz = 1 + 0.06 * max(0, __import__('math').sin(max(0, t - 0.9) * 6)) * (t > 0.9)
         text(ctx, os.environ.get('OUTRO_TXT', 'ABONE OL'), 360, 660, 60 * pz, PAL['gold'], serif=True, alpha=a, stroke=4, track=trk)
-        text(ctx, os.environ.get('OUTRO_SUB', 'DEVAMI İÇİN TAKİPTE KAL'), 360, 775, 24, PAL['cream'], alpha=ease((t - 0.5) / 0.4), track=4)
+        text(ctx, os.environ.get('OUTRO_SUB', 'DEVAMI YARIN'), 360, 775, 24, PAL['cream'], alpha=ease((t - 0.5) / 0.4), track=4)
         x = lerp(-200, 920, ease((t - 0.6) / 0.7)); lg = cairo.LinearGradient(x - 120, 0, x + 120, 0)
         lg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0); lg.add_color_stop_rgba(0.5, 1, 0.95, 0.8, 0.45); lg.add_color_stop_rgba(1, 1, 0.95, 0.8, 0)
         ctx.set_source(lg); ctx.rectangle(0, 540, 720, 260); ctx.fill()

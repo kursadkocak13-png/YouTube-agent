@@ -30,11 +30,11 @@ for k in range(int(TI * FPS)):                 # 2) INTRO
     t = k / FPS; sfc = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(sfc); ctx.scale(S, S)
     g = cairo.RadialGradient(360, 600, 50, 360, 640, 800); g.add_color_stop_rgb(0, 0.10, 0.22, 0.25); g.add_color_stop_rgb(1, 0.02, 0.04, 0.06); ctx.set_source(g); ctx.paint()
     rgb(ctx, (1, 0.95, 0.85), max(0, 0.9 - t / 0.2)); ctx.paint()          # beyaz flaştan açılış
-    a = ease((t - 0.1) / 0.45); trk = lerp(30, 9, ease((t - 0.1) / 0.8))
+    a = ease((t - 0.1) / 0.45); trk = lerp(16, 6, ease((t - 0.1) / 0.8))
     w = lerp(0, 520, ease((t - 0.25) / 0.5))
     for y in (560, 720):
         ctx.rectangle(360 - w / 2, y, w, 3); rgb(ctx, PAL['gold'], 0.9 * a); ctx.fill()
-    text(ctx, 'KRONİK AYAR', 360, 660, 76, PAL['gold'], serif=True, alpha=a, stroke=4, track=trk)
+    text(ctx, 'KRONİK AYAR', 360, 660, 56, PAL['gold'], serif=True, alpha=a, stroke=4, track=trk)
     text(ctx, "OSMANLI'NIN ANLATILMAYAN HİKÂYELERİ", 360, 775, 22, PAL['cream'], alpha=ease((t - 0.6) / 0.4), track=4)
     x = lerp(-200, 920, ease((t - 0.7) / 0.7)); lg = cairo.LinearGradient(x - 120, 0, x + 120, 0)
     lg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0); lg.add_color_stop_rgba(0.5, 1, 0.95, 0.8, 0.45); lg.add_color_stop_rgba(1, 1, 0.95, 0.8, 0)

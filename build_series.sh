@@ -14,7 +14,7 @@ for E in "$@"; do
   fi
   python3 -c "
 import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P if not os.path.exists('img/'+p['name']+'.png')],open('missing.json','w'))"
-  if [ "$(cat missing.json)" != "[]" ]; then (cd $P && KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img > $W/img.log 2>&1) || exit 1; fi
+  if [ "$(cat missing.json)" != "[]" ]; then (cd $P && IMG_STYLE="$(python3 -c "import json;print(json.load(open('$EP/meta.json')).get('img_style',', detailed digital oil painting, historical illustration, cinematic, golden hour light, painterly'))")" KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img > $W/img.log 2>&1) || exit 1; fi
   UPW=${UPW:-$MODELS/RealESRGAN_x2plus.pth}; SH=img
   if [ -f "$UPW" ]; then /tmp/sdenv/bin/python $P/upscale.py img img_hd "$UPW" >> img.log 2>&1 || exit 1; SH=img_hd; fi
   if [ ! -f $OUTDIR/$E.mp4 ]; then

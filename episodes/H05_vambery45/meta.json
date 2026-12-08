@@ -1,0 +1,106 @@
+{
+ "title": "Derviş kılığında Semerkant'a giren Macar",
+ "mood": "epic",
+ "end": [
+  "TAKİP ET",
+  "Kronik Ayar"
+ ],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "HİVE • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "MACARİSTAN • 1832",
+   "card": {
+    "name": "VÁMBÉRY",
+    "sub": "Derviş kılığındaki Macar",
+    "year": "1863"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "MACARİSTAN • 1840'LAR"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "MACARİSTAN • 1840'LAR"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1857"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "İSTANBUL • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "TAHRAN • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "KARAKUM ÇÖLÜ • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "KARAKUM ÇÖLÜ • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "HİVE • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "HİVE • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "HİVE • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "KARAKUM ÇÖLÜ • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "SEMERKANT • 1863"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "BUDAPEŞTE • 1864"
+  }
+ ]
+}

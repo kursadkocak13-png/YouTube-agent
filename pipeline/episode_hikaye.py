@@ -34,7 +34,17 @@ def overlay(ctx,p,t,d):
         a=ease(t/0.4)*(1-ease((t-2.7)/0.5)); rgb(ctx,(0,0,0),0.45*a); ctx.paint()
         ls=_wrap(ctx,META['title'],60,620); y=H*0.36-len(ls)*40
         for i,l in enumerate(ls): text(ctx,l,W/2,y+i*80,60,PAL['cream'] if i%2==0 else PAL['gold'],serif=True,alpha=a,stroke=8)
-    tag=sc.get('tag')
+    cd=sc.get('card')
+    if cd:   # isim kartı (intro): büyük altın isim, kırmızı çizgi, italik alt başlık, yıl rozeti
+        a=ease(t/0.35); rgb(ctx,(0.03,0.05,0.07),0.35*a); ctx.paint()
+        y0=lerp(H*0.30,H*0.27,ease(t/0.6))
+        text(ctx,cd['name'],W/2,y0,92,PAL['gold'],serif=True,alpha=a,stroke=8,track=6)
+        w=lerp(0,520,ease((t-0.15)/0.5)); ctx.rectangle(W/2-w/2,y0+40,w,5); rgb(ctx,(0.72,0.12,0.12),a); ctx.fill()
+        text(ctx,cd['sub'],W/2,y0+105,40,PAL['cream'],serif=True,alpha=ease((t-0.3)/0.4),stroke=5)
+        b=ease((t-0.5)/0.3); rrect(ctx,60,H-420,220,96,8); rgb(ctx,(0.93,0.88,0.76),0.95*b); ctx.fill()
+        text(ctx,cd['year'],170,H-362,52,(0.15,0.1,0.07),serif=True,alpha=b)
+        text(ctx,'KRONİK AYAR',W/2,y0-110,30,PAL['cream'],alpha=0.85*a,track=8)
+    tag=None if cd else sc.get('tag')
     if tag: pill(ctx,tag,70,ease((t-0.1)/0.3))
     if last and META.get('end'):
         b=ease((t-d+2.4)/0.5); text(ctx,META['end'][0],W/2,300,58,PAL['cream'],serif=True,alpha=b,stroke=6,track=4)

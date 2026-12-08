@@ -9,7 +9,7 @@ unet=UNet2DConditionModel.from_config(MD+"/base/unet/config.json").to(dt); unet.
 pipe=StableDiffusionXLPipeline.from_pretrained(MD+"/base",unet=unet,torch_dtype=dt,variant="fp16")
 pipe.enable_attention_slicing(); pipe.enable_vae_tiling()
 pipe.scheduler=EulerDiscreteScheduler.from_config(pipe.scheduler.config,timestep_spacing="trailing")
-STYLE=", detailed digital oil painting, historical illustration, cinematic, golden hour light, painterly"
+STYLE=os.environ.get("IMG_STYLE",", detailed digital oil painting, historical illustration, cinematic, golden hour light, painterly")
 NEG=""
 for it in P:
     t=time.time(); g=torch.Generator().manual_seed(it.get("seed",1))

@@ -5,7 +5,7 @@ META=json.load(open(os.environ['EPISODE_META']))
 SC=META['scenes']
 def plan(SEG,total):
     st=[0 if i==0 else SEG[i]['start']-0.15 for i in range(len(SC))]+[total]
-    return [dict(start=st[k],end=st[k+1],set=('map' if sc.get('route') else f"s{k}"),k=k,route=sc.get('route'),move=sc.get('move','push'),mode=None,dust=(k%3==0)) for k,sc in enumerate(SC)]
+    return [dict(start=st[k],end=st[k+1],set=('map' if sc.get('route') else f"s{k}"),k=k,route=sc.get('route'),move=sc.get('move','push'),mode=None,dust=(k%3==0),anim=sc.get('anim'),pfx=sc.get('pfx',[]),flicker=sc.get('flicker',False)) for k,sc in enumerate(SC)]
 NO_CAPTION=set()
 def _wrap(ctx,s,size,maxw):
     ctx.select_font_face("DejaVu Sans",cairo.FONT_SLANT_NORMAL,cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)

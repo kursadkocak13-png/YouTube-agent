@@ -11,7 +11,9 @@
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "HİVE • 1863"
+   "tag": "HİVE • 1863",
+   "anim": "breathe",
+   "pfx": []
   },
   {
    "title": "",
@@ -22,85 +24,132 @@
     "name": "VÁMBÉRY",
     "sub": "Derviş kılığındaki Macar",
     "year": "1863"
-   }
+   },
+   "anim": "sway",
+   "pfx": [
+    "sand"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "panR",
-   "tag": "MACARİSTAN • 1840'LAR"
+   "tag": "MACARİSTAN • 1840'LAR",
+   "anim": "breathe",
+   "pfx": [
+    "embers"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "MACARİSTAN • 1840'LAR"
+   "tag": "MACARİSTAN • 1840'LAR",
+   "pfx": [
+    "embers"
+   ],
+   "flicker": true
   },
   {
    "title": "",
    "sub": "",
    "move": "panL",
-   "tag": "İSTANBUL • 1857"
+   "tag": "İSTANBUL • 1857",
+   "anim": "breathe",
+   "pfx": []
   },
   {
    "title": "",
    "sub": "",
    "move": "rise",
-   "tag": "İSTANBUL • 1863"
+   "tag": "İSTANBUL • 1863",
+   "anim": "breathe",
+   "pfx": []
   },
   {
    "title": "",
    "sub": "",
    "move": "panR",
-   "tag": "TAHRAN • 1863"
+   "tag": "TAHRAN • 1863",
+   "anim": "walk",
+   "pfx": [
+    "sand"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "KARAKUM ÇÖLÜ • 1863"
+   "tag": "KARAKUM ÇÖLÜ • 1863",
+   "pfx": [
+    "sand"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "panL",
-   "tag": "KARAKUM ÇÖLÜ • 1863"
+   "tag": "KARAKUM ÇÖLÜ • 1863",
+   "anim": "walk",
+   "pfx": [
+    "sand"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "HİVE • 1863"
+   "tag": "HİVE • 1863",
+   "anim": "breathe",
+   "pfx": []
   },
   {
    "title": "",
    "sub": "",
    "move": "pull",
-   "tag": "HİVE • 1863"
+   "tag": "HİVE • 1863",
+   "anim": "breathe",
+   "pfx": []
   },
   {
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "HİVE • 1863"
+   "tag": "HİVE • 1863",
+   "pfx": [
+    "embers"
+   ],
+   "flicker": true
   },
   {
    "title": "",
    "sub": "",
    "move": "rise",
-   "tag": "KARAKUM ÇÖLÜ • 1863"
+   "tag": "KARAKUM ÇÖLÜ • 1863",
+   "anim": "breathe",
+   "pfx": [
+    "sparks"
+   ],
+   "flicker": true
   },
   {
    "title": "",
    "sub": "",
    "move": "push",
-   "tag": "SEMERKANT • 1863"
+   "tag": "SEMERKANT • 1863",
+   "pfx": [
+    "birds"
+   ]
   },
   {
    "title": "",
    "sub": "",
    "move": "pull",
-   "tag": "BUDAPEŞTE • 1864"
+   "tag": "BUDAPEŞTE • 1864",
+   "anim": "sway",
+   "pfx": [
+    "birds"
+   ]
   }
  ]
 }

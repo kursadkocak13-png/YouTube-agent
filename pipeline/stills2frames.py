@@ -10,7 +10,8 @@ def depth(im):
     x=np.asarray(im.resize((518,518),Image.BICUBIC),np.float32)/255.0; x=(x-[0.485,0.456,0.406])/[0.229,0.224,0.225]
     d=sess.run(None,{inp:x.transpose(2,0,1)[None].astype(np.float32)})[0][0]; lo,hi=np.percentile(d,[2,98]); d=np.clip((d-lo)/(hi-lo+1e-6),0,1)
     return np.asarray(Image.fromarray((d*255).astype(np.uint8)).resize(im.size,Image.BICUBIC).filter(ImageFilter.GaussianBlur(4)),np.float32)/255
-import map_anim, fx
+import map_anim, fx, cutout
+LY={}
 D={}
 # Hikâye Reel: clips.json (çalışma klasöründe) {"sN": "klip.mp4"} varsa o sahne gerçek animasyon klibinden alınır
 CLIPS=json.load(open('clips.json')) if os.path.exists('clips.json') else {}
@@ -37,6 +38,7 @@ for p in P:
         D['map']=(bg,None); continue
     if p['set'] not in D:
         im=Image.open(f"{SHOTS}/{p['set']}.png").convert("RGB").resize((OW,OH),Image.LANCZOS); D[p['set']]=(np.asarray(im,np.float32),depth(im))
+    if p.get('anim') and p['set'] not in LY: LY[p['set']]=cutout.layers(*D[p['set']])
 def bil(a,x,y):
     h,w=a.shape[:2]; x=np.clip(x,0,w-1.001); y=np.clip(y,0,h-1.001); x0=x.astype(np.int32); y0=y.astype(np.int32)
     fx=(x-x0)[...,None] if a.ndim==3 else x-x0; fy=(y-y0)[...,None] if a.ndim==3 else y-y0
@@ -51,6 +53,7 @@ def shot_frame(p,t):
         m=np.asarray(map_anim.render_route(t,p['end']-p['start'],D['map'][0],p['route']) if p.get('route') else (map_anim.render_cyprus if p.get('map')=='cyprus' else map_anim.render)(t,p['end']-p['start'],D['map'][0]))
         return np.asarray(Image.fromarray(m.astype(np.uint8)).resize((OW,OH),Image.LANCZOS),np.float32) if SC!=1 else m
     img,d=D[p['set']]; dur=p['end']-p['start']; q=ease(min(1,max(0,t/dur)))
+    if p.get('anim'): img=cutout.animate(img,*LY[p['set']],t,dur,p['anim'],SC)
     z0,z1,x0,x1=MOVES[p.get('move','push')]; z=z0+(z1-z0)*q; cx=0.5+x0+(x1-x0)*q; cy=0.5-(0.03*q if p.get('move')=='rise' else 0)
     bx=(cx+nx/z)*OW; by=(cy+ny/z)*OH; dd=bil(d,bx,by)
     par=(q-0.5)*0.018; sx=bx+par*OW*(dd-0.5)*(-1 if x1<x0 else 1) - nx*OW/z*0.05*q*dd; sy=by-ny*OH/z*0.05*q*dd
@@ -59,6 +62,7 @@ def shot_frame(p,t):
     if p.get('fx')=='jet': fr=fx.jet_shot(fr,t,dur,p['cutout'])
     if p.get('fx')=='smoke': fr=fx.rising_smoke(fr,t,p['points'])
     if p.get('flicker'): fr=fr*(1+0.04*np.sin(t*13)*np.sin(t*5.3))
+    if p.get('pfx'): fr=cutout.particles(fr,t,p['pfx'],SC)
     if p.get('dust',True):        # sunlit dust motes drifting in front of the lens
         for i,(a,b,s,o) in enumerate(DUST):
             x=((a+t*0.012*(0.5+s))%1)*OW; y=((b-t*0.02*(0.3+s)+0.03*np.sin(t+o*6))%1)*OH; r=(1.2+s*2.4)*SC; PS=int(12*SC); hp=PS//2

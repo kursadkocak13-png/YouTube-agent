@@ -1,0 +1,104 @@
+{
+ "title": "",
+ "hook_title": "11 yıl esir kalan Osmanlı askeri nasıl kaçtı?",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "LİPOVA • 1688",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "TEMEŞVAR • 1688",
+   "pfx": [],
+   "card": {
+    "name": "OSMAN AĞA",
+    "sub": "Temeşvarlı esir",
+    "year": "1688"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "LİPOVA • 1688",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "AVUSTURYA • 1688",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "AVUSTURYA • 1690'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "AVUSTURYA • 1690'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "AVUSTURYA • 1690'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "AVUSTURYA • 1690'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "AVRUPA • 1690'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "YOL • 1700 CİVARI",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "İSTANBUL • 1720'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "TEMEŞVAR • 1700'LER",
+   "pfx": []
+  }
+ ],
+ "clipmap": {
+  "s0": 1,
+  "s2": 2,
+  "s8": 3,
+  "s9": 4
+ }
+}

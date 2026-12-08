@@ -52,13 +52,13 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 47 | 47_mohac1.mp4 | Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1 | 24 Ara 16:00 | 2026-12-24T13:00Z | 6 Ara yüklendi, ID bO9pngVNXo8 (publishAt istekte verildi) |
 | 48 | 48_hurrem.mp4 | Hürrem Sultan Kanuni'nin gözdesi nasıl oldu? | 24 Ara 21:00 | 2026-12-24T18:00Z | 6 Ara yüklendi, ID ziPudD5BJCk (publishAt istekte verildi) |
 | 49 | 49_mohac2.mp4 | Mohaç'tan sonra Macaristan'a ne oldu? Part 2 | 25 Ara 16:00 | 2026-12-25T13:00Z | 6 Ara yüklendi, ID h6DzIHjnhhU (publishAt istekte verildi) |
-| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | vidIQ kuyruğunda, postId cc3d1bb9-88c8-42c2-912b-fe4b3e5939e2, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
-| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | vidIQ kuyruğunda, postId 4079d500-203d-4c2a-bc0f-8c0511c4f9f4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
-| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | vidIQ kuyruğunda, postId b248af72-7c23-423f-a9be-42f291821cdb, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
-| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | vidIQ kuyruğunda, postId a17a5516-6e78-4ec3-90cb-bd0edfe2c3d4, status submitted, uploadLimitExceeded (7 Ara kontrol); videoId yok |
+| 50 | 50_pargali.mp4 | Pargalı İbrahim Paşa neden idam edildi? | 25 Ara 21:00 | 2026-12-25T18:00Z | 8 Ara yüklendi, ID PR3suHQTx1s (vidIQ postId cc3d1bb9, completed) |
+| 51 | 51_belgrad.mp4 | Kanuni Belgrad'ı nasıl aldı? | 26 Ara 16:00 | 2026-12-26T13:00Z | 8 Ara yüklendi, ID FqlEI_Vm9i4 (vidIQ postId 4079d500, completed) |
+| 52 | 52_mostar.mp4 | Mostar Köprüsü neden yıkıldı ve yeniden yapıldı? | 26 Ara 21:00 | 2026-12-26T18:00Z | 8 Ara yüklendi, ID XHtP9ePB5mk (vidIQ postId b248af72, completed) |
+| 53 | 53_rodos.mp4 | Rodos Şövalyeleri Kanuni'ye nasıl teslim oldu? | 27 Ara 16:00 | 2026-12-27T13:00Z | 8 Ara yüklendi, ID qVEXpim-hjw (vidIQ postId a17a5516, completed) |
 | 54 | 54_sokullu.mp4 | Sokullu Mehmed Paşa nasıl öldürüldü? | 27 Ara 21:00 | 2026-12-27T18:00Z | 7 Ara yüklendi, ID r2UQrvmao9o |
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | 7 Ara yüklendi, ID RMGIwYrzyBk |
-| 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | 7 Ara vidIQ kuyruğunda, postId 7d35dd22-2298-492a-b1e2-019ddce4c8df, publishAt 28 Ara 18:00Z, uploadLimitExceeded (7 Ara); waitingUntil 8 Ara 11:01Z; videoId yok |
+| 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | 7 Ara vidIQ kuyruğunda, postId 7d35dd22-2298-492a-b1e2-019ddce4c8df, publishAt 28 Ara 18:00Z, uploadLimitExceeded (7 Ara); 8 Ara 08:31Z kontrol: hâlâ waitingUntil 11:01Z, bekliyor; videoId yok |
 | 57 | 57_malta.mp4 | Malta Kuşatması neden başarısız oldu? | 29 Ara 16:00 | 2026-12-29T13:00Z | hazırlanıyor |
 | 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | hazırlanıyor |
 | 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | hazırlanıyor |
@@ -111,7 +111,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
-| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 7 Ara vidIQ kuyruğunda, postId 2ab5195b-1591-471e-9b2f-2300bab983a6, private + publishAt 17:00Z istekte verildi, uploadLimitExceeded; videoId yok |
+| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 8 Ara yüklendi, ID Ck2ELZrZS4c (vidIQ postId 2ab5195b, completed) |
 | L4 | L04_mohac.mp4 | Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu? | 25 Ara 20:00 | 2026-12-25T17:00Z | 7 Ara yüklendi, ID gxblk2aWWvE |
 | L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o |

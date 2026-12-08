@@ -23,6 +23,7 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
     python3 $P/align_words.py voice.wav voice.json words.json
     T=$(python3 $P/compose3d.py plan episode voice.json voice.wav x plan.json)
     case $E in H*) python3 $P/hikaye_sfx.py plan.json sfx.wav && export SFX=$W/sfx.wav ;; esac
+    while python3 -c "import json,os,sys;m=json.load(open('$EP/meta.json'));sys.exit(0 if m.get('clipmap') and not os.path.exists('clips.json') else 1)"; do sleep 20; done
     python3 $P/stills2frames.py plan.json $SH $MODELS/da2s.onnx frames
     MD=$(python3 -c "print($T+(1.5 if '${LOOP:-0}'=='1' else 1))"); LOOP=${LOOP:-0} python3 $P/music_gen.py music.wav $MD $MOOD
     [ "${SIGNATURE:-0}" = 1 ] && python3 $P/signature.py mix music.wav music.wav

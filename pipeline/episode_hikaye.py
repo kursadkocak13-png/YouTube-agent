@@ -30,7 +30,7 @@ def overlay(ctx,p,t,d):
         ctx.set_source(g); ctx.rectangle(0,0,W,H); ctx.fill()
         rgb(ctx,(0,0,0),0.35*(1-u)); ctx.paint()
     # açılış başlığı (ilk 3 sn)
-    if k==0 and t<3.2:
+    if k==0 and t<3.2 and META['title']:
         a=ease(t/0.4)*(1-ease((t-2.7)/0.5)); rgb(ctx,(0,0,0),0.45*a); ctx.paint()
         ls=_wrap(ctx,META['title'],60,620); y=H*0.36-len(ls)*40
         for i,l in enumerate(ls): text(ctx,l,W/2,y+i*80,60,PAL['cream'] if i%2==0 else PAL['gold'],serif=True,alpha=a,stroke=8)

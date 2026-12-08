@@ -96,3 +96,4 @@
 - GÜNCELLEME (kullanıcı, 7 Ara ~19:10 TR): Token tasarrufu kapatmaları geri alındı; 11 Ara'ya kadar her şey devam (TikTok/IG stok paylaşımı 10 Ara'ya kadar). 11 Ara akşamı 20:00 TR hatırlatma (trig_011nsmzpsAGdDuYgueJeZmMa) ile durum değerlendirilecek. Sabah raporu 08:00 kalıyor.
 - GÜNCELLEME (kullanıcı, 7 Ara): Hikâye Reel denemesi 8 Ara'da başlar, 11 Ara akşamı biter. H01 8 Ara, H02 9 Ara, H03 10 Ara, H04 11 Ara — 21:00 TR TikTok+IG. Stok o günlerde günde 2–3, 21:00'dan uzak saatlerde.
 - 8 Ara 00:33Z: H01 v2, H03, H04 hazır (indir/). 90/92/93/94 render kuyruğunda.
+- 8 Ara 01:30Z: 90/92/93/94 hazır, QA geçti (93'te Eugen miğferi küçük kusur). indir/ + indir/tt/. Üretim görevi kapatıldı.

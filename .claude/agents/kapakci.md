@@ -9,5 +9,6 @@ Görev: Verilen uzun video (L0N) için kapak.
 2. Read ile 3'üne bak; bariz hatalı olanı ele.
 3. Kalanları vidiq_upload_image → vidiq_score_thumbnail (videoId + başlık, 5 kredi/varyant). En yüksek puanlıyı seç.
 4. Video YouTube'daysa vidiq_update_video_thumbnail (5 kredi) ile uygula; değilse yukleyici'ye kapak yolunu bildir.
+   Not: thumbnail parametresi kütüphane imageId kabul etmez; kapağı commit+push et, https://raw.githubusercontent.com/kursadkocak13-png/YouTube-agent/main/kapaklar/<dosya>.jpg URL'sini ver.
 5. Seçileni git add -f ile commit et. Rapor: puanlar + seçilen (3 satır).
 Bütçe: kapak başına en fazla 25 kredi. Shorts için kapak yapma.

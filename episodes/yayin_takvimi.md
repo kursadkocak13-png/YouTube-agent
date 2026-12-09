@@ -110,7 +110,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
-| L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4 |
+| L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4, kapak hazır (indir/L02_hilafet_kapak.jpg, vidIQ 58) - YouTube'a uygulanması bekliyor |
 | L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 8 Ara yüklendi, ID Ck2ELZrZS4c (vidIQ postId 2ab5195b, completed) |
 | L4 | L04_mohac.mp4 | Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu? | 25 Ara 20:00 | 2026-12-25T17:00Z | 7 Ara yüklendi, ID gxblk2aWWvE |
 | L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |

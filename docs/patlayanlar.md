@@ -15,3 +15,19 @@
    56.8K izlenme (medyanın 34 katı) · 166 sn · Neden tuttu: Gizem kancası ("kim?") ile başlayan uzun anlatı; siyasi konu hassas, kullanmadan önce yönetici onayı gerekir.
 
 Kredi: 10 (2 × vidiq_instagram_tiktok_outlier_search, 5'er kredi).
+
+## 2026-12-09 sabah raporu (son 7 gün, outlier skoru)
+
+1. Instagram @360_kadraj — "Düşmanının bile kılıcını geri verdiği Plevne Kahramanı" (Gazi Osman Paşa türbesi)
+   https://www.instagram.com/reel/DglMvN1NsQK
+   151.9K (medyanın 23.9 katı) · Neden: Sürpriz kanca cümlesi ("düşmanı bile saygı duydu") + mekân + marş; döngülü.
+
+2. Instagram @ozdenhazar34 — Fatih'in çocukluk başarıları listesi
+   https://www.instagram.com/reel/DgfBTVAR7FZ
+   368.1K (14.9 kat) · Neden: Ünlü padişah + "9 yaşında…, 12 yaşında…" şaşırtıcı yaş rakamları ilk saniyede.
+
+3. TikTok @tensultans — "Haritada Padişahlar" Osman Gazi, 30 sn animasyonlu harita
+   https://www.tiktok.com/@tensultans/video/7715455089724493074
+   96.2K (95.9 kat) · Neden: Genişleyen harita = sürekli hareket, 30 sn, döngü. Bizde ücretsiz uygulanabilir (harita animasyonu).
+
+Kredi: 5 (1 × outlier search).

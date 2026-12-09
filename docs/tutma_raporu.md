@@ -25,3 +25,8 @@
 
 ## Öneriler (öncelik sırası)
 1. İlk 1 sn hareket + şok cümle, soru yazısı ekranda ama video zaten akıyor. 2. Intro kartını kaldır ya da 0,5 sn logo bindir (A/B test). 3. Outro'yu 1,5 sn'ye indir veya son sahneye bindir; döngülü bitiş. 4. 25–35 sn. 5. Her 7–8 sn'de bir "ama…" dönüşü. 6. Konu: 3 videodan 2'si ünlü olay/mekân/dram. 7. Başlık/caption'da aranacak isim. 8. Sabit yorum + ilk 1 saat cevap.
+
+## 9 Ara — Animasyon vs eski tarz (1 günlük veri)
+TikTok izlenme: animasyon (Bonneval 255, Georgius 253, Vámbéry 277) ≈ eski tarz (II. Ahmed 354, I. Mahmud 272) → fark yok.
+Instagram: animasyon izlenme 159 / 862 / 1371, ort. izleme 12,9–16,6 sn (%29–38), atlama %39–64; eski tarz 163 / 154, ort. izleme 9,6 sn (%35–38), atlama %48–50.
+Sonuç: IG'de animasyon 2/3 videoda 5–8 kat izlenme aldı; izlenme oranı (%) aynı. TikTok'ta etkisiz. Kanca + konu, çizim tarzından daha belirleyici görünüyor; 3 gün sonra tekrar bak.

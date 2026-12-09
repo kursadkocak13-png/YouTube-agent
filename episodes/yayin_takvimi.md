@@ -60,9 +60,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 55 | 55_viyana1529.mp4 | Kanuni Viyana'yı neden alamadı? | 28 Ara 16:00 | 2026-12-28T13:00Z | 7 Ara yüklendi, ID RMGIwYrzyBk |
 | 56 | 56_sultanahmet.mp4 | Sultanahmet Camii'ne neden altı minare yapıldı? | 28 Ara 21:00 | 2026-12-28T18:00Z | 9 Ara kuyruktan tamamlandı, ID qIOnMhBiwPI (vidIQ postId 7d35dd22) |
 | 57 | 57_malta.mp4 | Malta Kuşatması neden başarısız oldu? | 29 Ara 16:00 | 2026-12-29T13:00Z | 9 Ara yüklendi, ID ZR8u_PBXqP8 (vidIQ postId 830e166a) |
-| 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | hazırlanıyor |
-| 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | hazırlanıyor |
-| 60 | 60_anadolu_hisari.mp4 | Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı? | 30 Ara 21:00 | 2026-12-30T18:00Z | hazırlanıyor |
+| 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | 9 Ara yüklendi, ID 1wxpY8grTXQ (vidIQ postId 94a61435) |
+| 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | 9 Ara yüklendi, ID AAaK5qoVmHo (vidIQ postId f06495d6) |
+| 60 | 60_anadolu_hisari.mp4 | Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı? | 30 Ara 21:00 | 2026-12-30T18:00Z | 9 Ara yüklendi, ID loHeV08u7gg (vidIQ postId f6a1f840) |
 | 61 | 61_preveze.mp4 | Preveze'de Barbaros Haçlı donanmasını nasıl yendi? | 31 Ara 16:00 | 2026-12-31T13:00Z | hazırlanıyor |
 | 62 | 62_barbaros.mp4 | Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu? | 31 Ara 21:00 | 2026-12-31T18:00Z | hazırlanıyor |
 | 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | hazırlanıyor |

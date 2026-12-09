@@ -1,0 +1,77 @@
+{
+ "title": "",
+ "hook_title": "Galata Kulesi'nden uçan adama ne oldu?",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "GALATA • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "GALATA • 1630'LAR",
+   "pfx": [],
+   "card": {
+    "name": "HEZARFEN",
+    "sub": "Ahmed Çelebi",
+    "year": "1630'lar"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "BOĞAZ • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ÜSKÜDAR • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "İSTANBUL • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "CEZAYİR • 1630'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "GALATA • 1630'LAR",
+   "pfx": []
+  }
+ ]
+}

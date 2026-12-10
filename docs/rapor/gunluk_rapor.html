@@ -1,0 +1,85 @@
+<title>Kronik Ayar Günlük Rapor</title>
+<meta name="claude:search" content="Bir tarih kanalının günlük yayın raporu. Cuma, cumartesi ve pazar için YouTube, TikTok ve Instagram paylaşımlarını saat saat gösteren bir takvim, boş slotlar ve kısa notlar içerir. Yayın planı, içerik takvimi, sosyal medya programı.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work
+   IDEA a broadcast run-sheet: three days, three channels, every slot filled or flagged
+   PICTURE the 3-day x 3-platform slot grid, empty slots in yellow
+   COLOUR white, black, concrete planes, safety yellow for gaps
+   TYPE Hanken Grotesk 700 + Hanken Grotesk
+   LAYOUT title + verdict on top, grid full width beneath; phone: one day per block */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111,#eee);--mute:light-dark(#5a5a57,#a9a9a4);--plane:light-dark(#ecece8,#262624);--line:light-dark(#d8d8d4,#3a3a37);--gap:#ffe600;--ok:light-dark(#1d6b3a,#7fd19b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:700}
+h2{font-size:24px;line-height:1.2;margin:0 0 12px}
+.lead{font-size:18px;max-width:62ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin-top:24px}
+.kpi{background:var(--plane);padding:14px 16px}
+.kpi b{display:block;font-size:30px;line-height:1.1}
+.kpi span{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,7em) repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.grid>div{padding:10px 12px;border-bottom:1px solid var(--line)}
+.hd{font-weight:700;font-size:14px;color:var(--mute)}
+.day{font-weight:700}
+.day small{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.slot{display:flex;gap:8px;align-items:baseline;margin:2px 0;font-size:15px}
+.slot time{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;width:3.2em;flex:none}
+.empty{background:var(--gap);color:#111;padding:0 6px;font-weight:700}
+.new{font-size:12px;font-weight:700;border:1px solid currentColor;padding:0 4px;margin-left:4px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:24px}
+.note{background:var(--plane);padding:16px 18px}
+.note p{margin:6px 0 0}
+ul{margin:6px 0 0;padding-left:20px}
+.ok{color:var(--ok);font-weight:700}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.grid .hd{display:none}.grid .day{border-top:2px solid var(--ink);margin-top:12px;background:var(--plane)}.grid .cell::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:700}}
+</style>
+
+<section class="band"><div class="wrap">
+<h1>Cuma–Pazar hazır; Instagram'da 3 boş saat var</h1>
+<p class="lead">10 Aralık akşam raporu. YouTube ve TikTok paylaşımları 13 Aralık'a kadar zamanlı ve dosyaları HD. Instagram'da cumartesi 19:00 ile pazarın iki saati boş.</p>
+<div class="kpis">
+<div class="kpi"><b>18 / 18</b><span>YouTube + TikTok slotu dolu (3 gün)</span></div>
+<div class="kpi"><b>3 / 6</b><span>Instagram slotu dolu</span></div>
+<div class="kpi"><b>0</b><span>Başarısız paylaşım (bugün)</span></div>
+<div class="kpi"><b>245</b><span>vidIQ kredisi (yenilenme 3 Oca)</span></div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Saat saat plan (TR saati)</h2>
+<div class="grid" id="g"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+<div class="note"><h2>Bugün (Perşembe)</h2>
+<p><span class="ok">Tamam:</span> TikTok 08:00 III. Osman, 21:30 Osman Ağa · Instagram 13:00 Osman Ağa, 19:00 IV. Mehmed · YouTube 16:00 II. Mustafa, 21:00 I. Mahmud.</p>
+<p>Instagram 19:00 denemesi başladı; 17 Ara'da 13:00 ile kıyaslanacak.</p></div>
+<div class="note"><h2>Instagram boşlukları için öneri</h2>
+<p>Instagram sırası II. Ahmed'de kaldı; sıradaki padişahlar hazır ve HD:</p>
+<ul><li>Cmt 19:00 · II. Mustafa (42 sn)</li><li>Paz 13:00 · I. Mahmud (36 sn)</li><li>Paz 19:00 · III. Osman (37 sn)</li></ul>
+<p>Onay verirsen zamanlarım.</p></div>
+<div class="note"><h2>Dikkat: YouTube</h2>
+<p>Yükleme ajanı durdurulmadan önce (9–10 Ara gece) 17 videoyu daha YouTube'a yükledi; hepsi Ocak tarihlerine zamanlı (ör. Preveze, Barbaros, Kız Kulesi, Mondros). Günlük yükleme görevi şimdi kapalı. İstemediklerin varsa söyle, kaldırayım.</p></div>
+<div class="note"><h2>Üretim ve kredi</h2>
+<p>Yeni video Hezarfen (ücretsiz çizim, 35 sn) hazır: Instagram cmt 13:00, TikTok 14 Ara 08:00. Kredi 750'nin altında olduğu için animasyon yok. Cuma uzun videosu Hilafet (4:08, 1920×1080) kapağıyla yayına hazır.</p></div>
+</div></section>
+
+<script>
+{
+const P=['YouTube','TikTok','Instagram'];
+const D=[
+ {d:'Cuma',s:'11 Ara',c:[[['16:00','III. Osman'],['20:00','Hilafet (uzun video)'],['21:00','III. Mustafa']],[['08:00','III. Mustafa – Çeşme'],['21:30','I. Abdülhamid – Kırım']],[['13:00','II. Süleyman'],['19:00','II. Ahmed']]]},
+ {d:'Cumartesi',s:'12 Ara',c:[[['16:00','I. Abdülhamid'],['21:00','III. Selim']],[['08:00','III. Selim'],['21:30','IV. Mustafa']],[['13:00','Hezarfen','yeni'],['19:00',null]]]},
+ {d:'Pazar',s:'13 Ara',c:[[['16:00','IV. Mustafa'],['21:00','II. Mahmud']],[['08:00','II. Mahmud'],['21:30','II. Mustafa']],[['13:00',null],['19:00',null]]]}
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slot=([t,n,f])=>`<div class="slot"><time>${t}</time>${n?esc(n)+(f?`<span class="new">${f}</span>`:''):'<span class="empty">BOŞ</span>'}</div>`;
+document.getElementById('g').innerHTML='<div class="hd">Gün</div>'+P.map(p=>`<div class="hd">${p}</div>`).join('')+
+ D.map(x=>`<div class="day">${x.d}<small>${x.s}</small></div>`+x.c.map((c,i)=>`<div class="cell" data-l="${P[i]}">${c.map(slot).join('')}</div>`).join('')).join('');
+}
+</script>

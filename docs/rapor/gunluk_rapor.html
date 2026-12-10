@@ -40,11 +40,11 @@ ul{margin:6px 0 0;padding-left:20px}
 </style>
 
 <section class="band"><div class="wrap">
-<h1>Cuma–Pazar hazır; Instagram'da 3 boş saat var</h1>
-<p class="lead">10 Aralık akşam raporu. YouTube ve TikTok paylaşımları 13 Aralık'a kadar zamanlı ve dosyaları HD. Instagram'da cumartesi 19:00 ile pazarın iki saati boş.</p>
+<h1>Cuma–Pazar hazır; tüm slotlar dolu</h1>
+<p class="lead">10 Aralık akşam raporu. YouTube, TikTok ve Instagram paylaşımları 13 Aralık'a kadar zamanlı ve dosyaları HD. Instagram boşlukları onayınla dolduruldu.</p>
 <div class="kpis">
-<div class="kpi"><b>18 / 18</b><span>YouTube + TikTok slotu dolu (3 gün)</span></div>
-<div class="kpi"><b>3 / 6</b><span>Instagram slotu dolu</span></div>
+<div class="kpi"><b>13 / 13</b><span>YouTube + TikTok paylaşımı (3 gün)</span></div>
+<div class="kpi"><b>6 / 6</b><span>Instagram slotu dolu</span></div>
 <div class="kpi"><b>0</b><span>Başarısız paylaşım (bugün)</span></div>
 <div class="kpi"><b>245</b><span>vidIQ kredisi (yenilenme 3 Oca)</span></div>
 </div>
@@ -59,10 +59,9 @@ ul{margin:6px 0 0;padding-left:20px}
 <div class="note"><h2>Bugün (Perşembe)</h2>
 <p><span class="ok">Tamam:</span> TikTok 08:00 III. Osman, 21:30 Osman Ağa · Instagram 13:00 Osman Ağa, 19:00 IV. Mehmed · YouTube 16:00 II. Mustafa, 21:00 I. Mahmud.</p>
 <p>Instagram 19:00 denemesi başladı; 17 Ara'da 13:00 ile kıyaslanacak.</p></div>
-<div class="note"><h2>Instagram boşlukları için öneri</h2>
-<p>Instagram sırası II. Ahmed'de kaldı; sıradaki padişahlar hazır ve HD:</p>
+<div class="note"><h2>Instagram boşlukları dolduruldu</h2>
 <ul><li>Cmt 19:00 · II. Mustafa (42 sn)</li><li>Paz 13:00 · I. Mahmud (36 sn)</li><li>Paz 19:00 · III. Osman (37 sn)</li></ul>
-<p>Onay verirsen zamanlarım.</p></div>
+<p>Üçü de 1080×1920 HD orijinal dosya.</p></div>
 <div class="note"><h2>Dikkat: YouTube</h2>
 <p>Yükleme ajanı durdurulmadan önce (9–10 Ara gece) 17 videoyu daha YouTube'a yükledi; hepsi Ocak tarihlerine zamanlı (ör. Preveze, Barbaros, Kız Kulesi, Mondros). Günlük yükleme görevi şimdi kapalı. İstemediklerin varsa söyle, kaldırayım.</p></div>
 <div class="note"><h2>Üretim ve kredi</h2>
@@ -74,8 +73,8 @@ ul{margin:6px 0 0;padding-left:20px}
 const P=['YouTube','TikTok','Instagram'];
 const D=[
  {d:'Cuma',s:'11 Ara',c:[[['16:00','III. Osman'],['20:00','Hilafet (uzun video)'],['21:00','III. Mustafa']],[['08:00','III. Mustafa – Çeşme'],['21:30','I. Abdülhamid – Kırım']],[['13:00','II. Süleyman'],['19:00','II. Ahmed']]]},
- {d:'Cumartesi',s:'12 Ara',c:[[['16:00','I. Abdülhamid'],['21:00','III. Selim']],[['08:00','III. Selim'],['21:30','IV. Mustafa']],[['13:00','Hezarfen','yeni'],['19:00',null]]]},
- {d:'Pazar',s:'13 Ara',c:[[['16:00','IV. Mustafa'],['21:00','II. Mahmud']],[['08:00','II. Mahmud'],['21:30','II. Mustafa']],[['13:00',null],['19:00',null]]]}
+ {d:'Cumartesi',s:'12 Ara',c:[[['16:00','I. Abdülhamid'],['21:00','III. Selim']],[['08:00','III. Selim'],['21:30','IV. Mustafa']],[['13:00','Hezarfen','yeni'],['19:00','II. Mustafa']]]},
+ {d:'Pazar',s:'13 Ara',c:[[['16:00','IV. Mustafa'],['21:00','II. Mahmud']],[['08:00','II. Mahmud'],['21:30','II. Mustafa']],[['13:00','I. Mahmud'],['19:00','III. Osman']]]}
 ];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slot=([t,n,f])=>`<div class="slot"><time>${t}</time>${n?esc(n)+(f?`<span class="new">${f}</span>`:''):'<span class="empty">BOŞ</span>'}</div>`;

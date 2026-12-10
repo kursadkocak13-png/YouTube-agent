@@ -112,3 +112,6 @@ Post 22fdff84: IG 12 Ara 10:00Z (13:00 TR), TikTok 14 Ara 05:00Z (08:00 TR) — 
 
 ## 10 Ara — IG ikinci slot 13:00Z → 16:00Z (19:00 TR), 1 hafta deneme (kullanıcı onayı)
 Taşınan: IV. Mehmed 10 Ara 16:00Z, II. Ahmed 11 Ara 16:00Z. 17 Ara'da 13:00 TR vs 19:00 TR izlenme kıyası.
+
+## 10 Ara — IG boşlukları dolduruldu (kullanıcı onayı)
+12 Ara 16:00Z II. Mustafa (ac141765) · 13 Ara 10:00Z I. Mahmud (481ddc19) · 13 Ara 16:00Z III. Osman (f52624e7). IG sırası: sonraki III. Mustafa, I. Abdülhamid, III. Selim…

@@ -31,3 +31,12 @@ Kredi: 10 (2 × vidiq_instagram_tiktok_outlier_search, 5'er kredi).
    96.2K (95.9 kat) · Neden: Genişleyen harita = sürekli hareket, 30 sn, döngü. Bizde ücretsiz uygulanabilir (harita animasyonu).
 
 Kredi: 5 (1 × outlier search).
+
+## 2026-12-10 sabah raporu
+1. Instagram @60snyede — "Kaçabilirlerdi ama kaçmadılar" (1939 Erzincan depremi, mahkûmlar)
+   https://www.instagram.com/reel/DghVWb3Slu9 · 121K (6 kat) · Neden: "ama" çelişkili kanca + duygusal gerçek olay; bizim formatımız (durağan görsel + seslendirme).
+2. Instagram @kissa.yolu — "Her şey burada başladı" (Söğüt'ten imparatorluğa animasyonlu harita)
+   https://www.instagram.com/reel/DgnO_G1uKA- · 234.8K (9.3 kat) · Neden: harita büyümesi = sürekli hareket; 2. kez harita formatı tutuyor.
+3. TikTok @siradan.degil — "Bağımlı yoktu, yasak geldi" (1971 haşhaş yasağı)
+   https://www.tiktok.com/@siradan.degil/video/7714753695732321556 · 261.6K (8.9 kat) · Neden: çelişki cümlesi kanca + "kim istedi?" gizemi.
+Kredi: 5.

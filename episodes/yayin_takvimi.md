@@ -71,11 +71,11 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | 9 Ara yüklendi, ID KKjZIHKbHvM (vidIQ postId 23671013) |
 | 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | 9 Ara yüklendi, ID 9TZY3YGGseY (vidIQ postId 29beef94) |
 | 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | 9 Ara yüklendi, ID DmR94-Q4wgY (vidIQ postId d9286139) |
-| 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | hazırlanıyor |
-| 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | hazırlanıyor |
-| 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | hazırlanıyor |
-| 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | hazırlanıyor |
-| 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | hazırlanıyor |
+| 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | 9 Ara yüklendi, ID TyGnXjec-Wo (vidIQ postId 05dd0737) |
+| 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | 9 Ara yüklendi, ID LmZtasoE62k (vidIQ postId a3b4293e) |
+| 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | 9 Ara yüklendi, ID w-8El7lHB7k (vidIQ postId de31f030) |
+| 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | 9 Ara yüklendi, ID NhlC9VQ6VJA (vidIQ postId a87bb173) |
+| 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | 9 Ara yüklendi, ID 0awAOF_J-Gg (vidIQ postId 24d167cf) |
 | 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | hazırlanıyor |
 | 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | hazırlanıyor |
 | 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | hazırlanıyor |

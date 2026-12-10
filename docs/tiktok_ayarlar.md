@@ -106,3 +106,6 @@ IG kuyruğu (TR 13:00 / 16:00):
 - 9 Ara: Mehmed Çelebi Paris (fa355f4d) / Deli İbrahim
 - 10 Ara: Osman Ağa / IV. Mehmed
 - 11 Ara: II. Süleyman / II. Ahmed
+
+## 9 Ara — H10 Hezarfen (ücretsiz çizim, v2, 35 sn, 1080x1920)
+Post 22fdff84: IG 12 Ara 10:00Z (13:00 TR), TikTok 14 Ara 05:00Z (08:00 TR) — ilk boş slotlar.

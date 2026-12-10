@@ -115,3 +115,6 @@ Taşınan: IV. Mehmed 10 Ara 16:00Z, II. Ahmed 11 Ara 16:00Z. 17 Ara'da 13:00 TR
 
 ## 10 Ara — IG boşlukları dolduruldu (kullanıcı onayı)
 12 Ara 16:00Z II. Mustafa (ac141765) · 13 Ara 10:00Z I. Mahmud (481ddc19) · 13 Ara 16:00Z III. Osman (f52624e7). IG sırası: sonraki III. Mustafa, I. Abdülhamid, III. Selim…
+
+## 10 Ara — Pazartesi 14 Ara boşlukları dolduruldu (kullanıcı onayı)
+IG 10:00Z III. Mustafa (487c5e8e) · IG 16:00Z I. Abdülhamid (00b570ad) · TikTok 18:30Z Abdülmecid (3c6d1cf6, eski kalıp dosya). IG sırası: sonraki III. Selim, IV. Mustafa…

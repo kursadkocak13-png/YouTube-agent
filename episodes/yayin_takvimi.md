@@ -63,14 +63,14 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 58 | 58_matrakci.mp4 | Matrakçı Nasuh şehirleri nasıl resmetti? | 29 Ara 21:00 | 2026-12-29T18:00Z | 9 Ara yüklendi, ID 1wxpY8grTXQ (vidIQ postId 94a61435) |
 | 59 | 59_sigetvar.mp4 | Kanuni Sigetvar'da nasıl öldü? | 30 Ara 16:00 | 2026-12-30T13:00Z | 9 Ara yüklendi, ID AAaK5qoVmHo (vidIQ postId f06495d6) |
 | 60 | 60_anadolu_hisari.mp4 | Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı? | 30 Ara 21:00 | 2026-12-30T18:00Z | 9 Ara yüklendi, ID loHeV08u7gg (vidIQ postId f6a1f840) |
-| 61 | 61_preveze.mp4 | Preveze'de Barbaros Haçlı donanmasını nasıl yendi? | 31 Ara 16:00 | 2026-12-31T13:00Z | hazırlanıyor |
-| 62 | 62_barbaros.mp4 | Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu? | 31 Ara 21:00 | 2026-12-31T18:00Z | hazırlanıyor |
-| 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | hazırlanıyor |
-| 64 | 64_turgut_reis.mp4 | Turgut Reis Trablus'a nasıl vali oldu? | 1 Oca 21:00 | 2027-01-01T18:00Z | hazırlanıyor |
-| 65 | 65_kandiye.mp4 | Kandiye neden yıllarca alınamadı? | 2 Oca 16:00 | 2027-01-02T13:00Z | hazırlanıyor |
-| 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | hazırlanıyor |
-| 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | hazırlanıyor |
-| 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | hazırlanıyor |
+| 61 | 61_preveze.mp4 | Preveze'de Barbaros Haçlı donanmasını nasıl yendi? | 31 Ara 16:00 | 2026-12-31T13:00Z | 9 Ara yüklendi, ID 3EHPTJbZIgQ (vidIQ postId e89c162d) |
+| 62 | 62_barbaros.mp4 | Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu? | 31 Ara 21:00 | 2026-12-31T18:00Z | 9 Ara yüklendi, ID Lhnzrz1MuLo (vidIQ postId 18849f9b) |
+| 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | 9 Ara yüklendi, ID S0xs3Y-8MJo (vidIQ postId 072e7af8) |
+| 64 | 64_turgut_reis.mp4 | Turgut Reis Trablus'a nasıl vali oldu? | 1 Oca 21:00 | 2027-01-01T18:00Z | 9 Ara yüklendi, ID G6AenpdrWME (vidIQ postId 5927ff05) |
+| 65 | 65_kandiye.mp4 | Kandiye neden yıllarca alınamadı? | 2 Oca 16:00 | 2027-01-02T13:00Z | 9 Ara yüklendi, ID m5Z3QKucEhU (vidIQ postId 496204ab) |
+| 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | 9 Ara yüklendi, ID KKjZIHKbHvM (vidIQ postId 23671013) |
+| 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | 9 Ara yüklendi, ID 9TZY3YGGseY (vidIQ postId 29beef94) |
+| 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | 9 Ara yüklendi, ID DmR94-Q4wgY (vidIQ postId d9286139) |
 | 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | hazırlanıyor |
 | 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | hazırlanıyor |
 | 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | hazırlanıyor |

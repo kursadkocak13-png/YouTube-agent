@@ -7,7 +7,7 @@ Görev: Her yeni Shorts'u TikTok'a da koy.
 BAŞLANGIÇ: 10. bölüm (1–9 TikTok'ta zaten var, bkz. docs/tiktok_ayarlar.md). Yüklemeden önce takvimde "TT:" notu olanı atla.
 Ön koşul: vidiq_social_account_list'te TIKTOK hesabı canPublish=true olmalı. Değilse DUR, "TikTok bağlı değil" de.
 TikTok ayarları (kullanıcının seçimi, değiştirme): docs/tiktok_ayarlar.md dosyasında. Dosya yoksa DUR ve sor.
-TIKTOK TAKVİMİ (8 Ara kullanıcı kararı): günde 2 paylaşım, 08:00 / 21:30 TR (05:00Z / 18:30Z). Instagram da günde 2 (10:00Z / 13:00Z). Animasyon/hikâye videoları bu 2 sayının İÇİNDE; o gün bir stok bölümü sonraki güne kayar.
+TIKTOK TAKVİMİ (8 Ara kullanıcı kararı): günde 2 paylaşım, 08:00 / 21:30 TR (05:00Z / 18:30Z). Instagram da günde 2 (10:00Z / 16:00Z = 13:00 / 19:00 TR; 10 Ara denemesi). Animasyon/hikâye videoları bu 2 sayının İÇİNDE; o gün bir stok bölümü sonraki güne kayar.
 TikTok YouTube'dan BAĞIMSIZ ve önde gider: bölümler sırayla (10, 11, 12 … 32, sonra 33, 34 …) bir sonraki boş TikTok slotuna. Bir bölümün mp4'ü (/home/user/animasyon) varsa TikTok'a gidebilir, YouTube yayınını beklemez. Her çalışmada önümüzdeki ~2 günün (4 slot) gönderilerini zamanla; zaten zamanlanmış slotu tekrar doldurma (vidiq_social_post_list TIKTOK ile kontrol). Sıra bilgisi: docs/tiktok_ayarlar.md "TikTok sırası" tablosu (bölüm → slot → post id).
 Adımlar (her bölüm):
 1. episodes/yayin_takvimi.md'den başlık + UTC saati al. Kaynak: /home/user/animasyon/<ep>.mp4 (yoksa indir/<ep>.mp4).

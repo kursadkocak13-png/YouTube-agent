@@ -109,3 +109,6 @@ IG kuyruğu (TR 13:00 / 16:00):
 
 ## 9 Ara — H10 Hezarfen (ücretsiz çizim, v2, 35 sn, 1080x1920)
 Post 22fdff84: IG 12 Ara 10:00Z (13:00 TR), TikTok 14 Ara 05:00Z (08:00 TR) — ilk boş slotlar.
+
+## 10 Ara — IG ikinci slot 13:00Z → 16:00Z (19:00 TR), 1 hafta deneme (kullanıcı onayı)
+Taşınan: IV. Mehmed 10 Ara 16:00Z, II. Ahmed 11 Ara 16:00Z. 17 Ara'da 13:00 TR vs 19:00 TR izlenme kıyası.

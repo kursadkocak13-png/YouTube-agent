@@ -76,10 +76,10 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | 9 Ara yüklendi, ID w-8El7lHB7k (vidIQ postId de31f030) |
 | 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | 9 Ara yüklendi, ID NhlC9VQ6VJA (vidIQ postId a87bb173) |
 | 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | 9 Ara yüklendi, ID 0awAOF_J-Gg (vidIQ postId 24d167cf) |
-| 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | hazırlanıyor |
-| 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | hazırlanıyor |
-| 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | hazırlanıyor |
-| 77 | 77_mondros.mp4 | Mondros Mütarekesi bir gemide nasıl imzalandı? | 8 Oca 16:00 | 2027-01-08T13:00Z | hazırlanıyor |
+| 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | 9 Ara yüklendi, ID bnXwmd7W7zc (vidIQ postId 9502926b) |
+| 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | 9 Ara yüklendi, ID V4CpvCsJwgA (vidIQ postId 8d586e1b) |
+| 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | 9 Ara yüklendi, ID iQ3KX79N-jU (vidIQ postId 0f8dbc56) |
+| 77 | 77_mondros.mp4 | Mondros Mütarekesi bir gemide nasıl imzalandı? | 8 Oca 16:00 | 2027-01-08T13:00Z | 9 Ara yüklendi, ID zlFuS0-beyk (vidIQ postId 0631f2b6) |
 | 78 | 78_harem.mp4 | Topkapı'da Harem'de kimler yaşardı? | 8 Oca 21:00 | 2027-01-08T18:00Z | hazırlanıyor |
 | 79 | 79_istanbul_isgal.mp4 | İtilaf donanması İstanbul'a nasıl girdi? | 9 Oca 16:00 | 2027-01-09T13:00Z | hazırlanıyor |
 | 80 | 80_dolmabahce.mp4 | Dolmabahçe Sarayı'nı kim neden yaptırdı? | 9 Oca 21:00 | 2027-01-09T18:00Z | hazırlanıyor |

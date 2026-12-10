@@ -99,3 +99,4 @@
 - 8 Ara 01:30Z: 90/92/93/94 hazır, QA geçti (93'te Eugen miğferi küçük kusur). indir/ + indir/tt/. Üretim görevi kapatıldı.
 - 8 Ara: Yeni format (45 sn, kanca + KRONİK AYAR intro + vidIQ 2D klip). H05 Vámbéry hazır; taslak a21fe10f (TT+IG 16:00Z) onay bekliyor.
   H06 Bonneval studio_d040e075 plan_c1ff60d0 | H07 Georgius studio_0099afae plan_585e1028 | H08 Mehmed studio_cbe51b35 plan_76e67233 — önizleme 24 kr, kalan 216 kr onay bekliyor.
+- KARAR (kullanıcı, 10 Ara): YouTube yüklemesi birkaç gün bekleyecek. Günlük stok yükleme görevi (trig_01DQVh5CkjtWRoxVLCdq8Hay) kapatıldı; kullanıcı 'devam' deyince açılacak. Zaten zamanlı olanlar (kuyruktaki YouTube ID'li videolar) yayına devam eder.

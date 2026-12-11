@@ -11,7 +11,7 @@ def plan(SEG, TOTAL):
     for i in range(n):
         s = SHOTS[i]
         if P and P[-1]['set'] == s: P[-1]['end'] = cuts[i + 1]; continue
-        P.append(dict(set=s, start=cuts[i], end=cuts[i + 1], clip_off=HOOK if s == 'A' else 0.0))
+        P.append(dict(set=s, start=cuts[i], end=cuts[i + 1], clip_off=HOOK if s == 'A' else 0.0, align_end=(s == 'F')))
     return P
 _PROJ = None
 def _proj():

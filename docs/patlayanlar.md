@@ -40,3 +40,13 @@ Kredi: 5 (1 × outlier search).
 3. TikTok @siradan.degil — "Bağımlı yoktu, yasak geldi" (1971 haşhaş yasağı)
    https://www.tiktok.com/@siradan.degil/video/7714753695732321556 · 261.6K (8.9 kat) · Neden: çelişki cümlesi kanca + "kim istedi?" gizemi.
 Kredi: 5.
+
+## 2026-12-11 sabah raporu
+1. Instagram @tarihtentoprak — "Şişli Etfal aslında cami olacaktı…" (II. Abdülhamid, kızı Hatice Sultan)
+   https://www.instagram.com/reel/DgrSKOPhDCT · 156.9K (14.3 kat) · Neden: "X aslında Y olacaktı" ters köşe kanca + çizimli padişah + duygusal sebep; bizim tarza birebir.
+2. Instagram @oteberiden — "Arkamda gördüğünüz dağda gizli bir tünel" (Asarkaya, Ankara)
+   https://www.instagram.com/reel/DgqBx9NOp2W · 373.8K (35 kat) · Neden: gizem kancası + gerçek mekân; mekân konularımızda "gizli…" kalıbı denenebilir.
+3. Instagram @konyaarsiv — "Kadınhanlıyım deyince neden yüzünü ekşitirler?" (600 yıllık köken, 2D çizim)
+   https://www.instagram.com/reel/Dgk4jovJwAf · 369.4K (6.9 kat) · Neden: bugünkü bir şeyin tarihî kökeni + soru kanca + son, bugüne bağlanır (döngü).
+TikTok sonuçları bu hafta tarzımıza uymadı (tartışma/siyaset, konuşan kafa).
+Kredi: 5.

@@ -1,0 +1,16 @@
+{
+ "title": "Mimar Sinan Ayasofya'yı geçebildi mi? Selimiye 3D",
+ "hook_title": "Sinan, Ayasofya'yı geçebildi mi?",
+ "mood": "warm",
+ "end": [],
+ "style": "3D Blender Cycles (test)",
+ "scenes": [
+  {"shot": "A", "desc": "Gün batımı, Edirne ovası ve Tunca üzerinden Selimiye'ye yaklaşan drone (kanca da bu çekim)"},
+  {"shot": "E", "desc": "Avlu, şadırvan, son cemaat yeri revakları; göz hizası yavaş ilerleme"},
+  {"shot": "D", "desc": "Ayasofya ve Selimiye yan yana silüet, kubbe çapı kıyas çizgileri (~31 m)"},
+  {"shot": "C", "desc": "İç mekân: 8 ayak, kemerler, kasnak pencereleri, kubbe süslemesi; aşağıdan bakış"},
+  {"shot": "B", "desc": "Minare dibinden kalemtıraş külaha tilt (üç şerefe)"},
+  {"shot": "G", "desc": "Altın saatte cami çevresinde yörünge"},
+  {"shot": "F", "desc": "Geri çekilen drone, ilk karedeki pozisyona döner (döngü)"}
+ ]
+}

@@ -42,7 +42,7 @@ def frame(i):
     ctx=cairo.Context(surf)
     if surf.get_width()!=W: ctx.scale(surf.get_width()/W,surf.get_height()/H)
     p=next((p for p in PLAN if p['start']<=T<p['end']),PLAN[-1]); ep.overlay(ctx,p,T-p['start'],p['end']-p['start']); caption(ctx,T)
-    if T>TOTAL-0.8: rgb(ctx,(0,0,0),ease((T-(TOTAL-0.8))/0.8)); ctx.paint()
+    if T>TOTAL-0.8 and not os.environ.get("NOFADE"): rgb(ctx,(0,0,0),ease((T-(TOTAL-0.8))/0.8)); ctx.paint()
     return np.ndarray((surf.get_height(),surf.get_width(),4),np.uint8,surf.get_data())[:,:,[2,1,0]].tobytes()
 def music(n):
     t=np.arange(n)/sr; out=np.zeros(n)

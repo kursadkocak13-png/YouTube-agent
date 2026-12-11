@@ -105,6 +105,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 100 | 100_selimiye.mp4 | Selimiye Camii Edirne'ye neden yapıldı? | 19 Oca 21:00 | 2027-01-19T18:00Z | hazırlanıyor |
 | 101 | 101_sinop.mp4 | Sinop'ta Osmanlı donanması nasıl yandı? | 20 Oca 16:00 | 2027-01-20T13:00Z | hazırlanıyor |
 | 102 | 102_eyup.mp4 | Eyüp Sultan'ın türbesi nasıl bulundu? | 20 Oca 21:00 | 2027-01-20T18:00Z | hazırlanıyor |
+| 103 | H11_sisli_etfal | Şişli Etfal Hastanesi neden cami olmadı? (TT/IG kısa) | 21 Oca 16:00 | 2027-01-21T13:00Z | hazırlanıyor |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
 | Video | Dosya | Başlık | Yayın (TR) | publishAt (UTC) | Durum |

@@ -1,0 +1,77 @@
+{
+ "title": "Şişli Etfal Hastanesi neden cami olmadı?",
+ "hook_title": "Şişli Etfal neden cami olmadı?",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ŞİŞLİ • 1890'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "YILDIZ SARAYI • 1890'LAR",
+   "pfx": [],
+   "card": {
+    "name": "II. ABDÜLHAMİD",
+    "sub": "Padişah",
+    "year": "1890'lar"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "YILDIZ SARAYI • 1890'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "YILDIZ SARAYI • 1890'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "YILDIZ SARAYI • 1890'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ŞİŞLİ • 1899",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ŞİŞLİ • 1899",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ŞİŞLİ • 1899",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ŞİŞLİ • 1899",
+   "pfx": []
+  }
+ ]
+}

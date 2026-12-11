@@ -118,3 +118,6 @@ Taşınan: IV. Mehmed 10 Ara 16:00Z, II. Ahmed 11 Ara 16:00Z. 17 Ara'da 13:00 TR
 
 ## 10 Ara — Pazartesi 14 Ara boşlukları dolduruldu (kullanıcı onayı)
 IG 10:00Z III. Mustafa (487c5e8e) · IG 16:00Z I. Abdülhamid (00b570ad) · TikTok 18:30Z Abdülmecid (3c6d1cf6, eski kalıp dosya). IG sırası: sonraki III. Selim, IV. Mustafa…
+
+## 11 Ara — H11 Şişli Etfal (kullanıcı: "bugün 3 platformda paylaş")
+Post 239d810b: YouTube + TikTok + IG, 11 Ara 20:00Z (23:00 TR). Günlük 2 sınırının üstünde ek paylaşım (kullanıcı isteği). Patlayan @tarihtentoprak kalıbı testi.

@@ -1,8 +1,8 @@
 [
  {
   "name": "s0",
-  "seed": 22011,
-  "prompt": "a vast foggy battlefield on dry Anatolian hills at dusk, scattered banners and horsemen in far silhouette, smoke rising, fifteenth century, no buildings, no castles, no towers, no spires, no church, mysterious eerie mood, fog and long shadows"
+  "seed": 22016,
+  "prompt": "a vast empty foggy battlefield on bare dry Anatolian hills at dusk, scattered banners and horsemen in far silhouette, smoke rising, fifteenth century, open sky, mysterious eerie mood, long shadows"
  },
  {
   "name": "s1",
@@ -16,8 +16,8 @@
  },
  {
   "name": "s3",
-  "seed": 22122,
-  "prompt": "a lone rider in a hooded cloak seen from behind on an empty misty mountain road at night, pale moon behind clouds, fifteenth century, no buildings, no castles, no towers, no spires, no church, mysterious eerie mood, fog and long shadows"
+  "seed": 22127,
+  "prompt": "a lone rider in a hooded cloak seen from behind on an empty misty steppe road at night, bare rolling hills and a pale moon behind clouds, fifteenth century, mysterious eerie mood"
  },
  {
   "name": "s4",
@@ -36,7 +36,7 @@
  },
  {
   "name": "s7",
-  "seed": 22270,
-  "prompt": "an empty foggy battlefield hill at dusk with one lone sword stuck in the ground and a torn banner fluttering, a lone hooded figure walking away in far silhouette, fifteenth century, no buildings, no castles, no towers, no spires, no church, mysterious eerie mood, fog and long shadows"
+  "seed": 22275,
+  "prompt": "an empty foggy grassy hill at dusk with one lone sword stuck in the ground and a torn banner fluttering, a lone hooded figure walking away in far silhouette, bare horizon, fifteenth century, mysterious eerie mood"
  }
 ]

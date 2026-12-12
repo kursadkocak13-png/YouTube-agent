@@ -1,5 +1,5 @@
 # gen.py <prompts.json> <outdir> [W H steps]   SDXL base + SDXL-Lightning 8-step UNet (OpenRAIL++), CPU
-import sys, json, time, torch
+import sys, json, time, re, torch
 from diffusers import StableDiffusionXLPipeline, UNet2DConditionModel, EulerDiscreteScheduler
 from safetensors.torch import load_file
 P=json.load(open(sys.argv[1])); out=sys.argv[2]; W,H,ST=(int(x) for x in (sys.argv[3:6] if len(sys.argv)>5 else (768,1344,8)))
@@ -13,5 +13,7 @@ STYLE=os.environ.get("IMG_STYLE",", detailed digital oil painting, historical il
 NEG=""
 for it in P:
     t=time.time(); g=torch.Generator().manual_seed(it.get("seed",1))
-    im=pipe(it["prompt"]+STYLE,num_inference_steps=ST,guidance_scale=0,width=W,height=H,generator=g).images[0]
+    # 12 Ara: guidance=0 olduğu için "no tower, no church" gibi ifadeler tersine çalışıp kule çizdiriyordu -> "no ..." parçalarını at
+    pr=re.sub(r",\s*no [^,]*","",it["prompt"]+STYLE); pr=re.sub(r"\bno (text|letters)\b","",pr)
+    im=pipe(pr,num_inference_steps=ST,guidance_scale=0,width=W,height=H,generator=g).images[0]
     im.save(f"{out}/{it['name']}.png"); print(it['name'],round(time.time()-t,1),"s",flush=True)

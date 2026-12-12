@@ -25,6 +25,9 @@ if vid:
     a, _ = sf.read(tmp, dtype='float32'); os.remove(tmp)
     segs, _ = WhisperModel('small', device='cpu', compute_type='int8').transcribe(a, language='tr', word_timestamps=True, beam_size=5)
     W = [x for s in segs for x in s.words]
+    # Whisper müzik/sessizlikte bilinen uydurma altyazı satırları üretir ("Altyazı M.K."): bunları at
+    HAL = ('altyazı', 'm.k', 'abone olmayı', 'izlediğiniz için')
+    W = [x for x in W if not any(h in x.word.lower().strip(' .') or x.word.strip(' .').lower() in ('m', 'k') for h in HAL)]
     norm = lambda s: re.sub(r"[^a-zçğıöşü0-9 ]", "", s.replace('İ', 'i').replace('I', 'ı').lower())
     hk = norm(H).split(); got = [norm(x.word).strip() for x in W]
     best, bi = 0, 0

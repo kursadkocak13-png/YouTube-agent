@@ -124,3 +124,4 @@ Post 239d810b: YouTube + TikTok + IG, 11 Ara 20:00Z (23:00 TR). Günlük 2 sın�
 
 ## 12 Ara — Hezarfen kanca hatası
 Kanca sesi (2,4 sn) 2 sn'de kesiliyordu, hikâye üstüne biniyordu. hook_intro.py düzeltildi (kanca = ses + 0.65 sn). H10 yeniden yapıldı (36,9 sn, kanca normal hızda, hikâye 1,097x). TikTok 14 Ara 05:00Z paylaşımı (post 22fdff84) iptal edildi → taslak; kullanıcı onayıyla yeni dosya (upload 1e23c7db) TikTok 14 Ara 05:00Z yeniden zamanlandı. IG 12 Ara 10:00Z eski dosyayla çıkmıştı; YouTube planı yok.
+IG yeniden: düzeltilmiş H10 post a5d4cd08, 15 Ara 10:00Z (13:00 TR). Eski IG Reel'i (12 Ara) kullanıcı uygulamadan silecek — vidIQ'da IG silme yok. IG 15 Ara 16:00Z boş.

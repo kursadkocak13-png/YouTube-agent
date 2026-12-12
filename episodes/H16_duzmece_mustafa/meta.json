@@ -62,7 +62,7 @@
    "title": "",
    "sub": "",
    "move": "pull",
-   "tag": "İZNİK • 1422",
+   "tag": "EDİRNE • 1422",
    "pfx": []
   },
   {
@@ -72,5 +72,6 @@
    "tag": "ANKARA • 1402",
    "pfx": []
   }
- ]
+ ],
+ "hook_say": "Ankara'da kaybolan şehzade, on üç yıl sonra nasıl döndü?"
 }

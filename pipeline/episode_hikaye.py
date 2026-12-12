@@ -38,7 +38,13 @@ def overlay(ctx,p,t,d):
     if cd:   # isim kartı (intro): büyük altın isim, kırmızı çizgi, italik alt başlık, yıl rozeti
         a=ease(t/0.35); rgb(ctx,(0.03,0.05,0.07),0.35*a); ctx.paint()
         y0=lerp(H*0.30,H*0.27,ease(t/0.6))
-        text(ctx,cd['name'],W/2,y0,92,PAL['gold'],serif=True,alpha=a,stroke=8,track=6)
+        ns=92   # 12 Ara: uzun isimler kenardan taşıyordu (KÖSEM SULTAN) — genişliğe sığdır
+        ctx.select_font_face("DejaVu Serif",cairo.FONT_SLANT_NORMAL,cairo.FONT_WEIGHT_BOLD)
+        while ns>48:
+            ctx.set_font_size(ns)
+            if ctx.text_extents(cd['name']).x_advance+6*(len(cd['name'])-1)<=W-100: break
+            ns-=4
+        text(ctx,cd['name'],W/2,y0,ns,PAL['gold'],serif=True,alpha=a,stroke=8,track=6)
         w=lerp(0,520,ease((t-0.15)/0.5)); ctx.rectangle(W/2-w/2,y0+40,w,5); rgb(ctx,(0.72,0.12,0.12),a); ctx.fill()
         text(ctx,cd['sub'],W/2,y0+105,40,PAL['cream'],serif=True,alpha=ease((t-0.3)/0.4),stroke=5)
         b=ease((t-0.5)/0.3); rrect(ctx,60,H-420,220,96,8); rgb(ctx,(0.93,0.88,0.76),0.95*b); ctx.fill()

@@ -1,1 +1,42 @@
-[{"name": "s0", "seed": 10000, "prompt": "a stone fortress of the Knights on a rocky island harbor, sixteenth century Mediterranean, sun on the walls, wide view, Ottoman sea in the distance"}, {"name": "s1", "seed": 10037, "prompt": "a young Ottoman prince with a short dark beard in a fur-trimmed kaftan and tall turban seen from behind, standing on a fortress rampart looking over the sea"}, {"name": "s2", "seed": 10074, "prompt": "a medieval French stone castle with a round tower on a green hill, late fifteenth century, mist over the valley, a lone rider in a long cloak seen from far away"}, {"name": "s3", "seed": 10148, "prompt": "an Ottoman sultan in a large white turban and dark kaftan seen from behind at a desk in a palace room, counting a stack of gold coin bags, window light"}, {"name": "s4", "seed": 10185, "prompt": "a heavy iron-bound chest of gold coins on a stone floor with a rolled letter and a wax seal, close-up, candle glow"}, {"name": "s5", "seed": 10222, "prompt": "a Renaissance Italian coastal city with red roofs and a stone castle by a bay, late fifteenth century, grey morning light, wide view"}, {"name": "s6", "seed": 10259, "prompt": "a silver goblet and a folded cloth on a carved wooden table beside a dark window, close-up, dim light"}, {"name": "s7", "seed": 10296, "prompt": "an Ottoman turban and a fur-trimmed kaftan laid on a stone bench facing a calm harbor, close-up, soft sunset"}]
+[
+ {
+  "name": "s0",
+  "seed": 10000,
+  "prompt": "a stone fortress of the Knights on a rocky island harbor, sixteenth century Mediterranean, sun on the walls, wide view, Ottoman sea in the distance"
+ },
+ {
+  "name": "s1",
+  "seed": 10037,
+  "prompt": "a young Ottoman prince with a short dark beard in a fur-trimmed kaftan and tall turban seen from behind, standing on a fortress rampart looking over the sea"
+ },
+ {
+  "name": "s2",
+  "seed": 10074,
+  "prompt": "a medieval French stone castle with a round tower on a green hill, late fifteenth century, mist over the valley, a lone rider in a long cloak seen from far away"
+ },
+ {
+  "name": "s3",
+  "seed": 10148,
+  "prompt": "an Ottoman sultan in a large white turban and dark kaftan seen from behind at a desk in a palace room, counting a stack of gold coin bags, window light"
+ },
+ {
+  "name": "s4",
+  "seed": 10185,
+  "prompt": "a heavy iron-bound chest of gold coins on a stone floor with a rolled letter and a wax seal, close-up, candle glow"
+ },
+ {
+  "name": "s5",
+  "seed": 10333,
+  "prompt": "Castel Sant'Angelo, the round stone papal fortress beside the Tiber river in Renaissance Rome, late fifteenth century, red tiled roofs, stone bridge, grey morning light, wide view, no church, no bell tower, no spire"
+ },
+ {
+  "name": "s6",
+  "seed": 10259,
+  "prompt": "a silver goblet and a folded cloth on a carved wooden table beside a dark window, close-up, dim light"
+ },
+ {
+  "name": "s7",
+  "seed": 10296,
+  "prompt": "an Ottoman turban and a fur-trimmed kaftan laid on a stone bench facing a calm harbor, close-up, soft sunset"
+ }
+]

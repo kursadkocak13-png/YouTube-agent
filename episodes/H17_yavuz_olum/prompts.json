@@ -1,0 +1,42 @@
+[
+ {
+  "name": "s0",
+  "seed": 23011,
+  "prompt": "a lone sultan's tent on an empty foggy hill at night, a hooded rider approaching in far silhouette, pale moon, bare horizon, sixteenth century, mysterious eerie mood"
+ },
+ {
+  "name": "s1",
+  "seed": 23042,
+  "prompt": "a sixteenth century Ottoman sultan in a tall turban and heavy fur-trimmed kaftan seen from behind, standing alone on a misty hill at night, moonlight, long shadows, mysterious eerie mood"
+ },
+ {
+  "name": "s2",
+  "seed": 23079,
+  "prompt": "an old physician in a robe and round turban seen from behind, bending over a bed inside a dark tent, single candle glow, sixteenth century, mysterious eerie mood"
+ },
+ {
+  "name": "s3",
+  "seed": 23104,
+  "prompt": "a hooded figure seen from behind pouring a cup in a dark silk tent lit by one candle, small glass vial on a low table, sixteenth century, mysterious eerie mood, deep shadows"
+ },
+ {
+  "name": "s4",
+  "seed": 23155,
+  "prompt": "a closed royal tent in a foggy moonlit field, guards in far silhouette standing still, a messenger rider galloping away on a bare empty road, sixteenth century, mysterious eerie mood"
+ },
+ {
+  "name": "s5",
+  "seed": 23190,
+  "prompt": "a young prince in a turban and kaftan seen from behind riding a horse on an empty misty road at dawn, bare rolling hills, sixteenth century, mysterious eerie mood"
+ },
+ {
+  "name": "s6",
+  "seed": 23233,
+  "prompt": "an ancient map on a table with painted red territories, a brass compass and a burning candle, close view, sixteenth century, mysterious eerie mood, deep shadows"
+ },
+ {
+  "name": "s7",
+  "seed": 23288,
+  "prompt": "an empty foggy hill at night with one lone sultan's tent glowing faintly, a hooded figure walking away in far silhouette, bare horizon, pale moon, sixteenth century, mysterious eerie mood"
+ }
+]

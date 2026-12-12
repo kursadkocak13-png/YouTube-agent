@@ -1,0 +1,77 @@
+{
+ "title": "",
+ "hook_title": "Yavuz'u 8 yılda öldüren sırt yarası neydi?",
+ "hook_alt": [
+  "Çorlu'da Yavuz'u kim zehirledi?",
+  "Yavuz'un ölümü Kanuni gelene kadar neden gizlendi?"
+ ],
+ "hook_scene": 3,
+ "kalip": "v3",
+ "mood": "somber",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, mysterious dark atmosphere, deep shadows, drifting fog, moonlight and single candle glow, muted indigo, deep teal and amber palette, eerie silence, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ÇORLU • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ÇORLU • 1520",
+   "pfx": [],
+   "card": {
+    "name": "YAVUZ SULTAN SELİM",
+    "sub": "Osmanlı padişahı",
+    "year": "1520"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ÇORLU • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "SIRTKÖY • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "ÇORLU • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İSTANBUL • 1520",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ÇORLU • 1520",
+   "pfx": []
+  }
+ ],
+ "hook_say": "Yavuz'u sekiz yılda öldüren sırt yarası neydi?"
+}

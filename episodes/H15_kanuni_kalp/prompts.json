@@ -1,1 +1,42 @@
-[{"name": "s0", "seed": 21000, "prompt": "an Ottoman war tent with a gold-crowned top on a hillside at dusk, a line of soldiers in far silhouette, mist, wide view, sixteenth century, no church, no bell tower"}, {"name": "s1", "seed": 21037, "prompt": "an elderly Ottoman sultan in a large turban and fur-trimmed kaftan seen from behind, sitting in a litter inside a tent, dim light"}, {"name": "s2", "seed": 21074, "prompt": "a grand vizier in a tall white turban seen from behind, standing before a closed tent entrance with a guard, tense stillness, hillside camp"}, {"name": "s3", "seed": 21111, "prompt": "an Ottoman army camp seen from far away with rows of tents and horsetail standards, soldiers marching in distant silhouette, dusty afternoon"}, {"name": "s4", "seed": 21148, "prompt": "a closed ornate wooden coffer on a rug inside a dim tent, a hand reaching toward it, close-up, dramatic shadows, sixteenth century"}, {"name": "s5", "seed": 21185, "prompt": "a small mound of earth with a plain stone marker on a quiet green hillside, a few men in kaftans seen from far behind, golden light"}, {"name": "s6", "seed": 21222, "prompt": "an archaeologist's brush and old brick fragments in dug earth on a hillside, trowel and rope markers, close-up, morning light"}, {"name": "s7", "seed": 21259, "prompt": "a lone Ottoman sultan's tent with a golden finial on a hillside at dusk, cypress-like trees and a quiet field, wide view"}]
+[
+ {
+  "name": "s0",
+  "seed": 21000,
+  "prompt": "an Ottoman war tent with a gold-crowned top on a hillside at dusk, a line of soldiers in far silhouette, mist, wide view, sixteenth century, no church, no bell tower, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s1",
+  "seed": 21037,
+  "prompt": "an elderly Ottoman sultan in a large turban and fur-trimmed kaftan seen from behind, sitting in a litter inside a tent, dim light, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s2",
+  "seed": 21074,
+  "prompt": "a grand vizier in a tall white turban seen from behind, standing before a closed tent entrance with a guard, tense stillness, hillside camp, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s3",
+  "seed": 21111,
+  "prompt": "an Ottoman army camp seen from far away with rows of tents and horsetail standards, soldiers marching in distant silhouette, foggy dusk, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s4",
+  "seed": 21148,
+  "prompt": "a closed ornate wooden coffer on a rug inside a dim tent, a hand reaching toward it, close-up, dramatic shadows, sixteenth century, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s5",
+  "seed": 21185,
+  "prompt": "a small mound of earth with a plain stone marker on a quiet green hillside, a few men in kaftans seen from far behind, pale moonlight, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s6",
+  "seed": 21222,
+  "prompt": "an archaeologist's brush and old brick fragments in dug earth on a hillside, trowel and rope markers, close-up, grey fog, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s7",
+  "seed": 21259,
+  "prompt": "a lone Ottoman sultan's tent with a pale finial on a hillside at dusk, cypress-like trees and a quiet field, wide view, mysterious eerie mood, night or dusk, fog and long shadows"
+ }
+]

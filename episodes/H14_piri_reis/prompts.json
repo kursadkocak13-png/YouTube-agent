@@ -1,1 +1,42 @@
-[{"name": "s0", "seed": 20000, "prompt": "an old gazelle-skin parchment map with colorful coastlines and compass roses lying on a wooden table, Ottoman scribe's hand holding a reed pen, close view, sixteenth century"}, {"name": "s1", "seed": 20037, "prompt": "an Ottoman admiral in a sixteenth century turban and long kaftan seen from behind, standing at a window looking at a harbor with wooden sailing ships"}, {"name": "s2", "seed": 20074, "prompt": "a hand-drawn parchment map of South American coastlines with tiny sailing ships and strange animals, warm candle light, close-up, sixteenth century"}, {"name": "s3", "seed": 20111, "prompt": "the lower edge of an old parchment map where the coastline bends strangely into a distant pale landmass, ink lines and compass rose, close-up"}, {"name": "s4", "seed": 20148, "prompt": "a dramatic old parchment map with a glowing mysterious icy southern landmass emerging from dark ink waves, sea monsters drawn at the edges, close-up, sixteenth century"}, {"name": "s5", "seed": 20185, "prompt": "a scholar in a long robe and turban seen from behind, studying an unrolled parchment map with a brass compass and dividers on a desk, lamp-free daylight from a window"}, {"name": "s6", "seed": 20222, "prompt": "a sailor's chest with rolled parchment charts and a brass astrolabe on the deck of a wooden sixteenth-century sailing ship at sea, seen from behind a man in a cloak, golden light"}, {"name": "s7", "seed": 20259, "prompt": "an old parchment map unrolled on a carved wooden table in an Ottoman palace room with tiled walls, a brass compass beside it, quiet light, wide view"}]
+[
+ {
+  "name": "s0",
+  "seed": 20000,
+  "prompt": "an old gazelle-skin parchment map with colorful coastlines and compass roses lying on a wooden table, Ottoman scribe's hand holding a reed pen, close view, sixteenth century, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s1",
+  "seed": 20037,
+  "prompt": "an Ottoman admiral in a sixteenth century turban and long kaftan seen from behind, standing at a window looking at a harbor with wooden sailing ships, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s2",
+  "seed": 20074,
+  "prompt": "a hand-drawn parchment map of South American coastlines with tiny sailing ships and strange animals, warm candle light, close-up, sixteenth century, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s3",
+  "seed": 20111,
+  "prompt": "the lower edge of an old parchment map where the coastline bends strangely into a distant pale landmass, ink lines and compass rose, close-up, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s4",
+  "seed": 20148,
+  "prompt": "a dramatic old parchment map with a glowing mysterious icy southern landmass emerging from dark ink waves, sea monsters drawn at the edges, close-up, sixteenth century"
+ },
+ {
+  "name": "s5",
+  "seed": 20185,
+  "prompt": "a scholar in a long robe and turban seen from behind, studying an unrolled parchment map with a brass compass and dividers on a desk, candle glow from a window, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s6",
+  "seed": 20222,
+  "prompt": "a sailor's chest with rolled parchment charts and a brass astrolabe on the deck of a wooden sixteenth-century sailing ship at sea, seen from behind a man in a cloak, pale moonlight, mysterious eerie mood, night or dusk, fog and long shadows"
+ },
+ {
+  "name": "s7",
+  "seed": 20259,
+  "prompt": "an old parchment map unrolled on a carved wooden table in an Ottoman palace room with tiled walls, a brass compass beside it, dim candle glow, wide view, mysterious eerie mood, night or dusk, fog and long shadows"
+ }
+]

@@ -9,6 +9,8 @@ CLIP, TITLE, HV, MUS, MAIN, OUT_ = sys.argv[1:7]
 OW, OH, FPS, S = 1080, 1920, 30, 1.5          # anim_lib 720x1280 koordinatları → 1.5 ölçek
 V2 = os.environ.get('KALIP', 'v2') == 'v2'     # v2 (9 Ara tutma raporu): intro kartı yok, logo kancada; outro ana videonun son 2 sn'sine bindirilir
 TH, TI = (2.0, 0.0) if V2 else (2.5, 2.0)
+# 12 Ara (kullanıcı: girişler çok hızlı, üst üste biniyor): kanca sesi kesilmesin, hikâyeden önce 0.5 sn nefes
+if HV != '-' and os.path.exists(HV): TH = max(TH, round(0.15 + sf.info(HV).duration + 0.5, 2))
 tmp = tempfile.mkdtemp(dir=os.path.dirname(os.path.abspath(OUT_))); fr = f"{tmp}/f"; os.makedirs(fr)
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', CLIP, '-vf', f'scale={OW}:{OH}:force_original_aspect_ratio=increase,crop={OW}:{OH},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
 CF = np.frombuffer(raw, np.uint8).reshape(-1, OH, OW, 3)

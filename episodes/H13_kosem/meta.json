@@ -1,0 +1,82 @@
+{
+ "title": "",
+ "hook_title": "6 padişahı gören Kösem Sultan neden boğuldu?",
+ "hook_alt": [
+  "6 padişah dönemi saray, sonra bir boğma: neden?",
+  "Topkapı'nın en güçlü kadını nasıl öldü?"
+ ],
+ "kalip": "v3",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "TOPKAPI • 1600'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "TOPKAPI • 1600'LER",
+   "pfx": [],
+   "card": {
+    "name": "KÖSEM SULTAN",
+    "sub": "Valide sultan",
+    "year": "1600'ler"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "TOPKAPI • 1620'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "TOPKAPI • 1640'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "TOPKAPI • 1651",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "TOPKAPI • 1651",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "TOPKAPI • 1651",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "TOPKAPI • 1651",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "TOPKAPI • 1600'LER",
+   "pfx": []
+  }
+ ]
+}

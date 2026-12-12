@@ -1,0 +1,82 @@
+{
+ "title": "",
+ "hook_title": "Cem Sultan 13 yıl neden esir kaldı?",
+ "hook_alt": [
+  "13 yıl zincirsiz esir: Cem Sultan'a ne oldu?",
+  "Rodos'a sığınan şehzade neden hiç dönemedi?"
+ ],
+ "kalip": "v3",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "RODOS • 1482",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "RODOS • 1482",
+   "pfx": [],
+   "card": {
+    "name": "CEM SULTAN",
+    "sub": "Şehzade",
+    "year": "1482"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "FRANSA • 1480'LER",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ROMA • 1489",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "İSTANBUL • 1490'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ROMA • 1490'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "NAPOLİ • 1495",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "NAPOLİ • 1495",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "RODOS • 1482",
+   "pfx": []
+  }
+ ]
+}

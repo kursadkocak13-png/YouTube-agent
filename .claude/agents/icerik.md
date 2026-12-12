@@ -13,3 +13,7 @@ Görev: episodes/<NN_ad>/ içine 3 dosya yaz. Örnek olarak bir önceki bölüm�
 - 1900 sonrası askerler: yalnız uzak siluet/arkadan; gece yok
 - 1900 sonrası gemiler: kadrajda gemi yok; duman, harita veya nesne detayıyla anlat (istemde ship/boat/vessel/battleship kelimesi geçmesin)
 - Kalabalık iç mekân/sokak yerine yakın nesne, kuşbakışı çatı veya harita kullan.
+
+
+## KANCA v3 (12 Ara)
+hook_title'ı docs/kanca_v3.md'ye göre yaz: sayı + dram + soru, ünlü yer/olay adı, ≤8 kelime, yılla başlamaz. meta.json'a "kalip": "v3" ekle. 3 kanca adayı yaz, en güçlüsünü seç (diğerlerini meta.json "hook_alt" listesine koy). Yazdıktan sonra `python3 pipeline/kanca_kontrol.py episodes/<EP>/meta.json` çalıştır; HATA kalmasın.

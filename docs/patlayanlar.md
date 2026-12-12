@@ -50,3 +50,13 @@ Kredi: 5.
    https://www.instagram.com/reel/Dgk4jovJwAf · 369.4K (6.9 kat) · Neden: bugünkü bir şeyin tarihî kökeni + soru kanca + son, bugüne bağlanır (döngü).
 TikTok sonuçları bu hafta tarzımıza uymadı (tartışma/siyaset, konuşan kafa).
 Kredi: 5.
+
+## 12 Ara 2026 (sabah raporu)
+1. Instagram @cizivokka — "Mimar Sinan caminin içinde nargile içerdi... Ama neden?" (Süleymaniye akustiği)
+   https://www.instagram.com/reel/DguNN1LOTcn · 67.5K (15.3 kat) · Neden: "ama neden?" ters köşe kanca + ünlü mekân + teknik sürpriz sonu; bizim Sinan/mekân konularına uygun.
+2. Instagram @tarihinoykusu — "Babası onu ölüme göndermişti" (Mete Han ve Teoman)
+   https://www.instagram.com/reel/Dgu3oeYI-qg · 383.5K (11.7 kat) · Neden: aile içi dram kancası + 2D animasyon + rüzgâr/ayak sesi efektleri; padişah dramlarına uyarlanabilir.
+3. Instagram @pusulatrabzon — "Trabzon'a inen Sovyet savaş uçağı" (1989 MiG-29)
+   https://www.instagram.com/reel/Dgzj7iAhNYN · 187.3K (34.1 kat) · Neden: yerel şehir + az bilinen olay + çizimli anlatı; "şehrinde olmuş" yerel konular denenebilir.
+TikTok sonuçları tarzımıza uymadı (tartışma, konuşan kafa, din).
+Kredi: 5.

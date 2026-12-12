@@ -1,6 +1,6 @@
 {
  "title": "",
- "hook_title": "Yavuz'u 8 yılda öldüren sırt yarası neydi?",
+ "hook_title": "8 yıl hüküm süren Yavuz'u Çorlu'da ne öldürdü?",
  "hook_alt": [
   "Çorlu'da Yavuz'u kim zehirledi?",
   "Yavuz'un ölümü Kanuni gelene kadar neden gizlendi?"
@@ -73,5 +73,5 @@
    "pfx": []
   }
  ],
- "hook_say": "Yavuz'u sekiz yılda öldüren sırt yarası neydi?"
+ "hook_say": "Sekiz yıl hüküm süren Yavuz'u, Çorlu'da ne öldürdü?"
 }

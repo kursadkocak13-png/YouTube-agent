@@ -132,3 +132,11 @@ IG yeniden: düzeltilmiş H10 post a5d4cd08, kullanıcı isteğiyle 12 Ara 11:00
 | H12 Cem Sultan | 15 Ara 08:00 TR (05:00Z) | 15 Ara 13:00 TR (10:00Z) | 1d410c1c-3b0e-42fd-a826-621399c6cd6a |
 | H13 Kösem Sultan | 15 Ara 21:30 TR (18:30Z) | 15 Ara 19:00 TR (16:00Z) | 106274c9-fdd0-460e-91b9-765c184b0580 |
 Kontrol: kanca_kontrol GEÇTİ, tam transkript, ffprobe 1080x1920 30fps, kare şeridi. 17 Ara sabahı kanca_takip.md'ye 48 sa sonucu yazılacak.
+
+## 14–16 Ara 2026 — "Esrarengiz olaylar" ara slotu (12 Ara kullanıcı: 2 paylaşımın arasına 1, TT+IG'de ön planda)
+TikTok 12:00Z (15:00 TR), IG 13:00Z (16:00 TR). Bu 3 gün platform başına günde 3 paylaşım (kullanıcı isteği). Görsel stil: gece/sis/ay-mum, müzik somber.
+| Gün | Video | Post |
+|---|---|---|
+| 14 Ara | H14 Piri Reis | 28956896-35b6-4afa-a7f6-21493aa54e32 |
+| 15 Ara | H15 Kanuni (Zigetvar) | 1bde9386-8301-494c-ba3f-0688d168b80d |
+| 16 Ara | H16 Düzmece Mustafa | 39dafb76-6e4c-4ffe-8368-cc8e053fe01b |

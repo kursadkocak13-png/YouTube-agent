@@ -121,3 +121,6 @@ IG 10:00Z III. Mustafa (487c5e8e) · IG 16:00Z I. Abdülhamid (00b570ad) · TikT
 
 ## 11 Ara — H11 Şişli Etfal (kullanıcı: "bugün 3 platformda paylaş")
 Post 239d810b: YouTube + TikTok + IG, 11 Ara 20:00Z (23:00 TR). Günlük 2 sınırının üstünde ek paylaşım (kullanıcı isteği). Patlayan @tarihtentoprak kalıbı testi.
+
+## 12 Ara — Hezarfen kanca hatası
+Kanca sesi (2,4 sn) 2 sn'de kesiliyordu, hikâye üstüne biniyordu. hook_intro.py düzeltildi (kanca = ses + 0.65 sn). H10 yeniden yapıldı (36,9 sn, kanca normal hızda, hikâye 1,097x). TikTok 14 Ara 05:00Z paylaşımı (post 22fdff84) iptal edildi → taslak; yeni dosyayla yeniden zamanlamak için kullanıcı onayı bekleniyor.

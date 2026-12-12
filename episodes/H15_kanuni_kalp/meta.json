@@ -1,0 +1,76 @@
+{
+ "title": "",
+ "hook_title": "Kanuni'nin 48 gün gizlenen ölümü neden saklandı?",
+ "hook_alt": [
+  "48 gün gizlenen ölüm: Kanuni Zigetvar'da ne oldu?",
+  "Zigetvar'da Kanuni'nin kalbi kimde kaldı?"
+ ],
+ "hook_scene": 5,
+ "kalip": "v3",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": [],
+   "card": {
+    "name": "KANUNİ SULTAN SÜLEYMAN",
+    "sub": "Padişah",
+    "year": "1566"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "SÜLEYMANİYE • 2016",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ZİGETVAR • 1566",
+   "pfx": []
+  }
+ ]
+}

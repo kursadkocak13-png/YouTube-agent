@@ -1,0 +1,76 @@
+{
+ "title": "",
+ "hook_title": "Piri Reis'in 500 yıllık haritası neyi gizliyor?",
+ "hook_alt": [
+  "500 yıl önceki harita Antarktika'yı mı çizdi?",
+  "Kolomb'un kayıp haritası Piri Reis'te mi?"
+ ],
+ "hook_scene": 4,
+ "kalip": "v3",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "GELİBOLU • 1513",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "GELİBOLU • 1513",
+   "pfx": [],
+   "card": {
+    "name": "PİRİ REİS",
+    "sub": "Amiral ve haritacı",
+    "year": "1513"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ATLAS OKYANUSU • 1513",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "HARİTANIN ALT UCU • 1513",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ANTARKTİKA?",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "ANTARKTİKA?",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "İSPANYA • 1490'LAR",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "TOPKAPI • 1513",
+   "pfx": []
+  }
+ ]
+}

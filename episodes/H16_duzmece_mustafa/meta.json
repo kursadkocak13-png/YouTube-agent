@@ -1,0 +1,76 @@
+{
+ "title": "",
+ "hook_title": "Ankara'da kaybolan şehzade 13 yıl sonra nasıl döndü?",
+ "hook_alt": [
+  "13 yıl sonra çıkan şehzade gerçek miydi?",
+  "Ankara Savaşı'nda kaybolan şehzade kimdi?"
+ ],
+ "hook_scene": 3,
+ "kalip": "v3",
+ "mood": "epic",
+ "end": [],
+ "img_style": ", flat 2D vector illustration, cut-out animation style, storybook, clean simple shapes, soft gradients, muted teal and warm parchment palette, no text, no letters",
+ "scenes": [
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "ANKARA • 1402",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ANKARA • 1402",
+   "pfx": [],
+   "card": {
+    "name": "ŞEHZADE MUSTAFA",
+    "sub": "Yıldırım Bayezid'in oğlu",
+    "year": "1402"
+   }
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panR",
+   "tag": "ANKARA • 1402",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "push",
+   "tag": "RUMELİ • 1415",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "EDİRNE • 1415",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL",
+   "tag": "SELANİK • 1415",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "pull",
+   "tag": "İZNİK • 1422",
+   "pfx": []
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "rise",
+   "tag": "ANKARA • 1402",
+   "pfx": []
+  }
+ ]
+}

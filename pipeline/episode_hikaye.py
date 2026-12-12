@@ -40,7 +40,7 @@ def overlay(ctx,p,t,d):
         y0=lerp(H*0.30,H*0.27,ease(t/0.6))
         ns=92   # 12 Ara: uzun isimler kenardan taşıyordu (KÖSEM SULTAN) — genişliğe sığdır
         ctx.select_font_face("DejaVu Serif",cairo.FONT_SLANT_NORMAL,cairo.FONT_WEIGHT_BOLD)
-        while ns>48:
+        while ns>36:
             ctx.set_font_size(ns)
             if ctx.text_extents(cd['name']).x_advance+6*(len(cd['name'])-1)<=W-100: break
             ns-=4

@@ -18,3 +18,5 @@ Model kararı: aktif modelle çıkan **son 4 video** (en az 4 olunca):
 ## Kayıt (her video bir satır)
 | Tarih | Video | Platform | Model | Kanca | 48 sa izlenme | Kaydırma | Sonuç |
 |---|---|---|---|---|---|---|---|
+| H12 Cem Sultan (v3) | 15 Ara | "Cem Sultan 13 yıl neden esir kaldı?" | 17 Ara ölçülecek |
+| H13 Kösem Sultan (v3) | 15 Ara | "6 padişahı gören Kösem Sultan neden boğuldu?" | 17 Ara ölçülecek |

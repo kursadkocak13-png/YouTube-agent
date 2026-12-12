@@ -125,3 +125,10 @@ Post 239d810b: YouTube + TikTok + IG, 11 Ara 20:00Z (23:00 TR). Günlük 2 sın�
 ## 12 Ara — Hezarfen kanca hatası
 Kanca sesi (2,4 sn) 2 sn'de kesiliyordu, hikâye üstüne biniyordu. hook_intro.py düzeltildi (kanca = ses + 0.65 sn). H10 yeniden yapıldı (36,9 sn, kanca normal hızda, hikâye 1,097x). TikTok 14 Ara 05:00Z paylaşımı (post 22fdff84) iptal edildi → taslak; kullanıcı onayıyla yeni dosya (upload 1e23c7db) TikTok 14 Ara 05:00Z yeniden zamanlandı. IG 12 Ara 10:00Z eski dosyayla çıkmıştı; YouTube planı yok.
 IG yeniden: düzeltilmiş H10 post a5d4cd08, kullanıcı isteğiyle 12 Ara 11:00Z (14:00 TR). Eski IG Reel'i (12 Ara) kullanıcı uygulamadan silecek — vidIQ'da IG silme yok. IG 15 Ara 10:00Z ve 16:00Z boş.
+
+## 15 Ara 2026 — KANCA v3 ilk videolar (12 Ara zamanlandı, kullanıcı onayı)
+| Video | TikTok | Instagram | Post |
+|---|---|---|---|
+| H12 Cem Sultan | 15 Ara 08:00 TR (05:00Z) | 15 Ara 13:00 TR (10:00Z) | 1d410c1c-3b0e-42fd-a826-621399c6cd6a |
+| H13 Kösem Sultan | 15 Ara 21:30 TR (18:30Z) | 15 Ara 19:00 TR (16:00Z) | 106274c9-fdd0-460e-91b9-765c184b0580 |
+Kontrol: kanca_kontrol GEÇTİ, tam transkript, ffprobe 1080x1920 30fps, kare şeridi. 17 Ara sabahı kanca_takip.md'ye 48 sa sonucu yazılacak.

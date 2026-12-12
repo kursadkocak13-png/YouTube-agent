@@ -23,3 +23,4 @@ Model kararı: aktif modelle çıkan **son 4 video** (en az 4 olunca):
 | H14 Piri Reis (v3, esrarengiz) | 14 Ara | "Piri Reis'in 500 yıllık haritası neyi gizliyor?" | 16 Ara ölçülecek |
 | H15 Kanuni Zigetvar (v3, esrarengiz) | 15 Ara | "Kanuni'nin ölümü Zigetvar'da 48 gün neden gizlendi?" | 17 Ara ölçülecek |
 | H16 Düzmece Mustafa (v3, esrarengiz) | 16 Ara | "Ankara'da kaybolan şehzade 13 yıl sonra nasıl döndü?" | 18 Ara ölçülecek |
+| H17 Yavuz Çorlu (v3, esrarengiz) | 17 Ara | "8 yıl hüküm süren Yavuz'u Çorlu'da ne öldürdü?" | 19 Ara ölçülecek |

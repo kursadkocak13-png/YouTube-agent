@@ -140,3 +140,4 @@ TikTok 12:00Z (15:00 TR), IG 13:00Z (16:00 TR). Bu 3 gün platform başına gün
 | 14 Ara | H14 Piri Reis | 28956896-35b6-4afa-a7f6-21493aa54e32 |
 | 15 Ara | H15 Kanuni (Zigetvar) | 1bde9386-8301-494c-ba3f-0688d168b80d |
 | 16 Ara | H16 Düzmece Mustafa | 39dafb76-6e4c-4ffe-8368-cc8e053fe01b |
+| 17 Ara | H17 Yavuz'un ölümü (Çorlu) | a1309683-84c2-43b2-b354-b93ad7567f90 |

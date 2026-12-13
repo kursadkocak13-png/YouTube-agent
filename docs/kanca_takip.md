@@ -18,9 +18,11 @@ Model kararı: aktif modelle çıkan **son 4 video** (en az 4 olunca):
 ## Kayıt (her video bir satır)
 | Tarih | Video | Platform | Model | Kanca | 48 sa izlenme | Kaydırma | Sonuç |
 |---|---|---|---|---|---|---|---|
-| H12 Cem Sultan (v3) | 15 Ara | "Cem Sultan 13 yıl neden esir kaldı?" | 17 Ara ölçülecek |
-| H13 Kösem Sultan (v3) | 15 Ara | "6 padişahı gören Kösem Sultan neden boğuldu?" | 17 Ara ölçülecek |
-| H14 Piri Reis (v3, esrarengiz) | 14 Ara | "Piri Reis'in 500 yıllık haritası neyi gizliyor?" | 16 Ara ölçülecek |
-| H15 Kanuni Zigetvar (v3, esrarengiz) | 15 Ara | "Kanuni'nin ölümü Zigetvar'da 48 gün neden gizlendi?" | 17 Ara ölçülecek |
-| H16 Düzmece Mustafa (v3, esrarengiz) | 16 Ara | "Ankara'da kaybolan şehzade 13 yıl sonra nasıl döndü?" | 18 Ara ölçülecek |
-| H17 Yavuz Çorlu (v3, esrarengiz) | 17 Ara | "8 yıl hüküm süren Yavuz'u Çorlu'da ne öldürdü?" | 19 Ara ölçülecek |
+| 15 Ara | H12 Cem Sultan | TT+IG | v3 | "Cem Sultan 13 yıl neden esir kaldı?" | – | – | bekliyor |
+| 15 Ara | H13 Kösem Sultan | TT+IG | v3 | "6 padişahı gören Kösem Sultan neden boğuldu?" | – | – | bekliyor |
+| 14 Ara | H14 Piri Reis | TT+IG | v3 | "Piri Reis'in 500 yıllık haritası neyi gizliyor?" | – | – | bekliyor |
+| 15 Ara | H15 Kanuni Zigetvar | TT+IG | v3 | "Kanuni'nin ölümü Zigetvar'da 48 gün neden gizlendi?" | – | – | bekliyor |
+| 16 Ara | H16 Düzmece Mustafa | TT+IG | v3 | "Ankara'da kaybolan şehzade 13 yıl sonra nasıl döndü?" | – | – | bekliyor |
+| 17 Ara | H17 Yavuz Çorlu | TT+IG | v3 | "8 yıl hüküm süren Yavuz'u Çorlu'da ne öldürdü?" | – | – | bekliyor |
+
+Not (13 Ara sabah): v3 ile henüz yayınlanan video yok (ilk: 14 Ara). Analitik çağrısı yapılmadı (10 kredi tasarruf); ilk ölçüm 16 Ara sabahı (H14).

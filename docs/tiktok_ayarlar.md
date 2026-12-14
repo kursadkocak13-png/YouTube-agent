@@ -141,3 +141,7 @@ TikTok 12:00Z (15:00 TR), IG 13:00Z (16:00 TR). Bu 3 gün platform başına gün
 | 15 Ara | H15 Kanuni (Zigetvar) | 1bde9386-8301-494c-ba3f-0688d168b80d |
 | 16 Ara | H16 Düzmece Mustafa | 39dafb76-6e4c-4ffe-8368-cc8e053fe01b |
 | 17 Ara | H17 Yavuz'un ölümü (Çorlu) | a1309683-84c2-43b2-b354-b93ad7567f90 |
+
+## Carousel (14 Ara)
+- "Osmanlı'da Esrarengiz Olaylar" 6 kart (indir/carousel_esrarengiz/) — IG 17 Ara 19:00 TR (16:00Z), post b926ed1f-6a08-441e-a18c-779df5eed59e. O gün IG toplam 2 (Yavuz 13:00Z + carousel).
+- Haftalık toplantı (14 Ara, kullanıcı: "günlükte yapılabilir"): ölçüm/yorum verisi günlük sabah raporundan alınır, haftalıkta ek kredili çağrı yok.

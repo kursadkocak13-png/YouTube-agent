@@ -60,3 +60,9 @@ Kredi: 5.
    https://www.instagram.com/reel/Dgzj7iAhNYN · 187.3K (34.1 kat) · Neden: yerel şehir + az bilinen olay + çizimli anlatı; "şehrinde olmuş" yerel konular denenebilir.
 TikTok sonuçları tarzımıza uymadı (tartışma, konuşan kafa, din).
 Kredi: 5.
+
+## 14 Ara 2026 (pazartesi sabah raporu)
+- IG @tarihinoykusu — Şehzade Yakup Çelebi, ilk kardeş katli (332K, 6,8x medyan). 2D animasyon, ilk sn süvari hücumu + "DÜŞMAN ORDUSU". https://www.instagram.com/reel/Dg0ACGFBUXC
+- IG @golgebilgiai — Seydi Ali Reis eve nasıl döner? (265K, 5x). Kanca soru: "Gemisi Hint Okyanusu'nda kalan bir Osmanlı amirali eve nasıl döner?" — v3 formülüyle aynı (yer+dram+soru). https://www.instagram.com/reel/DgsVZQxqIMv
+- TikTok @tarihce_osmanli — Niğbolu, "19 Devlete Karşı 1 Devlet" (90K, 3,4x, 32 sn). Sayı karşıtlığı kancası. https://www.tiktok.com/@tarihce_osmanli/video/7717035820527439124
+Ders: sayı karşıtlığı ("19'a karşı 1") ve "nasıl döner/döndü?" soruları tutuyor → v3 ile uyumlu. Konu adayları: Seydi Ali Reis, Yakup Çelebi, Niğbolu.

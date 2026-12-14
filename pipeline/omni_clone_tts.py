@@ -35,7 +35,7 @@ for i, l in enumerate([l.strip() for l in open(txt) if l.strip()]):
     text, _, g = l.partition("|"); g = float(g) if g else 0.45
     cache = f"{out}_lines/{i:03d}.npy"; best = None
     if os.path.exists(cache) and open(cache + '.txt').read() == text: best = (0, np.load(cache)); print(f"{i} cached", flush=True)
-    for seed in ([] if best else (7, 11, 23, 42)[:int(os.environ.get('TAKES', 3))]):
+    for seed in ([] if best else [int(x) for x in os.environ.get('OV_SEEDS', '7,11,23,42').split(',')][:int(os.environ.get('TAKES', 3))]):   # OV_SEEDS: bozuk satırı farklı tohumla yeniden üretmek için
         torch.manual_seed(seed)
         w = m.generate(text=say(text), language='tr', ref_audio=ref, ref_text=RT, speed=SPEED)[0]
         w = (w.squeeze().float().cpu().numpy() if hasattr(w, 'cpu') else np.asarray(w).squeeze()).astype(np.float32)

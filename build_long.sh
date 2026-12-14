@@ -7,7 +7,11 @@ for E in "$@"; do
   MOOD=$(python3 -c "import json;print(json.load(open('$EP/meta.json')).get('mood','somber'))")
   echo "== $E"
   if [ ! -f voice.json ]; then
-    CB_TEMP=0.6 EXAG=0.5 CFG=0.45 MINR=0.97 TAKES=4 /tmp/cbenv/bin/python $P/clone_tts.py "$REF" $EP/metin.txt v > v.log 2>&1 || exit 1
+    if [ "${TTS:-omni}" = omni ]; then
+      TAKES=${TAKES:-2} PYTHONPATH=/tmp/tools/VoiceStudio /tmp/ovenv/bin/python $P/omni_clone_tts.py "$REF" $EP/metin.txt v > v.log 2>&1 || exit 1
+    else
+      CB_TEMP=0.6 EXAG=0.5 CFG=0.45 MINR=0.97 TAKES=4 /tmp/cbenv/bin/python $P/clone_tts.py "$REF" $EP/metin.txt v > v.log 2>&1 || exit 1
+    fi
     ffmpeg -v error -y -i v.wav -ar 48000 v48.wav; python3 $P/dfn.py v48.wav vdf.wav 15 >/dev/null 2>&1
     bash $P/master_voice.sh vdf.wav vm.wav; python3 $P/tighten.py vm.wav v.json voice || exit 1
     mkdir -p $OUTDIR/ses; ffmpeg -v error -y -i voice.wav -b:a 192k $OUTDIR/ses/${E}_ses.mp3; echo VOICE

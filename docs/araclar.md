@@ -24,3 +24,8 @@ Lisans: AGPL-3.0 (yalnız kendi kullanımımız; kodu dağıtmıyoruz).
 - Chatterbox: 13,0 sn, Whisper birebir doğru.
 - OmniVoice: 9,7 sn (daha hızlı tempo), "hapishaneye" → "kapishaneye" duyuldu.
 - Karar kullanıcı dinledikten sonra: indir/ses_karsilastirma_1chatterbox_2omnivoice.mp3
+
+## Watch eklentisi (claude-video, 14 Ara)
+- Kurulum: `claude plugin marketplace add bradautomates/claude-video` + `claude plugin install watch@claude-video` (user scope).
+- yt-dlp: ayrı ortam /tmp/ytenv (`pip install -U "yt-dlp[default,curl-cffi]"`), /usr/local/bin/yt-dlp bağlantısı. Python 3.13, ffmpeg 6.1 hazırdı.
+- Yalnız yerel mod (`--engine local`); Gemini anahtarı kullanılmaz. Bulut ağında youtube.com kapalı → YouTube linki indirilemez; yerel videolar (animasyon/, indir/) çalışır.

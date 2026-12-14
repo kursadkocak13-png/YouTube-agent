@@ -129,7 +129,7 @@ IG yeniden: düzeltilmiş H10 post a5d4cd08, kullanıcı isteğiyle 12 Ara 11:00
 ## 15 Ara 2026 — KANCA v3 ilk videolar (12 Ara zamanlandı, kullanıcı onayı)
 | Video | TikTok | Instagram | Post |
 |---|---|---|---|
-| H12 Cem Sultan | 15 Ara 08:00 TR (05:00Z) | 15 Ara 13:00 TR (10:00Z) | 1d410c1c-3b0e-42fd-a826-621399c6cd6a |
+| H12 Cem Sultan | 15 Ara 08:00 TR (05:00Z) | 15 Ara 13:00 TR (10:00Z) | 1d410c1c-3b0e-42fd-a826-621399c6cd6a (14 Ara: OmniVoice ses, 27,9 sn) |
 | H13 Kösem Sultan | 15 Ara 21:30 TR (18:30Z) | 15 Ara 19:00 TR (16:00Z) | 106274c9-fdd0-460e-91b9-765c184b0580 |
 Kontrol: kanca_kontrol GEÇTİ, tam transkript, ffprobe 1080x1920 30fps, kare şeridi. 17 Ara sabahı kanca_takip.md'ye 48 sa sonucu yazılacak.
 

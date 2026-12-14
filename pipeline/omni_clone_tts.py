@@ -20,6 +20,14 @@ def n2w(n):
 def key(x):
     x = re.sub(r"\d+", lambda mm: n2w(int(mm.group())), x.replace("İ", "i").replace("I", "ı").lower())
     return re.sub(r"[^a-zçğıöşü]", "", x)
+def say(x):   # OmniVoice rakamları bozuk okuyor ("13" -> "o müzik"): rakamları yazıya çevir (boşluklu)
+    def w(n):
+        r=[]; th,n=divmod(n,1000); h,n=divmod(n,100); t,o=divmod(n,10)
+        if th: r+=([] if th==1 else [ON[th]])+["bin"]
+        if h: r+=([] if h==1 else [ON[h]])+["yüz"]
+        return ' '.join(r+[x for x in (TE[t],ON[o]) if x])
+    x=re.sub(r"(\d+)'(de|da|te|ta)\b",lambda mm:w(int(mm.group(1)))+mm.group(2),x)
+    return re.sub(r"\d+",lambda mm:w(int(mm.group())),x)
 SPEED = float(os.environ.get('OV_SPEED', 0.92))   # OmniVoice varsayılanı hızlı; biraz yavaşlat (hikâye anlatımı)
 parts = []; segs = []; t = 0.0
 os.makedirs(f"{out}_lines", exist_ok=True)
@@ -29,7 +37,7 @@ for i, l in enumerate([l.strip() for l in open(txt) if l.strip()]):
     if os.path.exists(cache) and open(cache + '.txt').read() == text: best = (0, np.load(cache)); print(f"{i} cached", flush=True)
     for seed in ([] if best else (7, 11, 23, 42)[:int(os.environ.get('TAKES', 3))]):
         torch.manual_seed(seed)
-        w = m.generate(text=text, language='tr', ref_audio=ref, ref_text=RT, speed=SPEED)[0]
+        w = m.generate(text=say(text), language='tr', ref_audio=ref, ref_text=RT, speed=SPEED)[0]
         w = (w.squeeze().float().cpu().numpy() if hasattr(w, 'cpu') else np.asarray(w).squeeze()).astype(np.float32)
         nz = np.where(np.abs(w) > 0.003)[0]; w = w[max(0, nz[0] - 240):nz[-1] + 6000]
         sg = list(W.transcribe(librosa.resample(w, orig_sr=sr, target_sr=16000), language="tr", beam_size=5)[0])

@@ -1,5 +1,5 @@
 {
- "title": "Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu?",
+ "title": "Mohaç'ta 2 Saatte Neler Oldu? Macaristan'ın Sonu",
  "mood": "epic",
  "long": true,
  "end": [
@@ -11,235 +11,603 @@
    "frm": 0,
    "chapter": "29 AĞUSTOS 1526",
    "label": "",
-   "move": "push"
+   "move": "push",
+   "img": "s0"
   },
   {
    "frm": 1,
    "chapter": "",
    "label": "",
-   "move": "panR"
+   "move": "panR",
+   "img": "s18"
   },
   {
    "frm": 2,
    "chapter": "",
    "label": "",
-   "move": "pull"
+   "move": "pull",
+   "img": "s1"
   },
   {
    "frm": 3,
-   "chapter": "BÖLÜM 1|SAVAŞA GİDEN YOL",
+   "chapter": "",
    "label": "",
-   "move": "panL"
+   "move": "panL",
+   "img": "s2"
   },
   {
    "frm": 4,
-   "chapter": "",
+   "chapter": "BÖLÜM 1|SAVAŞA GİDEN YOL",
    "label": "1520 · KANUNİ",
-   "move": "rise"
+   "move": "rise",
+   "img": "s4"
   },
   {
    "frm": 5,
    "chapter": "",
-   "label": "1521 · BELGRAD",
-   "move": "push"
+   "label": "",
+   "move": "push",
+   "img": "n02"
   },
   {
    "frm": 6,
    "chapter": "",
-   "label": "1522 · RODOS",
-   "move": "panR"
+   "label": "",
+   "move": "panR",
+   "img": "m01"
   },
   {
    "frm": 7,
    "chapter": "",
-   "label": "İKİNCİ LAJOS",
-   "move": "pull"
+   "label": "1521 · BELGRAD",
+   "move": "pull",
+   "img": "s5"
   },
   {
    "frm": 8,
    "chapter": "",
-   "label": "",
-   "move": "panL"
+   "label": "1522 · RODOS",
+   "move": "panL",
+   "img": "s6"
   },
   {
    "frm": 9,
-   "chapter": "BÖLÜM 2|SEFER",
+   "chapter": "",
    "label": "",
-   "move": "rise"
+   "move": "rise",
+   "img": "m02"
   },
   {
    "frm": 10,
    "chapter": "",
-   "label": "PARGALI İBRAHİM",
-   "move": "push"
+   "label": "",
+   "move": "push",
+   "img": "n14"
   },
   {
    "frm": 11,
    "chapter": "",
-   "label": "",
-   "move": "panR"
+   "label": "İKİNCİ LAYOS",
+   "move": "panR",
+   "img": "s7"
   },
   {
    "frm": 12,
    "chapter": "",
    "label": "",
-   "move": "pull"
+   "move": "pull",
+   "img": "m03"
   },
   {
    "frm": 13,
    "chapter": "",
    "label": "",
-   "move": "panL"
+   "move": "panL",
+   "img": "m04"
   },
   {
    "frm": 14,
    "chapter": "",
-   "label": "PAL TOMORİ",
-   "move": "rise"
+   "label": "",
+   "move": "rise",
+   "img": "s8"
   },
   {
    "frm": 15,
    "chapter": "",
    "label": "",
-   "move": "push"
+   "move": "push",
+   "img": "n01"
   },
   {
    "frm": 16,
    "chapter": "",
-   "label": "ZÁPOLYA",
-   "move": "panR"
+   "label": "",
+   "move": "panR",
+   "img": "s3"
   },
   {
    "frm": 17,
-   "chapter": "",
-   "label": "",
-   "move": "pull"
+   "chapter": "BÖLÜM 2|İKİ ORDU",
+   "label": "1526 · SEFER",
+   "move": "pull",
+   "img": "s9"
   },
   {
    "frm": 18,
-   "chapter": "BÖLÜM 3|29 AĞUSTOS 1526",
-   "label": "",
-   "move": "panL"
+   "chapter": "",
+   "label": "PARGALI İBRAHİM",
+   "move": "panL",
+   "img": "s10"
   },
   {
    "frm": 19,
    "chapter": "",
    "label": "",
-   "move": "rise"
+   "move": "rise",
+   "img": "n03"
   },
   {
    "frm": 20,
    "chapter": "",
-   "label": "HÜCUM",
-   "move": "push"
+   "label": "",
+   "move": "push",
+   "img": "s11"
   },
   {
    "frm": 21,
    "chapter": "",
    "label": "",
-   "move": "panR"
+   "move": "panR",
+   "img": "n04"
   },
   {
    "frm": 22,
    "chapter": "",
    "label": "",
-   "move": "pull"
+   "move": "pull",
+   "img": "s12"
   },
   {
    "frm": 23,
    "chapter": "",
    "label": "",
-   "move": "panL"
+   "move": "panL",
+   "img": "s13"
   },
   {
    "frm": 24,
    "chapter": "",
-   "label": "",
-   "move": "rise"
+   "label": "KRALİÇE MARİ",
+   "move": "rise",
+   "img": "m05"
   },
   {
    "frm": 25,
    "chapter": "",
-   "label": "",
-   "move": "push"
+   "label": "PAL TOMORİ",
+   "move": "push",
+   "img": "s14"
   },
   {
    "frm": 26,
    "chapter": "",
-   "label": "KRAL LAJOS",
-   "move": "panR"
+   "label": "",
+   "move": "panR",
+   "img": "s15"
   },
   {
    "frm": 27,
    "chapter": "",
-   "label": "",
-   "move": "pull"
+   "label": "ZÁPOLYA",
+   "move": "pull",
+   "img": "s16"
   },
   {
    "frm": 28,
    "chapter": "",
-   "label": "KANUNİ",
-   "move": "panL"
+   "label": "",
+   "move": "panL",
+   "img": "m06"
   },
   {
    "frm": 29,
-   "chapter": "BÖLÜM 4|SONUÇ VE MİRAS",
+   "chapter": "BÖLÜM 3|SAVAŞ PLANI",
    "label": "",
-   "move": "rise"
+   "move": "rise",
+   "img": "s17"
   },
   {
    "frm": 30,
    "chapter": "",
-   "label": "BUDİN · EYLÜL",
-   "move": "push"
+   "label": "",
+   "move": "push",
+   "img": "m07"
   },
   {
    "frm": 31,
    "chapter": "",
-   "label": "ZÁPOLYA · FERDİNAND",
-   "move": "panR"
+   "label": "TOP VE TÜFEK",
+   "move": "panR",
+   "img": "s19"
   },
   {
    "frm": 32,
    "chapter": "",
    "label": "",
-   "move": "pull"
+   "move": "pull",
+   "img": "n05"
   },
   {
    "frm": 33,
    "chapter": "",
-   "label": "1541 · BUDİN EYALETİ",
-   "move": "panL"
+   "label": "",
+   "move": "panL",
+   "img": "m08"
   },
   {
    "frm": 34,
    "chapter": "",
-   "label": "",
-   "move": "rise"
+   "label": "CSELE DERESİ",
+   "move": "rise",
+   "img": "m09"
   },
   {
    "frm": 35,
    "chapter": "",
-   "label": "MOHAÇ ANMA PARKI",
-   "move": "push"
+   "label": "",
+   "move": "push",
+   "img": "m10"
   },
   {
    "frm": 36,
-   "chapter": "",
-   "label": "",
-   "move": "panR"
+   "chapter": "BÖLÜM 4|İKİ SAAT",
+   "label": "HÜCUM",
+   "move": "panR",
+   "img": "s20"
   },
   {
    "frm": 37,
    "chapter": "",
    "label": "",
-   "move": "pull"
+   "move": "pull",
+   "img": "s21"
   },
   {
    "frm": 38,
    "chapter": "",
    "label": "",
-   "move": "panL"
+   "move": "panL",
+   "img": "m11"
+  },
+  {
+   "frm": 39,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "s22"
+  },
+  {
+   "frm": 40,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "s23"
+  },
+  {
+   "frm": 41,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "n06"
+  },
+  {
+   "frm": 42,
+   "chapter": "",
+   "label": "",
+   "move": "pull",
+   "img": "m12"
+  },
+  {
+   "frm": 43,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "m13"
+  },
+  {
+   "frm": 44,
+   "chapter": "",
+   "label": "KARŞI HÜCUM",
+   "move": "rise",
+   "img": "s24"
+  },
+  {
+   "frm": 45,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "n07"
+  },
+  {
+   "frm": 46,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m14"
+  },
+  {
+   "frm": 47,
+   "chapter": "",
+   "label": "İKİ SAAT",
+   "move": "pull",
+   "img": "s25"
+  },
+  {
+   "frm": 48,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "m15"
+  },
+  {
+   "frm": 49,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "n08"
+  },
+  {
+   "frm": 50,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "s27"
+  },
+  {
+   "frm": 51,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m16"
+  },
+  {
+   "frm": 52,
+   "chapter": "",
+   "label": "",
+   "move": "pull",
+   "img": "m17"
+  },
+  {
+   "frm": 53,
+   "chapter": "BÖLÜM 5|KRALIN SONU",
+   "label": "KRAL LAYOS",
+   "move": "panL",
+   "img": "s26"
+  },
+  {
+   "frm": 54,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "m18"
+  },
+  {
+   "frm": 55,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "m19"
+  },
+  {
+   "frm": 56,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m20"
+  },
+  {
+   "frm": 57,
+   "chapter": "",
+   "label": "KANUNİ",
+   "move": "pull",
+   "img": "s28"
+  },
+  {
+   "frm": 58,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "n09"
+  },
+  {
+   "frm": 59,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "m21"
+  },
+  {
+   "frm": 60,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "m22"
+  },
+  {
+   "frm": 61,
+   "chapter": "BÖLÜM 6|SONRASINDA NE OLDU",
+   "label": "",
+   "move": "panR",
+   "img": "s29"
+  },
+  {
+   "frm": 62,
+   "chapter": "",
+   "label": "BUDİN · EYLÜL",
+   "move": "pull",
+   "img": "s30"
+  },
+  {
+   "frm": 63,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "n10"
+  },
+  {
+   "frm": 64,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "m23"
+  },
+  {
+   "frm": 65,
+   "chapter": "",
+   "label": "ZÁPOLYA · FERDİNAND",
+   "move": "push",
+   "img": "s31"
+  },
+  {
+   "frm": 66,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m24"
+  },
+  {
+   "frm": 67,
+   "chapter": "",
+   "label": "FERDİNAND",
+   "move": "pull",
+   "img": "m25"
+  },
+  {
+   "frm": 68,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "m26"
+  },
+  {
+   "frm": 69,
+   "chapter": "",
+   "label": "1529 · VİYANA",
+   "move": "rise",
+   "img": "s32"
+  },
+  {
+   "frm": 70,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "n11"
+  },
+  {
+   "frm": 71,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m27"
+  },
+  {
+   "frm": 72,
+   "chapter": "",
+   "label": "",
+   "move": "pull",
+   "img": "m28"
+  },
+  {
+   "frm": 73,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "n13"
+  },
+  {
+   "frm": 74,
+   "chapter": "",
+   "label": "1541 · BUDİN EYALETİ",
+   "move": "rise",
+   "img": "s33"
+  },
+  {
+   "frm": 75,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "s34"
+  },
+  {
+   "frm": 76,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m29"
+  },
+  {
+   "frm": 77,
+   "chapter": "",
+   "label": "",
+   "move": "pull",
+   "img": "n12"
+  },
+  {
+   "frm": 78,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "m30"
+  },
+  {
+   "frm": 79,
+   "chapter": "",
+   "label": "1699 · KARLOFÇA",
+   "move": "rise",
+   "img": "m31"
+  },
+  {
+   "frm": 80,
+   "chapter": "",
+   "label": "MOHAÇ ANMA PARKI",
+   "move": "push",
+   "img": "s35"
+  },
+  {
+   "frm": 81,
+   "chapter": "",
+   "label": "",
+   "move": "panR",
+   "img": "m32"
+  },
+  {
+   "frm": 82,
+   "chapter": "",
+   "label": "",
+   "move": "pull",
+   "img": "s36"
+  },
+  {
+   "frm": 83,
+   "chapter": "",
+   "label": "",
+   "move": "panL",
+   "img": "s37"
+  },
+  {
+   "frm": 84,
+   "chapter": "",
+   "label": "",
+   "move": "rise",
+   "img": "s38"
+  },
+  {
+   "frm": 85,
+   "chapter": "",
+   "label": "",
+   "move": "push",
+   "img": "m33"
   }
  ]
 }

@@ -193,5 +193,240 @@
     "name": "s38",
     "seed": 821,
     "prompt": "old map of Ottoman and Hungarian lands with a quill and brass compass on a wooden table, daylight, sepia"
+  },
+  {
+    "name": "n02",
+    "seed": 1001,
+    "prompt": "terraced palace garden with cypress trees and a stone pavilion, a young prince in a white turban seen from behind walking along a gravel path, early 16th century, classical oil painting"
+  },
+  {
+    "name": "m01",
+    "seed": 1038,
+    "prompt": "young Ottoman sultan in a white turban and crimson kaftan seen from behind at a palace window looking at a map of the Danube lands on a table, 1520, classical oil painting"
+  },
+  {
+    "name": "m02",
+    "seed": 1075,
+    "prompt": "cracked old stone castle wall at Buda above the Danube under a heavy grey sky, weeds on the ramparts, 16th century, classical oil painting"
+  },
+  {
+    "name": "n14",
+    "seed": 1112,
+    "prompt": "Hungarian border fortress of thick stone walls and round towers on a hill above a river plain, a lone watchman on the wall seen from behind, 1520s, classical oil painting"
+  },
+  {
+    "name": "m03",
+    "seed": 1149,
+    "prompt": "empty royal treasury chamber with open wooden chests and a single candle on a stone table, dust and cobwebs, early 16th century, classical oil painting"
+  },
+  {
+    "name": "m04",
+    "seed": 1186,
+    "prompt": "young king in a velvet cloak and gold crown seen from behind alone in a large stone hall with tall arched windows, nobles' empty chairs around a long table, 1520s, classical oil painting"
+  },
+  {
+    "name": "n01",
+    "seed": 1223,
+    "prompt": "royal messenger on a lathered horse galloping through a village of timber houses with a rolled summons in hand, 1526, classical oil painting"
+  },
+  {
+    "name": "n03",
+    "seed": 1260,
+    "prompt": "two young men in turbans seen from behind walking together along a palace terrace at sunset, one in crimson one in dark green kaftan, 1510s, classical oil painting"
+  },
+  {
+    "name": "n04",
+    "seed": 1297,
+    "prompt": "long winding road across green hills with the Ottoman army as a thin line of horsemen and carts in the far distance, high summer, 1526, classical oil painting"
+  },
+  {
+    "name": "m05",
+    "seed": 1334,
+    "prompt": "young queen in a long dark velvet gown with a pearl headdress seen from behind at a high castle window overlooking the Danube at dawn, 1526, classical oil painting"
+  },
+  {
+    "name": "m06",
+    "seed": 1371,
+    "prompt": "Hungarian military camp of canvas tents with wooden poles on a flat green plain near a wide river, knights in plate armor tending horses, late summer 1526, classical oil painting"
+  },
+  {
+    "name": "m07",
+    "seed": 1408,
+    "prompt": "row of Hungarian knights in full steel plate armor on armored horses with long lances raised, seen from behind on a green plain at sunrise, 1526, classical oil painting"
+  },
+  {
+    "name": "n05",
+    "seed": 1445,
+    "prompt": "rows of janissaries in tall white caps standing in disciplined lines with long muskets resting upright, side view, bright morning, 1526, classical oil painting"
+  },
+  {
+    "name": "m08",
+    "seed": 1482,
+    "prompt": "Ottoman sultan on horseback in a white turban seen from behind on a low hill behind ranks of janissaries in tall white caps and rows of bronze cannons, 1526, classical oil painting"
+  },
+  {
+    "name": "m09",
+    "seed": 1519,
+    "prompt": "marshy stream bank with tall reeds and dark muddy water winding through a flat plain under an overcast sky, 16th century, classical oil painting"
+  },
+  {
+    "name": "m10",
+    "seed": 1556,
+    "prompt": "close view of a bronze Ottoman cannon with a lit fuse and a stack of iron balls beside it, janissary hands loading powder, 16th century, classical oil painting"
+  },
+  {
+    "name": "m11",
+    "seed": 1593,
+    "prompt": "Hungarian knights in steel armor charging forward with raised swords through a thin line of Ottoman horsemen, dust cloud and golden afternoon light, 1526, classical oil painting"
+  },
+  {
+    "name": "n06",
+    "seed": 1630,
+    "prompt": "janissary kneeling to pour gunpowder into a long matchlock musket while another fires in white smoke behind him, close view, 1526, classical oil painting"
+  },
+  {
+    "name": "m12",
+    "seed": 1667,
+    "prompt": "fallen armored horse and knight on the ground in drifting gunpowder smoke, steel breastplate and lance shards, close view, 1526, classical oil painting"
+  },
+  {
+    "name": "m13",
+    "seed": 1704,
+    "prompt": "scattered riderless horses galloping across a smoky plain with broken lances on the ground, 1526, classical oil painting"
+  },
+  {
+    "name": "n07",
+    "seed": 1741,
+    "prompt": "Ottoman sipahi horsemen in turbans and light mail with curved swords galloping across the plain in a swirl of dust, 1526, classical oil painting"
+  },
+  {
+    "name": "m14",
+    "seed": 1778,
+    "prompt": "view from above of a battlefield plain with broken Hungarian ranks and Ottoman cavalry wedges closing in from both sides, smoke and dust, 1526, classical oil painting"
+  },
+  {
+    "name": "m15",
+    "seed": 1815,
+    "prompt": "dark steel helmet and a bishop's gold cross lying together on trampled grass in the evening light, 1526, classical oil painting"
+  },
+  {
+    "name": "n08",
+    "seed": 1852,
+    "prompt": "wide plain after battle at dusk with scattered shields and helmets on the ground and pale smoke drifting, quiet and somber, 1526, classical oil painting"
+  },
+  {
+    "name": "m16",
+    "seed": 1889,
+    "prompt": "line of janissaries with long muskets in tall white caps standing behind smoking bronze cannons at the end of a battle, golden dusk light, 1526, classical oil painting"
+  },
+  {
+    "name": "m17",
+    "seed": 1926,
+    "prompt": "dusk plain with stragglers on horseback fleeing in small figures toward a distant dark treeline, red sky, 1526, classical oil painting"
+  },
+  {
+    "name": "m18",
+    "seed": 1963,
+    "prompt": "steep muddy stream bank at dusk with an armored horse sliding back into dark water, reeds and mist, 16th century, classical oil painting"
+  },
+  {
+    "name": "m19",
+    "seed": 2000,
+    "prompt": "still dark water of a marshy stream at twilight with a single steel gauntlet floating among reeds, mist rising, 1526, classical oil painting"
+  },
+  {
+    "name": "m20",
+    "seed": 2037,
+    "prompt": "queen's carriage with a wooden roof drawn by horses leaving castle gates at night with torches, 1526, classical oil painting"
+  },
+  {
+    "name": "n09",
+    "seed": 2074,
+    "prompt": "hooded courier on horseback riding hard along a road toward a distant walled city with rolled letters, evening, 1526, classical oil painting"
+  },
+  {
+    "name": "m21",
+    "seed": 2111,
+    "prompt": "empty golden throne with a red velvet cushion in a dim stone hall, a single beam of light from a high window, 16th century, classical oil painting"
+  },
+  {
+    "name": "m22",
+    "seed": 2148,
+    "prompt": "Transylvanian cavalry in fur hats and red cloaks halting on a hilltop far from a smoking battlefield, small figures, afternoon, 1526, classical oil painting"
+  },
+  {
+    "name": "n10",
+    "seed": 2185,
+    "prompt": "Ottoman raiders on swift horses riding across golden fields with distant burning smoke on the horizon, autumn, 1526, classical oil painting"
+  },
+  {
+    "name": "m23",
+    "seed": 2222,
+    "prompt": "Ottoman army tents on a hillside in cold autumn light with grey clouds and bare trees, supply wagons and horses, 1526, classical oil painting"
+  },
+  {
+    "name": "m24",
+    "seed": 2259,
+    "prompt": "crown on a velvet cushion carried by nobles in fur-trimmed robes inside a vaulted stone coronation hall, seen from behind, 1526, classical oil painting"
+  },
+  {
+    "name": "m25",
+    "seed": 2296,
+    "prompt": "Habsburg prince in a dark velvet doublet and gold chain seen from behind at a window of a stately hall holding a rolled parchment, 1520s, classical oil painting"
+  },
+  {
+    "name": "m26",
+    "seed": 2333,
+    "prompt": "two golden crowns on a wooden table side by side with a rolled map between them, candlelight and shadow, 16th century, classical oil painting"
+  },
+  {
+    "name": "n11",
+    "seed": 2370,
+    "prompt": "Hungarian nobleman in fur-trimmed robes bowing before a seated Ottoman sultan under a large silk tent seen from behind, 1529, classical oil painting"
+  },
+  {
+    "name": "m27",
+    "seed": 2407,
+    "prompt": "wooden cradle beside a window in a stone chamber with a dark cloak thrown over a chair, soft light, 1540, classical oil painting"
+  },
+  {
+    "name": "m28",
+    "seed": 2444,
+    "prompt": "Ottoman army column arriving on the Danube plain below a hilltop citadel, sipahis and janissaries with cannon carts, 1541, classical oil painting"
+  },
+  {
+    "name": "n13",
+    "seed": 2481,
+    "prompt": "Ottoman janissaries in tall white caps marching in a column through the open gate of a hilltop city at dawn, seen from behind, 1541, classical oil painting"
+  },
+  {
+    "name": "m29",
+    "seed": 2518,
+    "prompt": "Ottoman bathhouse with a low stone dome pierced by small round skylights and steam rising inside, light shafts, 16th century, classical oil painting"
+  },
+  {
+    "name": "n12",
+    "seed": 2555,
+    "prompt": "large domed stone mosque with a central dome and arched windows in a plaza of a small Hungarian town, afternoon light, 16th century, classical oil painting"
+  },
+  {
+    "name": "m30",
+    "seed": 2592,
+    "prompt": "walled hilltop city above the Danube under siege with cannon smoke and ladders, autumn 1686, classical oil painting"
+  },
+  {
+    "name": "m31",
+    "seed": 2629,
+    "prompt": "treaty parchment with a wax seal and quill on a wooden table beside an inkwell and a brass candlestick, 1699, classical oil painting"
+  },
+  {
+    "name": "m32",
+    "seed": 2666,
+    "prompt": "old Hungarian farmer in a sheepskin vest seen from behind standing in a misty green field before carved wooden grave posts at dawn, traditional sheepskin clothing, classical oil painting"
+  },
+  {
+    "name": "m33",
+    "seed": 2703,
+    "prompt": "wide dawn light over the empty Mohaç plain with a lone steel helmet on the grass and a thin stream in the distance, mist, classical oil painting"
   }
 ]

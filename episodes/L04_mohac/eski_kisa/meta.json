@@ -1,0 +1,245 @@
+{
+ "title": "Mohaç Meydan Muharebesi: 29 Ağustos 1526'da Ne Oldu?",
+ "mood": "epic",
+ "long": true,
+ "end": [
+  "SONRAKİ VİDEO",
+  "Preveze Deniz Savaşı"
+ ],
+ "scenes": [
+  {
+   "frm": 0,
+   "chapter": "29 AĞUSTOS 1526",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 1,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 2,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 3,
+   "chapter": "BÖLÜM 1|SAVAŞA GİDEN YOL",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 4,
+   "chapter": "",
+   "label": "1520 · KANUNİ",
+   "move": "rise"
+  },
+  {
+   "frm": 5,
+   "chapter": "",
+   "label": "1521 · BELGRAD",
+   "move": "push"
+  },
+  {
+   "frm": 6,
+   "chapter": "",
+   "label": "1522 · RODOS",
+   "move": "panR"
+  },
+  {
+   "frm": 7,
+   "chapter": "",
+   "label": "İKİNCİ LAJOS",
+   "move": "pull"
+  },
+  {
+   "frm": 8,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 9,
+   "chapter": "BÖLÜM 2|SEFER",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 10,
+   "chapter": "",
+   "label": "PARGALI İBRAHİM",
+   "move": "push"
+  },
+  {
+   "frm": 11,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 12,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 13,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 14,
+   "chapter": "",
+   "label": "PAL TOMORİ",
+   "move": "rise"
+  },
+  {
+   "frm": 15,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 16,
+   "chapter": "",
+   "label": "ZÁPOLYA",
+   "move": "panR"
+  },
+  {
+   "frm": 17,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 18,
+   "chapter": "BÖLÜM 3|29 AĞUSTOS 1526",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 19,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 20,
+   "chapter": "",
+   "label": "HÜCUM",
+   "move": "push"
+  },
+  {
+   "frm": 21,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 22,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 23,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  },
+  {
+   "frm": 24,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 25,
+   "chapter": "",
+   "label": "",
+   "move": "push"
+  },
+  {
+   "frm": 26,
+   "chapter": "",
+   "label": "KRAL LAJOS",
+   "move": "panR"
+  },
+  {
+   "frm": 27,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 28,
+   "chapter": "",
+   "label": "KANUNİ",
+   "move": "panL"
+  },
+  {
+   "frm": 29,
+   "chapter": "BÖLÜM 4|SONUÇ VE MİRAS",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 30,
+   "chapter": "",
+   "label": "BUDİN · EYLÜL",
+   "move": "push"
+  },
+  {
+   "frm": 31,
+   "chapter": "",
+   "label": "ZÁPOLYA · FERDİNAND",
+   "move": "panR"
+  },
+  {
+   "frm": 32,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 33,
+   "chapter": "",
+   "label": "1541 · BUDİN EYALETİ",
+   "move": "panL"
+  },
+  {
+   "frm": 34,
+   "chapter": "",
+   "label": "",
+   "move": "rise"
+  },
+  {
+   "frm": 35,
+   "chapter": "",
+   "label": "MOHAÇ ANMA PARKI",
+   "move": "push"
+  },
+  {
+   "frm": 36,
+   "chapter": "",
+   "label": "",
+   "move": "panR"
+  },
+  {
+   "frm": 37,
+   "chapter": "",
+   "label": "",
+   "move": "pull"
+  },
+  {
+   "frm": 38,
+   "chapter": "",
+   "label": "",
+   "move": "panL"
+  }
+ ]
+}

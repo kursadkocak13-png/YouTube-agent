@@ -4,10 +4,10 @@ from anim_lib import *
 META=json.load(open(os.path.join(os.path.dirname(__file__),'meta.json')))
 def plan(SEG,total):
     sc=META['scenes']; st=[0 if i==0 else SEG[s['frm']]['start']-0.15 for i,s in enumerate(sc)]+[total]
-    return [dict(start=st[k],end=st[k+1],set=f"s{k}",move=s['move'],mode=None,dust=(k%3==0)) for k,s in enumerate(sc)]
+    return [dict(start=st[k],end=st[k+1],set=s.get("img",f"s{k}"),k=k,move=s['move'],mode=None,dust=(k%3==0)) for k,s in enumerate(sc)]
 NO_CAPTION=set()
 def overlay(ctx,p,t,d):
-    k=int(p['set'][1:]); sc=META['scenes'][k]; last=k==len(META['scenes'])-1
+    k=p['k']; sc=META['scenes'][k]; last=k==len(META['scenes'])-1
     if sc['chapter']:
         a=ease((t-0.3)/0.6)*(1-ease((t-4.2)/0.6))
         if a>0:

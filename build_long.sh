@@ -28,7 +28,7 @@ import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P i
     python3 $P/music_gen.py music.wav $(python3 -c "print($T+1)") $MOOD
     CRF=12 PRESET=fast WORDS=words.json MUSIC=music.wav MUSIC_DB=-12 python3 $P/compose3d.py video episode voice.json voice.wav frames raw.mp4
     python3 $P/watermark.py wm.png
-    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4
+    ffmpeg -v error -y -i raw.mp4 -i wm.png -filter_complex "[1:v]format=rgba[w];[0:v][w]overlay=0:0" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart $OUTDIR/$E.tmp.mp4 && mv $OUTDIR/$E.tmp.mp4 $OUTDIR/$E.mp4
     [ -f $OUTDIR/$E.mp4 ] && rm -rf frames; echo "VIDEO $E"
   fi
 done

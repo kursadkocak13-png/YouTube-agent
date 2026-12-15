@@ -26,7 +26,13 @@
  },
  {
   "name": "s5",
-  "seed": 75,
-  "prompt": "Turkish red flag with white crescent and star waving on a green hill of the Gallipoli peninsula at sunrise, classical oil painting"
+  "seed": 2946,
+  "prompt": "green hill of the Gallipoli peninsula at sunrise, sea in the distance, empty grassy hilltop with grey rocks and red poppies in the foreground, wide open sky, classical oil painting, no flag, no flagpole, no people, no buildings",
+  "flag": [
+   0.27,
+   0.24,
+   0.14,
+   0.66
+  ]
  }
 ]

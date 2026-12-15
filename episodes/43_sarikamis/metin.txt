@@ -3,4 +3,4 @@ Plan, Rus ordusunu karlı dağlarda kuşatmaktı.
 Askerler dondurucu soğukta, yetersiz kıyafetle dağları aştı.
 On binlerce asker savaşmadan soğuktan hayatını kaybetti.
 Ordu ağır kayıp verdi, harekât başarısızlıkla bitti.
-Sence bu kayıp önlenebilir miydi? Sıradaki: Medine Müdafaası, yarın saat dörtte. Abone ol.|0.6
+Sence bu kayıp önlenebilir miydi?|0.6

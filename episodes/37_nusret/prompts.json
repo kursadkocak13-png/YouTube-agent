@@ -1,32 +1,32 @@
 [
- {
-  "name": "s0",
-  "seed": 5214,
-  "prompt": "old parchment map of the Dardanelles strait with Erenkoy bay marked, a row of small dots along the shore for the mine line, aged paper and ink, 1915, classical drawing"
- },
- {
-  "name": "s1",
-  "seed": 5214,
-  "prompt": "wooden deck of a small steamship at dawn, round iron mines resting in a row on the deck, coils of rope, grey mist over the water, no people, 1915"
- },
- {
-  "name": "s2",
-  "seed": 5221,
-  "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm grey water, coastal hills in silhouette, 1915"
- },
- {
-  "name": "s3",
-  "seed": 5235,
-  "prompt": "rusty spherical iron sea mine with horns seen underwater in murky green light, chain trailing down, rising bubbles, bright waves and a column of grey smoke at the surface above, 1915, dramatic oil painting"
- },
- {
-  "name": "s4",
-  "seed": 5235,
-  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, two ships withdrawing from the strait at sunset, smoke trails on the horizon, quiet water, 1915"
- },
- {
-  "name": "s5",
-  "seed": 101,
-  "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
- }
+  {
+    "name": "s0",
+    "seed": 5214,
+    "prompt": "old parchment map of the Dardanelles strait with Erenkoy bay marked, a row of small dots along the shore for the mine line, aged paper and ink, 1915, classical drawing"
+  },
+  {
+    "name": "s1",
+    "seed": 2931,
+    "prompt": "small low black-hulled Ottoman minelayer with a single funnel, flat low deck with round iron mines lined up on the stern deck, dark choppy Dardanelles water at pre-dawn, grey mist, no people, 1915, classical oil painting"
+  },
+  {
+    "name": "s2",
+    "seed": 5221,
+    "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm grey water, coastal hills in silhouette, 1915"
+  },
+  {
+    "name": "s3",
+    "seed": 5235,
+    "prompt": "rusty spherical iron sea mine with horns seen underwater in murky green light, chain trailing down, rising bubbles, bright waves and a column of grey smoke at the surface above, 1915, dramatic oil painting"
+  },
+  {
+    "name": "s4",
+    "seed": 5235,
+    "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, two ships withdrawing from the strait at sunset, smoke trails on the horizon, quiet water, 1915"
+  },
+  {
+    "name": "s5",
+    "seed": 101,
+    "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
+  }
 ]

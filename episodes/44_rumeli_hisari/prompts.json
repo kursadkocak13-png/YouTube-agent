@@ -1,32 +1,32 @@
 [
- {
-  "name": "s0",
-  "seed": 157,
-  "prompt": "slim young man seen entirely from behind, face and beard not visible, white turban, crimson caftan, standing on a wooded bank above the narrow Bosphorus, 1452, classical oil painting"
- },
- {
-  "name": "s1",
-  "seed": 164,
-  "prompt": "narrow strip of blue water in the foreground, on the steep shore a stone fortress with three towers, opposite bank close across the water, wooden sailing boats, 15th century, classical oil painting"
- },
- {
-  "name": "s2",
-  "seed": 171,
-  "prompt": "thousands of 15th century workers and stonemasons building a great stone fortress on a hillside, scaffolding, oxen pulling stone blocks, oil painting"
- },
- {
-  "name": "s3",
-  "seed": 178,
-  "prompt": "three tall round stone towers of a medieval fortress connected by crenellated walls climbing a steep hill, golden light"
- },
- {
-  "name": "s4",
-  "seed": 185,
-  "prompt": "15th century Ottoman army with cannons and banners gathering below the walls of Constantinople at dawn, classical oil painting"
- },
- {
-  "name": "s5",
-  "seed": 192,
-  "prompt": "stone fortress with three round towers and crenellated walls on a steep hill above the Bosphorus at golden sunset, seagulls in the sky, classical oil painting"
- }
+  {
+    "name": "s0",
+    "seed": 157,
+    "prompt": "slim young man seen entirely from behind, face and beard not visible, white turban, crimson caftan, standing on a wooded bank above the narrow Bosphorus, 1452, classical oil painting"
+  },
+  {
+    "name": "s1",
+    "seed": 2932,
+    "prompt": "narrow strip of blue Bosphorus water, on the European shore a grey stone fortress with three large round towers climbing the slope, plain flat tower roofs, across the water the small Anatolian fortress, Ottoman wooden galleys with oars along the shore, 1452, classical oil painting"
+  },
+  {
+    "name": "s2",
+    "seed": 171,
+    "prompt": "thousands of 15th century workers and stonemasons building a great stone fortress on a hillside, scaffolding, oxen pulling stone blocks, oil painting"
+  },
+  {
+    "name": "s3",
+    "seed": 2933,
+    "prompt": "grey stone fortress with three great round towers joined by crenellated walls climbing a steep Bosphorus hillside, plain flat tower tops, Ottoman wooden galleys with oars at the shore below, golden light, 1452, classical oil painting"
+  },
+  {
+    "name": "s4",
+    "seed": 185,
+    "prompt": "15th century Ottoman army with cannons and banners gathering below the walls of Constantinople at dawn, classical oil painting"
+  },
+  {
+    "name": "s5",
+    "seed": 2934,
+    "prompt": "grey stone fortress with three round towers and crenellated walls on a steep European hillside above the Bosphorus at golden sunset, plain flat tower tops, Ottoman wooden galleys with oars at the shore, the small Anatolian fortress on the far bank, seagulls, 1452, classical oil painting"
+  }
 ]

@@ -3,4 +3,4 @@ Taç için iki aday çıktı: Zápolya ve Habsburglu Ferdinand.
 Osmanlı bir süre Zápolya'yı destekledi.
 Bin beş yüz kırk birde Budin, Osmanlı eyaleti oldu.
 Macaristan sonraki yıllarda üç parçaya bölündü.
-Sence Macaristan'ın kaderi tek savaşta mı çizildi? Sıradaki: Pargalı İbrahim Paşa. Kaçırmamak için takip et.|0.6
+Sence Macaristan'ın kaderi tek savaşta mı çizildi?|0.6

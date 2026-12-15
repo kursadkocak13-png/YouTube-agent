@@ -1,32 +1,38 @@
 [
-  {
-    "name": "s0",
-    "seed": 5214,
-    "prompt": "old parchment map of the Dardanelles strait with Erenkoy bay marked, a row of small dots along the shore for the mine line, aged paper and ink, 1915, classical drawing"
-  },
-  {
-    "name": "s1",
-    "seed": 2931,
-    "prompt": "small low black-hulled Ottoman minelayer with a single funnel, flat low deck with round iron mines lined up on the stern deck, dark choppy Dardanelles water at pre-dawn, grey mist, no people, 1915, classical oil painting"
-  },
-  {
-    "name": "s2",
-    "seed": 5221,
-    "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm grey water, coastal hills in silhouette, 1915"
-  },
-  {
-    "name": "s3",
-    "seed": 5235,
-    "prompt": "rusty spherical iron sea mine with horns seen underwater in murky green light, chain trailing down, rising bubbles, bright waves and a column of grey smoke at the surface above, 1915, dramatic oil painting"
-  },
-  {
-    "name": "s4",
-    "seed": 5235,
-    "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, two ships withdrawing from the strait at sunset, smoke trails on the horizon, quiet water, 1915"
-  },
-  {
-    "name": "s5",
-    "seed": 101,
-    "prompt": "Turkish red flag with white crescent and star waving on a hill above the Dardanelles at sunrise, classical oil painting"
-  }
+ {
+  "name": "s0",
+  "seed": 5214,
+  "prompt": "old parchment map of the Dardanelles strait with Erenkoy bay marked, a row of small dots along the shore for the mine line, aged paper and ink, 1915, classical drawing"
+ },
+ {
+  "name": "s1",
+  "seed": 2942,
+  "prompt": "small 1915 Ottoman minelayer steamship seen from the side at a distance, one short black smokestack, low dark hull, no sails, no tall masts, small vessel on calm dark water before dawn, faint mist, classical oil painting"
+ },
+ {
+  "name": "s2",
+  "seed": 5221,
+  "prompt": "misty bay at dawn with a faint line of round iron mine buoys floating in a row on calm grey water, coastal hills in silhouette, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 2943,
+  "prompt": "a row of simple round black iron naval mines with short horns floating just under the surface of dark green sea water, chains going down, dim light from above, realistic, classical oil painting"
+ },
+ {
+  "name": "s4",
+  "seed": 5235,
+  "prompt": "distant hazy silhouettes of early 1900s warships with two tall funnels in a misty strait, two ships withdrawing from the strait at sunset, smoke trails on the horizon, quiet water, 1915"
+ },
+ {
+  "name": "s5",
+  "seed": 2941,
+  "prompt": "hill above the Dardanelles strait at sunrise, calm sea, distant hills, empty grassy hilltop with grey rocks and red poppies in the foreground, wide open sky, classical oil painting, no flag, no flagpole, no people, no buildings",
+  "flag": [
+   0.27,
+   0.24,
+   0.14,
+   0.66
+  ]
+ }
 ]

@@ -1,5 +1,12 @@
 {
  "title": "Fahreddin Paşa Medine'yi neden teslim etmedi?",
+ "hook_title": "Fahreddin Paşa iki buçuk yıl Medine'yi nasıl savundu?",
+ "hook_alt": [
+  "Medine kuşatmasında 1 paşa neden teslim olmadı?",
+  "Fahreddin Paşa 1919'da bile neden teslim olmadı?"
+ ],
+ "hook_scene": 2,
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

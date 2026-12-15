@@ -1,5 +1,13 @@
 {
  "title": "Mohaç Meydan Muharebesi iki saatte nasıl bitti? Part 1",
+ "hook_title": "Mohaç'ta Macar ordusu 2 saatte nasıl yok oldu?",
+ "hook_alt": [
+  "Kral Lajos Mohaç'ta 2 saatte nasıl öldü?",
+  "Macar ağır süvarisi neden ilk 1 hücumda durdu?"
+ ],
+ "hook_scene": 2,
+ "hook_say": "Mohaç'ta Macar ordusu iki saatte nasıl yok oldu?",
+ "kalip": "v3",
  "mood": "epic",
  "scenes": [
   {

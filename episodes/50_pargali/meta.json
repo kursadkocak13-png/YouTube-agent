@@ -1,5 +1,13 @@
 {
  "title": "Pargalı İbrahim Paşa neden idam edildi?",
+ "hook_title": "Sadrazam Pargalı 13 yıl sonra neden idam edildi?",
+ "hook_alt": [
+  "Kanuni 13 yıllık sadrazamını neden idam ettirdi?",
+  "Pargalı İbrahim'i 13 yılda ne yok etti?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Sadrazam Pargalı on üç yıl sonra neden idam edildi?",
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

@@ -1,5 +1,13 @@
 {
  "title": "Mohaç'tan sonra Macaristan'a ne oldu? Part 2",
+ "hook_title": "Mohaç'tan sonra Macaristan neden 3 parçaya bölündü?",
+ "hook_alt": [
+  "Macar tacı için 2 aday neden savaştı?",
+  "Budin 1541'de nasıl Osmanlı eyaleti oldu?"
+ ],
+ "hook_scene": 1,
+ "hook_say": "Mohaç'tan sonra Macaristan neden üç parçaya bölündü?",
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

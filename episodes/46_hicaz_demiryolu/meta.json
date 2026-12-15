@@ -1,5 +1,13 @@
 {
  "title": "Hicaz Demiryolu çölde nasıl yapıldı?",
+ "hook_title": "Hicaz Demiryolu'nun 1300 km'lik hattı neden havaya uçtu?",
+ "hook_alt": [
+  "Şam'dan Medine'ye 1300 km ray nasıl döşendi?",
+  "Hicaz Demiryolu'nu 1 sultan neden bağışlarla yaptırdı?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Hicaz Demiryolu'nun bin üç yüz kilometrelik hattı neden havaya uçtu?",
+ "kalip": "v3",
  "mood": "warm",
  "scenes": [
   {

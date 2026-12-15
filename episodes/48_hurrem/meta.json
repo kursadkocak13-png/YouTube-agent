@@ -1,5 +1,12 @@
 {
  "title": "Hürrem Sultan Kanuni'nin gözdesi nasıl oldu?",
+ "hook_title": "Hürrem bir esirken Kanuni'nin eşi nasıl oldu?",
+ "hook_alt": [
+  "Hürrem Sultan sarayda 1 esirden nasıl güçlendi?",
+  "Kanuni neden bir esirle evlenip geleneği bozdu?"
+ ],
+ "hook_scene": 1,
+ "kalip": "v3",
  "mood": "warm",
  "scenes": [
   {

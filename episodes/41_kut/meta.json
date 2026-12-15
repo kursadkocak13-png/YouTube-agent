@@ -1,5 +1,13 @@
 {
  "title": "Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu?",
+ "hook_title": "Kut'ül Amâre'de 10 bin asker neden esir düştü?",
+ "hook_alt": [
+  "Britanya'nın 10 bin askeri Kut'ta nasıl esir oldu?",
+  "Kut'ta kuşatılan Townshend 1 ordusunu neden teslim etti?"
+ ],
+ "hook_scene": 4,
+ "hook_say": "Kut'ül Amâre'de on bin asker neden esir düştü?",
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

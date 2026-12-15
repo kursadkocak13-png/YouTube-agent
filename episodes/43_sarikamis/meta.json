@@ -1,5 +1,12 @@
 {
  "title": "Sarıkamış'ta ordu neden soğukta eridi?",
+ "hook_title": "Sarıkamış'ta on binlerce asker neden donarak öldü?",
+ "hook_alt": [
+  "Enver Paşa 1 plan uğruna orduyu mu dondurdu?",
+  "Sarıkamış'ın karlı dağlarında ordu nasıl yok oldu?"
+ ],
+ "hook_scene": 2,
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

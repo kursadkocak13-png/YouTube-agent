@@ -1,5 +1,13 @@
 {
  "title": "Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü?",
+ "hook_title": "Kapalıçarşı'nın 1 bedesteni binlerce dükkâna nasıl dönüştü?",
+ "hook_alt": [
+  "Kapalıçarşı'yı 500 yıl ayakta tutan şey ne?",
+  "Fatih'in 1 bedesteni neden dev çarşıya döndü?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Kapalıçarşı'nın bir bedesteni binlerce dükkâna nasıl dönüştü?",
+ "kalip": "v3",
  "mood": "warm",
  "scenes": [
   {

@@ -1,5 +1,13 @@
 {
  "title": "Nusret mayın gemisi donanmayı nasıl durdurdu?",
+ "hook_title": "Çanakkale'de 1 küçük gemi dev donanmayı nasıl durdurdu?",
+ "hook_alt": [
+  "Erenköy'de 1 küçük gemi donanmayı mı durdurdu?",
+  "Nusret'in 1 gizli hattı donanmayı neden durdurdu?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Çanakkale'de bir küçük gemi dev donanmayı nasıl durdurdu?",
+ "kalip": "v3",
  "mood": "epic",
  "scenes": [
   {

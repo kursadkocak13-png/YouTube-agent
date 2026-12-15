@@ -1,5 +1,13 @@
 {
  "title": "Rumeli Hisarı dört ayda nasıl yapıldı?",
+ "hook_title": "Fatih 4 ayda Boğaz'ı kilitleyen kaleyi nasıl yaptı?",
+ "hook_alt": [
+  "Fatih'in 4 aylık kalesi Bizans'ı nasıl kuşattı?",
+  "Rumeli Hisarı'nın 3 kulesi neden ünlü?"
+ ],
+ "hook_scene": 2,
+ "hook_say": "Fatih dört ayda Boğaz'ı kilitleyen kaleyi nasıl yaptı?",
+ "kalip": "v3",
  "mood": "epic",
  "scenes": [
   {

@@ -1,5 +1,12 @@
 {
  "title": "Conkbayırı'nda Mustafa Kemal ne emretti?",
+ "hook_title": "Conkbayırı'nda tek emir neden bir alayı ölüme sürdü?",
+ "hook_alt": [
+  "Mustafa Kemal 1 alayı neden ölüme sürdü?",
+  "Arıburnu'ndaki tepe için 1 alay neden feda edildi?"
+ ],
+ "hook_scene": 3,
+ "kalip": "v3",
  "mood": "somber",
  "scenes": [
   {

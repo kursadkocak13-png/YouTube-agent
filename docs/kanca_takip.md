@@ -25,4 +25,6 @@ Model kararı: aktif modelle çıkan **son 4 video** (en az 4 olunca):
 | 16 Ara | H16 Düzmece Mustafa | TT+IG | v3 | "Ankara'da kaybolan şehzade 13 yıl sonra nasıl döndü?" | – | – | bekliyor |
 | 17 Ara | H17 Yavuz Çorlu | TT+IG | v3 | "8 yıl hüküm süren Yavuz'u Çorlu'da ne öldürdü?" | – | – | bekliyor |
 
+Not (15 Ara sabah): 48 saati dolan v3 video yok (ilk H14 Piri Reis 14 Ara ~11Z, TT 280 izlenme ~17 sa). Model v3 devam; ilk ölçüm 16 Ara sabahı.
+
 Not (13 Ara sabah): v3 ile henüz yayınlanan video yok (ilk: 14 Ara). Analitik çağrısı yapılmadı (10 kredi tasarruf); ilk ölçüm 16 Ara sabahı (H14).

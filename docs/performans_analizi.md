@@ -92,3 +92,5 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 - İzlenme süresi/tutma sadece IG'de var; YouTube analytics (tutma, abone) bu raporda çağrılmadı (5 kredi, bütçe). TikTok yok.
 - Videoların render sürümü (v1/v2/animasyon) metaya yazılmıyor; sınıflama tarih+commit+dosya adına dayanıyor. Öneri: meta.json'a "kalip" alanı ekle.
 - Yaş karışıklığı: son 2 günün videoları henüz olgunlaşmadı.
+
+- 15 Ara sabah: TikTok son 7 gün 14 video, en çok izlenen 10'unun toplamı 2.750 (en yüksek: Osman Ağa 489; medyan ~280); H14 Piri Reis (v3) 280 izlenme (~17 sa, 48 sa dolmadı). IG ve takipçi çağrılmadı (kredi 37, <40 koruma).

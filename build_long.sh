@@ -19,10 +19,11 @@ for E in "$@"; do
   python3 -c "
 import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P if not os.path.exists('img/'+p['name']+'.png')],open('missing.json','w'))"
   if [ "$(cat missing.json)" != "[]" ]; then (cd $P && KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img 1344 768 8 > $W/img.log 2>&1) || exit 1; fi
-  /tmp/sdenv/bin/python $P/upscale.py img img_hd $MODELS/RealESRGAN_x2plus.pth >> img.log 2>&1 || exit 1; echo IMAGES
-  # 15 Ara (kullanıcı: "Türk bayrağını düzgün çiz"): "flag":[x,top,h,ground] olan sahneye resmî ölçülü bayrak (bir kez; işaret .flag)
+  # 15 Ara (kullanıcı: bayrak düzgün ve yapay durmasın): "flag":[x,top,h,ground] sahnesine resmî ölçülü bayrak + img2img uyum (bayrak_harmoni.py); bir kez, işaret img/<n>.flag, bayraksız arka plan img/<n>.bg
   python3 -c "import json;[print(p['name'],*p['flag']) for p in json.load(open('$EP/prompts.json')) if p.get('flag')]" | while read n fx ft fh fg; do
-    [ -f img_hd/$n.flag ] || { python3 $P/turk_bayragi.py img_hd/$n.png img_hd/$n.png $fx $ft $fh $fg && touch img_hd/$n.flag; } || exit 1; done || exit 1
+    [ -f img/$n.flag ] && continue; [ -f img/$n.bg ] || cp img/$n.png img/$n.bg; rm -f img_hd/$n.png
+    KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python $P/bayrak_harmoni.py img/$n.bg img/$n.png $fx $ft $fh $fg ${FLAG_ST:-0.5} >> img.log 2>&1 && touch img/$n.flag || exit 1; done || exit 1
+  /tmp/sdenv/bin/python $P/upscale.py img img_hd $MODELS/RealESRGAN_x2plus.pth >> img.log 2>&1 || exit 1; echo IMAGES
   if [ ! -f $OUTDIR/$E.mp4 ]; then
     export PYTHONPATH="$EP:$P" FRAME_EXT=jpg KEEP_JPG=1
     python3 $P/align_words.py voice.wav voice.json words.json

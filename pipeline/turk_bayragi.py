@@ -23,12 +23,13 @@ def flat(G):
     b = np.ndarray((G, L, 4), np.uint8, s.get_data()).copy()
     return b[..., [2, 1, 0]].astype(np.float32) / 255
 
-def waving(G, phase=0.0, A=0.055, k=1.35, droop=0.06, squeeze=0.93):
+def waving(G, phase=0.0, A=0.08, k=1.35, droop=0.07, squeeze=0.92):
     F = flat(G); Hf, Lf = F.shape[:2]
     Lo = int(Lf * squeeze); pad = int(G * (A + droop) * 1.6) + 2; Ho = G + 2 * pad
     xo = np.arange(Lo)[None, :]; yo = np.arange(Ho)[:, None]
-    u = xo / Lo; w = 2 * math.pi * k * u + phase
-    off = pad + G * (A * u * np.sin(w) + droop * u ** 2)                 # gönder tarafı sabit, uç dalgalanır
+    u = xo / Lo; vn = yo / Ho; w = 2 * math.pi * k * u + phase + 0.9 * vn          # çapraz kıvrımlar
+    w2 = 2 * math.pi * 2.3 * k * u + 1.1 + 2.2 * vn
+    off = pad + G * (A * u * np.sin(w) + 0.35 * A * u * np.sin(w2) + droop * u ** 2)   # gönder sabit, uç dalgalanır
     ys = (yo - off) * (1 - 0.06 * u * (0.5 + 0.5 * np.cos(w)))           # dalga tepesinde hafif daralma
     ys = ys + G * 0.03 * u * (0.5 + 0.5 * np.cos(w))
     xs = np.broadcast_to(u * (Lf - 1), (Ho, Lo))
@@ -36,7 +37,7 @@ def waving(G, phase=0.0, A=0.055, k=1.35, droop=0.06, squeeze=0.93):
     yi = np.clip(ys, 0, Hf - 1); y0 = np.floor(yi).astype(int); y1 = np.minimum(y0 + 1, Hf - 1); fy = (yi - y0)[..., None]
     x0 = np.floor(xs).astype(int); x1 = np.minimum(x0 + 1, Lf - 1); fx = (xs - x0)[..., None]
     col = (F[y0, x0] * (1 - fx) + F[y0, x1] * fx) * (1 - fy) + (F[y1, x0] * (1 - fx) + F[y1, x1] * fx) * fy
-    shade = 0.90 + 0.14 * np.cos(w - 0.6)                                 # kıvrımlarda ışık-gölge
+    shade = 0.86 + 0.16 * np.cos(w - 0.6) + 0.07 * np.cos(w2)                                 # kıvrımlarda ışık-gölge
     col = np.clip(col * np.broadcast_to(shade, (Ho, Lo))[..., None], 0, 1)
     alpha = m.astype(np.float32)
     return col, alpha, pad

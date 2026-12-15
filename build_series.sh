@@ -19,11 +19,12 @@ for E in "$@"; do
   python3 -c "
 import json,os; P=json.load(open('$EP/prompts.json')); json.dump([p for p in P if not os.path.exists('img/'+p['name']+'.png')],open('missing.json','w'))"
   if [ "$(cat missing.json)" != "[]" ]; then (cd $P && IMG_STYLE="$(python3 -c "import json;print(json.load(open('$EP/meta.json')).get('img_style',', detailed digital oil painting, historical illustration, cinematic, golden hour light, painterly'))")" KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python gen_images.py $W/missing.json $W/img > $W/img.log 2>&1) || exit 1; fi
+  # 15 Ara (kullanıcı: bayrak düzgün ve yapay durmasın): "flag":[x,top,h,ground] sahnesine resmî ölçülü bayrak + img2img uyum (bayrak_harmoni.py); bir kez, işaret img/<n>.flag, bayraksız arka plan img/<n>.bg
+  python3 -c "import json;[print(p['name'],*p['flag']) for p in json.load(open('$EP/prompts.json')) if p.get('flag')]" | while read n fx ft fh fg; do
+    [ -f img/$n.flag ] && continue; [ -f img/$n.bg ] || cp img/$n.png img/$n.bg; rm -f img_hd/$n.png
+    KRONIK_MODELS=/tmp/kronikmodels /tmp/sdenv/bin/python $P/bayrak_harmoni.py img/$n.bg img/$n.png $fx $ft $fh $fg ${FLAG_ST:-0.5} >> img.log 2>&1 && touch img/$n.flag || exit 1; done || exit 1
   UPW=${UPW:-$MODELS/RealESRGAN_x2plus.pth}; SH=img
   if [ -f "$UPW" ]; then /tmp/sdenv/bin/python $P/upscale.py img img_hd "$UPW" >> img.log 2>&1 || exit 1; SH=img_hd; fi
-  # 15 Ara (kullanıcı: "Türk bayrağını düzgün çiz"): prompts.json'da "flag":[x,top,h,ground] olan sahneye resmî ölçülü bayrak eklenir (bir kez; işaret: .flag)
-  python3 -c "import json;[print(p['name'],*p['flag']) for p in json.load(open('$EP/prompts.json')) if p.get('flag')]" | while read n fx ft fh fg; do
-    [ -f $SH/$n.flag ] || { python3 $P/turk_bayragi.py $SH/$n.png $SH/$n.png $fx $ft $fh $fg && touch $SH/$n.flag; } || exit 1; done || exit 1
   if [ ! -f $OUTDIR/$E.mp4 ]; then
     export PYTHONPATH="$EP:$P"; rm -rf frames
     case $E in H*) [ -f $EP/episode.py ] || { export EPISODE_META=$EP/meta.json; mkdir -p $W/shim; echo "from episode_hikaye import *" > $W/shim/episode.py; export PYTHONPATH="$W/shim:$EP:$P"; } ;; esac

@@ -146,9 +146,10 @@ TikTok 12:00Z (15:00 TR), IG 13:00Z (16:00 TR). Bu 3 gün platform başına gün
 - "Osmanlı'da Esrarengiz Olaylar" 6 kart (indir/carousel_esrarengiz/) — IG 17 Ara 19:00 TR (16:00Z), post b926ed1f-6a08-441e-a18c-779df5eed59e. O gün IG toplam 2 (Yavuz 13:00Z + carousel).
 - Haftalık toplantı (14 Ara, kullanıcı: "günlükte yapılabilir"): ölçüm/yorum verisi günlük sabah raporundan alınır, haftalıkta ek kredili çağrı yok.
 
-## 16–22 Ara zamanlama (kullanıcı: "Videolara başla", 15 Ara)
-TikTok 05:00Z / 18:30Z, Instagram 10:00Z / 16:00Z. Esrarengiz seri (TT 16–17 Ara 12:00Z, IG 16–17 Ara 13:00Z) ve IG 17 Ara 16:00Z carousel'e dokunulmadı. TT ve IG ayrı sırayla ilerler (TT 28'de, IG 24'te başladı; IG 4 bölüm geride, mevcut düzen).
-Kaynak: /home/user/animasyon/<ep>.mp4, ffprobe 1080x1920 30fps (hepsi geçti). vidIQ'ya yükleme 0 kredi.
+
+## 16–22 Ara zamanlama (kullanıcı: "Videolara başla", 15 Ara; düzeltme 15 Ara: konu seçimi ana ajanda)
+TikTok 05:00Z / 18:30Z, Instagram 10:00Z / 16:00Z. Esrarengiz seri (TT 16–17 Ara 12:00Z, IG 16–17 Ara 13:00Z) ve IG 17 Ara 16:00Z carousel'e dokunulmadı. TT ve IG ayrı sırayla ilerler (TT 28'de, IG 24'te başladı; IG geride, mevcut düzen).
+Kaynak: /home/user/animasyon/<ep>.mp4, ffprobe 1080x1920 30fps (hepsi geçti). vidIQ yükleme/zamanlama 0 kredi.
 
 TikTok:
 | Bölüm | Slot (TR) | Post |
@@ -162,10 +163,10 @@ TikTok:
 | 34 Süleymaniye | 19 Ara 08:00 | 7abfed8b-0855-4157-8a39-0711f39da392 |
 | 35 Çanakkale Part 2 | 19 Ara 21:30 | 8fdf3f87-63ab-4f19-bed1-b4883f716347 |
 | 36 Seyit Onbaşı | 20 Ara 08:00 | a41a81fd-c4e4-4a81-a023-8f0c35aedd73 |
-| 37 Nusret | 20 Ara 21:30 | 225793b5-2e79-477a-8534-37b3c5c5628e |
-| 38 Piri Reis | 21 Ara 08:00 | 3902eb02-53b1-43fc-82dd-957f0a2b38b8 |
-| 39 Conkbayırı | 21 Ara 21:30 | 069cd95f-7eef-4a8b-80d8-21a3c5aeeb67 |
-| 40 Evliya Çelebi | 22 Ara 08:00 | 0e95a3f1-8fe5-4609-a6cf-98f4d964fb9a |
+| 40 Evliya Çelebi | 20 Ara 21:30 | 225793b5-2e79-477a-8534-37b3c5c5628e |
+| 37 Nusret | 21 Ara 08:00 | 3902eb02-53b1-43fc-82dd-957f0a2b38b8 |
+| 42 Kapalıçarşı | 21 Ara 21:30 | 069cd95f-7eef-4a8b-80d8-21a3c5aeeb67 |
+| 39 Conkbayırı | 22 Ara 08:00 | 0e95a3f1-8fe5-4609-a6cf-98f4d964fb9a |
 | 41 Kut'ül Amâre | 22 Ara 21:30 | 1c952ca3-a8ad-4c19-97d7-3e6b25f9396a |
 
 Instagram (normal Reel, "Yorumlara yaz" soru, akşam IG görevi bu slotları atlasın):
@@ -183,6 +184,7 @@ Instagram (normal Reel, "Yorumlara yaz" soru, akşam IG görevi bu slotları atl
 | 33 Çanakkale Part 1 | 21 Ara 13:00 | e4453291-02f2-44a4-85f8-a602d02a58ee |
 | 34 Süleymaniye | 21 Ara 19:00 | 0b288a2d-7fc0-485a-8842-5fd4b2c4c304 |
 | 35 Çanakkale Part 2 | 22 Ara 13:00 | 0983ff0b-8c04-4ebe-a5a9-6160d1ae4855 |
-| 36 Seyit Onbaşı | 22 Ara 19:00 | f405a0af-9e59-40cd-97f9-379787909e29 |
+| 40 Evliya Çelebi | 22 Ara 19:00 | f405a0af-9e59-40cd-97f9-379787909e29 |
+| 36 Seyit Onbaşı | 23 Ara 13:00 | 1683b653-9093-426f-8ea1-b1ca51dc7abe |
 
-Notlar: 36 ve 37 (20 Ara) iki Çanakkale konusu aynı gün; 38 Piri Reis konusu 14 Ara TT'de H14 esrarengiz videosunda da vardı (kullanıcı kararı gerekirse 38 kaldırılır). 17 Ara IG 16:00Z carousel yerine boş bırakıldı (dolu).
+Notlar (koordinatör düzeltmesi, 15 Ara): 38 Piri Reis TT'den çıkarıldı (14 Ara H14 esrarengiz videosuyla aynı konu) ve IG'de ileride atlanacak. Çanakkale konuları her gün tek kalıyor (20 Ara'da 36 TT + 40 IG, 21 Ara'da 37 TT + 33 IG hariç aynı platformda çakışma yok). 36 Seyit IG'de 23 Ara 13:00 TR'ye kaydı; 22 Ara 19:00 slotu 40 Evliya'ya verildi.

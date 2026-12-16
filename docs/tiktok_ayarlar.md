@@ -254,3 +254,13 @@ Yüklenen dosyalar: 104_sehzade_mustafa.mp4 (vidIQ uploadId 53f3a3cc, ffprobe 10
 Not: 104 TikTok için vidIQ pacing uyarısı (18:30Z'deki taslak V. Murad 682dd714 ile yakın, önerilen 19:30Z). Kullanıcı 21:40 TR'yi korudu.
 Diğer 16 Ara taslakları (bc2a87d8, 39dafb76, b1b4fba0, 682dd714, 8cdbc51c, a1309683, b926ed1f, 7f421367, ee31ccb8) taslak kaldı, zamanlanmadı.
 - 16 Ara: 106 Plevne, 107 Kınalı Kuzular, 108 Yaralı Subay görsel olarak kullanıcı onaylı (kanca+ses GEÇTİ). Paylaşım saati akşam analizinden sonra, her paylaşım için ayrı izin.
+
+## 16 Ara — duygusal seri zamanlandı (kullanıcı: "Olur hepsini zamanlayabilirsin")
+Yüklenen: 106 (uploadId 0a0de17e), 107 (6856c161), 108 (73b5e287) — ffprobe 1080x1920 30fps orijinal.
+| Gün | IG carousel (13:00 TR) | IG Reel (21:00 TR) | TikTok (21:40 TR) |
+|---|---|---|---|
+| 16 Ara | 104 carousel 19:30 TR (3bc9aa71) | 104 (1a0b3e82) | 104 (1a0b3e82) |
+| 17 Ara | 106 (098fa6b9) | 106 (57f672e4) | 106 (57f672e4) |
+| 18 Ara | 107 (c6b63844) | 107 (628ddf92) | 107 (628ddf92) |
+| 19 Ara | 108 (837c42f4) | 108 (de53cfdd) | 108 (de53cfdd) |
+Hikâyeler elle: indir/hikaye/<konu>/ (09:00 merak, 15:00 anket, 21:00 yeni video). vidIQ pacing önerileri (TT 19:30Z, carousel 11:00Z) uygulanmadı; akşam analizinde değerlendirilecek.

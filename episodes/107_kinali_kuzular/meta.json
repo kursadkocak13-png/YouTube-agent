@@ -1,0 +1,45 @@
+{
+ "title": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
+ "hook_title": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
+ "hook_alt": [
+  "İstanbul'un liseleri 1915'te neden boşaldı?",
+  "Kınalı gençler Çanakkale'ye neden gönüllü gitti?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
+ "kalip": "v3",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "İSTANBUL",
+   "sub": "LİSELERİ",
+   "move": "push"
+  },
+  {
+   "title": "BOŞ SIRALAR",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "KINA",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "ANNELER",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "BORÇ",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": []
+}

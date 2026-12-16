@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6100,
+  "prompt": "wooden steam and sail frigate with tall masts and a single funnel in a violent storm near rocky cliffs of a Japanese coast, dark waves, 1890, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 6107,
+  "prompt": "rocky Japanese coastline at dawn after a storm, broken wooden planks and ropes washed up on the shore, grey sea, no people, 1890"
+ },
+ {
+  "name": "s2",
+  "seed": 6114,
+  "prompt": "wooden frigate in a stormy sea at night lit by lightning, dramatic waves, tall masts, 1890, classical oil painting"
+ },
+ {
+  "name": "s3",
+  "seed": 6121,
+  "prompt": "small Japanese fishing village on a cliff at dawn, thatched wooden houses, smoke from chimneys, seen from above, 1890"
+ },
+ {
+  "name": "s4",
+  "seed": 6128,
+  "prompt": "jet passenger airplane flying over clouds at sunrise, 1985, warm light, classical oil painting"
+ },
+ {
+  "name": "s5",
+  "seed": 6135,
+  "prompt": "calm Japanese coast at sunrise, rocks and a pine tree, soft pink sky, still and quiet, classical oil painting"
+ }
+]

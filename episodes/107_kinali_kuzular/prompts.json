@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6500,
+  "prompt": "old wooden classroom desks in rows in an empty stone school hall, soft window light, dust in the air, no people, 1915"
+ },
+ {
+  "name": "s1",
+  "seed": 6507,
+  "prompt": "empty wooden school desks with open notebooks and a feather pen, soft light, close view, no people, 1915"
+ },
+ {
+  "name": "s2",
+  "seed": 6514,
+  "prompt": "young hands with henna dye on the palm resting open, close view, soft warm light, no faces, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 6521,
+  "prompt": "mother in a long dark dress and headscarf seen from behind on a stone street at dawn watching young men walk away far in the distance, 1915"
+ },
+ {
+  "name": "s4",
+  "seed": 6528,
+  "prompt": "old school diploma paper and an inkwell on a wooden desk, soft candle light, close view, no people, 1915"
+ },
+ {
+  "name": "s5",
+  "seed": 6535,
+  "prompt": "hill above the Dardanelles strait at sunrise, calm sea, red poppies in the foreground, pale pink sky, classical oil painting, no people"
+ }
+]

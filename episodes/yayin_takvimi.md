@@ -117,3 +117,4 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o |
 | L7 | L07_viyana1683.mp4 | İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu? | 15 Oca 20:00 | 2027-01-15T17:00Z | hazırlanıyor |
+| T103-T108 | 103_ertugrul, 104_sehzade_mustafa, 105_yemen, 106_plevne, 107_kinali_kuzular, 108_yarali_subay | Duygusal gerçek hikâye serisi (yalnız TT/IG) | sıradaki boş TT/IG slotları | | | hazırlanıyor |

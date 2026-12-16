@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6300,
+  "prompt": "old stone doorstep of an Anatolian village house at dusk, a simple wooden door slightly open, warm glow from inside, no people, nineteenth century"
+ },
+ {
+  "name": "s1",
+  "seed": 6307,
+  "prompt": "elderly Anatolian woman in a headscarf seen from behind sitting on a doorstep looking at a dusty road at sunset, nineteenth century"
+ },
+ {
+  "name": "s2",
+  "seed": 6314,
+  "prompt": "endless desert with sand dunes at midday, a faint line of tiny distant silhouettes of soldiers in long coats seen from behind far away, 1900s"
+ },
+ {
+  "name": "s3",
+  "seed": 6321,
+  "prompt": "dusty village road disappearing toward distant hills at dusk, empty, golden light, nineteenth century"
+ },
+ {
+  "name": "s4",
+  "seed": 6328,
+  "prompt": "old saz instrument with long neck resting on a wooden stool beside a window, soft evening light, close view, no people"
+ },
+ {
+  "name": "s5",
+  "seed": 6335,
+  "prompt": "desert dunes at sunrise under a pale pink sky, still and quiet, classical oil painting"
+ }
+]

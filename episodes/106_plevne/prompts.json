@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6400,
+  "prompt": "muddy Balkan battlefield with earth trenches and snow at dawn, tiny distant silhouettes of soldiers in long coats seen from behind, grey mist, 1877"
+ },
+ {
+  "name": "s1",
+  "seed": 6407,
+  "prompt": "snowy hilltop earth redoubt at dawn, empty, smoke rising on the horizon, grey sky, 1877"
+ },
+ {
+  "name": "s2",
+  "seed": 6414,
+  "prompt": "tired Ottoman officer in a long dark coat and fez seen from behind walking slowly on a snowy road, grey dawn, 1877"
+ },
+ {
+  "name": "s3",
+  "seed": 6421,
+  "prompt": "ornate curved sword with gold hilt lying on a table beside folded paper, soft window light, close view, no people, 1877"
+ },
+ {
+  "name": "s4",
+  "seed": 6428,
+  "prompt": "old brass medal and sword on dark velvet, warm candle light, close view, no people, nineteenth century"
+ },
+ {
+  "name": "s5",
+  "seed": 6435,
+  "prompt": "snowy plain at sunrise under a pale pink sky, still and quiet, classical oil painting"
+ }
+]

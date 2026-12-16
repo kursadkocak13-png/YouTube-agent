@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6200,
+  "prompt": "large tent camp of Ottoman army on a plain at dusk, one large ornate tent with red and gold cloth, seen from far away, no flags, sixteenth century, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 6207,
+  "prompt": "young Ottoman prince in sixteenth century robes and turban seen from behind, standing at a tent entrance at dusk, soft light"
+ },
+ {
+  "name": "s2",
+  "seed": 6214,
+  "prompt": "candlelit table with folded parchment letters and a small ornate ink pot, dark room, sixteenth century, close view, no people"
+ },
+ {
+  "name": "s3",
+  "seed": 6221,
+  "prompt": "Ottoman soldiers in sixteenth century kaftans and turbans sitting on the ground in silence seen from behind far away, grey dawn, mist"
+ },
+ {
+  "name": "s4",
+  "seed": 6228,
+  "prompt": "open old manuscript with calligraphy and a feather pen on a wooden desk, soft candle light, sixteenth century, close view"
+ },
+ {
+  "name": "s5",
+  "seed": 6235,
+  "prompt": "empty grassy plain at dawn with a quiet empty tent, soft pink sky, classical oil painting"
+ }
+]

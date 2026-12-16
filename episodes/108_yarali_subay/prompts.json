@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 6600,
+  "prompt": "no man's land between two empty earth trenches at dawn, soft mist, poppies and barbed wooden stakes, no people, 1915, classical oil painting"
+ },
+ {
+  "name": "s1",
+  "seed": 6607,
+  "prompt": "a wounded officer in a khaki coat lying on the ground seen from behind far away on a hillside at dawn, mist, 1915"
+ },
+ {
+  "name": "s2",
+  "seed": 6614,
+  "prompt": "Turkish soldier in a long grey coat and brown cap carrying another man on his back seen from behind far away, misty hillside at dawn, 1915"
+ },
+ {
+  "name": "s3",
+  "seed": 6621,
+  "prompt": "boots and footprints in dry earth leading across a quiet hillside, soft morning light, close view, no people, 1915"
+ },
+ {
+  "name": "s4",
+  "seed": 6628,
+  "prompt": "old helmet and a canteen resting on dry grass beside red poppies, soft morning light, close view, no people, 1915"
+ },
+ {
+  "name": "s5",
+  "seed": 6635,
+  "prompt": "hill above the Dardanelles strait at sunrise, calm sea, pale pink sky, still and quiet, classical oil painting, no people"
+ }
+]

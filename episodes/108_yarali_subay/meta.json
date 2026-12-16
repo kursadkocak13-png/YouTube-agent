@@ -1,0 +1,45 @@
+{
+ "title": "Çanakkale'de 1 Türk askeri düşmanını neden taşıdı?",
+ "hook_title": "Çanakkale'de 1 Türk askeri düşmanını neden taşıdı?",
+ "hook_alt": [
+  "Siperde 1 yaralı İngiliz'i kim sırtladı?",
+  "Çanakkale'de 1 düşmanı taşıyan Mehmetçik kimdi?"
+ ],
+ "hook_scene": 3,
+ "hook_say": "Çanakkale'de bir Türk askeri düşmanını neden taşıdı?",
+ "kalip": "v3",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "ÇANAKKALE",
+   "sub": "SİPER",
+   "move": "push"
+  },
+  {
+   "title": "YARALI SUBAY",
+   "sub": "",
+   "move": "panR"
+  },
+  {
+   "title": "RİVAYET",
+   "sub": "",
+   "move": "rise"
+  },
+  {
+   "title": "SIRTINDA",
+   "sub": "",
+   "move": "pull"
+  },
+  {
+   "title": "İNSANLIK",
+   "sub": "",
+   "move": "push"
+  },
+  {
+   "title": "",
+   "sub": "",
+   "move": "panL"
+  }
+ ],
+ "end": []
+}

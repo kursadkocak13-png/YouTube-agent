@@ -1,45 +1,45 @@
 {
- "title": "Yemen'e giden gençler neden bir daha dönmedi?",
- "hook_title": "Yemen'e giden gençler neden bir daha dönmedi?",
- "hook_alt": [
-  "Yemen türküsünde 1 anne neden hâlâ bekliyor?",
-  "Yemen çöllerinde 1 asker neden mektup yazamadı?"
- ],
- "hook_scene": 3,
- "hook_say": "Yemen'e giden gençler neden bir daha dönmedi?",
- "kalip": "v3",
- "mood": "somber",
- "scenes": [
-  {
-   "title": "YEMEN",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "SÖZ",
-   "sub": "",
-   "move": "panR"
-  },
-  {
-   "title": "ÇÖL",
-   "sub": "",
-   "move": "rise"
-  },
-  {
-   "title": "BEKLEYEN ANNELER",
-   "sub": "",
-   "move": "pull"
-  },
-  {
-   "title": "TÜRKÜ",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "panL"
-  }
- ],
- "end": []
+  "title": "Yemen'e giden gençler neden bir daha dönmedi?",
+  "hook_title": "Yemen'e uğurlanan oğullar neden hiç dönmedi?",
+  "hook_alt": [
+    "Yemen türküsünde 1 anne neden hâlâ bekliyor?",
+    "Yemen çöllerinde 1 asker neden mektup yazamadı?"
+  ],
+  "hook_scene": 3,
+  "hook_say": "Yemen'e uğurlanan oğullar neden hiç dönmedi?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "YEMEN",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "SÖZ",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "ÇÖL",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "BEKLEYEN ANNELER",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "TÜRKÜ",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
 }

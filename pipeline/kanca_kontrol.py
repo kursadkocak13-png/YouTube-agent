@@ -8,12 +8,15 @@ H = (meta.get('hook_title') or '').strip(); err, warn = [], []
 DRAM = r"esir|kaç|idam|öldür|boğ|sürgün|sürül|ihanet|yan(dı|gın)|kayb|zehir|kardeş|isyan|kelle|gizli|yasak|neden|nasıl|kim"
 w = H.split()
 if not H: err.append("hook_title yok")
-if len(w) > 8: err.append(f"kanca {len(w)} kelime (en fazla 8)")
+LIM = 10 if meta.get('kalip') == 'v4' else 8
+if len(w) > LIM: err.append(f"kanca {len(w)} kelime (en fazla {LIM})")
 if not H.endswith('?'): err.append("kanca soru işaretiyle bitmiyor")
 if re.match(r"^\d{3,4}['’]?(de|da|te|ta|'de|'da|'te|'ta)?\b", H): err.append("yasak kalıp: kanca yılla başlıyor (yıl + olay)")
-if not re.search(r"\d|bir |iki |üç |dört |beş |on |yüz |bin ", H.lower()): warn.append("kancada somut sayı yok")
+if meta.get('kalip') == 'v4':
+    if not re.search(r"\bama\b|bile|yerine|rağmen|hiç|\bsen\b|borç|karşılık|kurtar|ağla|anne|düşman", H.lower()): warn.append("v4: kancada çelişki/duygu işareti yok")
+elif not re.search(r"\d|bir |iki |üç |dört |beş |on |yüz |bin ", H.lower()): warn.append("kancada somut sayı yok")
 if not re.search(DRAM, H.lower()): warn.append("kancada dram/merak kelimesi yok")
-if meta.get('kalip') != 'v3': warn.append('meta.json "kalip": "v3" yok')
+if meta.get('kalip') not in ('v3', 'v4'): warn.append('meta.json "kalip": "v3"/"v4" yok')
 if vid:
     pr = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height,r_frame_rate:format=duration', '-of', 'csv=p=0', vid], capture_output=True, text=True).stdout.split()
     wh, dur = pr[0], float(pr[-1])

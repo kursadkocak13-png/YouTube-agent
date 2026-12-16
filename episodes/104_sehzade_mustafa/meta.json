@@ -1,45 +1,45 @@
 {
- "title": "Ordu 1 şehzade için Ereğli'de neden ağladı?",
- "hook_title": "Ordu 1 şehzade için Ereğli'de neden ağladı?",
- "hook_alt": [
-  "Ereğli'de 1 çadırda Şehzade Mustafa'ya ne oldu?",
-  "Şehzade Mustafa için 1 ordu neden yas tuttu?"
- ],
- "hook_scene": 3,
- "hook_say": "Ordu bir şehzade için Ereğli'de neden ağladı?",
- "kalip": "v3",
- "mood": "somber",
- "scenes": [
-  {
-   "title": "EREĞLİ",
-   "sub": "ORDUGÂH",
-   "move": "push"
-  },
-  {
-   "title": "ŞEHZADE",
-   "sub": "MUSTAFA",
-   "move": "panR"
-  },
-  {
-   "title": "ENTRİKA",
-   "sub": "",
-   "move": "rise"
-  },
-  {
-   "title": "YAS",
-   "sub": "",
-   "move": "pull"
-  },
-  {
-   "title": "MERSİYE",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "panL"
-  }
- ],
- "end": []
+  "title": "Ordu 1 şehzade için Ereğli'de neden ağladı?",
+  "hook_title": "Babası onu idam ettirdi, ordu ağladı. Neden?",
+  "hook_alt": [
+    "Ereğli'de 1 çadırda Şehzade Mustafa'ya ne oldu?",
+    "Şehzade Mustafa için 1 ordu neden yas tuttu?"
+  ],
+  "hook_scene": 3,
+  "hook_say": "Babası onu idam ettirdi, ordu ağladı. Neden?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "EREĞLİ",
+      "sub": "ORDUGÂH",
+      "move": "push"
+    },
+    {
+      "title": "ŞEHZADE",
+      "sub": "MUSTAFA",
+      "move": "panR"
+    },
+    {
+      "title": "ENTRİKA",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "YAS",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "MERSİYE",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
 }

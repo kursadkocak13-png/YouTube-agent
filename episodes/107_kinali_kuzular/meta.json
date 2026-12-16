@@ -1,13 +1,13 @@
 {
   "title": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
-  "hook_title": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
+  "hook_title": "Diploma yerine ellerine kına yaktılar. Neden?",
   "hook_alt": [
     "İstanbul'un liseleri 1915'te neden boşaldı?",
     "Kınalı gençler Çanakkale'ye neden gönüllü gitti?"
   ],
   "hook_scene": 3,
-  "hook_say": "Bir sınıf neden mezun vermeden Çanakkale'ye gitti?",
-  "kalip": "v3",
+  "hook_say": "Diploma yerine ellerine kına yaktılar. Neden?",
+  "kalip": "v4",
   "mood": "somber",
   "scenes": [
     {

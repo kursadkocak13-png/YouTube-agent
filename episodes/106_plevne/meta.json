@@ -1,45 +1,45 @@
 {
- "title": "Plevne'de 5 ay direnene kılıç neden verildi?",
- "hook_title": "Plevne'de 5 ay direnene kılıç neden verildi?",
- "hook_alt": [
-  "Osman Paşa'nın kılıcını düşman neden geri verdi?",
-  "Plevne'de 5 ay direnen paşa neden alkışlandı?"
- ],
- "hook_scene": 3,
- "hook_say": "Plevne'de beş ay direnene kılıç neden verildi?",
- "kalip": "v3",
- "mood": "somber",
- "scenes": [
-  {
-   "title": "PLEVNE",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "KUŞATMA",
-   "sub": "",
-   "move": "panR"
-  },
-  {
-   "title": "TESLİM",
-   "sub": "",
-   "move": "rise"
-  },
-  {
-   "title": "KILIÇ",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "GAZİ",
-   "sub": "",
-   "move": "pull"
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "panL"
-  }
- ],
- "end": []
+  "title": "Plevne'de 5 ay direnene kılıç neden verildi?",
+  "hook_title": "Düşman bile kılıcını ona geri verdi. Neden?",
+  "hook_alt": [
+    "Osman Paşa'nın kılıcını düşman neden geri verdi?",
+    "Plevne'de 5 ay direnen paşa neden alkışlandı?"
+  ],
+  "hook_scene": 3,
+  "hook_say": "Düşman bile kılıcını ona geri verdi. Neden?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "PLEVNE",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "KUŞATMA",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "TESLİM",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "KILIÇ",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "GAZİ",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
 }

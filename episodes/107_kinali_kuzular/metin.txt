@@ -3,4 +3,4 @@ Gençler diplomalarını beklemeden Çanakkale'ye yürüdü; elleri kınalıydı
 Anadolu'da kına, kurbanlığa yakılırdı; anneler oğullarını vatana adadı.
 Ama çoğu on yedisini bile görmemişti, birçoğu sınıfına dönemedi.
 Anlatılır ki bazı okullar o yıllarda mezun veremedi; bugün onlara Kınalı Kuzular deniyor.
-Sence bir sınıf neden mezun vermeden Çanakkale'ye gitti?|0.6
+Sence onlar neden diploma yerine kınayı seçti?|0.6

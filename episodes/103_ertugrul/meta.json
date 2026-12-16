@@ -1,45 +1,45 @@
 {
- "title": "Kuşimoto'da 587 denizciden 69'u nasıl sağ kaldı?",
- "hook_title": "Kuşimoto'da 587 denizciden 69'u nasıl sağ kaldı?",
- "hook_alt": [
-  "Ertuğrul Fırkateyni'nin 587 denizcisine Kuşimoto'da ne oldu?",
-  "Japon köylüler 69 Osmanlı denizcisini neden kurtardı?"
- ],
- "hook_scene": 3,
- "hook_say": "Kuşimoto'da beş yüz seksen yedi denizciden altmış dokuzu nasıl sağ kaldı?",
- "kalip": "v3",
- "mood": "somber",
- "scenes": [
-  {
-   "title": "KUŞİMOTO",
-   "sub": "JAPONYA",
-   "move": "push"
-  },
-  {
-   "title": "FIRTINA",
-   "sub": "",
-   "move": "rise"
-  },
-  {
-   "title": "HAYATTA KALANLAR",
-   "sub": "",
-   "move": "pull"
-  },
-  {
-   "title": "KÖYLÜLER",
-   "sub": "",
-   "move": "panR"
-  },
-  {
-   "title": "TAHRAN",
-   "sub": "",
-   "move": "push"
-  },
-  {
-   "title": "",
-   "sub": "",
-   "move": "panL"
-  }
- ],
- "end": []
+  "title": "Kuşimoto'da 587 denizciden 69'u nasıl sağ kaldı?",
+  "hook_title": "Japonlar 69 Türk'ü kurtardı, borç nasıl ödendi?",
+  "hook_alt": [
+    "Ertuğrul Fırkateyni'nin 587 denizcisine Kuşimoto'da ne oldu?",
+    "Japon köylüler 69 Osmanlı denizcisini neden kurtardı?"
+  ],
+  "hook_scene": 3,
+  "hook_say": "Japonlar 69 Türk'ü kurtardı, borç nasıl ödendi?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "KUŞİMOTO",
+      "sub": "JAPONYA",
+      "move": "push"
+    },
+    {
+      "title": "FIRTINA",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "HAYATTA KALANLAR",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "KÖYLÜLER",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "TAHRAN",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
 }

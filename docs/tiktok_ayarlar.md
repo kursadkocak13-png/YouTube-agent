@@ -253,3 +253,4 @@ Yüklenen dosyalar: 104_sehzade_mustafa.mp4 (vidIQ uploadId 53f3a3cc, ffprobe 10
 | Instagram | 43 Sarıkamış | 25 Ara 19:00 (16:00Z) | b67736fa (destinasyon 74cbf2f3) | draft, zamanlanmadı |
 Not: 104 TikTok için vidIQ pacing uyarısı (18:30Z'deki taslak V. Murad 682dd714 ile yakın, önerilen 19:30Z). Kullanıcı 21:40 TR'yi korudu.
 Diğer 16 Ara taslakları (bc2a87d8, 39dafb76, b1b4fba0, 682dd714, 8cdbc51c, a1309683, b926ed1f, 7f421367, ee31ccb8) taslak kaldı, zamanlanmadı.
+- 16 Ara: 106 Plevne, 107 Kınalı Kuzular, 108 Yaralı Subay görsel olarak kullanıcı onaylı (kanca+ses GEÇTİ). Paylaşım saati akşam analizinden sonra, her paylaşım için ayrı izin.

@@ -1,5 +1,6 @@
-Fırtına, Ertuğrul Fırkateyni'ni Japonya'nın kayalıklarına çarptı.
+Ertuğrul Fırkateyni Japonya'dan dönerken Kuşimoto açıklarına geldi.
+Ama bir tayfun gemiyi gece kayalıklara çarptı.
 Beş yüz seksen yedi denizciden yalnızca altmış dokuzu sağ kaldı.
-Ama Kuşimoto köylüleri, kendi yiyeceklerini bile onlara verip hepsini sardı.
-Oysa asıl mesele yıllar sonra geldi: bin dokuz yüz seksen beşte Tahran'da mahsur kalan Japonları bir Türk uçağı kurtardı.
-Sence o kurtuluş bir borç muydu, yoksa tesadüf mü?|0.6
+Kuşimoto köylüleri, kendi yiyeceklerini bile verip yaralıları sardı.
+Doksan beş yıl sonra Tahran'da mahsur kalan Japonları bir Türk uçağı kurtardı.
+Sence o gün Japonlar, borcun böyle ödeneceğini bilir miydi?|0.6

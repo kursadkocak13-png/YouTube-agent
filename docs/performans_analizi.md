@@ -94,3 +94,4 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 - Yaş karışıklığı: son 2 günün videoları henüz olgunlaşmadı.
 
 - 15 Ara sabah: TikTok son 7 gün 14 video, en çok izlenen 10'unun toplamı 2.750 (en yüksek: Osman Ağa 489; medyan ~280); H14 Piri Reis (v3) 280 izlenme (~17 sa, 48 sa dolmadı). IG ve takipçi çağrılmadı (kredi 37, <40 koruma).
+- 16 Ara: ölçüm yapılamadı — vidIQ bakiyesi 2 kredi (3 Oca yenilenir); TT/IG analitik çağrıları (10 kr) atlandı.

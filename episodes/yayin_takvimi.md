@@ -37,11 +37,11 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | 4 Ara yüklendi, ID WSdujIBYvTU |
 | 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | 5 Ara yüklendi, ID q2zWs9JxjKo |
 | 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | 5 Ara yüklendi, ID 5MUHIYsa24E |
-| 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | 5 Ara yüklendi, ID KoJXgvj9iLQ |
-| 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | 5 Ara yüklendi, ID WcFGVZbY-4Y |
-| 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 5 Ara yüklendi, ID gH3yRnv-hJ8 |
+| 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | 16 Ara bayrak düzeltmeli yeni ID FZBAm5KsBbQ (private + publishAt 18 Ara 16:00); eski ID KoJXgvj9iLQ gizli (16 Ara), kullanıcı silecek | |
+| 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | 16 Ara bayrak düzeltmeli yeni ID ajwgsIXkBaY (private + publishAt 18 Ara 21:00); eski ID WcFGVZbY-4Y gizli (16 Ara), kullanıcı silecek | |
+| 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 16 Ara bayrak düzeltmeli yeni ID Sk0c3rZONaI (private + publishAt 19 Ara 16:00); eski ID gH3yRnv-hJ8 gizli (16 Ara), kullanıcı silecek | |
 | 38 | 38_piri_reis.mp4 | Piri Reis dünya haritasını nasıl çizdi? | 19 Ara 21:00 | 2026-12-19T18:00Z | 5 Ara yüklendi, ID 2452fHQ2KkM |
-| 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | 5 Ara yüklendi, ID 03wtK1K1fvY |
+| 39 | 39_conkbayiri.mp4 | Conkbayırı'nda Mustafa Kemal ne emretti? | 20 Ara 16:00 | 2026-12-20T13:00Z | 16 Ara bayrak düzeltmeli yeni ID P0c-kqbxU-I (private + publishAt 20 Ara 16:00); eski ID 03wtK1K1fvY gizli (16 Ara), kullanıcı silecek | |
 | 40 | 40_evliya_celebi.mp4 | Evliya Çelebi kırk yıl nerelere gitti? | 20 Ara 21:00 | 2026-12-20T18:00Z | 6 Ara yüklendi, ID L01oUuUIq3k · private + publishAt ayarlandı (vidIQ update, doğrulandı) |
 | 41 | 41_kut.mp4 | Kut'ül Amâre'de İngiliz ordusu nasıl teslim oldu? | 21 Ara 16:00 | 2026-12-21T13:00Z | 6 Ara yüklendi, ID -TIhsfCmwag · private + publishAt doğrulandı |
 | 42 | 42_kapalicarsi.mp4 | Kapalıçarşı bir bedestenden nasıl dev çarşıya dönüştü? | 21 Ara 21:00 | 2026-12-21T18:00Z | 6 Ara yüklendi, ID niHF29CIdYs (publishAt istekte verildi) |
@@ -112,7 +112,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 |---|---|---|---|---|---|
 | L1 | L01_surgun.mp4 | 1924'te Sürgüne Gönderilen Osmanlı Hanedanı'na Ne Oldu? 155 Kişinin Hikâyesi | 4 Ara 20:00 | 2026-12-04T17:00Z | 3 Ara yüklendi, ID Hvs_XaR7o3E, kapak yüklendi |
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4, kapak hazır (indir/L02_hilafet_kapak.jpg, vidIQ 58), 9 Ara YouTube'a yüklendi |
-| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 8 Ara yüklendi, ID Ck2ELZrZS4c (vidIQ postId 2ab5195b, completed) |
+| L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 16 Ara bayrak düzeltmeli yeni ID nbVp5A57tbg (private + publishAt 18 Ara 20:00, başlık: Çanakkale Boğazı Neden Geçilemedi? 18 Mart 1915); eski ID Ck2ELZrZS4c gizli (16 Ara), kullanıcı silecek; kapak yüklenmedi (kredi) | |
 | L4 | L04_mohac.mp4 | Mohaç'ta 2 Saatte Neler Oldu? Macaristan'ın Sonu | 25 Ara 20:00 | 2026-12-25T17:00Z | 15 Ara yüklendi (yeni 11:29 sürüm, zamanlı), ID 45625lVQeww · eski gxblk2aWWvE Studio'da silindi |
 | L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o |

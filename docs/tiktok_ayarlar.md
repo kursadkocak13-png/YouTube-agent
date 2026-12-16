@@ -188,3 +188,36 @@ Instagram (normal Reel, "Yorumlara yaz" soru, akşam IG görevi bu slotları atl
 | 36 Seyit Onbaşı | 23 Ara 13:00 | 1683b653-9093-426f-8ea1-b1ca51dc7abe |
 
 Notlar (koordinatör düzeltmesi, 15 Ara): 38 Piri Reis TT'den çıkarıldı (14 Ara H14 esrarengiz videosuyla aynı konu) ve IG'de ileride atlanacak. Çanakkale konuları her gün tek kalıyor (20 Ara'da 36 TT + 40 IG, 21 Ara'da 37 TT + 33 IG hariç aynı platformda çakışma yok). 36 Seyit IG'de 23 Ara 13:00 TR'ye kaydı; 22 Ara 19:00 slotu 40 Evliya'ya verildi.
+
+## 16 Ara — bayrak düzeltmesi + v3 zamanlama (23–26 Ara)
+Kanca kontrolü (`pipeline/kanca_kontrol.py`, videolu): 37, 39, 41, 42, 43–50 GEÇTİ. 35 ve 36 GEÇMEDİ (meta'da hook_title yok, v3 değil) → paylaşılmadı, eski postlar yerinde kaldı (TT 8fdf3f87 19 Ara 18:30Z, TT a41a81fd 20 Ara 05:00Z, IG 0983ff0b 22 Ara 10:00Z, IG 1683b653 23 Ara 10:00Z). Bayrak düzeltmesi (bayrak/35, bayrak/36) için önce bu iki bölüme v3 kanca yazılmalı.
+Yükleme: 12 dosya ffprobe 1080x1920 30fps, yeniden sıkıştırma yok. Her bölüm tek taslakta TikTok + Instagram (ayrı saat, ayrı metin).
+Saatler: TT 05:00Z = 08:00 TR, 18:30Z = 21:30 TR; IG 10:00Z = 13:00 TR, 16:00Z = 19:00 TR.
+
+| Bölüm | Platform | Slot (TR) | Yeni post | Eski → durum |
+|---|---|---|---|---|
+| 37 Nusret | TikTok | 21 Ara 08:00 | 51b27e04-72d6-4fb5-8f49-f1052be7bc62 | 3902eb02 → iptal (taslağa dönmedi) |
+| 42 Kapalıçarşı | TikTok | 21 Ara 21:30 | 162ce1f0-b582-440d-9d05-cd7a2fca7ca7 | 069cd95f → iptal |
+| 39 Conkbayırı | TikTok | 22 Ara 08:00 | cd6e0bbc-315e-4946-90ec-fceaf431811f | 0e95a3f1 → iptal |
+| 41 Kut | TikTok | 22 Ara 21:30 | 0db2c9b3-4caf-4bd8-b64b-21e21592e94b | 1c952ca3 → iptal |
+| 43 Sarıkamış | TikTok | 23 Ara 08:00 | b67736fa-af62-4fe6-940f-7bc4dbc39352 | yeni |
+| 44 Rumeli Hisarı | TikTok | 23 Ara 21:30 | dd36f4d1-4601-405a-b461-79cb0a4639a4 | yeni |
+| 45 Medine | TikTok | 24 Ara 08:00 | 86cf3a3c-52fa-4d2f-8299-f5f99f889b46 | yeni |
+| 46 Hicaz Demiryolu | TikTok | 24 Ara 21:30 | 3d4b8382-a483-4203-8e08-2a2420fe067e | yeni |
+| 47 Mohaç 1 | TikTok | 25 Ara 08:00 | 171132c1-7604-4a56-a0f6-b4e4a7656559 | yeni |
+| 48 Hürrem | TikTok | 25 Ara 21:30 | bfff31db-b1ba-4ede-a0be-488bd91a4588 | yeni |
+| 49 Mohaç 2 | TikTok | 26 Ara 08:00 | 27b02f39-b878-428e-8b31-c0a936be4bbb | yeni |
+| 50 Pargalı | TikTok | 26 Ara 21:30 | 3325612d-6981-4e34-9c8b-637cf8896a5d | yeni |
+
+Instagram (normal Reel, IG için yeni post id'ler):
+| Bölüm | Slot (TR) | Yeni post | Eski → durum |
+|---|---|---|---|
+| 42 Kapalıçarşı | 23 Ara 19:00 | 162ce1f0-b582-440d-9d05-cd7a2fca7ca7 | yeni |
+| 37 Nusret | 24 Ara 13:00 | 51b27e04-72d6-4fb5-8f49-f1052be7bc62 | yeni |
+| 41 Kut | 24 Ara 19:00 | 0db2c9b3-4caf-4bd8-b64b-21e21592e94b | yeni |
+| 39 Conkbayırı | 25 Ara 13:00 | cd6e0bbc-315e-4946-90ec-fceaf431811f | yeni |
+| 43 Sarıkamış | 25 Ara 19:00 | b67736fa-af62-4fe6-940f-7bc4dbc39352 | yeni |
+| 44 Rumeli Hisarı | 26 Ara 13:00 | dd36f4d1-4601-405a-b461-79cb0a4639a4 | yeni |
+| 45 Medine | 26 Ara 19:00 | 86cf3a3c-52fa-4d2f-8299-f5f99f889b46 | yeni |
+
+Not: Eski 4 TikTok gönderisi (37, 42, 39, 41) önce iptal edildi, sonra taslak kaydedilemedi (TikTok gizlilik alanı eksik gönderildi). Yerlerine yukarıdaki yeni postlar zamanlandı. Doğrulama: 19–27 Ara zamanlı liste, TikTok 16 + IG 16.

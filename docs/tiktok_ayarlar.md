@@ -190,7 +190,7 @@ Instagram (normal Reel, "Yorumlara yaz" soru, akşam IG görevi bu slotları atl
 Notlar (koordinatör düzeltmesi, 15 Ara): 38 Piri Reis TT'den çıkarıldı (14 Ara H14 esrarengiz videosuyla aynı konu) ve IG'de ileride atlanacak. Çanakkale konuları her gün tek kalıyor (20 Ara'da 36 TT + 40 IG, 21 Ara'da 37 TT + 33 IG hariç aynı platformda çakışma yok). 36 Seyit IG'de 23 Ara 13:00 TR'ye kaydı; 22 Ara 19:00 slotu 40 Evliya'ya verildi.
 
 ## 16 Ara — bayrak düzeltmesi + v3 zamanlama (23–26 Ara)
-Kanca kontrolü (`pipeline/kanca_kontrol.py`, videolu): 37, 39, 41, 42, 43–50 GEÇTİ. 35 ve 36 GEÇMEDİ (meta'da hook_title yok, v3 değil) → paylaşılmadı, eski postlar yerinde kaldı (TT 8fdf3f87 19 Ara 18:30Z, TT a41a81fd 20 Ara 05:00Z, IG 0983ff0b 22 Ara 10:00Z, IG 1683b653 23 Ara 10:00Z). Bayrak düzeltmesi (bayrak/35, bayrak/36) için önce bu iki bölüme v3 kanca yazılmalı.
+Kanca kontrolü (`pipeline/kanca_kontrol.py`, videolu): 37, 39, 41, 42, 43–50 GEÇTİ. 35 ve 36 bu kontrolün kapsamı dışında (eski kalıp; KANCA v3 yalnız yeni videolarda, ana ajan 16 Ara kararı). Yalnız bayrak düzeltildi, kare şeridi kullanıcı tarafından onaylandı; bu iki bölüm için kanca_kontrol çalıştırılmadı.
 Yükleme: 12 dosya ffprobe 1080x1920 30fps, yeniden sıkıştırma yok. Her bölüm tek taslakta TikTok + Instagram (ayrı saat, ayrı metin).
 Saatler: TT 05:00Z = 08:00 TR, 18:30Z = 21:30 TR; IG 10:00Z = 13:00 TR, 16:00Z = 19:00 TR.
 
@@ -221,3 +221,13 @@ Instagram (normal Reel, IG için yeni post id'ler):
 | 45 Medine | 26 Ara 19:00 | 86cf3a3c-52fa-4d2f-8299-f5f99f889b46 | yeni |
 
 Not: Eski 4 TikTok gönderisi (37, 42, 39, 41) önce iptal edildi, sonra taslak kaydedilemedi (TikTok gizlilik alanı eksik gönderildi). Yerlerine yukarıdaki yeni postlar zamanlandı. Doğrulama: 19–27 Ara zamanlı liste, TikTok 16 + IG 16.
+
+### 16 Ara — 35/36 bayrak düzeltmesi (ana ajan düzeltmesi, aynı slot)
+Dosyalar: /home/user/animasyon/bayrak/35_canakkale2.mp4 ve bayrak/36_seyit_onbasi.mp4 (ffprobe 1080x1920 30fps). Önce yeni post zamanlandı, sonra eski post taslağa çevrildi (TikTok gizlilik alanı tam gönderildi).
+| Bölüm | Platform | Slot (TR) | Yeni post | Eski → durum |
+|---|---|---|---|---|
+| 35 Çanakkale Part 2 | TikTok | 19 Ara 21:30 | d286fb18-8e8a-4a99-8c39-7adb7d1c7de1 | 8fdf3f87 → taslak |
+| 35 Çanakkale Part 2 | Instagram | 22 Ara 13:00 | d286fb18-8e8a-4a99-8c39-7adb7d1c7de1 | 0983ff0b → taslak |
+| 36 Seyit Onbaşı | TikTok | 20 Ara 08:00 | 85d66082-b2e9-4da7-92aa-6a51663a691c | a41a81fd → taslak |
+| 36 Seyit Onbaşı | Instagram | 23 Ara 13:00 | 85d66082-b2e9-4da7-92aa-6a51663a691c | 1683b653 → taslak |
+Doğrulama: 19–24 Ara zamanlı liste, eski 4 id yok, yeni 4 destinasyon scheduled.

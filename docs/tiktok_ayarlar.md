@@ -241,3 +241,15 @@ Taslağa çevrilen postId'ler (TT = TikTok, IG = Instagram):
 - Sonra: 39dafb76 (H16 Düzmece, TT+IG), a1309683 (H17 Yavuz, TT+IG), b926ed1f (esrarengiz carousel IG), b1b4fba0 (IG 25), b2e1de31 (IG 27), fc37263b (IG 28), ec96b921 (IG 29), 64a714b1 (IG 30), d5f5c334 (TT 33), 7abfed8b (TT 34), d286fb18 (33–35 Çanakkale P2, TT+IG), 85d66082 (TT+IG 36), 225793b5 (TT 40), 51b27e04 (TT+IG 37), e4453291 (IG 33), 0b288a2d (IG 34), 162ce1f0 (TT+IG 42), cd6e0bbc (TT+IG 39), f405a0af (IG 40), 0db2c9b3 (TT+IG 41), b67736fa (TT+IG 43), dd36f4d1 (TT+IG 44), 86cf3a3c (TT+IG 45), 3d4b8382 (TT 46), 171132c1 (TT 47), bfff31db (TT 48), 27b02f39 (TT 49), 3325612d (TT 50)
 
 Yeni takvim (103–108 duygusal seri) kullanıcı onayından sonra kurulacak. Zamanlama yapılmadan önce her video için ffprobe 1080x1920 30fps ve kanca_kontrol kontrolü tekrarlanacak.
+
+## 16 Ara — deneme: en iyi saatler (kullanıcı onayı, 10:55 TR)
+Gerekçe: TikTok geçmiş analizi (TR) 16:19 ve 21:38 en iyi aralıkta, 12–13 ve 18–19:30 zayıf; IG abone zirvesi 21:00–01:00 TR.
+Yüklenen dosyalar: 104_sehzade_mustafa.mp4 (vidIQ uploadId 53f3a3cc, ffprobe 1080x1920 30fps, sıkıştırma yok), 43_sarikamis.mp4 (ffprobe 1080x1920 30fps).
+| Platform | Bölüm | Slot (TR) | Post | Durum |
+|---|---|---|---|---|
+| TikTok | 43 Sarıkamış | 16 Ara 16:20 (13:20Z) | b67736fa (destinasyon 0b06edbb) | scheduled |
+| TikTok | 104 Şehzade Mustafa | 16 Ara 21:40 (18:40Z) | 1a0b3e82 (destinasyon 2714d6d7) | scheduled |
+| Instagram | 104 Şehzade Mustafa (normal Reel) | 16 Ara 21:00 (18:00Z) | 1a0b3e82 (destinasyon 773608d7) | scheduled |
+| Instagram | 43 Sarıkamış | 25 Ara 19:00 (16:00Z) | b67736fa (destinasyon 74cbf2f3) | draft, zamanlanmadı |
+Not: 104 TikTok için vidIQ pacing uyarısı (18:30Z'deki taslak V. Murad 682dd714 ile yakın, önerilen 19:30Z). Kullanıcı 21:40 TR'yi korudu.
+Diğer 16 Ara taslakları (bc2a87d8, 39dafb76, b1b4fba0, 682dd714, 8cdbc51c, a1309683, b926ed1f, 7f421367, ee31ccb8) taslak kaldı, zamanlanmadı.

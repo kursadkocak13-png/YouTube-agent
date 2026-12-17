@@ -6,8 +6,8 @@
  },
  {
   "name": "s1",
-  "seed": 7207,
-  "prompt": "wooden cradle with a sleeping baby wrapped in a wool blanket by a stone fireplace, oil lamp light, simple village house interior, 1877"
+  "seed": 7251,
+  "prompt": "one single sleeping baby wrapped in a wool blanket in a wooden cradle by a stone fireplace, a small clay oil lamp on the shelf, simple Anatolian village house interior, no window lamp, no electric light, 1877"
  },
  {
   "name": "s2",
@@ -26,7 +26,7 @@
  },
  {
   "name": "s5",
-  "seed": 7235,
-  "prompt": "snowy Anatolian plain at sunrise under a pale pink sky, still and quiet, classical oil painting"
+  "seed": 7265,
+  "prompt": "empty snowy Anatolian plain at sunrise under a pale pink sky, a single bare tree, no buildings, no houses, still and quiet, classical oil painting"
  }
 ]

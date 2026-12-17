@@ -95,3 +95,10 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 
 - 15 Ara sabah: TikTok son 7 gün 14 video, en çok izlenen 10'unun toplamı 2.750 (en yüksek: Osman Ağa 489; medyan ~280); H14 Piri Reis (v3) 280 izlenme (~17 sa, 48 sa dolmadı). IG ve takipçi çağrılmadı (kredi 37, <40 koruma).
 - 16 Ara: ölçüm yapılamadı — vidIQ bakiyesi 2 kredi (3 Oca yenilenir); TT/IG analitik çağrıları (10 kr) atlandı.
+
+## 17 Ara akşam analizi (15 kredi; kullanıcı analize izin verdi)
+- TikTok medyan ~290 izlenme. Patlayanlar: Karlofça 5.996 (13 Ara 21:30, 42 sn, "nerede kaybetti?"), Piri Reis 1.711 (14 Ara 15:01), Cem Sultan 672, Gülhane 579. Şehzade Mustafa 380 / 32 beğeni (%8,4 beğeni oranı, en yüksek).
+- IG: Reel'ler ya ~1.200–1.700 (algoritma itti) ya ~130–170 (itmedi). Rekor: III. Osman demir çivi 3.434 (6 paylaşım). İzlenme oranı: Şehzade Mustafa %62 (duygusal seri, en iyi), Osman Ağa %38, Kösem %40; Piri Reis %15 (atlama %74, kanca IG'de tutmadı).
+- Hasan Tahsin (ilk saatler): IG 142 izlenme / %24 / atlama %35,9 (atlama en düşük → kanca çekiyor, gövde tutmuyor); TT 55 (1 saat). 48 sa sonra kesin.
+- IG takipçi 23→30 (12–17 Ara). TT takipçi verisi API onayı bekliyor.
+- Sonuç: duygusal tek-karakter dram (Şehzade Mustafa) tutmada açık ara önde; kayıp/toprak/"nerede" soruları TT'de patlıyor; 21:30–21:40 TT en iyi saat.

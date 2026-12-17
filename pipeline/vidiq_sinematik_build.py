@@ -9,7 +9,7 @@ for i,(n,d,a) in enumerate(clips):
     if a==2: fc.append(f'[{N+1}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{d}[a{i}]')
     elif a: fc.append(f'[{i}:a]atrim=0:{d},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a{i}]')
     else: fc.append(f'anullsrc=r=48000:cl=stereo,atrim=0:{d}[a{i}]')
-    if n in subs:
+    if n in subs and a==1:
         l1,l2=subs[n].split('|')
         for k,l in enumerate((l1,l2)):
             draw.append(f"drawtext=fontfile={F}:text='{l}':fontsize=64:fontcolor={'0xF0BE46' if k==0 else 'white'}:borderw=6:bordercolor=black:x=(w-tw)/2:y=1440+{k*84}:enable='between(t,{t+0.15:.2f},{t+d-0.1:.2f})'")

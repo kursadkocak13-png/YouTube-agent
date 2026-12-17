@@ -1,3 +1,34 @@
-{"title":"İzmir'de ilk kurşunu kim attı?","hook_title":"Ordu sustu, bir gazeteci ateş etti. Neden?","hook_say":"Ordu sustu, bir gazeteci ateş etti. Neden?","kalip":"v4","format":"sinematik_diyalog_vidiq","mood":"somber",
-"scenes":[{"title":"İZMİR"},{"title":"TABANCA"},{"title":"ARKADAŞ"},{"title":"İLK KURŞUN"}],
-"vidiq":{"credits":224,"clips":["job_43c1f38b","job_ddb9d355","job_d7303f94","job_c4f7d2c6","studio_fc029307"]}}
+{
+ "title": "İzmir'de ilk kurşunu kim attı?",
+ "hook_title": "Ordu sustu, bir gazeteci ateş etti. Neden?",
+ "hook_say": "Ordu sustu, bir gazeteci ateş etti. Neden?",
+ "kalip": "v4",
+ "format": "sinematik_diyalog_vidiq",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "İZMİR"
+  },
+  {
+   "title": "TABANCA"
+  },
+  {
+   "title": "ARKADAŞ"
+  },
+  {
+   "title": "İLK KURŞUN"
+  }
+ ],
+ "vidiq": {
+  "credits": 224,
+  "clips": [
+   "job_43c1f38b",
+   "job_ddb9d355",
+   "job_d7303f94",
+   "job_c4f7d2c6",
+   "studio_fc029307"
+  ]
+ },
+ "caption": "Ordu sustu, bir gazeteci ateş etti. Neden? 🕊️\n📍 İZMİR • 15 Mayıs 1919\n\nHasan Tahsin, işgalin ilk sabahı ilk kurşunu attı.\n\nSence o tek kurşun neyi değiştirdi? 👇\n\nDaha fazlası için takip edin.\n\n#tarih #osmanlı #izmir #hasantahsin #ilkkurşun #milliMücadele",
+ "outro": "yok (kullanıcı 17 Ara: videoda abone/devamı yazısı yok, açıklamada 'Daha fazlası için takip edin')"
+}

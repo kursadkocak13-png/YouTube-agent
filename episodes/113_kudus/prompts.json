@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 7300,
+  "prompt": "ancient stone city walls of old Jerusalem with a golden dome rising behind them at dusk, dust in the air, no church, no bell tower, 1917"
+ },
+ {
+  "name": "s1",
+  "seed": 7307,
+  "prompt": "column of Ottoman soldiers in khaki uniforms and kalpak hats seen from behind marching away on a dusty road out of an old stone city gate, dusk, 1917"
+ },
+ {
+  "name": "s2",
+  "seed": 7314,
+  "prompt": "lone Ottoman soldier in a worn khaki uniform seen from behind standing guard with a rifle in a stone courtyard before a golden dome, dawn, no church, no bell tower, 1917"
+ },
+ {
+  "name": "s3",
+  "seed": 7321,
+  "prompt": "very old man with a white beard in a faded soldier jacket seen from behind sitting on stone steps of an old courtyard, golden dome in the background, soft evening light, no church, no bell tower"
+ },
+ {
+  "name": "s4",
+  "seed": 7328,
+  "prompt": "old rifle and a faded military cap resting on ancient stone steps, warm evening light, close view, no people"
+ },
+ {
+  "name": "s5",
+  "seed": 7335,
+  "prompt": "golden dome over an old stone city at sunrise under a pale pink sky, still and quiet, no church, no bell tower, classical oil painting"
+ }
+]

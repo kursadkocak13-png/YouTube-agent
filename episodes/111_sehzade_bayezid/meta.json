@@ -1,0 +1,45 @@
+{
+  "title": "Şehzade Bayezid neden düşmanına sığındı?",
+  "hook_title": "Sığındığı düşman, onu babasına altınla sattı. Neden?",
+  "hook_alt": [
+    "Kanuni'nin oğlu neden İran'a kaçtı?",
+    "Babasına şiir yazan şehzade neden affedilmedi?"
+  ],
+  "hook_scene": 2,
+  "hook_say": "Sığındığı düşman, onu babasına altınla sattı. Neden?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "KONYA",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "SIĞINAK",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "İHANET",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "ŞİİR",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "KAZVİN",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Nene Hatun bebeğini neden bırakıp koştu?",
+  "hook_title": "Bebeğini bıraktı, düşmana baltayla koştu. Neden?",
+  "hook_alt": [
+    "Üç aylık bebeğine rağmen cepheye koşan kadın kim?",
+    "Erzurum'u bir anne nasıl kurtardı?"
+  ],
+  "hook_scene": 2,
+  "hook_say": "Bebeğini bıraktı, düşmana baltayla koştu. Neden?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "ERZURUM",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "GECE",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "ANNE",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "TABYA",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "ŞAFAK",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
+}

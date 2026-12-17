@@ -1,0 +1,6 @@
+Kanuni'nin oğlu Bayezid, Konya'da kardeşi Selim'e yenildi.
+Dört oğlunu alıp düşman bildiği İran şahına sığındı.
+Ama şah, Osmanlı'yla barış uğruna onu altın karşılığında teslim etti.
+Bayezid babasına af dileyen bir şiir yazdı; cevap gelmedi.
+Oysa asıl acı şuydu: 1561'de Kazvin'de, dört oğluyla birlikte boğduruldu.
+Sence onu öldüren babası mıydı, sığındığı şah mı?|0.6

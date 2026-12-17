@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 7200,
+  "prompt": "snowy earth fortress on a hill above an old Anatolian town at night, smoke and distant gunfire glow, tiny silhouettes, 1877"
+ },
+ {
+  "name": "s1",
+  "seed": 7207,
+  "prompt": "wooden cradle with a sleeping baby wrapped in a wool blanket by a stone fireplace, oil lamp light, simple village house interior, 1877"
+ },
+ {
+  "name": "s2",
+  "seed": 7214,
+  "prompt": "young Anatolian woman in a long dark dress and headscarf seen from behind running through snow holding an old rifle and an axe, night, 1877"
+ },
+ {
+  "name": "s3",
+  "seed": 7221,
+  "prompt": "crowd of villagers in long coats and headscarves seen from behind running up a snowy hill toward an earth redoubt, torches, night, 1877"
+ },
+ {
+  "name": "s4",
+  "seed": 7228,
+  "prompt": "earth redoubt on a snowy hill at sunrise with an Ottoman red flag with white crescent and star, smoke clearing, 1877"
+ },
+ {
+  "name": "s5",
+  "seed": 7235,
+  "prompt": "snowy Anatolian plain at sunrise under a pale pink sky, still and quiet, classical oil painting"
+ }
+]

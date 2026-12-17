@@ -1,0 +1,45 @@
+{
+  "title": "Kudüs'te nöbetini bırakmayan onbaşı kimdi?",
+  "hook_title": "Ordu çekildi ama bir onbaşı 65 yıl kaldı. Neden?",
+  "hook_alt": [
+    "Kudüs'te 65 yıl nöbet tutan asker kimdi?",
+    "Kudüs neden savaşmadan bırakıldı?"
+  ],
+  "hook_scene": 3,
+  "hook_say": "Ordu çekildi ama bir onbaşı 65 yıl kaldı. Neden?",
+  "kalip": "v4",
+  "mood": "somber",
+  "scenes": [
+    {
+      "title": "KUDÜS",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "ÇEKİLİŞ",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "NÖBET",
+      "sub": "",
+      "move": "rise"
+    },
+    {
+      "title": "HASAN",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "SADAKAT",
+      "sub": "",
+      "move": "pull"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "move": "panL"
+    }
+  ],
+  "end": []
+}

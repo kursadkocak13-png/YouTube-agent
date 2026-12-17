@@ -37,7 +37,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | 4 Ara yüklendi, ID WSdujIBYvTU |
 | 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | 5 Ara yüklendi, ID q2zWs9JxjKo |
 | 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 8 Oca 21:00 | 2027-01-08T18:00Z | 5 Ara yüklendi, ID 5MUHIYsa24E; 17 Ara kullanıcı: 17 Ara'dan 8 Oca'ya taşındı |
-| 110 | 110_hasan_tahsin.mp4 | İzmir'de ilk kurşunu kim attı? | 17 Ara 21:00 | 2026-12-17T18:00Z | kullanıcı onayı bekliyor (YouTube+TT+IG) |
+| 110 | 110_hasan_tahsin.mp4 | İzmir'de ilk kurşunu kim attı? | 17 Ara 21:00 | 2026-12-17T18:00Z | 17 Ara yüklendi, ID PpNXMbiO06U (private+publishAt); IG 18:00Z, TT 18:40Z (post d69c041a) |
 | 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | 16 Ara bayrak düzeltmeli yeni ID FZBAm5KsBbQ (private + publishAt 18 Ara 16:00); eski ID KoJXgvj9iLQ gizli (16 Ara), kullanıcı silecek | |
 | 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | 16 Ara bayrak düzeltmeli yeni ID ajwgsIXkBaY (private + publishAt 18 Ara 21:00); eski ID WcFGVZbY-4Y gizli (16 Ara), kullanıcı silecek | |
 | 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 16 Ara bayrak düzeltmeli yeni ID Sk0c3rZONaI (private + publishAt 19 Ara 16:00); eski ID gH3yRnv-hJ8 gizli (16 Ara), kullanıcı silecek | |

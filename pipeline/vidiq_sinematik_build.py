@@ -16,7 +16,7 @@ for i,(n,d,a) in enumerate(clips):
     t+=d
 T=t
 fc.append(''.join(f'[v{i}][a{i}]' for i in range(N))+f'concat=n={N}:v=1:a=1[vc][ac]')
-hook=[('Ordu bile sustu, bir gazeteci','white',80,560),('ateş etti. Neden?','0xF0BE46',96,670)]
+hook=[('Ordu bile sustu,', 'white', 86, 520), ('bir gazeteci ateş etti.', 'white', 82, 632), ('Neden?', '0xF0BE46', 104, 740)]
 for s,c,fs,y in hook: draw.append(f"drawtext=fontfile={F}:text='{s}':fontsize={fs}:fontcolor={c}:borderw=8:bordercolor=black:x=(w-tw)/2:y={y}:enable='lt(t,3.6)'")
 fc.append('[vc]'+','.join(draw)+'[vo]')
 fc.append(f'[ac]volume=1.0,asplit[vv][sc];[{N}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{T},volume=-9dB,afade=t=out:st={T-1.5}:d=1.5[mu0];[mu0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mu];[vv][mu]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]')

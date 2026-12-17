@@ -36,7 +36,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 31 | 31_mehmed5.mp4 | Savaşa giren Osmanlı'yı kim yönetiyordu? Mehmed Reşad | 16 Ara 16:00 | 2026-12-16T13:00Z | 4 Ara yüklendi, ID VnrpH5MTMjU |
 | 32 | 32_vahdeddin.mp4 | Son padişah İngiliz gemisiyle neden ayrıldı? Vahdeddin | 16 Ara 21:00 | 2026-12-16T18:00Z | 4 Ara yüklendi, ID WSdujIBYvTU |
 | 33 | 33_canakkale1.mp4 | Çanakkale Boğazı neden geçilemedi? Part 1 | 17 Ara 16:00 | 2026-12-17T13:00Z | 5 Ara yüklendi, ID q2zWs9JxjKo |
-| 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 17 Ara 21:00 | 2026-12-17T18:00Z | 5 Ara yüklendi, ID 5MUHIYsa24E |
+| 34 | 34_suleymaniye.mp4 | Süleymaniye Camii yedi yılda nasıl yapıldı? | 8 Oca 21:00 | 2027-01-08T18:00Z | 5 Ara yüklendi, ID 5MUHIYsa24E; 17 Ara kullanıcı: 17 Ara'dan 8 Oca'ya taşındı |
+| 110 | 110_hasan_tahsin.mp4 | İzmir'de ilk kurşunu kim attı? | 17 Ara 21:00 | 2026-12-17T18:00Z | kullanıcı onayı bekliyor (YouTube+TT+IG) |
 | 35 | 35_canakkale2.mp4 | Çanakkale'de çıkarma nasıl durduruldu? Part 2 | 18 Ara 16:00 | 2026-12-18T13:00Z | 16 Ara bayrak düzeltmeli yeni ID FZBAm5KsBbQ (private + publishAt 18 Ara 16:00); eski ID KoJXgvj9iLQ gizli (16 Ara), kullanıcı silecek | |
 | 36 | 36_seyit_onbasi.mp4 | Seyit Onbaşı ağır mermiyi nasıl taşıdı? | 18 Ara 21:00 | 2026-12-18T18:00Z | 16 Ara bayrak düzeltmeli yeni ID ajwgsIXkBaY (private + publishAt 18 Ara 21:00); eski ID WcFGVZbY-4Y gizli (16 Ara), kullanıcı silecek | |
 | 37 | 37_nusret.mp4 | Nusret mayın gemisi donanmayı nasıl durdurdu? | 19 Ara 16:00 | 2026-12-19T13:00Z | 16 Ara bayrak düzeltmeli yeni ID Sk0c3rZONaI (private + publishAt 19 Ara 16:00); eski ID gH3yRnv-hJ8 gizli (16 Ara), kullanıcı silecek | |
@@ -80,7 +81,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | 9 Ara yüklendi, ID V4CpvCsJwgA (vidIQ postId 8d586e1b) |
 | 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | 9 Ara yüklendi, ID iQ3KX79N-jU (vidIQ postId 0f8dbc56) |
 | 77 | 77_mondros.mp4 | Mondros Mütarekesi bir gemide nasıl imzalandı? | 8 Oca 16:00 | 2027-01-08T13:00Z | 9 Ara yüklendi, ID zlFuS0-beyk (vidIQ postId 0631f2b6) |
-| 78 | 78_harem.mp4 | Topkapı'da Harem'de kimler yaşardı? | 8 Oca 21:00 | 2027-01-08T18:00Z | hazırlanıyor |
+| 78 | 78_harem.mp4 | Topkapı'da Harem'de kimler yaşardı? | — | — | üretilmedi (YouTube üretimi durdu); yuvası 34'e verildi |
 | 79 | 79_istanbul_isgal.mp4 | İtilaf donanması İstanbul'a nasıl girdi? | 9 Oca 16:00 | 2027-01-09T13:00Z | hazırlanıyor |
 | 80 | 80_dolmabahce.mp4 | Dolmabahçe Sarayı'nı kim neden yaptırdı? | 9 Oca 21:00 | 2027-01-09T18:00Z | hazırlanıyor |
 | 81 | 81_samsun.mp4 | Mustafa Kemal Samsun'a neden gönderildi? | 10 Oca 16:00 | 2027-01-10T13:00Z | hazırlanıyor |

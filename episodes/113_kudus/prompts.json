@@ -16,17 +16,17 @@
  },
  {
   "name": "s3",
-  "seed": 7321,
-  "prompt": "very old man with a white beard in a faded soldier jacket seen from behind sitting on stone steps of an old courtyard, golden dome in the background, soft evening light, no church, no bell tower"
+  "seed": 7351,
+  "prompt": "very old man with a white beard in a faded soldier jacket sitting on wide stone steps of the Al-Aqsa courtyard, the octagonal blue-tiled Dome of the Rock with its golden dome behind him, soft evening light, no cross, no church, no bell tower"
  },
  {
   "name": "s4",
-  "seed": 7328,
-  "prompt": "old rifle and a faded military cap resting on ancient stone steps, warm evening light, close view, no people"
+  "seed": 7358,
+  "prompt": "old Ottoman bolt-action rifle and a faded khaki cloth kabalak hat resting on ancient stone steps, warm evening light, close view, no people, no badge, no peaked cap"
  },
  {
   "name": "s5",
-  "seed": 7335,
-  "prompt": "golden dome over an old stone city at sunrise under a pale pink sky, still and quiet, no church, no bell tower, classical oil painting"
+  "seed": 7365,
+  "prompt": "the octagonal blue-tiled Dome of the Rock with its golden dome over old Jerusalem at sunrise under a pale pink sky, still and quiet, no cross, no church, no bell tower, classical oil painting"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "title": "İzmir'de ilk kurşunu kim attı?",
- "hook_title": "Ordu sustu, bir gazeteci ateş etti. Neden?",
- "hook_say": "Ordu sustu, bir gazeteci ateş etti. Neden?",
+ "hook_title": "Ordu bile sustu, bir gazeteci ateş etti. Neden?",
+ "hook_say": "Ordu bile sustu, bir gazeteci ateş etti. Neden?",
  "kalip": "v4",
  "format": "sinematik_diyalog_vidiq",
  "mood": "somber",
@@ -29,6 +29,7 @@
    "studio_fc029307"
   ]
  },
- "caption": "Ordu sustu, bir gazeteci ateş etti. Neden? 🕊️\n📍 İZMİR • 15 Mayıs 1919\n\nHasan Tahsin, işgalin ilk sabahı ilk kurşunu attı.\n\nSence o tek kurşun neyi değiştirdi? 👇\n\nDaha fazlası için takip edin.\n\n#tarih #osmanlı #izmir #hasantahsin #ilkkurşun #milliMücadele",
- "outro": "yok (kullanıcı 17 Ara: videoda abone/devamı yazısı yok, açıklamada 'Daha fazlası için takip edin')"
+ "caption": "Ordu bile sustu, bir gazeteci ateş etti. Neden? 🕊️\n📍 İZMİR • 15 Mayıs 1919\n\nHasan Tahsin, işgalin ilk sabahı ilk kurşunu attı.\n\nSence o tek kurşun neyi değiştirdi? 👇\n\nDaha fazlası için takip edin.\n\n#tarih #osmanlı #izmir #hasantahsin #ilkkurşun #milliMücadele",
+ "outro": "yok (kullanıcı 17 Ara: videoda abone/devamı yazısı yok, açıklamada 'Daha fazlası için takip edin')",
+ "music": "/home/user/animasyon/muzik/lyria_hicaz_epik_37s.mp3 (vidIQ Lyria, telifsiz, 25 kr)"
 }

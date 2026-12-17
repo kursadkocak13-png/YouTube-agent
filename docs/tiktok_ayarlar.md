@@ -264,3 +264,5 @@ Yüklenen: 106 (uploadId 0a0de17e), 107 (6856c161), 108 (73b5e287) — ffprobe 1
 | 18 Ara | 107 (c6b63844) | 107 (628ddf92) | 107 (628ddf92) |
 | 19 Ara | 108 (837c42f4) | 108 (de53cfdd) | 108 (de53cfdd) |
 Hikâyeler elle: indir/hikaye/<konu>/ (09:00 merak, 15:00 anket, 21:00 yeni video). vidIQ pacing önerileri (TT 19:30Z, carousel 11:00Z) uygulanmadı; akşam analizinde değerlendirilecek.
+- 17 Ara 04:30 TR (kullanıcı: "birer gün kaydırarak"): 106→18 Ara, 107→19 Ara, 108→20 Ara (carousel 13:00, Reel 21:00, TT 21:40 TR). 17 Ara yuvası: 110 Hasan Tahsin (kullanıcı izleyip onaylayınca).
+- Müzik: /home/user/animasyon/muzik/lyria_hicaz_epik_37s.mp3 (vidIQ Lyria, telifsiz, 25 kr) — uyarsa diğer videolarda da kullanılacak (commit edilmez).

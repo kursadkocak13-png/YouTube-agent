@@ -1,0 +1,38 @@
+{
+"111_sehzade_bayezid": {
+ "cover": ["KAZVİN • 1561", "SIĞINDIĞI ŞAH", "ONU SATTI"],
+ "slides": [["Konya", "Kanuni'nin oğlu Bayezid, Konya'da kardeşi Selim'e yenildi."],
+            ["Sığınak", "Dört oğlunu alıp düşman bildiği İran şahına sığındı."],
+            ["Ama…", "Şah, Osmanlı'yla barış uğruna onu altın karşılığında teslim etti."],
+            ["Şiir", "Bayezid babasına af dileyen bir şiir yazdı; cevap gelmedi."],
+            ["Kazvin", "1561'de Kazvin'de dört oğluyla birlikte boğduruldu."]],
+ "end": ["Sence onu öldüren", "babası mıydı,", "sığındığı şah mı?", "Yoruma yaz"],
+ "stories": [[2, [["Sığındığı düşman", 80, 1], ["onu altınla sattı.", 86, 0], ["Neden?", 76, 0], ["Bu akşam yeni video", 56, 1]]],
+             [1, [["Sen olsan kime sığınırdın?", 66, 1], ["Babama", 80, 0], ["Düşmana", 80, 0], ["Ankete katıl", 52, 1]]],
+             [3, [["YENİ VİDEO", 96, 1], ["Şehzade Bayezid", 64, 0], ["neden düşmanına sığındı?", 60, 0], ["Profilde izle", 52, 1]]]]
+},
+"112_nene_hatun": {
+ "cover": ["ERZURUM • 1877", "BEBEĞİNİ BIRAKTI", "BALTAYLA KOŞTU"],
+ "slides": [["Baskın", "Ruslar gece baskınıyla Aziziye'yi ele geçirdi."],
+            ["Kayıp", "Nene Hatun'un kardeşi o gece şehit düştü; evde üç aylık bebeği vardı."],
+            ["Ama…", "Bebeğini bırakıp kardeşinin tüfeğini ve bir baltayı aldı."],
+            ["Surlar", "Halkla birlikte koştu; şafakta Aziziye geri alındı."],
+            ["Anne", "Bir anne, şehri kendi çocuğundan önce düşündü."]],
+ "end": ["Sence o gece onu", "koşturan öfke miydi,", "sevgi mi?", "Yoruma yaz"],
+ "stories": [[2, [["Bebeğini bıraktı,", 84, 1], ["düşmana baltayla koştu.", 76, 0], ["Neden?", 76, 0], ["Bu akşam yeni video", 56, 1]]],
+             [0, [["Onu koşturan neydi?", 72, 1], ["Öfke", 80, 0], ["Sevgi", 80, 0], ["Ankete katıl", 52, 1]]],
+             [3, [["YENİ VİDEO", 96, 1], ["Nene Hatun o gece", 64, 0], ["neden koştu?", 64, 0], ["Profilde izle", 52, 1]]]]
+},
+"113_kudus": {
+ "cover": ["KUDÜS • 1917", "ORDU ÇEKİLDİ", "O KALDI"],
+ "slides": [["Kudüs", "Aralık 1917'de İngiliz ordusu Kudüs'ün kapılarına dayandı."],
+            ["Çekiliş", "Osmanlı, kutsal şehir yıkılmasın diye savaşmadan çekildi."],
+            ["Ama…", "Rivayete göre bir onbaşı Mescid-i Aksa'daki nöbetinden ayrılmadı."],
+            ["Hasan", "1972'de bir Türk gazeteci onu hâlâ orada buldu."],
+            ["Sadakat", "Ona çekilme emrini veren kimse olmamıştı."]],
+ "end": ["Sence bu sadakat miydi,", "yoksa", "unutulmuşluk mu?", "Yoruma yaz"],
+ "stories": [[3, [["Ordu çekildi ama", 80, 1], ["bir onbaşı 65 yıl kaldı.", 72, 0], ["Neden?", 76, 0], ["Bu akşam yeni video", 56, 1]]],
+             [1, [["Sen olsan kalır mıydın?", 70, 1], ["Kalırdım", 80, 0], ["Giderdim", 80, 0], ["Ankete katıl", 52, 1]]],
+             [5, [["YENİ VİDEO", 96, 1], ["Kudüs'ün son nöbetçisi", 62, 0], ["neden 65 yıl kaldı?", 64, 0], ["Profilde izle", 52, 1]]]]
+}
+}

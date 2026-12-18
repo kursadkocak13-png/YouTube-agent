@@ -128,3 +128,4 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 
 ## YouTube 8 Ocak sonrası (18 Ara karar)
 Zamanlı stok 8 Ocak'a kadar aynen yayında (silinmez). 9 Ocak'tan itibaren yeni kalıp (Kanca v5 + anlatıcı karakter) videoları; slotlar karakter seçimi ve pilot sonrası yazılır, her yükleme öncesi kullanıcı onayı.
+YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün stok 8 Ocak'a kadar dokunulmadan akar.

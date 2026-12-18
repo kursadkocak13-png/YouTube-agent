@@ -119,3 +119,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o |
 | L7 | L07_viyana1683.mp4 | İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu? | 15 Oca 20:00 | 2027-01-15T17:00Z | hazırlanıyor |
 | T103-T108 | 103_ertugrul, 104_sehzade_mustafa, 105_yemen, 106_plevne, 107_kinali_kuzular, 108_yarali_subay | Duygusal gerçek hikâye serisi (yalnız TT/IG) | sıradaki boş TT/IG slotları | | | hazırlanıyor |
+
+## TT/IG 21 ve 23 Ara (18 Ara kullanıcı onayı)
+- 21 Ara 111 Şehzade Bayezid: IG carousel 10:00Z (f0f0e81f), IG Reel 18:00Z + TT 15:30Z (ee3441be)
+- 23 Ara 113 Kudüs: IG carousel 10:00Z (cd69d7e1), IG Reel 18:00Z + TT 15:30Z (e262fc5f)
+- 22 Ara 112 Nene Hatun: hazır, onay bekliyor
+- TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)

@@ -1,0 +1,21 @@
+{
+  "title": "Şehzade Cihangir ağabeyinin ardından neden öldü?",
+  "hook_title": "Kambur şehzade, ağabeyinin ölüm haberiyle yıkıldı",
+  "hook_alt": [
+    "Kanuni'nin kambur oğlu, ağabeyinin yasında eridi",
+    "Cihangir, ağabeyinin boş çadırı önünde sessizce durdu"
+  ],
+  "hook_scene": 1,
+  "hook_say": "Kambur şehzade, ağabeyinin ölüm haberiyle yıkıldı",
+  "kalip": "v5",
+  "mood": "somber",
+  "scenes": [
+    {"title": "EREĞLİ", "sub": "", "move": "push"},
+    {"title": "KAMBUR ŞEHZADE", "sub": "", "move": "pull"},
+    {"title": "EMİR", "sub": "", "move": "rise"},
+    {"title": "KARDEŞLER", "sub": "", "move": "panR"},
+    {"title": "YAS", "sub": "", "move": "push"},
+    {"title": "HALEP", "sub": "", "move": "panL"}
+  ],
+  "end": []
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "s0",
+  "seed": 7400,
+  "prompt": "large Ottoman imperial campaign tent with red and gold embroidery on a dusty Anatolian plain at dusk, tiny distant soldiers seen from behind, long shadows, classical oil painting, sixteenth century"
+ },
+ {
+  "name": "s1",
+  "seed": 7407,
+  "prompt": "young Ottoman prince with a slightly stooped back in a dark blue kaftan and white turban, seen from behind, kneeling on a carpet at the entrance of a tent, head bowed, dusk, sixteenth century"
+ },
+ {
+  "name": "s2",
+  "seed": 7414,
+  "prompt": "close view of a rolled sealed Ottoman decree with a red wax seal and a silk cord on a low wooden table inside a tent, brass candlestick, no people, sixteenth century"
+ },
+ {
+  "name": "s3",
+  "seed": 7421,
+  "prompt": "two Ottoman boys in embroidered kaftans and small turbans seen from behind walking side by side in a palace garden with cypress trees and a stone fountain, warm afternoon light, sixteenth century"
+ },
+ {
+  "name": "s4",
+  "seed": 7428,
+  "prompt": "empty Ottoman tent interior with an abandoned white turban lying on a carpet, a single brass lantern glowing, long shadows, somber, sixteenth century"
+ },
+ {
+  "name": "s5",
+  "seed": 7435,
+  "prompt": "view over the rooftops and domes of old Aleppo with a stone citadel on a hill at dawn under a pale grey sky, quiet and still, classical oil painting"
+ }
+]

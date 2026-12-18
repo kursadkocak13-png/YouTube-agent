@@ -1,0 +1,118 @@
+{
+ "114_sehzade_cihangir": {
+  "cover": [
+   "EREĞLİ • 1553",
+   "KAMBUR ŞEHZADE",
+   "YIKILDI"
+  ],
+  "slides": [
+   [
+    "Ereğli",
+    "Kanuni'nin kambur oğlu Cihangir, ağabeyi Mustafa'nın ölüm haberiyle yıkıldı."
+   ],
+   [
+    "Ama…",
+    "Mustafa'yı boğduran, kendi babası Kanuni'ydi."
+   ],
+   [
+    "Emir",
+    "1553'te Ereğli'deki sefer çadırında emir yerine getirilmişti."
+   ],
+   [
+    "Oysa",
+    "İki kardeş çocukluktan beri birbirine çok bağlıydı."
+   ],
+   [
+    "Yas",
+    "Rivayete göre Cihangir, ağabeyinin ardından kederden tükendi."
+   ],
+   [
+    "Halep",
+    "Aynı yıl Halep'te öldü; genç yaşta."
+   ]
+  ],
+  "end": [
+   "Sence onu öldüren",
+   "keder miydi,",
+   "yoksa saray mı?",
+   "Bunu bilmeyen birine gönder"
+  ],
+  "stories": [
+   [
+    1,
+    [
+     [
+      "Kambur şehzade,",
+      80,
+      1
+     ],
+     [
+      "ağabeyinin ölüm haberiyle yıkıldı.",
+      64,
+      0
+     ],
+     [
+      "Bu akşam yeni video",
+      56,
+      1
+     ]
+    ]
+   ],
+   [
+    4,
+    [
+     [
+      "Onu öldüren neydi?",
+      72,
+      1
+     ],
+     [
+      "Keder",
+      80,
+      0
+     ],
+     [
+      "Saray",
+      80,
+      0
+     ],
+     [
+      "Ankete katıl",
+      52,
+      1
+     ]
+    ]
+   ],
+   [
+    5,
+    [
+     [
+      "YENİ VİDEO",
+      96,
+      1
+     ],
+     [
+      "Şehzade Cihangir",
+      64,
+      0
+     ],
+     [
+      "ağabeyinin ardından neden öldü?",
+      56,
+      0
+     ],
+     [
+      "Profilde izle",
+      52,
+      1
+     ]
+    ]
+   ]
+  ],
+  "caption": "Kambur Şehzade Cihangir, ağabeyinin ölüm haberiyle yıkıldı.\n\nAma Mustafa'yı boğduran, kendi babası Kanuni'ydi. Rivayete göre Cihangir, ağabeyinin ardından kederden tükendi ve aynı yıl Halep'te öldü.\n\nSence onu öldüren keder miydi, yoksa saray mı?\nBunu bilmeyen birine gönder.\n\n#şehzadecihangir #kanuni #osmanlı #tarih #divandefteri",
+  "tiktok": "Kambur şehzade, ağabeyinin ölüm haberiyle yıkıldı. Sence onu öldüren keder miydi, yoksa saray mı? #şehzadecihangir #kanuni #osmanlı #tarih #divandefteri",
+  "ilk_yorum": "Ben saray diyorum, siz hangi taraftasınız? (Keder / Saray)",
+  "hook": "Kambur şehzade, ağabeyinin ölüm haberiyle yıkıldı",
+  "soru": "Sence onu öldüren keder miydi, yoksa saray mı?"
+ }
+}

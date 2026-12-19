@@ -123,7 +123,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 ## TT/IG 21 ve 23 Ara (18 Ara kullanıcı onayı)
 - 21 Ara 111 Şehzade Bayezid: IG carousel 10:00Z (f0f0e81f), IG Reel 18:00Z + TT 15:30Z (ee3441be)
 - 23 Ara 113 Kudüs: IG carousel 10:00Z (cd69d7e1), IG Reel 18:00Z + TT 15:30Z (e262fc5f)
-- 19 Ara 114 Şehzade Cihangir: TT 15:30Z (post a9bccaf5, 19 Ara kullanıcı onayı); IG Reel bekliyor (18:00Z'de Kınalı Kuzular Reel'i zaten var)
+- 19 Ara 114 Şehzade Cihangir: TT 15:30Z (post a9bccaf5, 19 Ara kullanıcı onayı); IG Reel 20 Ara 16:00Z = 19:00 TR (post 6800fc33, kullanıcı onayı)
 - 22 Ara 112 Nene Hatun: hazır, onay bekliyor
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
 

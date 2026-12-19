@@ -38,7 +38,7 @@ for k in range(int(TH * FPS)):                 # 1) KANCA
     for j, l in enumerate(lines):
         a = ease((t - 0.15 - j * 0.35) / 0.25); sz = FIT[j] * (1 + 0.25 * (1 - a))
         text(ctx, l, 360, 470 + j * 95, sz, PAL['gold'] if j == 1 else PAL['cream'], serif=True, alpha=a, stroke=9)
-    if V2: text(ctx, 'KRONİK AYAR', 360, 120, 22, PAL['gold'], alpha=ease(t / 0.3), stroke=3, track=6)
+    if V2: text(ctx, 'DİVAN DEFTERİ', 360, 120, 22, PAL['gold'], alpha=ease(t / 0.3), stroke=3, track=6)
     if t > TH - 0.25: rgb(ctx, (1, 0.95, 0.85), ease((t - TH + 0.25) / 0.25) * 0.9); ctx.paint()
     save(sfc, i); i += 1
 for k in range(int(TI * FPS)):                 # 2) INTRO
@@ -68,7 +68,7 @@ if OUT and not V2:
         a = ease((t - 0.1) / 0.4); trk = lerp(16, 6, ease((t - 0.1) / 0.8)); w = lerp(0, 520, ease((t - 0.2) / 0.5))
         for y in (560, 720):
             ctx.rectangle(360 - w / 2, y, w, 3); rgb(ctx, PAL['gold'], 0.9 * a); ctx.fill()
-        text(ctx, 'KRONİK AYAR', 360, 520, 20, PAL['cream'], alpha=a, track=6)
+        text(ctx, 'DİVAN DEFTERİ', 360, 520, 20, PAL['cream'], alpha=a, track=6)
         pz = 1 + 0.06 * max(0, __import__('math').sin(max(0, t - 0.9) * 6)) * (t > 0.9)
         text(ctx, os.environ.get('OUTRO_TXT', 'ABONE OL'), 360, 660, 60 * pz, PAL['gold'], serif=True, alpha=a, stroke=4, track=trk)
         text(ctx, os.environ.get('OUTRO_SUB', 'DEVAMI YARIN'), 360, 775, 24, PAL['cream'], alpha=ease((t - 0.5) / 0.4), track=4)

@@ -8,6 +8,6 @@ def draw(dx,dy,col,a):
     c.move_to(x+dx+18,y+dy-14); c.line_to(x+dx+18,y+dy-25); c.stroke(); c.move_to(x+dx+18,y+dy-14); c.line_to(x+dx+26,y+dy-10); c.stroke()
     c.select_font_face("DejaVu Serif",cairo.FONT_SLANT_NORMAL,cairo.FONT_WEIGHT_BOLD); c.set_font_size(30)
     px=x+dx+48
-    for ch in "KRONİK AYAR": c.move_to(px,y+dy-3); c.show_text(ch); px+=c.text_extents(ch).x_advance+4
+    for ch in "DİVAN DEFTERİ": c.move_to(px,y+dy-3); c.show_text(ch); px+=c.text_extents(ch).x_advance+4
 draw(2,2,(0,0,0),A*0.6); draw(0,0,gold,A)
 s.write_to_png(sys.argv[1])

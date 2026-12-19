@@ -49,7 +49,7 @@ def overlay(ctx,p,t,d):
         text(ctx,cd['sub'],W/2,y0+105,40,PAL['cream'],serif=True,alpha=ease((t-0.3)/0.4),stroke=5)
         b=ease((t-0.5)/0.3); rrect(ctx,60,H-420,220,96,8); rgb(ctx,(0.93,0.88,0.76),0.95*b); ctx.fill()
         text(ctx,cd['year'],170,H-362,52,(0.15,0.1,0.07),serif=True,alpha=b)
-        text(ctx,'KRONİK AYAR',W/2,y0-110,30,PAL['cream'],alpha=0.85*a,track=8)
+        text(ctx,'DİVAN DEFTERİ',W/2,y0-110,30,PAL['cream'],alpha=0.85*a,track=8)
     tag=None if cd else sc.get('tag')
     if tag: pill(ctx,tag,70,ease((t-0.1)/0.3))
     if last and META.get('end'):

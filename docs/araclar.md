@@ -29,3 +29,9 @@ Lisans: AGPL-3.0 (yalnız kendi kullanımımız; kodu dağıtmıyoruz).
 - Kurulum: `claude plugin marketplace add bradautomates/claude-video` + `claude plugin install watch@claude-video` (user scope).
 - yt-dlp: ayrı ortam /tmp/ytenv (`pip install -U "yt-dlp[default,curl-cffi]"`), /usr/local/bin/yt-dlp bağlantısı. Python 3.13, ffmpeg 6.1 hazırdı.
 - Yalnız yerel mod (`--engine local`); Gemini anahtarı kullanılmaz. Bulut ağında youtube.com kapalı → YouTube linki indirilemez; yerel videolar (animasyon/, indir/) çalışır.
+
+## Konuşan karakter (19 Ara) — pipeline/konusan/
+Tamamen yerel/ücretsiz, ticari lisans sorunu yok (SadTalker'ın BFM yüz modeli lisans riski taşıdığı için ana yol bu).
+- `bash pipeline/konusan/konus.sh <karakter.png> <metin.txt> <cikti.mp4>` → 1080x1920 30fps, -16 LUFS.
+- landmark.py: 68 yüz noktası (SadTalker klasöründeki yerel facexlib ağırlıkları). zamanla.py: faster_whisper kelime zamanı + Türkçe harf→ağız şekli + ses zarfı. kukla.py: tek remap ile çene düşmesi/ağız yuvarlama, ağız içi + diş, göz kırpma (kapak derisi kaydırma), kaş kalkması, baş eğilme/sallanma (gövde sabit), nefes. 1024 görsel ~20 sn, 2048 ~1 dk 40 sn (7,5 sn ses).
+- En iyi sonuç: önden bakan, ağzı görünen karakter; 2048'e büyütülmüş görsel (upscale.py). HAREKET=1.0 baş hareketi şiddeti.

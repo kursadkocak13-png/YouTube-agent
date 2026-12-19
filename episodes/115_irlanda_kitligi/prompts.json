@@ -1,0 +1,8 @@
+[
+ {"name": "s0", "seed": 8100, "prompt": "starving Irish peasant family seen from behind standing in a ruined potato field with blackened rotten plants, stone cottage with thatched roof, grey stormy sky, 1840s, classical oil painting, somber"},
+ {"name": "s1", "seed": 8107, "prompt": "Istanbul Bosphorus at dawn with Ottoman wooden sailing ships and the domes and minarets of old mosques on the shore, soft golden light, mid nineteenth century, classical oil painting"},
+ {"name": "s2", "seed": 8114, "prompt": "Ottoman sultan in a dark frock coat and red fez seen from behind standing at a tall palace window, an Ottoman scribe at a low desk writing a decree, mid nineteenth century, candlelight, classical oil painting"},
+ {"name": "s3", "seed": 8121, "prompt": "close view of an old sealed diplomatic letter with a red wax seal next to a small stack of gold coins on a dark wooden desk, quill and inkwell, mid nineteenth century, no people, candlelight"},
+ {"name": "s4", "seed": 8128, "prompt": "three wooden sailing merchant ships with full white sails crossing a rough grey sea at dusk, sacks of grain stacked on deck, mid nineteenth century, classical oil painting, no flags"},
+ {"name": "s5", "seed": 8135, "prompt": "old handwritten letter on aged parchment with many signatures and a wax seal lying on a wooden archive table among stacked old documents, warm lamplight from an oil lamp, no people, nineteenth century"}
+]

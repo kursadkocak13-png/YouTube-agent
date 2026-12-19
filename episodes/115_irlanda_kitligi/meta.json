@@ -1,0 +1,18 @@
+{
+  "title": "Osmanlı İrlanda'ya neden yardım etti?",
+  "hook_title": "İrlandalı köylüler açlıktan ölürken, Sultan bir emir verdi",
+  "hook_say": "İrlandalı köylüler açlıktan ölürken, Sultan bir emir verdi",
+  "hook_scene": 0,
+  "kalip": "v5",
+  "katip_son": true,
+  "mood": "somber",
+  "scenes": [
+    {"title": "İRLANDA", "sub": "", "move": "push"},
+    {"title": "İSTANBUL", "sub": "", "move": "pull"},
+    {"title": "ON BİN STERLİN", "sub": "", "move": "rise"},
+    {"title": "BİN STERLİN", "sub": "", "move": "panR"},
+    {"title": "GEMİLER", "sub": "", "move": "push"},
+    {"title": "MEKTUP", "sub": "", "move": "panL"}
+  ],
+  "end": []
+}

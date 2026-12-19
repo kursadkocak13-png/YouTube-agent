@@ -122,7 +122,7 @@ for f in range(NF):
         for EY in EYEW: dy = dy + b * EY
     # 3) kaş: vurguda yukarı
     emph = max(e - prev_e, 0) * 6; prev_e = 0.9 * prev_e + 0.1 * e
-    br = np.clip(0.4 * e + emph, 0, 1) * 0.05 * face_w * HAR
+    br = np.clip(0.4 * e + emph, 0, 1) * 0.05 * face_w * float(os.environ.get("KAS", HAR))
     for m in BM: dy = dy - br * m * 0.6
     # 4) baş: dönme + kayma (gövde sabit), konuşurken biraz daha canlı
     live = 0.6 + 0.6 * e
@@ -135,7 +135,7 @@ for f in range(NF):
     xs = px + (Xr - px) * ca + (Yr - py) * sa
     ys = py - (Xr - px) * sa + (Yr - py) * ca
     # nefes: gövdede hafif dikey ölçek
-    br_s = 1 + 0.004 * np.sin(2 * np.pi * t / 4.0)
+    br_s = 1 + 0.004 * float(os.environ.get("NEFES", 1)) * np.sin(2 * np.pi * t / 4.0)
     ys = np.where(HEADW < 0.99, h - (h - ys) / (1 + (br_s - 1) * (1 - HEADW)), ys)
     mapx = (xs - dx).astype(np.float32); mapy = (ys - dy).astype(np.float32)
     fr = cv2.remap(cur, mapx, mapy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)

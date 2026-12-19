@@ -61,6 +61,22 @@ BM = [np.exp(-(((X - b[:, 0].mean()) / (0.9 * (b[:, 0].max() - b[:, 0].min()))) 
 pal = src[int(y0 - 3):int(y0 + 3), int(cx - MW / 4):int(cx + MW / 4)].reshape(-1, 3).astype(np.float32)
 lipc = pal.mean(0); dark = np.clip(lipc * 0.18, 6, 50); inner_c = np.clip(lipc * 0.55, 20, 140); teeth = np.array([150, 160, 172], np.float32)
 
+# --- gerçek çizilmiş ağız şekilleri (viseme_uret.py çıktısı) varsa onları kullan
+VDIR = os.environ.get('VIS_DIR')
+VP = {'X': (0.0, 1.0), 'C': (0.3, 1.0), 'E': (0.65, 1.12), 'A': (1.0, 1.0), 'O': (0.75, 0.72), 'U': (0.5, 0.62)}
+if VDIR:
+    VK = list(VP); VI = {'X': src.astype(np.float32)}
+    for k in VK[1:]:
+        im = cv2.imread(f'{VDIR}/{k}.png')
+        if im.shape[:2] != (h, w): im = cv2.resize(im, (w, h), interpolation=cv2.INTER_LANCZOS4)
+        VI[k] = im.astype(np.float32)
+    dif = np.zeros((h, w), np.float32)
+    for k in VK[1:]: dif = np.maximum(dif, np.abs(VI[k] - VI['X']).max(2))
+    VM = cv2.GaussianBlur(cv2.dilate((dif > 6).astype(np.float32), np.ones((15, 15), np.uint8)), (0, 0), 6)
+    ys_, xs_ = np.where(VM > 0.01); BB = (ys_.min(), ys_.max() + 1, xs_.min(), xs_.max() + 1)
+    VMc = VM[BB[0]:BB[1], BB[2]:BB[3], None]; VC = {k: VI[k][BB[0]:BB[1], BB[2]:BB[3]] for k in VK}
+    wv = np.zeros(len(VK)); wv[0] = 1
+
 # --- zaman serileri
 def at(arr, t):
     i = min(int(t * vf), len(arr) - 1); return float(arr[max(i, 0)])
@@ -68,6 +84,7 @@ def at(arr, t):
 def noise(n, per, amp):  # yumuşak rastgele hareket
     k = max(int(n / (per * FPS)) + 3, 4); pts = rng.normal(0, amp, k)
     return np.interp(np.arange(n), np.linspace(0, n, k), pts)
+flick = noise(NF, 0.25, 1.0) * 0.5 + noise(NF, 0.9, 1.0) * 0.5  # mum ışığı titremesi
 yaw = noise(NF, 2.2, 1.0); rot = noise(NF, 2.8, 1.0); bob = noise(NF, 1.6, 1.0)
 blinks = []; t = rng.uniform(0.6, 1.6)
 while t < NF / FPS:
@@ -88,9 +105,17 @@ for f in range(NF):
     t = f / FPS
     o = at(OP, t); wi = at(WD, t); e = at(EN, t)
     D = o * 0.34 * MW                                   # çene düşmesi (px)
+    if VDIR:  # en yakın ağız şekli, 2-3 karede yumuşak geçiş
+        dd = [(o - VP[k][0]) ** 2 + 2 * (wi - VP[k][1]) ** 2 for k in VK]
+        oh = np.zeros(len(VK)); oh[int(np.argmin(dd))] = 1; wv = 0.4 * wv + 0.6 * oh
+        reg = sum(wv[i] * VC[k] for i, k in enumerate(VK))
+        cur = src.copy(); r0 = cur[BB[0]:BB[1], BB[2]:BB[3]].astype(np.float32)
+        cur[BB[0]:BB[1], BB[2]:BB[3]] = (r0 * (1 - VMc) + reg * VMc).clip(0, 255).astype(np.uint8)
+        D = 0.0
+    else: cur = src
     # 1) ağız/çene: hedef pikselin kaynağı
     dy = D * JAW
-    dx = (X - cx) * (1 - 1 / max(wi, 0.5)) * RM * min(o * 3, 1)   # yuvarlama/yayma
+    dx = 0.0 if VDIR else (X - cx) * (1 - 1 / max(wi, 0.5)) * RM * min(o * 3, 1)   # yuvarlama/yayma
     # 2) göz kırpma: üst kapak aşağı
     b = blink_amt(t)
     if b > 0.02:
@@ -113,7 +138,7 @@ for f in range(NF):
     br_s = 1 + 0.004 * np.sin(2 * np.pi * t / 4.0)
     ys = np.where(HEADW < 0.99, h - (h - ys) / (1 + (br_s - 1) * (1 - HEADW)), ys)
     mapx = (xs - dx).astype(np.float32); mapy = (ys - dy).astype(np.float32)
-    fr = cv2.remap(src, mapx, mapy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+    fr = cv2.remap(cur, mapx, mapy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
 
     # ağız boşluğu (dudak çizgisi ile düşen çene arası) — dönüşüme göre konumla
     if D > 0.6:
@@ -144,6 +169,8 @@ for f in range(NF):
             c0, s0 = np.cos(ang), np.sin(ang)
             mx = px + (ex - px) * c0 - (bot - py) * s0 + tx; my = py + (ex - px) * s0 + (bot - py) * c0 + ty
             cv2.ellipse(fr, (int(mx), int(my - 1)), (int(ew * 0.5), max(int(ew * 0.08), 1)), float(np.rad2deg(ang)), 15, 165, (30, 26, 30), max(1, int(ew * 0.05)), cv2.LINE_AA)
+    if os.environ.get('MUM', '1') == '1':  # sıcak, hafif ışık titremesi
+        g = 1 + 0.022 * flick[f]; fr = (fr.astype(np.float32) * np.array([g * 0.995, g, g * 1.01], np.float32)).clip(0, 255).astype(np.uint8)
     ff.stdin.write(fr.tobytes())
 ff.stdin.close(); ff.wait()
 print('ok', out, NF, 'kare')

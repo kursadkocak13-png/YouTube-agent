@@ -102,3 +102,9 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 - Hasan Tahsin (ilk saatler): IG 142 izlenme / %24 / atlama %35,9 (atlama en düşük → kanca çekiyor, gövde tutmuyor); TT 55 (1 saat). 48 sa sonra kesin.
 - IG takipçi 23→30 (12–17 Ara). TT takipçi verisi API onayı bekliyor.
 - Sonuç: duygusal tek-karakter dram (Şehzade Mustafa) tutmada açık ara önde; kayıp/toprak/"nerede" soruları TT'de patlıyor; 21:30–21:40 TT en iyi saat.
+
+## 21 Ara haftalık toplantı (kredisiz)
+- Büyüme: 17 Ara analizinden sonra yeni ölçüm yok (kullanıcıdan TT/IG ekran görüntüsü bekleniyor). En güçlü sinyal: duygusal tek-karakter dram (Şehzade Mustafa %62 izlenme oranı), TT'de "nerede/kayıp" soruları.
+- Öneriler: 1) v5 + kâtip kapanışını (115 İrlanda, 22 Ara) eski v5 ile 48 sa sonra kıyasla; 2) duygusal seri sürsün (Cihangir, Bayezid, Nene Hatun); 3) TT kullanıcı adı değişimi 22 Ara sonrası.
+- Maliyet: bakiye 531 (3 Oca yenilenir). 20 Ara 13:00–13:48Z başka bir MCP istemcisi ~145 kredi harcadı (video üretim/compose/edit) — bu oturum değil; kullanıcıya soruldu.
+- YouTube stok: Shorts 8 Oca'ya kadar zamanlı (~18 gün), uzun L6 8 Oca; L7 15 Oca "hazırlanıyor". 9 Oca'dan itibaren günde 1 yeni kalıp (onaylı plan bekliyor).

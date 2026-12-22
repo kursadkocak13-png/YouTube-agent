@@ -1,0 +1,15 @@
+{
+  "title": "Padişahın yemeğini ondan önce kim tadardı?",
+  "hook_title": "Padişahın yemeği, ondan önce bir adamın ağzına girdi",
+  "hook_say": "Padişahın yemeği, ondan önce bir adamın ağzına girdi",
+  "hook_scene": 0,
+  "kalip": "v5",
+  "stil": "cpp-3d #480 minyatür (MIT, github.com/petergpt/cpp-3d-styles)",
+  "mood": "somber",
+  "scenes": [
+    {"title": "ÇEŞNİGİR", "sub": "", "move": "push"},
+    {"title": "MATBAH-I ÂMİRE", "sub": "", "move": "panR"},
+    {"title": "İLK LOKMA", "sub": "", "move": "pull"}
+  ],
+  "end": []
+}

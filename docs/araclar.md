@@ -36,3 +36,8 @@ Tamamen yerel/ücretsiz, ticari lisans sorunu yok (SadTalker'ın BFM yüz modeli
 - landmark.py: 68 yüz noktası (SadTalker klasöründeki yerel facexlib ağırlıkları). zamanla.py: faster_whisper kelime zamanı + Türkçe harf→ağız şekli + ses zarfı. kukla.py: tek remap ile çene düşmesi/ağız yuvarlama, ağız içi + diş, göz kırpma (kapak derisi kaydırma), kaş kalkması, baş eğilme/sallanma (gövde sabit), nefes. 1024 görsel ~20 sn, 2048 ~1 dk 40 sn (7,5 sn ses).
 - En iyi sonuç: önden bakan, ağzı görünen karakter; 2048'e büyütülmüş görsel (upscale.py). HAREKET=1.0 baş hareketi şiddeti.
 - GERÇEK AĞIZ ŞEKİLLERİ (19 Ara, kullanıcı: "daha gerçekçi"): viseme_uret.py karakterin 5 ağız şeklini (C/E/A/O/U) SDXL inpaint ile çizer (kukla karesi üstünden GUC=0.3). Kâtip hazır: indir/kimlik/karakter/katip_vis/ + katip_kp_2k.json + katip_konusan_2k.png. Kullanım: `VIS_DIR=indir/kimlik/karakter/katip_vis` ortamıyla kukla.py / katip_son.py / konus.sh. Mum ışığı titremesi varsayılan (MUM=0 kapatır).
+
+## C++ 3D stiller (22 Ara deneme)
+- Kaynak: github.com/petergpt/cpp-3d-styles (MIT, 630 stil). Güvenlik taraması temiz (ağ/sır/hook yok; "curl" = C++ curl-noise, subprocess yalnız ffmpeg/git). Kurulmadı; scratchpad'e klonlandı.
+- `python3 -I styles.py find "<ipucu>"` → `extract <no> <klasör>` → `bash run.sh --start S --frames N --width 3424` (tek çekirdek ~9 sn/kare; 4 kopya klasörle paralel). Dikey: `crop=1080:1920`, `fps=30`, CRF 16.
+- #480 Fars minyatürü (Osmanlı saray mutfağı görünümü) 6 sn deneme: animasyon/deneme_minyatur_480.mp4. Kendi hikâyemiz için C++ sahnesi uyarlanmalı.

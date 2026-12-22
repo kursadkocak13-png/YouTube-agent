@@ -125,8 +125,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 - 23 Ara 113 Kudüs: IG carousel 10:00Z (cd69d7e1), IG Reel 18:00Z + TT 15:30Z (e262fc5f)
 - 19 Ara 114 Şehzade Cihangir: TT 15:30Z (post a9bccaf5, 19 Ara kullanıcı onayı); IG Reel 20 Ara 16:00Z = 19:00 TR (post 6800fc33, kullanıcı onayı)
 - 22 Ara 115 İrlanda Kıtlığı (v5 + kâtip kapanışı, ilk pilot): TT 15:30Z + IG Reel 18:00Z (post 3fd8dd0f, 19 Ara kullanıcı onayı) · 20 Ara: video Google Flow kâtip klipli sürümle değiştirildi (upload 75415c65, KANCA+SES GEÇTİ, saatler aynı)
-- 24 Ara 116 Çeşnigir (v5, gravür baskı stili, yerel render): TT 15:30Z + IG Reel 18:00Z (post 21089aa5, upload b0e3c380, 22 Ara kullanıcı onayı, KANCA+SES GEÇTİ) · 112 Nene Hatun 25 Ara'ya kaydı (zamanlama için ayrı izin bekliyor)
-- 112 Nene Hatun: hazır, sonraki boş güne kaydırıldı, onay bekliyor
+- 24 Ara 116 Çeşnigir (v5, gravür baskı stili, yerel render): TT 15:30Z + IG Reel 18:00Z (post 21089aa5, upload b0e3c380, 22 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
+- 25 Ara 112 Nene Hatun (v4): TT 15:30Z + IG Reel 18:00Z (post 4bd925c8, upload f3c80c04, 22 Ara kullanıcı onayı, KANCA+SES GEÇTİ yeniden çalıştırıldı)
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
 
 ## YouTube 8 Ocak sonrası (18 Ara karar)

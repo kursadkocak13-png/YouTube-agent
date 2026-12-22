@@ -108,3 +108,10 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 - Öneriler: 1) v5 + kâtip kapanışını (115 İrlanda, 22 Ara) eski v5 ile 48 sa sonra kıyasla; 2) duygusal seri sürsün (Cihangir, Bayezid, Nene Hatun); 3) TT kullanıcı adı değişimi 22 Ara sonrası.
 - Maliyet: bakiye 531 (3 Oca yenilenir). 20 Ara 13:00–13:48Z başka bir MCP istemcisi ~145 kredi harcadı (video üretim/compose/edit) — bu oturum değil; kullanıcıya soruldu.
 - YouTube stok: Shorts 8 Oca'ya kadar zamanlı (~18 gün), uzun L6 8 Oca; L7 15 Oca "hazırlanıyor". 9 Oca'dan itibaren günde 1 yeni kalıp (onaylı plan bekliyor).
+
+## 22 Ara kapsamlı analiz (20 kredi)
+- IG ikiye bölünmüş: saray/şehzade dramı ~1.000–1.500 (Cihangir 1.486, Karlofça 1.406, Plevne 1.317, Kösem 1.310, Zigetvar 1.240, Mustafa 1.201, Bayezid 1.006), Çanakkale/Milli Mücadele ~130–150 (Kınalı, Yaralı Subay, Hasan Tahsin). IG takipçi 28→33 (16–21 Ara).
+- TT: savaş/kahramanlık TT'de iyi (Hasan Tahsin 1.615, Sarıkamış 1.081), şehzade dramı da (Mustafa 3.614). İkinci dalga 2–3 gün sonra geliyor.
+- YouTube: abone 43→63, izlenme 27,7 bin→44,5 bin (8–22 Ara, ~1,26 bin/gün); stok 8 Oca'ya kadar.
+- TT/IG stok: 22 İrlanda, 23 Kudüs; 24 Ara'dan itibaren boş (112 Nene Hatun hazır, izin bekliyor).
+- Kredi: 20 Ara 12:54–13:48Z başka MCP istemcisi 145 kr (ses ayırma 15, video üretimi 84, birleştirme 36, kırpma ~10) — bu oturum değil.

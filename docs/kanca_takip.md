@@ -30,3 +30,15 @@ Not (16 Ara 08:00 raporu): 48 saati dolan v3 video yine yok — ilk H14 Piri Rei
 Not (15 Ara sabah): 48 saati dolan v3 video yok (ilk H14 Piri Reis 14 Ara ~11Z, TT 280 izlenme ~17 sa). Model v3 devam; ilk ölçüm 16 Ara sabahı.
 
 Not (13 Ara sabah): v3 ile henüz yayınlanan video yok (ilk: 14 Ara). Analitik çağrısı yapılmadı (10 kredi tasarruf); ilk ölçüm 16 Ara sabahı (H14).
+
+## 22 Ara ölçüm (analiz 20 kr; TT ömür boyu izlenme, IG izlenme / izlenme oranı / atlama)
+| Video | Model | TT | IG | Sonuç |
+|---|---|---|---|---|
+| Şehzade Mustafa (16 Ara) | v4 | 3.614 | 1.201 / %62 / %46 | TUTTU |
+| Hasan Tahsin (17 Ara) | v4 | 1.615 | 149 / %23 / %37 | TT TUTTU, IG TUTMADI |
+| Plevne (18 Ara) | v4 | 869 | 1.317 / %35 / %39 | TUTTU |
+| Kınalı Kuzular (19 Ara) | v4 | 317 | 130 / %14 / %61 | TUTMADI |
+| Cihangir (19–20 Ara) | v5 | 315 | 1.486 / %40 / %45 | IG TUTTU, TT orta |
+| Yaralı Subay (20 Ara) | v4 | 320 | 130 / %20 / %62 | TUTMADI |
+| Bayezid (21 Ara, <24 sa) | v4 | 321 | 1.006 / %37 / %52 | IG TUTTU (erken) |
+Not: TT'de eski videolar 19→20 Ara aynı gün topluca sıçradı (Mustafa 626→3.612, Hasan 434→1.606, Plevne 400→865); son 4 video henüz ikinci dalga almadı. v4: son 4'ten 2'si TUTTU → model ölçülüyor, v5 tek video (Cihangir).

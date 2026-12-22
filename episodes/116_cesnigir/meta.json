@@ -4,12 +4,25 @@
   "hook_say": "Padişahın yemeği, ondan önce bir adamın ağzına girdi",
   "hook_scene": 0,
   "kalip": "v5",
-  "stil": "cpp-3d #480 minyatür (MIT, github.com/petergpt/cpp-3d-styles)",
+  "stil": "gravür baskı (cpp-3d-styles #305 motoru, MIT; özgün sahneler)",
   "mood": "somber",
   "scenes": [
-    {"title": "ÇEŞNİGİR", "sub": "", "move": "push"},
-    {"title": "MATBAH-I ÂMİRE", "sub": "", "move": "panR"},
-    {"title": "İLK LOKMA", "sub": "", "move": "pull"}
+    {
+      "title": "ÇEŞNİGİR",
+      "sub": "",
+      "move": "push"
+    },
+    {
+      "title": "MATBAH-I ÂMİRE",
+      "sub": "",
+      "move": "panR"
+    },
+    {
+      "title": "İLK LOKMA",
+      "sub": "",
+      "move": "pull"
+    }
   ],
-  "end": []
+  "end": [],
+  "video_gravur": "/home/user/animasyon/116_cesnigir_gravur.mp4"
 }

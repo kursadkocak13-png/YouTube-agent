@@ -13,6 +13,6 @@ import soundfile as sf,numpy as np,subprocess
 subprocess.run('ffmpeg -v error -y -i hm.wav -ar 48000 -ac 2 hm48.wav',shell=True,check=True); v,_=sf.read('hm48.wav'); s,_=sf.read('hsfx.wav'); n=int(4.05*48000); o=np.zeros((n,2)); o[:min(n,len(v))]+=v[:n]; o+=s[int(.15*48000):][:n]*.75; sf.write('hm_fx.wav',o.astype('float32'),48000)
 Q
 ffmpeg -v error -y -i v_s0.mp4 -vf "$G" -c:v libx264 -crf 8 -preset fast -pix_fmt yuv420p h0.mp4
-HOOK_Y=${HOOK_Y:-800} KALIP=v2 python3 $P/hook_intro.py h0.mp4 "$(python3 -c "import json;print(json.load(open('/home/user/youtube-agent/episodes/117_lagari/meta.json'))['hook_title'])")" hm_fx.wav $MUS body.mov pre.mp4
+HOOK_DIM=.08 HOOK_Y=${HOOK_Y:-800} KALIP=v2 python3 $P/hook_intro.py h0.mp4 "$(python3 -c "import json;print(json.load(open('/home/user/youtube-agent/episodes/117_lagari/meta.json'))['hook_title'])")" hm_fx.wav $MUS body.mov pre.mp4
 ffmpeg -v error -y -i pre.mp4 -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=8,alimiter=limit=0.79:level=false" -c:a aac -b:a 256k -ar 48000 -movflags +faststart $1
 ffprobe -v error -show_entries stream=width,height,r_frame_rate,nb_frames:format=duration,size -of compact $1

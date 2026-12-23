@@ -33,7 +33,7 @@ LINES = _split(words)
 FIT = [min(64, 64 * 11.5 / max(len(l), 1)) for l in LINES]   # 64 boyutta ~12 karakter sığar
 for k in range(int(TH * FPS)):                 # 1) KANCA
     t = k / FPS; sfc, keep = surf_from(CF[min(k, len(CF) - 1)]); ctx = cairo.Context(sfc); ctx.scale(S, S)
-    rgb(ctx, (0, 0, 0), 0.42 * ease(t / 0.3)); ctx.paint()
+    rgb(ctx, (0, 0, 0), float(os.environ.get('HOOK_DIM', 0.42)) * ease(t / 0.3)); ctx.paint()
     lines = LINES
     for j, l in enumerate(lines):
         a = ease((t - 0.15 - j * 0.35) / 0.25); sz = FIT[j] * (1 + 0.25 * (1 - a))

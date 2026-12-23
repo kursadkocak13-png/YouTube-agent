@@ -19,24 +19,24 @@ class Head:
             for up in(1,-1):   # göz kapağı: çeyrek küre kabuk
                 R=[[V((.0295*math.cos(a),-.0295*math.sin(a)*math.cos(b),.0295*math.sin(a)*math.sin(b))) for a in [pi*i/16 for i in range(17)]] for b in [pi/2*j/8 for j in range(9)]]
                 vs,fs=rings(R,cap=False,closed=False); l=mesh('lid',vs,fs,M['skin'],h); l.location=(sx*.041,-.0915,.006); so=l.modifiers.new('s','SOLIDIFY'); so.thickness=.0035; s.lids.append((l,up))
-            b=mesh('brow',*tube([(-.031,.006,-.006),(-.012,-.006,.004),(.012,-.006,.006),(.033,.012,-.002)],[.003,.0088,.0085,.0025],10,14,flat=1.0),M['hair'],h); b.location=(sx*.043,-.118,.052); b.scale.x=sx; s.brow.append(b)
+            b=mesh('brow',*tube([(-.031,.006,-.006),(-.012,-.006,.004),(.012,-.006,.006),(.033,.012,-.002)],[.003,.0088,.0085,.0025],10,14,flat=1.0),M['hair'],h); b.location=(sx*.043,-.119,.046); b.scale.x=sx; s.brow.append(b)
         # bıyık, sakal, ağız
         for sx in(-1,1): mesh('mus',*tube([(0,-.1455,-.0545),(sx*.022,-.143,-.06),(sx*.044,-.126,-.067),(sx*.062,-.112,-.058)],[.0085,.0125,.0085,.0018],12,16),M['hair'],h)
         s.mouth=sph((0,-.121,-.079),(.019,.008,.0055),mat('mouthin','#3a100c',.5),h,'mouth'); sph((0,-.1185,-.0875),(.0185,.0095,.006),M['lip'],h)
         bd=sculpt([((0,-.028,-.115),(.074,.078,.05)),((0,-.075,-.128),(.043,.04,.043)),((-.077,-.018,-.062),(.022,.034,.058)),((.077,-.018,-.062),(.022,.034,.058)),((-.057,-.05,-.1),(.034,.04,.038)),((.057,-.05,-.1),(.034,.04,.038)),((0,-.072,-.165),(.024,.024,.03))],M['hair'],h,.0045,5,'beard')
         t=bpy.data.textures.new('bt','CLOUDS'); t.noise_scale=.012; d=bd.modifiers.new('d','DISPLACE'); d.texture=t; d.strength=.007; d.mid_level=.5; bake(bd)
         # kavuk + sarık (sarma şeritler)
-        mesh('cap',*lathe([(.11,.0),(.112,.05),(.1,.11),(.085,.133),(.06,.152),(.03,.162),(.001,.165)],60,lambda a,z:1+.02*math.cos(12*a)),M['cap'],h).location=(0,.014,.062)
+        mesh('cap',*lathe([(.11,.0),(.112,.05),(.1,.11),(.085,.133),(.06,.152),(.03,.162),(.001,.165)],60,lambda a,z:1+.02*math.cos(12*a)),M['cap'],h).location=(0,.014,.078)
         rnd=random.Random(4)
         for i in range(13):
-            f=i/12; R=.116+.016*math.sin(pi*f); torus((0,.012,.066+.085*f),R,.0215,M['turb'],h,(rnd.uniform(-.24,.24),rnd.uniform(-.24,.24),rnd.uniform(0,6)),88,16)
+            f=i/12; q=min(1,.15+.28*i); R=.116+.016*math.sin(pi*f); torus((0,.012,.0915+.076*f),R,.0215,M['turb'],h,(q*rnd.uniform(-.24,.24),q*rnd.uniform(-.24,.24),rnd.uniform(0,6)),88,16)
         s.look(0,0); s.blink(.3)
     def look(s,yaw,pitch):
         for e in s.eyes: e.rotation_euler=(pitch,0,yaw)
     def blink(s,c,wide=0):  # c: 0 açık 1 kapalı
         for l,up in s.lids: l.rotation_euler.x=(0.95*(1-c)-.12+.25*wide)*-1 if up>0 else pi*0+ (pi/2+ (0.62*(1-c)))
     def face(s,raise_=0,frown=0,open_=0):
-        for b,sx in zip(s.brow,(-1,1)): b.location.z=.052+.013*raise_-.005*frown; b.rotation_euler=(0,sx*(.3*frown-.12*raise_),0)
+        for b,sx in zip(s.brow,(-1,1)): b.location.z=.045+.009*raise_-.005*frown; b.rotation_euler=(0,sx*(.3*frown-.12*raise_),0)
         s.mouth.scale=(.019-.004*open_,.008,.0045+.014*open_)
 def hand(par,W,d,up,side,curl=.2,m=None,k=1.15):
     """W bilek, d parmak yönü, up elin sırtı"""

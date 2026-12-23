@@ -109,7 +109,7 @@ def s6(sc,cam,D):   # barut biter, altta kara deniz
         for i,p in enumerate(P.o):
             q=p['q']; tb=i/46*1.9; age=t-tb+.5
             if age<=0 or tb>1.7: p.location=(0,0,-99); continue
-            a=q[1]*6.28; w=(.35+.5*q[2])*(1+.6*age); p.location=(w*math.cos(a),w*math.sin(a),92+3.2*tb-1.9*tb*tb-2.4+.75*age); s=(.12+.36*age**.6)*max(0,1-age/3.4); p.scale=(s,s,s)
+            a=q[1]*6.28; w=(.35+.5*q[2])*(1+.6*age); p.location=(w*math.cos(a),w*math.sin(a),92+3.2*tb-1.9*tb*tb-2.4+.75*age); s=(.12+.30*age**.6)*max(0,1-age/3.4)*ease((-.45-(p.location.z-z))/1.3); p.scale=(s,s,s)
         u=ease(t/D); cam.location=(lerp(1.7,.9,u),lerp(-2.7,-2.1,u),z+lerp(2.3,2.0,u)); aim(cam,(lerp(0,.05,u),lerp(-.05,0,u),z+lerp(.1,.18,u)),.14*u); cam.data.lens=lerp(21,20,u)
         n=fr(t,1.1,1.7); h=m.head; h.o.rotation_euler=(-.25*(1-n)+.18*n,0,-.3*n+.35*math.sin(max(0,t-1.9)*2.4)*n); h.look(.1,.3*n); h.face(1,.15,.35+.5*n); h.blink(.12)
     return up

@@ -1,0 +1,17 @@
+# mon.sh <cikti.mp4> : ara videolar + ses + altyazı -> 40 sn final
+set -e; cd $(dirname $0); P=/home/user/youtube-agent/pipeline; MUS=../series/115_irlanda_kitligi/music.wav
+BD=$(python3 -c "import json;print(json.load(open('plan.json'))['BD'])")
+python3 sfx.py plan.json hsfx.wav bsfx.wav; python3 cap.py; python3 $P/watermark.py wm.png
+for s in s1 s2 s3 s4 s5 s6 s7 s8 s9; do echo "file 'v_$s.mp4'"; done > list.txt
+ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy body_v.mp4
+ffmpeg -v error -y -i bm.wav -i $MUS -i bsfx.wav -filter_complex "[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=$BD,asplit=2[v][vk];[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=${HD:-4.7},asetpts=PTS-STARTPTS,apad=whole_dur=$BD,atrim=0:$BD,volume=-10dB[m0];[m0][vk]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[m];[2:a]volume=${SG:-0.85}[s0];[s0]aformat=channel_layouts=stereo[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,afade=t=out:st=$(python3 -c "print($BD-.6)"):d=.6" -ar 48000 body_a.wav
+I=(-i body_v.mp4 -i wm.png); F="[0:v][1:v]overlay=0:0[x]"; k=2
+for i in 0 1 2 3 4 5 6 7; do I+=(-i cap$i.png); read a b < <(python3 -c "import json;print(*json.load(open('cap.json'))[$i])"); F="$F;[x][$k:v]overlay=0:0:enable='between(t,$a,$b)'[x]"; k=$((k+1)); done
+ffmpeg -v error -y "${I[@]}" -i body_a.wav -filter_complex "$F" -map "[x]" -map $k:a -c:v libx264 -crf 12 -preset fast -pix_fmt yuv420p -r 30 -c:a pcm_s16le body.mov
+python3 - <<'Q'
+import soundfile as sf,numpy as np,subprocess
+subprocess.run('ffmpeg -v error -y -i hm.wav -ar 48000 -ac 2 hm48.wav',shell=True,check=True); v,_=sf.read('hm48.wav'); s,_=sf.read('hsfx.wav'); n=int(4.05*48000); o=np.zeros((n,2)); o[:min(n,len(v))]+=v[:n]; o+=s[int(.15*48000):][:n]*.75; sf.write('hm_fx.wav',o.astype('float32'),48000)
+Q
+HOOK_Y=${HOOK_Y:-800} KALIP=v2 python3 $P/hook_intro.py v_s0.mp4 "$(python3 -c "import json;print(json.load(open('/home/user/youtube-agent/episodes/117_lagari/meta.json'))['hook_title'])")" hm_fx.wav $MUS body.mov pre.mp4
+ffmpeg -v error -y -i pre.mp4 -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=8,alimiter=limit=0.79:level=false" -c:a aac -b:a 256k -ar 48000 -movflags +faststart $1
+ffprobe -v error -show_entries stream=width,height,r_frame_rate,nb_frames:format=duration,size -of compact $1

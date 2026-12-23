@@ -1,0 +1,14 @@
+{
+  "title": "1633'te roketle uçan adam: Lâgari Hasan Çelebi",
+  "hook_title": "Adam, elli okka barutun üstüne oturdu ve fitili yaktırdı",
+  "hook_say": "Adam, elli okka barutun üstüne oturdu ve fitili yaktırdı",
+  "hook_alt": ["Adam barut dolu fişeğe bindi ve padişaha veda etti", "Fitil yanarken adam, padişaha son kez el salladı"],
+  "hook_scene": 0,
+  "kalip": "v5",
+  "stil": "3D modelleme (Blender/Cycles, tüm modeller kodla özgün)",
+  "sure_istegi": "40 sn (24 Ara, kullanıcı isteği; 37 sn sınırına istisna)",
+  "kaynak": "Evliya Çelebi, Seyahatname 1. cilt (tek kaynak; metinde belirtildi)",
+  "mood": "epic",
+  "scenes": [{"title": "LÂGARİ HASAN", "sub": "", "move": "push"}],
+  "end": []
+}

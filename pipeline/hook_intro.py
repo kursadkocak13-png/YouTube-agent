@@ -37,7 +37,7 @@ for k in range(int(TH * FPS)):                 # 1) KANCA
     lines = LINES
     for j, l in enumerate(lines):
         a = ease((t - 0.15 - j * 0.35) / 0.25); sz = FIT[j] * (1 + 0.25 * (1 - a))
-        text(ctx, l, 360, 470 + j * 95, sz, PAL['gold'] if j == 1 else PAL['cream'], serif=True, alpha=a, stroke=9)
+        text(ctx, l, 360, int(os.environ.get('HOOK_Y', 470)) + j * 95, sz, PAL['gold'] if j == 1 else PAL['cream'], serif=True, alpha=a, stroke=9)
     if V2: text(ctx, 'DİVAN DEFTERİ', 360, 120, 22, PAL['gold'], alpha=ease(t / 0.3), stroke=3, track=6)
     if t > TH - 0.25: rgb(ctx, (1, 0.95, 0.85), ease((t - TH + 0.25) / 0.25) * 0.9); ctx.paint()
     save(sfc, i); i += 1

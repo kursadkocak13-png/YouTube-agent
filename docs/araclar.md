@@ -41,3 +41,9 @@ Tamamen yerel/ücretsiz, ticari lisans sorunu yok (SadTalker'ın BFM yüz modeli
 - Kaynak: github.com/petergpt/cpp-3d-styles (MIT, 630 stil). Güvenlik taraması temiz (ağ/sır/hook yok; "curl" = C++ curl-noise, subprocess yalnız ffmpeg/git). Kurulmadı; scratchpad'e klonlandı.
 - `python3 -I styles.py find "<ipucu>"` → `extract <no> <klasör>` → `bash run.sh --start S --frames N --width 3424` (tek çekirdek ~9 sn/kare; 4 kopya klasörle paralel). Dikey: `crop=1080:1920`, `fps=30`, CRF 16.
 - #480 Fars minyatürü (Osmanlı saray mutfağı görünümü) 6 sn deneme: animasyon/deneme_minyatur_480.mp4. Kendi hikâyemiz için C++ sahnesi uyarlanmalı.
+
+## 3D modelleme videosu (Blender, 24 Ara; ilk örnek 117_lagari)
+- Kod: `pipeline/blender/lagari/` (lib3 = model/ışık araçları, actor = insan/kanat/fişek/padişah, env = gökyüzü/deniz/saray/duman/ateş, shots = sahneler). Bütün modeller kodla özgün; ücretsiz, telifsiz.
+- Çalıştırma: bpy ortamı `/tmp/bpyenv`. Sıra: ses (h.json, b.json, hm.wav, bm.wav) → `plan.py` (süreler) → `pv.sh` (küçük önizleme) → `all.sh` (tam kalite, kaldığı yerden sürer) → `mon.sh <cikti.mp4>` (efekt, müzik, altyazı, kanca).
+- Süre: 1080x1920, 30 kare/sn, 4 çekirdekte kare başı 5–13 sn; 40 sn video yaklaşık 3 saat. Kareler sahne sahne silinir (disk ~1 GB yeter).
+- `HOOK_Y`, `HOOK_DIM`: kanca yazısının yeri ve karartması. `sure_max` (meta.json): yalnız kullanıcı 37 sn'den uzun süre isterse.

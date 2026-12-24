@@ -8,6 +8,7 @@
   "stil": "3D modelleme (Blender/Cycles, tüm modeller kodla özgün)",
   "sure_max": 40,
   "sure_istegi": "40 sn (24 Ara, kullanıcı isteği; 37 sn sınırına istisna)",
+  "ses": "OmniVoice tasarım sesi: male, middle-aged, very low pitch (tohum 11) — 24 Ara kullanıcı seçimi",
   "kaynak": "Evliya Çelebi, Seyahatname 1. cilt (tek kaynak; metinde belirtildi)",
   "mood": "epic",
   "scenes": [{"title": "LÂGARİ HASAN", "sub": "", "move": "push"}],

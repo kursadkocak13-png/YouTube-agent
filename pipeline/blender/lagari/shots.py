@@ -146,7 +146,7 @@ def s8(sc,cam,D):   # kese
         cam.location=mixv((.95,-2.35,1.78),(.45,-1.72,1.72),ease(u)); aim(cam,mixv((0,-.2,1.36),(0,-.2,1.43),u)); cam.data.lens=27; cam.data.dof.focus_distance=(cam.location-V((0,-.25,1.45))).length
         n=fr(t,.9,1.6)-.6*fr(t,2.5,3.1); h=m.head; h.o.rotation_euler=(.24*n,0,.10-.2*n*(1-fr(t,2.2,2.7))); h.look(0,.3*n); h.face(.5+.5*fr(t,1.8,2.2),0,.55*fr(t,1.8,2.2)); h.blink(.28+.6*max(0,1-abs(t-1.5)/.09)-.12*fr(t,1.8,2.2))
     return up
-def s9(sc,cam,D):   # Evliya'nın kitabı
+def s9(sc,cam,D):   # masanın üstünde minyatür fişek (kitap yok)
     world(sc,False,.55); root=empty('r'); w=mat('desk','#4e2c16',.5,var=.45,vs=2.2,bump=.3,bs=9,coat=.25); box((0,0,-.05),(6,4,.1),w,root)
     # oda: karanlık çini duvar
     wl=mat('wallr','#2b5563',.6,var=.35,vs=5,bump=.2); tl=mat('tile2','#1f7f95',.2,var=.4,vs=14,coat=.6); wx,wr=.12,.62
@@ -158,27 +158,7 @@ def s9(sc,cam,D):   # Evliya'nın kitabı
     for i in range(N_-1): fs.append((i,i+1,N_+i+1,N_+i))
     wo=mesh('wall',vs,fs,wl,root,smooth=False); so=wo.modifiers.new('s','SOLIDIFY'); so.thickness=.35; so.offset=1; box((0,2.15,.25),(10,.35,.62),wl,root)
     mesh('fram',*tube([(x,1.97,z) for x,z in arch],.035,10),mat('gold','#d9a441',.35,.9),root); [box((wx-1.05-.2*(i%2),1.98,.7+.2*i),(.19,.03,.19),tl,root) for i in range(12)]; [box((wx+1.05+.2*(i%2),1.98,.7+.2*i),(.19,.03,.19),tl,root) for i in range(12)]
-    mm=glow('moon2','#fff3d2',1.5); sph((.55,9,2.5),.42,mm,root,seg=40); l9=light('AREA',(1.4,3.6,3.2),130,'#9dbcff',1.2,root); aim(l9,(0,0,.1)); l8=light('POINT',(-1.6,1.0,1.2),7,'#ff9c4a',.2,root)
-    for i in range(7): box((-1.75+.13*i,1.7,.18+.02*(i%3)),(.11,.3,.36+.04*(i%3)),mat('bk%d'%(i%3),('#6b1f1a','#1f4a3a','#6a4a1c')[i%3],.5,var=.2),root,(0,.02*(i%2),0),.01)
-    pap=mat('pap','#e6d3a5',.85,var=.1,vs=5,bump=.12,bs=30); ink=mat('ink','#2a1a10',.8); g=mat('gold','#d9a441',.35,.9); lap=mat('lap','#1d3f8f',.5); red=mat('kirm','#a02318',.6); lea=mat('lea2','#5e1f14',.45,var=.2,vs=8,coat=.2)
-    def pg(x,y): return .012+.13*(abs(x)/.62)**.45*(1-(abs(x)/.62)**1.6*.75)  # sayfa kavisi
-    def sheet(sx,x0,x1,y0,y1,dz,m,nx=26,ny=2):
-        vs=[V((sx*lerp(x0,x1,i/nx),lerp(y0,y1,j/ny),pg(lerp(x0,x1,i/nx),0)+dz)) for j in range(ny+1) for i in range(nx+1)]; fs=[(j*(nx+1)+i,j*(nx+1)+i+1,(j+1)*(nx+1)+i+1,(j+1)*(nx+1)+i) for j in range(ny) for i in range(nx)]; return mesh('pg',vs,fs if sx>0 else [f[::-1] for f in fs],m,root)
-    box((0,0,.006),(1.36,.98,.014),lea,root,bev=.004)
-    for sx in(-1,1):
-        for k in range(7): sheet(sx,.004,.615-.003*k,-.445,.445,-.0055*k+.004,pap)
-        for y0,y1,x0,x1,mt in((-.39,-.382,.07,.555,g),(.382,.39,.07,.555,g),(-.39,.39,.07,.077,g),(-.39,.39,.548,.555,g),(-.375,-.371,.085,.54,lap),(.371,.375,.085,.54,lap)): sheet(sx,x0,x1,y0,y1,.0058,mt)
-        r=random.Random(4+sx)
-        for i in range(13):   # satırlar: soyut mürekkep dalgaları (okunur yazı değil)
-            y=.33-.052*i
-            if sx<0 and i<3: continue
-            x=.53
-            while x>.1:
-                l=r.uniform(.025,.075); n=7; P=[]
-                for q in range(n): xx=max(.09,x-l*q/(n-1)); P.append(V((sx*xx if sx>0 else -(.625-xx),y+.009*math.sin(q*1.9+r.random()*3),0)))
-                for p in P: p.z=pg(abs(p.x),0)+.0062
-                mesh('ink',*tube(P,[.0012,.0034,.002,.0036,.0014],6,10),ink if r.random()>.08 else red,root); x-=l+r.uniform(.012,.024)
-        if sx<0: sheet(sx,.1,.525,.2,.36,.0060,lap); sheet(sx,.115,.51,.215,.345,.0066,g); sheet(sx,.13,.495,.23,.33,.0072,lap)
+    mm=glow('moon2','#fff3d2',1.5); sph((.55,9,2.5),.42,mm,root,seg=40); l9=light('AREA',(1.4,3.6,3.2),130,'#9dbcff',1.2,root); aim(l9,(0,0,.1)); l9.visible_glossy=False; l8=light('POINT',(-1.6,1.0,1.2),7,'#ff9c4a',.2,root)
     # mum, hokka, kamış kalem
     def candle(x,y,h):
         o=empty('c',root,(x,y,0)); br=mat('brass','#b8862f',.3,.9); mesh('cb',*lathe([(.13,0),(.13,.015),(.04,.04),(.025,.1),(.045,.14),(.03,.18),(.07,.2),(.06,.21)],36),br,o); cyl((0,0,.2),.032,h,mat('wax','#f0dfb8',.4,sub=.4),o,n=24); fl=[sph((0,0,.2+h+.05),(.013*k,.013*k,.045*k),glow('cf%d'%i,c,e),o,seg=14) for i,(k,c,e) in enumerate(((1,'#ff8a20',7),(.6,'#ffe2a0',30)))]; l=light('POINT',(0,0,.2+h+.06),9,'#ff9c4a',.025,o)
@@ -186,13 +166,13 @@ def s9(sc,cam,D):   # Evliya'nın kitabı
             q=MN.noise(V((t*6+x*9,0,0))); l.data.energy=9*(1+.25*q)
             for f in fl: f.rotation_euler=(.12*q,.15*MN.noise(V((t*5,x*4,0))),0)
         return an
-    C=[candle(-.86,.42,.34),candle(.95,.55,.24)]
-    mesh('hk',*lathe([(.06,0),(.075,.03),(.07,.08),(.04,.1),(.045,.115),(.035,.115),(.033,.06)],32),mat('hokka','#1f6f7c',.15,coat=.8),root).location=(.82,-.05,0); mesh('kal',*tube([(.6,-.62,.012),(.82,-.36,.016),(.95,-.21,.02)],[.004,.011,.011],10,10),mat('kamis','#a87436',.4,var=.3,vs=30),root)
+    C=[candle(-.52,.62,.30),candle(.86,.75,.22)]
+    mesh('hk',*lathe([(.06,0),(.075,.03),(.07,.08),(.04,.1),(.045,.115),(.035,.115),(.033,.06)],32),mat('hokka','#1f6f7c',.15,coat=.8),root).location=(.44,.30,0); mesh('kal',*tube([(.20,-.42,.012),(.36,-.22,.016),(.46,-.10,.02)],[.004,.011,.011],10,10),mat('kamis','#a87436',.4,var=.3,vs=30),root)
     mini=empty('mini',root,(0,.02,.3)); b,R,m,W,hold=rider(mini,0); R.fo.hide_render=True; mini.scale=(.125,)*3; F=[Flame(b,n,.1,1.7) for n in R.noz]+[Flame(b,(0,0,-R.H-.02),.2,2.4)]; L=light('POINT',(0,0,.1),2.2,'#ff9a50',.03,root); sp=Sparks(90,root,11); P=Puffs(54,'#b8aa98',root); key=light('AREA',(.8,-1.5,1.5),13,'#ffd2a0',.6,root); aim(key,(0,0,.4)); cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=5.6
     def up(t):
         u=t/D; [c(t) for c in C]; z=.36+.30*ease(u)+.02*math.sin(t*2.2); mini.location=(.02*math.sin(t*1.7),.02,z); mini.rotation_euler=(0,.06*math.sin(t*1.3),-.35+.5*u); [f.at(t,.95) for f in F]; e=V((mini.location.x,.02,z-.27)); L.location=e+V((0,-.05,0)); L.data.energy=2.2*(1+.35*MN.noise(V((t*17,0,0)))); sp.at(t,e,(0,0,-1),.55,.8,.8,.9,.0032)
         for i,o in enumerate(P.o):
-            q=o['q']; age=((i/54*1.9+t)%1.9); a=q[1]*6.28+age*.4; f=age/1.9; r_=.015+.23*f**1.2*(.5+q[2]*.7); o.location=(e.x+r_*math.cos(a),.02+r_*.8*math.sin(a),lerp(e.z-.02,.17,min(1,f*1.7))+.05*q[3]*f); s=(.018+.062*f**.7)*min(1,(1-f)*3.2); o.scale=(s,s,s)
+            q=o['q']; age=((i/54*1.9+t)%1.9); a=q[1]*6.28+age*.4; f=age/1.9; r_=.015+.23*f**1.2*(.5+q[2]*.7); o.location=(e.x+r_*math.cos(a),.02+r_*.8*math.sin(a),lerp(e.z-.02,.045,min(1,f*1.7))+.05*q[3]*f); s=(.018+.062*f**.7)*min(1,(1-f)*3.2); o.scale=(s,s,s)
         a=lerp(.42,-.18,ease(u)); r_=lerp(2.05,1.45,ease(u)); cam.location=(r_*math.sin(a),-r_*math.cos(a),lerp(1.12,.80,u)); aim(cam,(0,.02,lerp(.30,.56,ease(u)))); cam.data.lens=30; cam.data.dof.focus_distance=(cam.location-V((0,0,z))).length
         m.head.o.rotation_euler=(-.1,0,-.2); m.head.face(.8,0,.4); m.head.blink(.2); m.t.rotation_euler=(-.05,0,0)
         if t>D-1.8: g=fr(t,D-1.8,D-1.3); wv=.12*math.sin((t-D)*11); m.arm(-1,V((-.135,-.30,.16)).lerp(V((-.52+wv,-.12,.92)),g),(wv,-.1,1),(0,1,0),.15,(-.9,.1,-.35))

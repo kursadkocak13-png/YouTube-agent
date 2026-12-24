@@ -47,3 +47,5 @@ Tamamen yerel/ücretsiz, ticari lisans sorunu yok (SadTalker'ın BFM yüz modeli
 - Çalıştırma: bpy ortamı `/tmp/bpyenv`. Sıra: ses (h.json, b.json, hm.wav, bm.wav) → `plan.py` (süreler) → `pv.sh` (küçük önizleme) → `all.sh` (tam kalite, kaldığı yerden sürer) → `mon.sh <cikti.mp4>` (efekt, müzik, altyazı, kanca).
 - Süre: 1080x1920, 30 kare/sn, 4 çekirdekte kare başı 5–13 sn; 40 sn video yaklaşık 3 saat. Kareler sahne sahne silinir (disk ~1 GB yeter).
 - `HOOK_Y`, `HOOK_DIM`: kanca yazısının yeri ve karartması. `sure_max` (meta.json): yalnız kullanıcı 37 sn'den uzun süre isterse.
+- Kapanış sahnesi (24 Ara, kullanıcı): kitap KULLANMA, yanlış çağrışım yapıyor; minyatür fişek masanın üstünde uçar (mum, hokka, kamış kalem).
+- YENİ ANLATICI SESİ "çok tok" (24 Ara, kullanıcı 4 ses içinden seçti; bu video için): OmniVoice ses tasarımı, gerçek kişi değil. `tasarla.py` (instruct "male, middle-aged, very low pitch", tohum 11, hız 0.92) referansı üretir → yerel kopya `/home/user/animasyon/ses/anlatici_cok_tok.wav`; `tam.py` satırları sabit sürede okutur (görüntü zamanları değişmez). Render ile aynı anda çalıştırma, ikisi de çok yavaşlar.

@@ -34,8 +34,15 @@ def leaf(par,p,d,s=.13,seed=0):
     r=random.Random(seed); vs=[];fs=[]; n=7
     for i in range(n+1): f=i/n; w=.30*math.sin(pi*f**.8)**.9*(1-f*.12); [vs.append((x*w*s,f*s,(.10*abs(x)-.22*f*f)*s)) for x in(-1,-.5,0,.5,1)]
     fs=[(i*5+j,i*5+j+1,i*5+j+6,i*5+j+5) for i in range(n) for j in range(4)]; o=mesh('lf',vs,fs,leafm(seed),par); o.location=p; o.rotation_mode='QUATERNION'; o.rotation_quaternion=V(d).to_track_quat('Y','Z')@__import__('mathutils').Quaternion((0,1,0),r.uniform(-.9,.9)); return o
+def _prof(P,k=6):   # armut kesiti: Catmull-Rom ile yumuşak
+    Q=[P[0]]+P+[P[-1]]; O=[]
+    for i in range(1,len(Q)-2):
+        for j in range(k):
+            t=j/k; O.append(tuple(.5*(2*b+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t**3) for a,b,c,d in zip(*Q[i-1:i+3])))
+    O.append(P[-1]); return [(max(.001,r),z) for r,z in O]
+PROF=_prof([(.001,-2.45),(.25,-2.42),(.62,-2.2),(.82,-1.75),(.76,-1.3),(.50,-.85),(.34,-.5),(.22,-.3),(.001,-.25)])
 def pear(par,p,s=.075,seed=0):
-    r=random.Random(seed); m=mat('pear%d'%(seed%3),('#d9b23a','#c9a02c','#b9b53c')[seed%3],.38,var=.35,vs=5,bump=.12,bs=50,coat=.4,sub=.12); o=empty('pe',par,p); mesh('p',*lathe([(.001,-2.45),(.25,-2.42),(.62,-2.2),(.82,-1.75),(.76,-1.3),(.50,-.85),(.34,-.5),(.22,-.3),(.001,-.25)],28),m,o).scale=(s,)*3; mesh('st',*tube([(0,0,0),(.05*s,0,-.15*s),(0,0,-.32*s)],[.05*s,.04*s,.05*s],6,8),bark(),o); o.rotation_euler=(r.uniform(-.1,.1),r.uniform(-.1,.1),r.random()*6); return o
+    r=random.Random(seed); m=mat('pear%d'%(seed%3),('#d9b23a','#c9a02c','#b9b53c')[seed%3],.38,var=.35,vs=5,bump=.12,bs=50,coat=.4,sub=.12); o=empty('pe',par,p); mesh('p',*lathe(PROF,48),m,o).scale=(s,)*3; mesh('st',*tube([(0,0,0),(.05*s,0,-.15*s),(0,0,-.32*s)],[.05*s,.04*s,.05*s],6,8),bark(),o); o.rotation_euler=(r.uniform(-.1,.1),r.uniform(-.1,.1),r.random()*6); return o
 def branch(par,P,r0,r1,leaves=26,pears=5,seed=0,ls=.13,ps=.062,avoid=None):
     r=random.Random(seed); Q=path(P); n=len(Q)-1; mesh('br',*tube(P,[r0,r0*.85,(r0+r1)/2,r1],16,60),bark(),par); rad=lambda u:float(np.interp(u,[0,.33,.66,1],[r0,r0*.85,(r0+r1)/2,r1])); A=[]
     for i in range(leaves):

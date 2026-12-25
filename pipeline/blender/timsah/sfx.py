@@ -53,7 +53,7 @@ def bubbles(d,g=.10):
     return norm(x,g)
 def creak(d,g=.05,f=70,s=5): t=T(d); return norm(bp(np.sign(np.sin(2*np.pi*np.cumsum(f*(1+.35*slow(d,3,s)))/SR)),250,1600)*slow(d,2.2,s+1)**3,g)
 def under(d,g=.16): return norm(lp(N(d),170)*(.5+.5*slow(d,.8,31)),g)
-HD=P['HD']; h=mix(HD+.4,[(0,waves(HD+.4),-.2),(.16,splash(.62),0),(.14,boom(.42,42),0),(.45,roar(1.3,.16)*np.exp(-T(1.3)*1.6),0),(1.40,splash(.30),.15),(1.42,klak(.22),0),(1.0,crowd(HD-.6,.035),-.3)]); sf.write(sys.argv[2],h.astype(np.float32),SR)
+HD=P['HD']; h=mix(HD+.4,[(0,waves(HD+.4),-.2),(.10,splash(.30),0),(.10,boom(.26,42),0),(.45,roar(1.3,.16)*np.exp(-T(1.3)*1.6),0),(1.40,splash(.30),.15),(1.42,klak(.22),0),(1.0,crowd(HD-.6,.035),-.3)]); sf.write(sys.argv[2],h.astype(np.float32),SR)
 S={k:(a,d) for k,a,d in P['shots']}; BD=P['BD']; L=[]
 a,d=S['s1']; L+=[(a,waves(d,4),-.1),(a+.2,creak(d-.2,.05),.2)]+[(a+.3+.5*i,drip(.04),(-1)**i*.4) for i in range(int(d/.5)-1)]
 a,d=S['s2']; L+=[(a,under(d,.10),0),(a,creak(d,.09,58,9),-.2)]+[(a+.35+2.17*i,whoosh(1.0,.09),0) for i in range(int(d/2.17)+1)]+[(a+.25+.55*i,drip(.06),.3) for i in range(int(d/.55)-1)]

@@ -117,7 +117,7 @@ class Spray:
             if d<0 or d>2.2: o.location=(0,0,-99); continue
             u=.45+.55*q[2]; vz=h*(.35+.65*q[3]); vr=.5+2.2*q[4]; p=V((cx+math.cos(a)*(w*u+vr*d),cy+math.sin(a)*(ln*u+vr*d*.8),vz*d-4.9*d*d)); 
             if p.z<-.05: o.location=(0,0,-99); continue
-            o.location=p; k=size*.62*(.22+.95*q[5]**4)*(1-.25*d); vv=V((math.cos(a)*vr,math.sin(a)*vr,vz-9.8*d)); o.scale=(k,k,k*(1+.34*vv.length)); o.rotation_mode='QUATERNION'; o.rotation_quaternion=vv.to_track_quat('Z','Y')
+            o.location=p; k=size*.44*(.22+.95*q[5]**4)*(1-.25*d); vv=V((math.cos(a)*vr,math.sin(a)*vr,vz-9.8*d)); o.scale=(k,k,k*(1+.34*vv.length)); o.rotation_mode='QUATERNION'; o.rotation_quaternion=vv.to_track_quat('Z','Y')
 def mosque(par,loc,s=1,mn=4):
     st=mat('mst','#7d5a4a',.85,haze=True); ld=mat('mlead','#5d5a66',.5,.2,haze=True); g=mat('gold','#d9a441',.35,.9); o=empty('mq',par,loc); o.scale=(s,)*3; box((0,0,5),(26,24,12),st,o); box((0,0,12),(18,18,4),st,o); cyl((0,0,13.5),9,3,st,o,n=30); dome((0,0,16.4),9.2,ld,o,.78,gold=g)
     for a in(0,pi/2,pi,3*pi/2): dome((10.2*math.cos(a),10*math.sin(a),11.5),6.2,ld,o,.7,False)

@@ -148,6 +148,7 @@ def s8(sc,cam,D):
 ALL=dict(s0=s0,s1=s1,s2=s2,s3=s3,s4=s4,s5=s5,s6=s6,s7=s7,s8=s8)
 def go(name,D,times,scale,spp,out,step=None):
     sc,cam=start(spp,scale); up=ALL[name](sc,cam,D); im=sc.render.image_settings; im.file_format='PNG'; im.compression=15
+    [setattr(m.cycles,'emission_sampling','NONE') for m in bpy.data.materials]
     for i,t in times:
         fn=f'{out}{i:04d}.png'
         if os.path.exists(fn): continue

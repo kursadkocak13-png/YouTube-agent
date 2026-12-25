@@ -5,6 +5,7 @@ def bump_(t,a,w): return max(0,1-abs(t-a)/w)
 def stander(par,loc,rot=0,hem=True,hk=1.22):
     b=empty('st',par,(loc[0],loc[1],loc[2]+.86)); b.rotation_euler.z=rot; m=Man(b,hk)
     for sx in(-1,1): m.leg(sx,(sx*.14,.02,-.80),(sx*.3,-2,0),(sx*.25,-1,-.1),skirt=not hem)
+    if hem: [setattr(o,'hide_render',True) for o in b.children_recursive if o.name.startswith('sal')]   # etek örtüyor; altından taşan şalvar siyah leke yapıyordu
     if hem: mk=mesh('hem',*lathe([(.33,-.74),(.29,-.4),(.225,0),(.2,.1)],60,lambda a,z:(1+.05*max(0,-z)*2*math.sin(11*a),.8+.05*max(0,-z)*2*math.sin(11*a)),cap=False),m.M['kaf'],b); so=mk.modifiers.new('s','SOLIDIFY'); so.thickness=.012
     return b,m
 def dance(b,m,t,ph,base,k=1):

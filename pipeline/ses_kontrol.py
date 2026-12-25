@@ -55,6 +55,10 @@ for l in lines:
     lw = norm(l); n = len(lw)
     if n < 3: continue
     best = max((difflib.SequenceMatcher(None, lw, hyp[i:i + n]).ratio() for i in range(0, max(1, len(hyp) - n + 1))), default=0)
+    if best < 0.6:   # Whisper birleşik adı bölebilir ("Ebussuud" -> "Ebu Suud"): boşluksuz harf benzerliği ≥0,90 ise satır anlaşılmış sayılır
+        lj, hj = ''.join(lw), ''.join(hyp); k = len(lj)
+        hb = max((difflib.SequenceMatcher(None, lj, hj[i:i + k], autojunk=False).ratio() for i in range(0, max(1, len(hj) - k + 1))), default=0)
+        if hb >= 0.90: info.append(f"bölünmüş kelime: harf benzerliği {hb:.2f}"); best = max(best, 0.6)
     if best < worst[0]: worst = (best, l)
 info.append(f"en kötü satır {worst[0]:.2f}")
 if worst[0] < 0.6: err.append(f"satır anlaşılmıyor ({worst[0]:.2f}): {worst[1][:60]}")

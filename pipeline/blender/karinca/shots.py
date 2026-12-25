@@ -117,7 +117,7 @@ def s2(sc,cam,D):
     return up
 # ---------------------------------------------------------------- 3 padişah (arkadan) şiirini yazar; karınca kâğıtta yürür
 def room(root,win=True):
-    wl=mat('wallr','#6b5238',.85,var=.3,vs=3,bump=.3); fw=mat('wood2','#7a4d27',.55,var=.3,vs=6); [box(p,s,wl,root) for p,s in(((-2.05,2.4,1.6),(2.5,.3,4.4)),((2.75,2.4,1.6),(2.5,.3,4.4)),((.35,2.4,.55),(2.4,.3,1.3)),((.35,2.4,3.6),(2.4,.3,1.2)))]; [box((x,2.20,2.1),(.09,.13,1.9),fw,root) for x in(-.82,.35,1.52)]; [box((.35,2.22,z),(2.4,.1,.08),fw,root) for z in(1.2,2.1,3.0)]
+    wl=mat('wallr','#6b5238',.85,var=.3,vs=3,bump=.3); fw=mat('wood2','#7a4d27',.55,var=.3,vs=6); [box(p,s,wl,root) for p,s in(((-2.05,2.4,1.6),(2.5,.3,4.4)),((2.75,2.4,1.6),(2.5,.3,4.4)),((.35,2.36,.55),(2.7,.3,1.3)),((.35,2.4,3.6),(2.4,.3,1.2)))]; [box((x,2.20,2.1),(.09,.13,1.9),fw,root) for x in(-.82,.35,1.52)]; [box((.35,2.22,z),(2.4,.1,.08),fw,root) for z in(1.2,2.1,3.0)]
 def tiles(root,x0=-3,x1=3,y=1.6,z0=.0,z1=2.3):
     W_=mat('cinib','#e6e2d4',.16,coat=.8,var=.08,vs=6); B_=mat('cinim','#1c4a8c',.16,coat=.8); T_=mat('cinit','#1b8289',.16,coat=.8); R_=mat('cinik','#b3322a',.16,coat=.8); N_=int((x1-x0)/.3); M_=int((z1-z0)/.3); box(((x0+x1)/2,y+.03,(z0+z1)/2),(x1-x0,.04,z1-z0),mat('derz','#9a9484',.9),root)
     for i in range(N_):

@@ -60,6 +60,18 @@ if vid:
     if best < 0.75: err.append(f"kanca tam duyulmuyor (benzerlik {best:.2f}): '{' '.join(got[:bi])}'")
     elif bi < len(W):
         gap = W[bi].start - W[bi - 1].end
+        if gap < 0.4:   # Whisper kelime başını geriye esnetebilir: dalga biçiminde gerçek sessizliği ölç, öncesi tek başına kancayı vermeli
+            lo, hi = max(0, W[bi - 1].end - 0.6), W[bi].end + 0.1; h = 320; seg = a[int(lo * 16000):int(hi * 16000)]
+            db = np.array([20 * np.log10(1e-6 + np.sqrt((seg[k:k + h] ** 2).mean())) for k in range(0, len(seg) - h, h)]); lim = 20 * np.log10(1e-6 + np.sqrt((a ** 2).mean())) - 12
+            run = best_run = end = 0
+            for k, q in enumerate(db):
+                run = run + 1 if q < lim else 0
+                if run > best_run: best_run, end = run, k + 1
+            if best_run * 0.02 >= 0.4:
+                cut = int((lo + (end - best_run / 2) * 0.02) * 16000)
+                s2, _ = WhisperModel('small', device='cpu', compute_type='int8').transcribe(a[:cut], language='tr', beam_size=5)
+                r2 = difflib.SequenceMatcher(None, ' '.join(hk), norm(' '.join(s.text for s in s2)).strip()).ratio()
+                if r2 >= 0.9: gap = best_run * 0.02; print(f"BOŞLUK (dalga biçimi ölçümü): {gap:.2f} sn, öncesi kancanın tamamı (benzerlik {r2:.2f})")
         if gap < 0.4: err.append(f"kanca→hikâye boşluğu {gap:.2f} sn (en az 0,4): üst üste biniyor")
     if W and dur - W[-1].end < 0.3: err.append(f"son kelime videonun sonuna {dur - W[-1].end:.2f} sn kala bitiyor (kesik olabilir)")
     if V5:

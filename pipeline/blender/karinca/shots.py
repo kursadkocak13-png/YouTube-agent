@@ -1,5 +1,5 @@
 # shots.py — "Karınca fetvası" sahneleri (hepsi kodla özgün 3B)
-import sys,time,os; from croc import *
+import sys,time,os; from croc import *; from mathutils import Matrix
 def fr(t,a,b): return ease((t-a)/(b-a))
 def bump_(t,a,w): return max(0,1-abs(t-a)/w)
 def lamp(e=60,par=None,loc=(0,0,0),size=1.5,col='#ffd9b8',to=(0,0,0)): l=light('AREA',loc,e,col,size,par); aim(l,to); l.visible_glossy=False; return l
@@ -133,17 +133,18 @@ def tiles(root,x0=-3,x1=3,y=1.6,z0=.0,z1=2.3):
             for q in range(8): an=q*pi/4; sph((cx+.078*math.cos(an),y-.02,cz+.078*math.sin(an)),(.040 if q%2 else .046,.004,.017),B_ if q%2==0 else T_,root,seg=12,rot=(0,-an,0))
             for sx in(-1,1):
                 for sz in(-1,1): sph((cx+sx*.128,y-.02,cz+sz*.128),(.034,.004,.013),B_,root,seg=10,rot=(0,-math.atan2(sz,sx),0))
-def EL(k,kc):   # kaftan yenli yazan el (yüz ve beden görünmez)
-    mesh('el',*hand(None,V((-.035,-.165,.085)),V((.32,.85,-.42)),V((-.45,.25,.85)),1,.85),mats()['skin'],k); mesh('yen',*tube([(-.05,-.205,.08),(-.16,-.42,.13),(-.42,-.80,.30),(-.8,-1.3,.6)],[.062,.095,.14,.17],24,30,fold=.05),kc,k); mesh('kur',*tube([(-.045,-.19,.076),(-.062,-.225,.084)],[.072,.076],20,3),mat('fur','#2b1a10',.9,var=.5,vs=25,bump=1,bs=60),k)
+def EL(k,kc):   # kaftan yenli yazan SAĞ el (yüz ve beden görünmez)
+    mesh('el',*hand(None,V((.018,-.128,.118)),V((-.32,.85,-.42)),V((.45,.25,.85)),-1,.85),mats()['skin'],k); mesh('yen',*tube([(.033,-.168,.113),(.15,-.40,.16),(.38,-.80,.26),(.66,-1.3,.46)],[.062,.095,.14,.17],24,30,fold=.05),kc,k); mesh('kur',*tube([(.028,-.153,.109),(.045,-.188,.117)],[.072,.076],20,3),mat('fur','#2b1a10',.9,var=.5,vs=25,bump=1,bs=60),k)
 def s3(sc,cam,D):
-    dark(sc,(.02,.022,.03)); root=empty('r'); d=empty('d',root); d.location=(0,.5,0); desk(d); tiles(root,-3,3,1.75,0,3.3); T,S_=paper(d,(-.02,-.36),0,.95,.55,3); an=candle(d,(.78,-.05,.9),16); an2=candle(d,(-.82,-.02,.9),12); hokka(d,(.62,-.42,.9)); a=Ant(d,.075,True); k=empty('kal',d); kc=mat('skaf','#8e1420',.55,var=.2,vs=4,bump=.3,bs=50,sheen=.5); mats(); [mesh('el',*q_[:1][0],q_[1],k) if 0 else None for q_ in ()]; EL(k,kc); mesh('q',*tube([(0,0,0),(.01,-.02,.04),(.03,-.07,.15),(.04,-.09,.20)],[.003,.010,.011,.011],10,12),mat('kamis','#a87436',.4,var=.3,vs=30),k); lamp(34,root,(1.7,-1.6,3.2),1.0,'#ffc48c',to=(0,.3,1)); allg=[(o,x) for g in S_ for o,x in g]; NN=len(allg)
+    dark(sc,(.02,.022,.03)); root=empty('r'); d=empty('d',root); d.location=(0,.5,0); desk(d); tiles(root,-3,3,1.75,0,3.3); T,S_=paper(d,(-.02,-.36),0,.95,.55,3); an=candle(d,(.78,-.05,.9),16); an2=candle(d,(-.82,-.02,.9),12); hokka(d,(.62,-.42,.9)); a=Ant(d,.075,True); k=empty('kal',d); kc=mat('skaf','#8e1420',.55,var=.2,vs=4,bump=.3,bs=50,sheen=.5); mats(); [mesh('el',*q_[:1][0],q_[1],k) if 0 else None for q_ in ()]; EL(k,kc); mesh('q',*tube([(0,0,0),(-.01,-.02,.04),(-.03,-.07,.15),(-.04,-.09,.20)],[.003,.010,.011,.011],10,12),mat('kamis','#a87436',.4,var=.3,vs=30),k); lamp(34,root,(1.7,-1.6,3.2),1.0,'#ffc48c',to=(0,.3,1)); allg=[(o,x) for g in S_ for o,x in g]; NN=len(allg)
     cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=3.6
     def up(t):
-        an(t); an2(t+4); u=t/D; f=.35+.43*min(1,u*1.12); 
-        for i,(o,x) in enumerate(allg): o.hide_render=i>f*NN
-        i=min(NN-1,int(f*NN)); c=allg[i][0]; v=np.array([q.co[:] for q in c.data.vertices[:4]]).mean(0) if c.location.length<1e-6 else np.array(c.location); k.location=V(v)+V((0,.004*math.sin(t*22),.004+.006*abs(math.sin(t*9)))); k.rotation_euler=(.05*math.sin(t*13),.06*math.sin(t*9),0)
+        an(t); an2(t+4); u=t/D; n1=len(S_[0]); n2=n1+len(S_[1]); P=lambda i:V(np.array([q.co[:] for q in allg[i][0].data.vertices[:4]]).mean(0)) if allg[i][0].location.length<1e-6 else allg[i][0].location.copy(); ta,tb=2.35,2.85
+        i=n1+int((n2-1-n1)*min(1,(t+.12)/(ta+.12))) if t<tb else min(NN-1,n2+int(.62*(t-tb)*(n2-1-n1)/(ta+.12)))
+        for j,(o,x) in enumerate(allg): o.hide_render=j>i
+        z=fr(t,ta,tb); v=P(i) if t<=ta or t>=tb else P(n2-1).lerp(P(n2),z)+V((0,-.02,.075))*math.sin(pi*z); k.location=v+V((0,.004*math.sin(t*22),.004+.006*abs(math.sin(t*9)))); k.rotation_euler=(.05*math.sin(t*13),.06*math.sin(t*9),0)
         q=fr(t,.3,D*.85); st=1 if t<D*.85 else 0; a.put(T(lerp(.44,.16,q),lerp(.20,.12,q),.008),(-1,-.25,0),(0,0,1)); a.walk(t,st*.8,0,-.3*fr(t,D*.8,D),-.2*fr(t,D*.8,D));
-        e=ease(u); cam.location=mixv((.30,-1.55,2.25),(.34,-.95,1.72),e); aim(cam,mixv((.02,.4,1.0),(.10,.32,.93),e)); cam.data.lens=lerp(27,31,e); cam.data.dof.focus_distance=(cam.location-V((.12,.25,.92))).length
+        e=ease(u); cam.location=mixv((.30,-1.55,2.25),(.20,-.98,1.74),e); aim(cam,mixv((.02,.4,1.0),(-.02,.32,.93),e)); cam.data.lens=lerp(27,31,e); cam.data.dof.focus_distance=(cam.location-V((.12,.25,.92))).length
     return up
 # ---------------------------------------------------------------- 4 Ebussuud Efendi cevabı yazar
 def elder(root,loc=(0,.62,.02)):
@@ -152,11 +153,12 @@ def elder(root,loc=(0,.62,.02)):
     rn=random.Random(3); [torus((0,.012,.178+.030*i),.158-.010*i,.034,t,H,(rn.uniform(-.12,.12),rn.uniform(-.12,.12),0),48,10) for i in range(4)]; sph((0,.012,.262),(.140,.140,.070),t,H,seg=30)
     mesh('sk',*tube([(0,-.085,-.115),(0,-.125,-.16),(0,-.135,-.23),(0,-.115,-.31)],[.066,.074,.052,.008],20,24,flat=.6,fold=.05),bd,H); g=mat('kurk','#b7a888',.95,var=.4,vs=25,bump=1,bs=60); return b,m
 def s4(sc,cam,D):
-    sunset(sc,.8,2.6,.25); root=empty('r'); desk(root); room(root); b,m=elder(root); T,S_=paper(root,(-.10,-.50),-.06,.72,.46,2); an=candle(root,(.72,-.25,.9),9); hokka(root,(.45,-.62,.9)); a=Ant(root,.07,True); lamp(60,root,(-1.8,-2.4,2.9),1.0,'#ffd0a0',to=(0,.4,1.4)); lamp(16,root,(1.6,-1.9,2.0),.8,'#ffb070',to=(0,.4,1.5)); k=empty('kal',root); mesh('q',*tube([(0,0,0),(.02,.03,.05),(.05,.12,.17),(.06,.16,.23)],[.003,.009,.010,.010],10,12),mat('kamis','#a87436',.4,var=.3,vs=30),k); cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=2.6; allg=[(o,x) for g in S_ for o,x in g]; NN=len(allg)
+    sunset(sc,.8,2.6,.25); root=empty('r'); desk(root); room(root); b,m=elder(root,(0,.47,.02)); T,S_=paper(root,(-.01,-.34),-.06,.72,.46,2); an=candle(root,(.72,-.25,.9),9); hokka(root,(.45,-.50,.9)); a=Ant(root,.07,True); lamp(60,root,(-1.8,-2.4,2.9),1.0,'#ffd0a0',to=(0,.4,1.4)); lamp(16,root,(1.6,-1.9,2.0),.8,'#ffb070',to=(0,.4,1.5)); k=empty('kal',root); PD=V((-.22,.34,.90)).normalized(); mesh('q',*tube([(0,0,0),PD*.05,PD*.16,PD*.26],[.003,.009,.010,.010],10,12),mat('kamis','#a87436',.4,var=.3,vs=30),k); cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=2.6; allg=[(o,x) for g in S_ for o,x in g]; NN=len(allg)
     def up(t):
-        an(t); u=t/D; f=.45+.55*min(1,t/1.9); 
+        an(t); u=t/D; n0=len(S_[0]); f=(n0+(NN-1-n0)*min(1,(t+.1)/2.0)+.01)/NN; 
         for i,(o,x) in enumerate(allg): o.hide_render=i>f*NN
-        lift=fr(t,1.9,2.5); i=min(NN-1,int(f*NN)); c=allg[i][0]; v=V(np.array([q.co[:] for q in c.data.vertices[:4]]).mean(0)) if c.location.length<1e-6 else c.location.copy(); tip=v+V((0,.004*math.sin(t*22),.004+.006*abs(math.sin(t*9))))+V((.10,.10,.16))*lift; k.location=tip; loc=lambda p:V(p)-b.location; m.arm(1,loc(tip+V((.055,.17,.075))),V((-.25,-.85,-.42)),V((0,-.3,1)),.95,(.9,.1,-.3)); m.arm(-1,loc((-.40,-.18,.965)),V((.15,-1,-.10)),V((0,0,1)),.12,(-.9,.1,-.2)); m.t.rotation_euler=(.10,0,0); h=m.head; h.o.rotation_euler=(.34-.34*lift,0,.10*(1-lift)); h.look(.05,.25*(1-lift)); h.face(.2+.45*lift,.15*(1-lift),.02+.06*lift); h.blink(.36-.12*lift+.6*bump_(t,2.0,.1)); a.put(V((lerp(-.52,-.34,u),-.60,.912)),(1,.15,0),(0,0,1)); a.walk(t,.8*(1-lift),0,.4*lift,-.35*lift); e=ease(u); cam.location=mixv((-.30,-1.70,1.30),(.0,-2.35,1.66),e); aim(cam,mixv((-.08,-.1,1.14),(0,.2,1.42),e)); cam.data.lens=lerp(31,30,u); cam.data.dof.focus_distance=lerp((cam.location-V((-.1,-.5,.92))).length,(cam.location-V((0,.45,1.75))).length,fr(t,1.2,2.2))
+        lift=fr(t,1.9,2.5); i=min(NN-1,int(f*NN)); c=allg[i][0]; v=V(np.array([q.co[:] for q in c.data.vertices[:4]]).mean(0)) if c.location.length<1e-6 else c.location.copy(); tip=v+V((0,.004*math.sin(t*22),.004+.006*abs(math.sin(t*9))))+V((.03,.10,.13))*lift; k.location=tip; bend=lerp(.26,.16,lift); RI=Matrix.Rotation(-bend,3,'X'); m.t.rotation_euler=(bend,0,0); loc=lambda p:RI@(V(p)-b.location)
+        d=V((.34,-.74,-.58)).normalized(); up_=V((-.25,-.55,.80)); up_=(up_-d*up_.dot(d)).normalized(); W=tip+PD*.060-d*.122+up_*.030; m.arm(-1,loc(W),RI@d,RI@up_,1.0,(-.9,.1,-.1)); m.arm(1,loc((.36,-.10,.955)),RI@V((-.25,-1,-.10)),RI@V((0,0,1)),.12,(.9,.1,-.1)); h=m.head; h.o.rotation_euler=(.30-.42*lift,0,-.10*(1-lift)); h.look(.05,.25*(1-lift)); h.face(.2+.45*lift,.15*(1-lift),.02+.06*lift); h.blink(.36-.12*lift+.6*bump_(t,2.0,.1)); a.put(V((lerp(-.47,-.31,u),-.44,.912)),(1,.15,0),(0,0,1)); a.walk(t,.8*(1-lift),0,.4*lift,-.35*lift); e=ease(u); cam.location=mixv((-.30,-1.70,1.30),(.0,-2.35,1.66),e); aim(cam,mixv((-.08,-.1,1.14),(0,.2,1.42),e)); cam.data.lens=lerp(31,30,u); cam.data.dof.focus_distance=lerp((cam.location-V((-.1,-.5,.92))).length,(cam.location-V((0,.45,1.75))).length,fr(t,1.2,2.2))
     return up
 # ---------------------------------------------------------------- 5 terazi: kavuk ile karınca
 def s5(sc,cam,D):

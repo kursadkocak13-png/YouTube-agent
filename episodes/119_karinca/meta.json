@@ -1,0 +1,14 @@
+{
+  "title": "Kanuni'nin karınca fetvası: Ebussuud'un tek beyti",
+  "hook_title": "Kanuni, birkaç karıncayı öldürmek için fetva istedi",
+  "hook_say": "Kanuni, birkaç karıncayı öldürmek için fetva istedi",
+  "hook_alt": ["Kanuni, bir karıncanın önünde durup kaldı", "Padişah kılıcını değil, kalemini bir karıncaya çekti"],
+  "hook_scene": 0,
+  "kalip": "v5",
+  "stil": "3D modelleme (Blender/Cycles, tüm modeller kodla özgün)",
+  "ses": "OmniVoice tasarım sesi: male, middle-aged, very low pitch (tohum 11) — anlatici_cok_tok",
+  "kaynak": "Rivayet: Kanuni ile Ebussuud Efendi arasındaki karınca beyitleri (yaygın anlatı; birincil kaynak bulunamadı, metinde 'rivayete göre' denir)",
+  "mood": "emotional",
+  "scenes": [{"title": "KARINCA FETVASI", "sub": "", "move": "push"}],
+  "end": []
+}

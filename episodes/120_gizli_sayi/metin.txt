@@ -1,0 +1,7 @@
+Ama o satırın içinde gizli bir sayı vardı.
+Oğlu Şehzade Mehmed, gencecik yaşında Manisa'da ölmüştü.|0.30
+Rivayete göre padişah, bütün acısını tek satıra sığdırdı:|0.30
+Şehzadeler güzidesi, Sultan Muhammed'im.|0.36
+Ama eski yazıda her harf bir sayıydı; topladılar, dokuz yüz elli çıktı.|0.36
+Dokuz yüz elli, oğlunun öldüğü hicri yıldı.|0.30
+Sence bu satırı yazan bir baba mıydı, yoksa bir padişah mı?|0.42

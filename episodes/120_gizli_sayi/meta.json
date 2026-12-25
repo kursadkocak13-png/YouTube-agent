@@ -1,0 +1,23 @@
+{
+ "title": "Kanuni'nin ölen oğluna yazdığı satırdaki gizli sayı",
+ "hook_title": "Kanuni, ölen şehzadesi için tek bir satır yazdı",
+ "hook_say": "Kanuni, ölen şehzadesi için tek bir satır yazdı",
+ "hook_alt": [
+  "Bir baba, oğlunun ölüm yılını şiire gizledi",
+  "Padişah kalemi aldı ve ölen oğluna yazdı"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "TDV İslâm Ansiklopedisi, Şehzade Külliyesi (Mehmed 1543'te Manisa'da öldü, külliye H.950'de başladı). Mısranın H.950 tuttuğu ebced hesabıyla doğrulandı; Kanuni'ye nispeti gelenek, metinde 'rivayete göre'.",
+ "mood": "somber",
+ "scenes": [
+  {
+   "title": "GİZLİ SAYI",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

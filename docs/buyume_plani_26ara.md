@@ -1,0 +1,22 @@
+# Büyüme planı (25 Ara 2026 — kullanıcı: "tam zamanlı büyüt… ücretsiz her yol")
+Dayanak: 22 Ara ölçümü (YouTube 63 abone, IG 33 takipçi). vidIQ kredisi 4, yeni ölçüm 3 Ocak'ta.
+
+## Teşhis
+İzleniyor ama takip edilmiyor. IG: saray/şehzade dramı 1.000–1.500, Çanakkale/Milli Mücadele 130–150. TT: ikisi de çalışıyor.
+
+## Yapılacaklar
+1. TT/IG: günde 1 güçlü video, 7 videodan 5'i saray dramı + şaşırtıcı ayrıntı, 2'si kahramanlık. Aynı 3B dünya, aynı anlatıcı (kanalın eski sesi), gerçek efektler: tanınır kimlik.
+2. Son cümle hep iki taraflı soru; kullanıcı ilk yorumu elle yazar, ilk saatteki yorumlara cevap verir.
+3. YouTube: TT/IG'de çıkan, YouTube'a hiç konmamış videolar 9 Ocak'tan sonra günde 1 Short olur. "Divan Defteri" adıyla hazır 6 video: 114, 115, 116 gravür, 117, 118, 119. Yüklemeden önce iki kontrol ve kullanıcı izni.
+4. IG: Reel + carousel + 2–3 hikâye görseli; her videodan ücretsiz çıkar.
+5. Ölçüm: 3 Ocak'ta kredi yenilenince 3B/gravür videolar (116–120) eski tarzla kıyaslanır; tutmayan bırakılır.
+
+## Yapılmaz
+Takipçi/beğeni satın alma, bot, takip et-bırak, toplu kopya yorum, başkasının videosunu yükleme (hesap kapanma riski). Ücretli reklam yok.
+
+## Sıra
+| Tarih | Video | Durum |
+|---|---|---|
+| 26 Ara TT / 28 Ara IG | 119 Karınca | yeni ses, son kontrol; izin bekliyor |
+| 27 Ara TT+IG | 118 Timsah | eski sesle zamanlı; yeni sesli hali hazır, değişim izni bekliyor |
+| 28 Ara TT / 29 Ara IG | 120 Kanuni'nin gizli sayısı | metin yazıldı, ebced = 950 doğrulandı |

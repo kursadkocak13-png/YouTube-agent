@@ -129,6 +129,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 - 25 Ara 112 Nene Hatun (v4): TT 15:30Z + IG Reel 18:00Z (post 4bd925c8, upload f3c80c04, 22 Ara kullanıcı onayı, KANCA+SES GEÇTİ yeniden çalıştırıldı)
 - 24 Ara 117 Lâgari Hasan Çelebi (3D, v5, 40 sn): TT 24 Ara 15:30Z + IG Reel 26 Ara 18:00Z (post c0d28c30, upload 85b8cc45, 24 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
 - 27 Ara 118 Haliç timsahı (3D, v5, 35 sn): TT 15:30Z + IG Reel 18:00Z (post cd45a1f5, upload 4577ddf8, 25 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
+- 26 Ara 119 Karınca fetvası (3D, v5, 35 sn): TT 15:30Z + IG Reel 28 Ara 18:00Z (post 2ed71f9d, upload 7048a916, 25 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
+- 25 Ara: 118 timsah yeni sesli (anlatıcı 4, gerçek efekt) dosyayla değiştirildi, saatler aynı (post cd45a1f5, upload 84632496)
 - 23 Ara Kudüs: carousel + TT + IG Reel yayınlandı (24 Ara kontrol). TikTok adresi artık @divandefteri görünüyor.
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
 

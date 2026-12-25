@@ -17,6 +17,6 @@ Takipçi/beğeni satın alma, bot, takip et-bırak, toplu kopya yorum, başkası
 ## Sıra
 | Tarih | Video | Durum |
 |---|---|---|
-| 26 Ara TT / 28 Ara IG | 119 Karınca | yeni ses, son kontrol; izin bekliyor |
-| 27 Ara TT+IG | 118 Timsah | eski sesle zamanlı; yeni sesli hali hazır, değişim izni bekliyor |
-| 28 Ara TT / 29 Ara IG | 120 Kanuni'nin gizli sayısı | metin yazıldı, ebced = 950 doğrulandı |
+| 26 Ara TT / 28 Ara IG | 119 Karınca | zamanlandı |
+| 27 Ara TT+IG | 118 Timsah | yeni sesle zamanlandı |
+| 28 Ara TT / 29 Ara IG | 120 Kanuni'nin gizli sayısı | render sürüyor; ebced = 950 doğrulandı |

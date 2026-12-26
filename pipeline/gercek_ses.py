@@ -1,6 +1,7 @@
 # gercek_ses.py <efekt.json> <satir_klasoru> <muzik.wav> <video.mp4> <cikti.mp4>
 # Videonun görüntüsünü AYNEN korur (yeniden sıkıştırma yok); sesi baştan kurar: anlatıcı satırları + müzik + GERÇEK kayıt efektler.
 # efekt.json: satir=[her satırın başlangıç sn'si], yatak=[[kayıt,baş,son,RMS dB,(kayıt içi baş)]], vurus=[[kayıt,an,tepe dB]]
+# esik: baş/son kırpma eşiği (önceden kırpılmış satırlarda 1e-6 ver, yumuşak 's' kesilmesin).
 # Kayıtlar: /home/user/animasyon/efekt/*.wav (yerel, commit edilmez). Anlatıcı hızlandırılmaz; satır sığmazsa hata verir.
 import json,os,re,subprocess as sp,sys,tempfile,numpy as np,soundfile as sf
 SR=48000; K='/home/user/animasyon/efekt/'; P=os.path.dirname(os.path.abspath(__file__)); cfg,ln,mus,vid,out=sys.argv[1:]; C=json.load(open(cfg)); T=tempfile.mkdtemp()
@@ -11,7 +12,7 @@ def fade(x,i,j): i,j=min(int(i*SR),len(x)//2),min(int(j*SR),len(x)//2); x[:i]*=n
 def add(o,x,t): s=int(t*SR); q=min(len(x),n-s); o[s:s+q]+=x[:q]
 v=np.zeros((n,2),np.float32); st=C['satir']
 for i,t in enumerate(st):
-    w=np.load(f'{ln}/{i:03d}.npy'); sf.write(T+'/w.wav',w,24000 if len(sys.argv)<7 else int(sys.argv[6])); x=rd(T+'/w.wav'); a=np.where(np.abs(x[:,0])>.012)[0]; x=x[max(0,a[0]-480):min(len(x),a[-1]+7200)]; son=t+(a[-1]-max(0,a[0]-480))/SR; sinir=st[i+1] if i+1<len(st) else D
+    w=np.load(f'{ln}/{i:03d}.npy'); sf.write(T+'/w.wav',w,24000 if len(sys.argv)<7 else int(sys.argv[6])); x=rd(T+'/w.wav'); a=np.where(np.abs(x[:,0])>C.get('esik',.012))[0]; x=x[max(0,a[0]-480):min(len(x),a[-1]+7200)]; son=t+(a[-1]-max(0,a[0]-480))/SR; sinir=st[i+1] if i+1<len(st) else D
     if son>sinir-.12: sys.exit(f'satır {i} sığmıyor: {son:.2f} > {sinir:.2f}')
     add(v,fade(x[:int((sinir-t)*SR)],.004,.12),t); print('satır',i,round(t,2),round(son,2),'boşluk',round(sinir-son,2))
 sf.write(T+'/v.wav',v,SR); sp.run(['bash',P+'/master_voice.sh',T+'/v.wav',T+'/m.wav'],check=True)

@@ -6,13 +6,14 @@ IP, TUR = sys.argv[1], sys.argv[2]; UZ = TUR == 'uzun'; SR = 24000; YOK = 1e9
 DY = {a[0]: a for a in (l.strip().split('|') for l in open(f'{IP}/diyalog.txt') if l.strip())}
 KEL = dict(KOY[1], hat='kel', lid=.05); KOYLU2, KADIN, DEDE, SISKO = KOY[0], KOY[2], KOY[3], KOY[4]
 def ses(a):
-    w = np.load(f'{IP}/lines/{a}.npy'); q = np.where(np.abs(w) > .012)[0]; return w[max(0, q[0] - 240):q[-1] + 240]
+    w = np.load(f'{IP}/lines/{a}.npy'); q = np.where(np.abs(w) > .004)[0]; return w[max(0, q[0] - 480):q[-1] + 720]
 # ---------------------------------------------------------------- PLANLAR: sayı = sessiz oyun, ad = konuşma ( ad@ : yalnız uzunda )
-PL = [('dam', [.3, 'kanca', (.95, 1.5)]), ('kovala', [(1.0, 1.9)]), ('kis@', [.4, 'kis', 1.55]), ('meydan', [(1.35, 2.0), 'ama', .25]), ('bahce', [.12, 'bahce', (.35, .5)]), ('kapi@', [.12, 'kapi', 1.2]),
- ('soz', [.12, 'arkanda', (.5, .3), 'sozver@', '.25@', 'soz@', '.5@']), ('yuru', [(.3, .5), 'onden@', '.5@', 'corba', .45, 'karis', (.6, .45), 'esegim@', '.7@']), ('sessiz@', [.35, 'sessiz', .45]),
- ('geldik', [.2, 'geldik', (1.6, 2.1), 'gitmis', (.75, .95)]), ('corbabasi@', [.5, 'yazik', .3, 'tuz', 1.3]), ('timur', [.4, 'konus', (.2, .35), 'vay@', '.35@']), ('yutkun', [(1.35, 2.0)]), ('yok', [.1, 'yok', (.3, .35), 'agliyor@', '.5@']), ('gul', [(1.15, 1.7), 'tez', .35]), ('alay@', [4.2]),
- ('mujde', [(.3, .6), 'mujde', (.9, 1.5)]), ('cift', [(.8, 1.3), 'neyaptin', .35]), ('arkamda', [.12, 'arkamda', .4, 'bakiyor@', '.25@', 'sever@', '1.3@']), ('ders', [.15, 'ders', (.95, 1.2)]),
- ('dur', [(.55, .7), 'dur', .25, 'dogru@', '.3@', 'fikra', (.5, .9)]), ('son', [.15, 'son', 1.25])]
+PL = [('dam', [.3, 'kanca', (1.3, 1.9)]), ('kovala', [(1.25, 2.1)]), ('kis@', [.5, 'kis', 1.6]), ('meydan', [(1.45, 2.3), 'ama', (.3, .4)]), ('bahce', [.12, 'bahce', (.4, .7)]), ('kapi@', [.2, 'kapi', 1.4]),
+ ('soz', [.12, 'arkanda', (.55, .5), 'sozver@', '.35@', 'soz@', '.7@']), ('yuru', [(.5, .7), 'onden@', '.7@', 'corba', (.5, .6), 'karis', (.75, .6), 'esegim@', '.85@']), ('sessiz@', [.5, 'sessiz', .6]),
+ ('geldik', [.25, 'geldik', (1.9, 2.4), 'gitmis', (.85, 1.0)]), ('corbabasi@', [.7, 'yazik', .5, 'tuz', 1.4]), ('timur', [.45, 'konus', (.3, .4), 'vay@', '.45@']), ('yutkun', [(1.6, 2.2)]), ('yok', [.12, 'yok', (.4, .45), 'agliyor@', '.55@']),
+ ('soru@', [.3, 'yemek', .25]), ('comert@', [.35, 'comert', .6]), ('gul', [(1.3, 1.8), 'tez', (.4, .5)]), ('alay@', [4.6]),
+ ('mujde', [(.4, .8), 'mujde', (1.2, 1.8)]), ('cift', [(1.0, 1.5), 'neyaptin', (.45, .5)]), ('arkamda', [.15, 'arkamda', (.5, .45), 'bakiyor@', '.35@', 'sever@', '1.4@']), ('ders', [.2, 'ders', (1.1, 1.3)]), ('yalvar@', [.75, 'kacmayiz', .3, 'besle', 1.6]),
+ ('dur', [(.65, .8), 'dur', .3, 'dogru@', '.4@', 'fikra', (.75, 1.1)]), ('son', [.2, 'son', (1.35, 1.6)])]
 def planla():
     O, T = [], 0.
     for ad, it in PL:
@@ -219,8 +220,23 @@ def yok(c, t, d, K):
             u = back((t - b2) / .3) if t > b2 else 0; fil(c, -190 * u - 10 * (1 - u), 165, .5, dict(t=t, sapka=1, kulak=.14 * w * u, look=(.8, 0), lid=.2 if u else .5, brow=1 if not u else .4, yas=0 if u else t, basr=.12 * (1 - u), hortum=[(96, 30), (170, 60), (214, 0), (196, -70)] if u else [(80, 60), (120, 160), (110, 250), (150, 300)], bob=6 * abs(w) * bool(u)))
             if u: fil(c, 215 + 500 * (1 - u), 165, .47, dict(t=t, kulak=-.14 * w, look=(.8, 0), lid=.35, hortum=[(96, 30), (170, 60), (214, 0), (196, -70)], bob=6 * abs(w + .4)), -1, True); kalp(c, 10, -150 + 8 * w, max(.05, u) * (1 + .16 * abs(sin(t * 7))))
         balon(c, back((t - b1) / .3), ic)
+def soru(c, t, d, K):
+    b, e = K.b('yemek'), K.e('yemek'); m, _ = K.agiz('timur', t); kam(c, 540, 930, 1.05 + .08 * ease(t / d)); c.save(); c.translate(540, 700); c.scale(1.5, 1.5); c.translate(-540, -640); otag(c, t); c.restore(); taht(c, 540, 1800, 1.95)
+    human(c, 540, 1840, 1.98, TIMUR, yuz(K, 'timur', t, .3, oturur=1, turn=-.3 + .08 * sin(t * 2), look=(-.5, .4), brow=-.2, tek=1, lid=.38, smile=-.3, egil=.03 * m - .02, el=(SOL(-196, -226), (150 + 10 * sin(t * 4), -470 - 20 * m, 'acik', -.3))))
+def comert(c, t, d, K):
+    b, e = K.b('comert'), K.e('comert'); m, _ = K.agiz('hoca', t); kam(c, 540, 960, 1 + .06 * ease(t / d)); c.save(); c.translate(540, 960); c.scale(-1.35, 1.35); c.translate(-540, -930); otag(c, t); c.restore(); hin = ease((t - e + .1) / .2); h, q = zip_(t, b - .28, 60, .3)
+    human(c, 540, 1960, 1.78, HOCA, yuz(K, 'hoca', t, .4, turn=.3 - .3 * hin, look=(.4 - .9 * hin, -.3 * (1 - hin)), brow=.6 - .5 * hin, tek=1 if hin > .5 else 0, lid=.05 + .4 * hin, smile=1, zipla=h, yay=q, egil=-.03 * hin, el=(((-60, -330, 'acik', .7), (150, -430 - 40 * m, 'acik', .3 + .2 * sin(t * 6))) if t < e else ((-34 + 16 * sin(t * 16), -330, 'acik', .7), (34 - 16 * sin(t * 16), -330, 'acik', -.7)))))
+def yalvar(c, t, d, K):
+    b, e, b2, e2 = K.b('kacmayiz'), K.e('kacmayiz'), K.b('besle'), K.e('besle'); m, _ = K.agiz('hoca', t); mk, _ = K.agiz('koylu2', t); kam(c, 540, 965, 1 + .03 * t / d); yakin_fon(c, t, 1300); al = ease((t - e2 - .2) / .3); cek = ease((t - e2 - .65) / .25); sap = cek > .15
+    human(c, 830, 1800, 1.42, HOCA, yuz(K, 'hoca', t, turn=-.6, look=(-.6, .3), brow=.5, tek=1 if t > e2 else 0, smile=1, lid=.15, el=(SOL(), (170, -450 - 40 * m, 'isaret', .1 + .12 * sin(t * 7))) if b2 - .2 < t < e2 + .3 else (SOL(-60, -290), SAG(60, -290))))
+    for i, (D, kim, x, y, s, f) in enumerate(((SISKO, '-', 90, 1760, 1.05, 0), (KEL, 'koylu', 560, 1770, 1.05, .1), (KADIN, 'kadin', 420, 1800, 1.1, .2), (KOYLU2, 'koylu2', 235, 1850, 1.25, .05))):
+        u = back((t - .1 - f) / .3); yy = y + 900 * (1 - u); DD = dict(D, hat='kel') if sap and i in (0, 3) else D; human(c, x, yy, s, DD, yuz(K, kim, t, i, golge=0, turn=.7, look=(.7, -.4) if t < e2 + .3 else ((-.1, -.95) if i in (0, 3) else (-.6, -.3)), wide=.6 + al, lid=.03, brow=1, smile=-.7 if t < b2 else .4 - 1.3 * al, m=.6 * (sap and i in (0, 3)), egil=.06 * sin(t * 8 + i) * (t < e + .1), el=((-30, -360 - 14 * mk, 'acik', .25), (34, -360 - 14 * mk, 'acik', -.25)) if t < e2 + .4 or i not in (0, 3) else ((-104, -640, 'acik', .9), (104, -640, 'acik', -.9)), elonde=1))
+    [yildiz(c, 90 + 160 * k + 26 * cos(t * 6 + k), 1010 + 14 * sin(t * 6 + k * 2), 17, t * 3 + k) for k in range(4) if t < b2]
+    if al > 0:      # iki hortum yukarıdan iner, takkeleri alır
+        for sx, hx, hy, D, g in ((-1, 90, 990, SISKO, '#8f98a8'), (1, 235, 930, KOYLU2, '#a9a6b8')):
+            ty = lerp(-250, hy, al) - 1300 * cek; bx = hx + (-240 if sx < 0 else 330); sap and (c.save(), c.translate(hx, ty + 60), c.scale(1.1, 1.1), shape(c, [(-96, 20), (-90, -50), (-46, -86), (0, -94), (48, -86), (92, -50), (98, 20), (0, 6)], D['hatc'], lw=7), c.restore()); boru(c, [(bx, -300 - 1300 * cek), (bx * .5 + hx * .5, ty - 420), (hx + sx * 30, ty - 160), (hx, ty)], [96, 78, 62, 48], g, 9)
 def gul(c, t, d, K):
-    b, e = K.b('tez'), K.e('tez'); pat = b - .8 if not UZ else b - 1.25; g = ease((t - pat) / .12) * (1 - ease((t - b + .05) / .1)); ha = abs(sin((t - pat) * 15)) * g; kam(c, 540, 930, 1.0 + .04 * t / d); c.save(); c.translate(540, 700); c.scale(1.5, 1.5); c.translate(-540, -640); otag(c, t); c.restore(); taht(c, 540, 1800, 1.95); m, _ = K.agiz('timur', t); sis = ease(t / max(.1, pat)) * (t < pat)
+    b, e = K.b('tez'), K.e('tez'); pat = b - .95 if not UZ else b - 1.3; g = ease((t - pat) / .12) * (1 - ease((t - b + .05) / .1)); ha = abs(sin((t - pat) * 15)) * g; kam(c, 540, 930, 1.0 + .04 * t / d); c.save(); c.translate(540, 700); c.scale(1.5, 1.5); c.translate(-540, -640); otag(c, t); c.restore(); taht(c, 540, 1800, 1.95); m, _ = K.agiz('timur', t); sis = ease(t / max(.1, pat)) * (t < pat)
     human(c, 540, 1840, 1.98, TIMUR, yuz(K, 'timur', t, .7, oturur=1, t=t, turn=-.3 + .25 * g, look=(-.4, .5) if t < pat else (0, -.3), brow=.1 if t < pat else 1, tek=1 if t < pat else 0, lid=.3 if t < pat else .1, blink=g > .3, m=.55 * g + .5 * ha, mw=.7, smile=lerp(-.4, 1, ease((t - pat) / .1)), yay=.05 * ha - .03 * sis, egil=-.05 * g + .012 * sin(t * 30) * g, bas=(0, -16 * g + 22 * ha, -.08 * g), el=(((-120, -250 + 14 * ha, 'acik', .7), (120, -250 - 14 * ha, 'acik', -.7)) if g > .3 else (SOL(-196, -226), (214, -400 - 50 * m, 'isaret', .5)) if t > b - .1 else (SOL(-196, -226), (60, -470, 'yumruk', 0))), elonde=t < pat))
     if g > .3: [flat(c, [(540 + sx * (190 + 90 * u), 760 + 140 * u * u - 40 * u), (550 + sx * (190 + 90 * u), 785 + 140 * u * u - 40 * u), (540 + sx * (190 + 90 * u), 800 + 140 * u * u - 40 * u), (530 + sx * (190 + 90 * u), 785 + 140 * u * u - 40 * u)], '#7fd0ee', 1 - u) for sx in (-1, 1) for u in ((t * 2.2 + (sx > 0) * .5) % 1,)]
 def koyfon(c, t, kirik=0, dy=-120): 
@@ -269,7 +285,7 @@ def son(c, t, d, K):
     c.save(); c.translate(1010, 1500); fil(c, 0, 0, 1.1, dict(t=t, golge=0, kulak=.16 * w, look=(.6, .2), lid=.35, bob=5 * abs(w), hortum=[(96, 40), (170, 90), (190, 170), (150, 220)]), -1, True); c.restore(); fil(c, 60, 1500, 1.1, dict(t=t, golge=0, sapka=1, kulak=-.16 * w, look=(.6, .2), lid=.35, bob=5 * abs(w + .3), hortum=[(96, 40), (170, 90), (190, 170), (150, 220)]))
     human(c, 540, 1840, 1.62, HOCA, yuz(K, 'hoca', t, turn=(-.35 if s1 else .35) * (0 < u < 1), look=(0, 0), brow=.7, tek=1 if g else 0, smile=1, lid=.1, blink=e + .55 < t < e + .85, egil=(.04 if s1 else -.04) * (0 < u < 1), el=((-190, -400 - 50 * m, 'acik', -.5) if s1 or u > 1 else SOL(), (190, -400 - 50 * m, 'acik', .5) if not s1 or u > 1 else SAG())))
     if ir > 0: r = lerp(1300, 330, ir) * (1 - cl_); c.identity_matrix(); c.rectangle(0, 0, W, H); c.arc(545, 1010, max(.1, r), 0, 2 * pi); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); c.set_source_rgb(.06, .03, .06); c.fill(); c.set_fill_rule(cairo.FILL_RULE_WINDING)
-F = dict(kis=kis, corbabasi=corbabasi, alay=alay, dam=dam, kovala=kovala, meydan=meydan, bahce=bahce, kapi=kapi, soz=soz, yuru=yuru, sessiz=sessiz, geldik=geldik, timur=timur, yutkun=yutkun, yok=yok, gul=gul, mujde=mujde, cift=cift, arkamda=arkamda, ders=ders, dur=dur, son=son)
+F = dict(soru=soru, comert=comert, yalvar=yalvar, kis=kis, corbabasi=corbabasi, alay=alay, dam=dam, kovala=kovala, meydan=meydan, bahce=bahce, kapi=kapi, soz=soz, yuru=yuru, sessiz=sessiz, geldik=geldik, timur=timur, yutkun=yutkun, yok=yok, gul=gul, mujde=mujde, cift=cift, arkamda=arkamda, ders=ders, dur=dur, son=son)
 # ---------------------------------------------------------------- yazılar
 def bol(s, n=27):
     from itertools import combinations
@@ -294,7 +310,7 @@ def efekt(O, T):
     for p in O:
         n, a, d, K = p['ad'], p['bas'], p['d'], Oyun(p); St += [round(a + K.b(x), 3) for x in p['s']]
         y = lambda f, u, w, db, *r: Y.append([f, round(a + max(0, u), 3), round(a + min(d, w), 3), db, *r]); v = lambda f, u, db: 0 <= a + u < T - .1 and V.append([f, round(a + u, 3), db])
-        ic = n in ('timur', 'yutkun', 'yok', 'gul'); y('ates' if ic else 'kus1' if n in ('meydan', 'bahce', 'soz', 'corbabasi', 'mujde', 'son') else 'kus2', 0, d, -38)
+        ic = n in ('timur', 'yutkun', 'yok', 'gul', 'soru', 'comert'); y('ates' if ic else 'kus1' if n in ('meydan', 'bahce', 'soz', 'corbabasi', 'mujde', 'son') else 'kus2', 0, d, -38)
         if n == 'dam': e = K.e('kanca'); v('citir2', .02, -20); v('gecis2', .28, -19); v('vurus', .32, -20); y('citir', 1.05, e - .3, -30, 3); v('pop', e - .13, -14); v('gecis', e + .1, -21); v('pop', e + .45, -19); v('fil', e + .55, -19)
         if n == 'kovala': y('kosma', 0, d, -24, 1); v('fil', .25, -18); v('ses_imdat', .12, -13)
         if n == 'kis': e = K.e('kis'); v('gecis', .1, -24); y('kosma', 0, .5, -30, 1); [v('gecis2', K.b('kis') + .1 + .42 * i, -25) for i in range(3)]; v('pop', e + .25, -18); v('gecis2', e + .6, -15); v('vurus', e + .7, -13); v('hayret', e + .8, -25)
@@ -308,15 +324,17 @@ def efekt(O, T):
         if n == 'timur': v('vurus', .28, -9); v('davulcift', .3, -19); K.b('vay') < YOK and v('vurus', K.b('vay') - .12, -19)
         if n == 'yutkun': v('gecis', .3, -26); v('pop', d - .85, -21); v('pop', d - .40, -11); v('trombon', .02, -28) if UZ else 0
         if n == 'yok': b, e = K.b('yok'), K.e('yok'); v('pop', b + (e - b) * .28, -18); v('pop', b + (e - b) * .62, -16); K.b('agliyor') < YOK and (y('circi', K.b('agliyor'), d, -32), v('fil', K.b('agliyor') + .3, -27))
-        if n == 'gul': v('ses_kahkaha', (1.0 if UZ else .75) - .52, -9); v('davulcift', K.e('tez') - .1, -19)
+        if n == 'gul': v('ses_kahkaha', K.b('tez') - (1.3 if UZ else .95), -8); v('davulcift', K.e('tez') - .1, -19)
         if n == 'alay': [v('davulcift', .15 + .87 * i, -15) for i in range(5)]; v('fil', .9, -17); v('esek', 2.2, -24); y('adim', 0, d, -30)
         if n == 'mujde': e = K.e('mujde'); m = 3 if UZ else 2; y('kalabalik', 0, e + .1, -25); [v('vurus', e + .22 + (d - e - .3) / m * i, -9 + i) for i in range(m)]; v('hayret', e + .5, -22)
         if n == 'cift': v('fil', .1, -14); y('citir', .5, d, -30, 3); y('kosma', 0, d, -30, 1); v('hayret', .3, -23); v('esek', .8, -27)
         if n == 'arkamda': es = K.e('sever'); v('gecis', K.e('arkamda') - 1.1, -28); es < YOK and (v('gecis2', es + .05, -18), v('sicrama', es + .32, -19), y('kabarcik', es + .35, d, -24))
         if n == 'ders': e = K.e('ders'); v('gecis', e - .3, -24); v('fil', e + .06, -11); v('gecis2', e + .08, -14); v('hayret', e + .15, -20); v('cizgikos', e + .2, -19)
+        if n == 'comert': v('pop', K.b('comert') - .26, -22); v('pop', K.e('comert') + .05, -20)
+        if n == 'yalvar': [v('pop', .12 + f, -19) for f in (0, .06, .12, .2)]; e = K.e('besle'); v('gecis2', e + .25, -17); v('pop', e + .68, -13); v('fil', e + .8, -16); v('hayret', e + .75, -22)
         if n == 'dur': v('kosma', K.b('dur') - .5, -18); v('pop', K.b('dur') + .35, -20); v('pop', min(K.b('dogru'), K.b('fikra')) - .1, -20); v('ses_gulus', K.e('fikra') + .02, -12)
         if n == 'son': v('fil', K.e('son') + .1, -24); v('pop', K.e('son') + .55, -17); v('davulcift', d - .5, -14)
-    return dict(satir=St, muzik=-13, yatak=Y, vurus=V)
+    return dict(esik=1e-6, satir=St, muzik=-13, yatak=Y, vurus=V)
 def ana():
     O, T = planla(); Q = {p['ad']: p for p in O}; cmd = sys.argv[3]
     if cmd == 'plan': [print(p['ad'], p['bas'], p['d'], p['s']) for p in O]; print('TOPLAM', round(T, 2)); return

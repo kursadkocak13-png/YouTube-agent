@@ -1,0 +1,8 @@
+# efekt.py <on.mp4> : gerçek kanca uzunluğuna göre satır/efekt zamanları -> episodes/121/efekt.json
+import json,sys,subprocess as sp
+P=json.load(open('plan.json')); L=json.load(open('b.json')); n=lambda f:int(sp.run(['ffprobe','-v','error','-count_packets','-select_streams','v','-show_entries','stream=nb_read_packets','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().strip(','))
+N=n(sys.argv[1]); B=sum(n(f'v_{k}.mp4') for k,_,_ in P['shots']); H=(N-B)/30; print('kanca',H,'plan',P['HD'],'toplam',N/30); S={k:(H+a,d) for k,a,d in P['shots']}; E=N/30; r=lambda x:round(x,3)
+b=lambda k:S[k][0]; e=lambda k:S[k][0]+S[k][1]; d2=S['s2'][1]; a2=b('s2')+d2*.46; d4=S['s4'][1]; d6=S['s6'][1]; d7=S['s7'][1]
+Y=[['ates',0,H,-37],['kalabalik',b('s1'),e('s1'),-33],['kosma',b('s1'),e('s1'),-36],['kus1',b('s2'),e('s3'),-37],['citir',b('s2')+.3,a2,-31],['citir',a2+1.25,e('s2'),-29,3],['kalabalik',b('s3'),e('s3'),-36,3],['kus2',b('s4'),e('s4'),-38],['kosma',b('s4')+d4*.2+.26,e('s4'),-33,1],['ates',b('s5'),e('s6'),-38],['yaprak',b('s7'),e('s7'),-37],['kus1',b('s7'),E-.1,-37,4]]
+V=[['vurus',.03,-15],['gecis2',.3,-21],['fil',b('s2')-.12,-17],['gecis',a2+.35,-20],['hayret',a2+.75,-22]]+[['cizgikos',b('s4')+d4*k+.2,-21-1.5*i] for i,k in enumerate((.2,.52))]+[['pop',b('s4')+d4*k,-19] for k in (.2,.36,.52,.68)]+[['vurus',b('s5')+.02,-19],['pop',b('s6')+d6*.42,-15],['gecis',b('s7')+d7*.42,-22],['pop',b('s7')+d7*.70+.25,-17],['fil',b('s8')+.05,-22],['esek',b('s8')+.5,-27],['gulme',E-1.35,-24]]
+json.dump(dict(satir=[.12]+[r(H+l['start']) for l in L],muzik=-13,yatak=[[x[0],r(x[1]),r(x[2]),*x[3:]] for x in Y],vurus=[[f,r(t),db] for f,t,db in V]),open('/home/user/youtube-agent/episodes/121_timurun_fili/efekt.json','w'),indent=1,ensure_ascii=False)

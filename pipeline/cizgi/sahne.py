@@ -30,7 +30,7 @@ def samandam(c, x, y, s, r=0):
     c.save(); c.translate(x, y); c.rotate(r); c.scale(s, s); shape(c, [(-184, 14), (-120, -90), (-40, -132), (40, -132), (120, -90), (184, 14), (120, 22), (60, 12), (0, 24), (-60, 12), (-120, 24)], '#e8bd4f', lw=6, line='#7d5a1f', sd=(-20, -20)); [curve(c, [(k, -108 + abs(k) * .35), (k * 1.25, 4)], 4, '#a97b28') for k in (-110, -70, -30, 12, 52, 96)]; c.restore()
 def cit(c, y, x0=0, x1=1080, s=1, x=0): [shape(c, [(a - 13 * s, y), (a - 12 * s, y - 100 * s), (a, y - 122 * s), (a + 12 * s, y - 100 * s), (a + 13 * s, y)], '#b07c48', lw=5, line='#5d3a1e', path=poly, shade=.1, sd=(-6, 0)) for a in np.arange(x0 - (x % (74 * s)), x1 + 80, 74 * s)]; [shape(c, [(x0 - 90, y - k * s), (x1 + 90, y - k * s + 4), (x1 + 90, y - k * s + 20 * s), (x0 - 90, y - k * s + 18 * s)], '#c08c54', lw=5, line='#5d3a1e', path=poly, shade=0) for k in (86, 42)]
 def yol(c, y=1250, x=0):
-    flat(c, [(-200, y), (1300, y), (1300, 2000), (-200, 2000)], '#e3c186', path=poly); flat(c, [(-200, y + 6 * sin(i * 1.7)) if i < 0 else (i * 90 - 200, y + 9 * sin(i * 1.7 + (x // 90) * 1.7)) for i in range(18)] + [(1400, y - 40), (-200, y - 40)], '#8bb257', path=poly)
+    flat(c, [(-200, y), (1300, y), (1300, 2400), (-200, 2400)], '#e3c186', path=poly); flat(c, [(-200, y + 6 * sin(i * 1.7)) if i < 0 else (i * 90 - 200, y + 9 * sin(i * 1.7 + (x // 90) * 1.7)) for i in range(18)] + [(1400, y - 40), (-200, y - 40)], '#8bb257', path=poly)
     r = np.random.default_rng(3)
     for i in range(26): a, b = r.uniform(0, 1500), r.uniform(y + 60, 1900); disc(c, (a - x) % 1500 - 150, b, r.uniform(6, 15), '#c79f63', 1, r.uniform(3, 7))
     for i in range(14): a = (i * 137 - x) % 1500 - 150; b = y + 8 + 20 * (i % 3); [curve(c, [(a + k * 7, b), (a + k * 13, b - 26 - 7 * (i % 2))], 5, '#4f7a35') for k in (-1, 0, 1)]
@@ -71,7 +71,7 @@ def s0(c, t, d, m):
     g = cairo.RadialGradient(292, 1200, 260, 470, 900, 1150); g.add_color_stop_rgba(0, .08, 0, .1, 0); g.add_color_stop_rgba(1, .08, 0, .1, .5); c.set_source(g); c.paint()
 def koyde(c, t, x): gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, (a - x * .45) % 1700 - 250, 1110, .8, 6 * sin(t * 1.6 + a)) for a in (80, 170, 820, 1300)]; tepe(c, x, 1120, 30, .005, '#8bb257', .5, 300); [ev(c, (a - x * .62) % 2100 - 350, 1215, .92, renk=r) for a, r in ((180, '#e7c595'), (760, '#f0d7ae'), (1420, '#dfb583'))]; yol(c, 1230, x)
 def s1(c, t, d, m):
-    x = t * 330; kam(c, 540 - 26 * cos(t), 960, 1.03 + .04 * t / d); koyde(c, t, x); f = t * 9.5
+    x = t * 330; kam(c, 540 - 26 * cos(t), 1015, 1.03 + .04 * t / d); koyde(c, t, x); f = t * 9.5
     for i, (k, xx, yy, s) in enumerate(((3, 60, 1290, .78), (4, 260, 1285, .8), (2, 440, 1290, .78), (1, -20, 1400, .92), (0, 200, 1405, .92), (4, 410, 1400, .9))):
         D = dict(KOY[k]); 
         if i == 0: D['robe'] = '#7b6f9c'
@@ -79,7 +79,7 @@ def s1(c, t, d, m):
         u = f + i * 1.3; kal = abs(sin(u * .5)); human(c, xx + 6 * sin(t + i), yy, s, D, dict(yuru=u, turn=.75, look=(.7, 0), brow=-.4, smile=1, m=.55 * (sin(u) > .2), mw=.8, blink=goz(t, i), el=(None, (132, -430 - 60 * kal, 'yumruk', 0))))
     human(c, 780, 1410, .98, HOCA, dict(yuru=f, turn=.8, look=(.6, -.1), brow=.3, smile=1, egil=-.03, blink=goz(t), bas=(0, 0, .04 * sin(f)), el=((-128 + 24 * sin(f), -250, 'yumruk', 0), (150, -440 - 20 * abs(sin(f)), 'isaret', .15)))); [toz(c, 120 + i * 170, 1420, (t * 1.7 + i * .37) % 1, .5, 3, i) for i in range(5)]
 def s2(c, t, d, m):
-    a = d * .46; kam(c, lerp(430, 600, ease((t - a + .5) / .7)), 960 - 20 * ease((t - a) / 1), lerp(1.12, 1.0, ease((t - a + .5) / .7))); gok(c, t); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1110, .8, 6 * sin(t * 1.6 + x)) for x in (40, 120, 620)]; tepe(c, 0, 1120, 30, .005, '#8bb257'); ev(c, 330, 1200, .7, renk='#f0d7ae'); yol(c, 1230)
+    a = d * .46; kam(c, lerp(430, 600, ease((t - a + .5) / .7)), 1055 - 20 * ease((t - a) / 1), lerp(1.12, 1.0, ease((t - a + .5) / .7))); gok(c, t); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1110, .8, 6 * sin(t * 1.6 + x)) for x in (40, 120, 620)]; tepe(c, 0, 1120, 30, .005, '#8bb257'); ev(c, 330, 1200, .7, renk='#f0d7ae'); yol(c, 1230)
     L = (t > a) * ease((t - a - .35) / .5); yen = ease((t - a - 1.25) / .35); ev(c, 900, 1330, 1.15, dam=0, ot=1, renk='#e7c595')
     if L < .02: samandam(c, 900, 1330 - 230, 1.15)
     else:
@@ -100,7 +100,7 @@ def s3(c, t, d, m):
     don = ease((t - d * .55) / .3); human(c, 660, 1800, 1.42, HOCA, dict(turn=lerp(-.7, .5, don), look=(lerp(-.7, .6, don), 0), brow=lerp(.7, .2, don), tek=0, smile=lerp(-.1, 1, ease((t - d * .7) / .3)), blink=goz(t, .3), egil=.02 * sin(t * 2), bas=(0, -6 * ease((t - d * .7) / .2), 0)))
     human(c, 215, 1840, 1.4, KOY[0], dict(turn=.8, look=(.7, 0), m=m, mw=.7, brow=.5 + .4 * m, egil=.05 + .02 * m, blink=goz(t, .8), bas=(4 * m, -5 * m, .03 * sin(t * 9) * m), elonde=1, el=((-120, -290 - 50 * m, 'acik', -.2), (206, -318 + 10 * sin(t * 13) * (t < .7), 'acik', .9))))
 def s4(c, t, d, m):
-    x = t * 300; kam(c, 540, 960, 1.02); gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#c3bd72', .3); tepe(c, x, 1120, 30, .005, '#a8ab5c', .5, 300)
+    x = t * 300; kam(c, 540, 1010, 1.02); gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#c3bd72', .3); tepe(c, x, 1120, 30, .005, '#a8ab5c', .5, 300)
     yol(c, 1230, x); cx = 1560 - 1.0 * x * (900 / (300 * d)) ; cadir(c, max(cx, 850), 1300, 1.22, t); f = t * 8.5; T = [d * k for k in (.2, .36, .52, .68)]
     for i, (k, xx) in enumerate(((3, 40), (2, 180), (4, 320), (0, 450))):
         u = t - T[i]; y = 1395 + 14 * (i % 2)
@@ -121,10 +121,10 @@ def s6(c, t, d, m):
         w = sin(t * 5); fil(c, -190, 165, .5, dict(t=t, kulak=.14 * w, look=(.8, 0), lid=.2, hortum=[(96, 30), (170, 60), (214, 0), (196, -70)], bob=6 * abs(w))); fil(c, 215, 165, .47, dict(t=t, kulak=-.14 * w, look=(.8, 0), lid=.35, hortum=[(96, 30), (170, 60), (214, 0), (196, -70)], bob=6 * abs(w + .4)), -1, True); kalp(c, 10, -150 + 8 * w, 1.0 + .16 * abs(sin(t * 7))); c.restore()
 def tas(c, x, y, s, yil): shape(c, [(x - 100 * s, y), (x - 104 * s, y - 210 * s), (x - 60 * s, y - 272 * s), (x + 60 * s, y - 272 * s), (x + 104 * s, y - 210 * s), (x + 100 * s, y)], '#d9d2c3', lw=8, line='#4a4038', sd=(-20, -16)); text(c, yil, x, y - 130 * s, 78 * s, '#b3262f', 0)
 def s7(c, t, d, m):
-    p = ease((t - d * .40) / (d * .36)); X = 1750 * p; kam(c, 540, 960, 1.02); gok(c, t, X); daglar(c, X); tepe(c, X, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, a - X * .55, 1120, .8, 6 * sin(t * 1.6 + a)) for a in (60, 380, 900, 1250, 1900)]; tepe(c, X, 1130, 30, .005, '#8bb257', .5, 300); yol(c, 1230, X); c.save(); c.translate(-X, 0)
+    p = ease((t - d * .40) / (d * .36)); X = 1750 * p; kam(c, 540, 1000, 1.02); gok(c, t, X); daglar(c, X); tepe(c, X, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, a - X * .55, 1120, .8, 6 * sin(t * 1.6 + a)) for a in (60, 380, 900, 1250, 1900)]; tepe(c, X, 1130, 30, .005, '#8bb257', .5, 300); yol(c, 1230, X); c.save(); c.translate(-X, 0)
     tas(c, 860, 1350, 1.1, '1284'); hx = 470 - 24 * t; esek(c, hx, 1420, 1.12, dict(yuru=t * 6, blink=goz(t, 1)), -1); human(c, hx + 6, 1290 - 8 * abs(sin(t * 6)), .86, HOCA, dict(oturur=1, turn=.85, look=(.7, 0), smile=1, brow=.5, blink=goz(t), bas=(0, 0, .03 * sin(t * 6)), el=(None, (150, -520 + 0 * t, 'acik', .3 + .4 * sin(t * 10)))))
     [ (disc(c, 1140 + i * 130, 1330, 9, '#a97b48')) for i in range(6)]; tas(c, 1750 + 230, 1350, 1.1, '1402'); u = t - d * .70; bk = sin(max(0, u) * 4.2); human(c, 1750 + 640, 1420, 1.0, TIMUR, dict(t=t, turn=bk * .9, look=(bk * .8, 0), brow=.7, lid=.05, wide=.5, smile=-.5, m=.25, mw=0, el=((-150, -240, 'yumruk', 0), (86, -610, 'acik', -1.2)), elonde=1)); u > .25 and text(c, '?', 1750 + 860, 720 - 14 * sin(t * 6), 170 * back((u - .25) / .25), '#ffe08a', 16); c.restore()
-    if p > .01: yil = int(round(lerp(1284, 1402, p))); shape(c, [(330, 330), (750, 330), (770, 430), (750, 528), (330, 528), (310, 430)], '#8d1f2d', lw=9); text(c, str(yil), 540, 470, 118, '#ffe08a', 0)
+    if p > .01: yil = int(round(lerp(1284, 1402, p))); shape(c, [(330, 300), (750, 300), (770, 400), (750, 498), (330, 498), (310, 400)], '#8d1f2d', lw=9); text(c, str(yil), 540, 440, 118, '#ffe08a', 0)
 def s8(c, t, d, m):
     kam(c, 540, 960, lerp(1.1, 1.0, ease(t / 1.2))); gok(c, t); c.save(); c.translate(0, -120); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1100, .8, 6 * sin(t * 1.6 + x)) for x in (30, 1040)]; tepe(c, 0, 1100, 24, .005, '#8bb257'); ev(c, 170, 1180, .8, dam=0, ot=1); ev(c, 920, 1185, .8, dam=0, ot=1, renk='#f0d7ae'); yol(c, 1190); flat(c, [(-200, 1960), (1400, 1960), (1400, 2100), (-200, 2100)], '#e3c186', path=poly); w = sin(t * 5)
     for i, (k, x) in enumerate(((3, 60), (1, 1010), (2, 900))): human(c, x, 1235, .56, KOY[k], dict(turn=(.6, -.6, -.4)[i], look=((.7, -.7, -.6)[i], .2), wide=1, lid=0, brow=1, m=.35 + .3 * abs(sin(t * 7 + i)), mw=.1, bob=3 * w, el=((-88, -600, 'acik', .5), (88, -600, 'acik', -.5)), elonde=0))

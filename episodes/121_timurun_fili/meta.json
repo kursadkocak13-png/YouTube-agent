@@ -1,14 +1,25 @@
 {
  "title": "Nasreddin Hoca, Timur'un filini neden geri vermedi?",
- "hook_title": "Nasreddin Hoca, Timur'un karşısında yapayalnız kaldı",
- "hook_say": "Nasreddin Hoca, Timur'un karşısında yapayalnız kaldı",
- "hook_alt": ["Bütün köy, Hoca'yı Timur'un önünde bırakıp kaçtı", "Timur'un fili köyü yedi, Hoca bir fil daha istedi"],
+ "hook_title": "Hocam yetiş, Timur'un fili evimi yiyor!",
+ "hook_say": "Hocam yetiş, Timur'un fili evimi yiyor!",
+ "hook_alt": [
+  "Bütün köy Hoca'yı Timur'un önünde bırakıp kaçtı"
+ ],
  "hook_scene": 0,
  "kalip": "v5",
- "stil": "2B çizgi film (konturlu, düz renk; pipeline/cizgi, tamamı kodla özgün çizim)",
- "ses": "anlatıcı: kanalın eski sesi (refB); Timur, Hoca, köylü: OmniVoice ses tasarımı (gerçek kişi değil)",
+ "stil": "2B çizgi film; anlatıcı yok, karakterler konuşur (pipeline/cizgi/film121.py, tamamı kodla özgün çizim)",
+ "ses": "Hoca, Timur, köylüler: OmniVoice ses tasarımı (gerçek kişi değil)",
  "kaynak": "Timur'un fili fıkrası (Akşehir anlatısı). TDV İslâm Ansiklopedisi, Nasreddin Hoca maddesi: Hoca 683/1284'te öldü, Timur'la karşılaştığı iddiası doğru değil. Timur Anadolu'ya 1402'de geldi.",
  "mood": "comic",
- "scenes": [{"title": "TİMUR'UN FİLİ", "sub": "", "move": "push"}],
- "end": []
+ "scenes": [
+  {
+   "title": "TİMUR'UN FİLİ",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": [],
+ "anlatici": "yok (karakterler konuşur)",
+ "sure_max": 62,
+ "sure_notu": "26 Ara kullanıcı: TT/IG 1 dakika, YouTube 2 dakika"
 }

@@ -60,7 +60,7 @@ def limb(c, P, R, fill, cap=1, acik=True, **k):
     k.setdefault('j', .3); shape(c, O, fill, path=poly, ac=ac if acik else None, **k); return Q
 def boru(c, P, R, fill, lw=7, shade=.17, sd=(-10, -12), acik=0):
     """daire birleşimiyle tüp: dirsek gibi sert kıvrımda kendini kesmez. acik: baştan konturu çizilmeyecek uzunluk"""
-    S.n += 1; Q = samp(P, 14); r_ = np.interp(np.linspace(0, len(R) - 1, len(Q)), range(len(R)), R); L = 0
+    S.n += 1; Q = samp(P, max(14, int(sum(hypot(q[0] - p[0], q[1] - p[1]) for p, q in zip(P, P[1:])) / (len(P) - 1) / 6))); r_ = np.interp(np.linspace(0, len(R) - 1, len(Q)), range(len(R)), R); L = 0
     def un(k, a=0, dx=0, dy=0):
         for (x, y), q in list(zip(Q, r_))[a:]: c.new_sub_path(); c.arc(x + dx, y + dy, q + k, 0, 2 * pi)
     a = 0
@@ -116,6 +116,7 @@ def head(c, D, P):
     elif hat == 'sarik':
         ell(c, 0, -118, 62, 46, D.get('hatc2', '#b5432f')); shape(c, [(-108, -58), (-122, -92), (-92, -122), (0, -130), (94, -122), (124, -90), (108, -56), (0, -46)], D['hatc'])
         for k in ([(-116, -84), (-20, -104), (92, -66)], [(-88, -120), (20, -122), (118, -88)]): curve(c, k, 4.5, mix(D['hatc'], INK, .5))
+    elif hat == 'kel': [curve(c, [(k * 9, -72), (k * 16, -100), (k * 26, -112 + 5 * abs(k))], 5, D.get('hair', '#3a241a')) for k in (-1, 0, 1)]
     elif hat == 'takke': shape(c, [(-96, -46), (-90, -104), (-46, -140), (0, -148), (48, -140), (92, -104), (98, -46), (0, -62)], D['hatc']); curve(c, [(-94, -74), (0, -92), (96, -74)], 5, D.get('hatc2', '#f0d9a0'))
     elif hat == 'yazma': shape(c, [(-104, -8), (-92, -70), (-40, -104), (30, -106), (92, -72), (104, -10), (112, -60), (70, -128), (0, -142), (-78, -128), (-118, -60)], D['hatc']); [disc(c, x, y, 6, D.get('hatc2', '#f6e3a1')) for x, y in ((-84, -98), (-36, -122), (18, -124), (70, -104))]
     elif hat == 'timur':
@@ -141,7 +142,9 @@ def arm(c, D, sx, tgt, kind, ang, w):
     l = hypot(b[0] - e[0], b[1] - e[1]) or 1; k = max(.3, 1 - 34 / l); q = (lerp(e[0], b[0], k), lerp(e[1], b[1], k)); kk = max(.05, 1 - 80 / l); boru(c, [a, e, (lerp(e[0], b[0], kk), lerp(e[1], b[1], kk))], [40 * w, 38, 41], D['robe'], acik=34); u = (lerp(e[0], b[0], k - 16 / l), lerp(e[1], b[1], k - 16 / l)); limb(c, [u, q], [42, 44], D.get('trim', '#e9c46a'), cap=.3, acik=False, lw=6, shade=.1)
 def human(c, x, y, s, D, P, flip=1):
     """P: turn look blink lid brow smile m mw wide ter | el=(sol(x,y,tür,açı), sağ(...)) | yuru=faz | egil baş yay oturur"""
-    c.save(); c.translate(x, y); c.scale(s * flip, s); w = D.get('w', 1); hh = D.get('h', 1); f = P.get('yuru'); bob = abs(sin(f)) * 13 if f is not None else P.get('bob', 0)
+    c.save(); c.translate(x, y); c.scale(s * flip, s); w = D.get('w', 1); zp = P.get('zipla', 0)
+    if P.get('golge', 1): disc(c, 6, 0, (138 if not P.get('oturur') else 175) * w * (1 - min(.45, zp / 900)), '#3a1c2c', .24, 24)
+    c.translate(0, -zp); hh = D.get('h', 1); f = P.get('yuru'); bob = abs(sin(f)) * 13 if f is not None else P.get('bob', 0)
     sq = P.get('yay', 0); c.rotate(P.get('egil', 0)); c.scale(1 + sq * .5, hh * (1 - sq)); boot = D.get('boot', '#e0a02e')
     L, Rr = P.get('el', (None, None)); L = L or (-112 * w, -238, 'yumruk', 0); Rr = Rr or (112 * w, -238, 'yumruk', 0)
     if P.get('oturur'):
@@ -169,8 +172,8 @@ KOY = [dict(skin='#e2a273', robe='#c9652f', ic='#f3e2bd', kusak='#3f6f8f', hat='
  dict(skin='#e8ab7d', robe='#8a6b4a', ic='#f1e3c0', kusak='#2f7f6d', hat='takke', hatc='#2f7f6d', beard=None, biyik='kalin', hair='#1f1512', nose=1.3, w=1.3, h=.96, trim='#654a30', boot='#4a3324')]
 # ---------------------------------------------------------------- hayvanlar
 def fil(c, x, y, s, P, flip=1, disi=False):
-    """yandan fil (sağa bakar). P: hortum=[4 nokta] kulak=açı m göz(lid,look) sis(şişkinlik) yuru bob ortu"""
-    c.save(); c.translate(x, y); c.scale(s * flip, s); g = '#a9a6b8' if disi else '#8f98a8'; g2 = mix(g, INK, .16); f = P.get('yuru'); z = 1 + .16 * P.get('sis', 0); q = [(sin((f or 0) + a) * 34 if f is not None else 0, max(0, cos((f or 0) + a)) * 24 if f is not None else 0) for a in (0, pi, pi * .6, pi * 1.6)]; bob = abs(sin(f)) * 9 if f is not None else P.get('bob', 0)
+    """yandan fil (sağa bakar). sapka=köylünün takkesi, yas=gözyaşı. P: hortum=[4 nokta] kulak=açı m göz(lid,look) sis(şişkinlik) yuru bob ortu"""
+    c.save(); c.translate(x, y); c.scale(s * flip, s); disc(c, 0, -2, 330, '#3a1c2c', .24 * P.get('golge', 1), 34); g = '#a9a6b8' if disi else '#8f98a8'; g2 = mix(g, INK, .16); f = P.get('yuru'); z = 1 + .16 * P.get('sis', 0); q = [(sin((f or 0) + a) * 34 if f is not None else 0, max(0, cos((f or 0) + a)) * 24 if f is not None else 0) for a in (0, pi, pi * .6, pi * 1.6)]; bob = abs(sin(f)) * 9 if f is not None else P.get('bob', 0)
     for i, xx in ((0, -150), (1, 150)): dx, dy = q[i]; limb(c, [(xx, -230), (xx + dx * .5, -120), (xx + dx, -16 - dy)], [64, 52, 56], g2)
     curve(c, [(-262, -360 - bob), (-316, -300), (-306 + 16 * sin(P.get('t', 0) * 4), -216)], 15); ell(c, -306 + 16 * sin(P.get('t', 0) * 4), -206, 13, 22, '#4a4552', lw=5)
     c.save(); c.translate(0, -bob); shape(c, [(-262 * z, -330), (-236 * z, -458), (-110, -528 * (.96 + .04 * z)), (60, -520 * (.96 + .04 * z)), (210, -470), (252, -330), (214, -196 + 20 * (z - 1)), (60, -146 + 120 * (z - 1)), (-120, -146 + 120 * (z - 1)), (-232 * z, -206)], g, sd=(-34, -40))
@@ -187,10 +190,12 @@ def fil(c, x, y, s, P, flip=1, disi=False):
     eye(c, 46, -44, 25, 30, P.get('look', (.4, .2)), 1 if P.get('blink') else P.get('lid', .3), g); limb(c, [(16, -94 + 12 * P.get('brow', 0)), (48, -104), (82, -88)], [6, 8, 4], '#4a4552', lw=4, shade=0)
     if disi: [curve(c, [(62 + 7 * i, -62 + 4 * i), (78 + 9 * i, -78 + 6 * i)], 6) for i in range(3)]; [ell(c, -8 + 19 * cos(a), -152 + 19 * sin(a), 13, 13, '#f27aa0', lw=5, shade=0) for a in np.linspace(0, 2 * pi, 6)[:-1]]; ell(c, -8, -152, 10, 10, '#ffd94d', lw=4, shade=0)
     disc(c, 60, 12, 18, '#e8553a', .22)
+    if P.get('sapka'): c.save(); c.translate(6, -140); c.rotate(-.1); c.scale(.92, .8); shape(c, [(-96, 0), (-90, -58), (-46, -94), (0, -102), (48, -94), (92, -58), (98, 0), (0, -14)], '#a33c2c'); curve(c, [(-94, -26), (0, -44), (96, -26)], 5, '#f0d9a0'); c.restore()
+    if P.get('yas'): [flat(c, [(54 + 6 * k, -14 + 150 * u), (66 + 6 * k, 10 + 150 * u), (54 + 6 * k, 22 + 150 * u), (42 + 6 * k, 10 + 150 * u)], '#7fd0ee', 1 - u) for k in (0, 1, 2) for u in ((P['yas'] * 1.4 + k / 3) % 1,)]
     k = P.get('kulak', 0); c.translate(-44, -70); c.rotate(k); shape(c, [(20, -26), (-60, -70), (-150, -40), (-176, 50), (-130, 150), (-50, 166), (8, 100), (30, 30)], g, sd=(-22, -20)); flat(c, [(0, 0), (-60, -34), (-126, -10), (-142, 52), (-108, 122), (-50, 134), (-10, 80)], '#d79aa0', .55)
     c.restore()
 def esek(c, x, y, s, P, flip=1):
-    c.save(); c.translate(x, y); c.scale(s * flip, s); g = '#9b8b80'; g2 = mix(g, INK, .18); f = P.get('yuru', 0); q = [(sin(f + a) * 34, max(0, cos(f + a)) * 22) for a in (0, pi, pi * .55, pi * 1.55)]; bob = abs(sin(f)) * 8
+    c.save(); c.translate(x, y); c.scale(s * flip, s); disc(c, 0, -2, 200, '#3a1c2c', .24, 24); g = '#9b8b80'; g2 = mix(g, INK, .18); f = P.get('yuru', 0); q = [(sin(f + a) * 34, max(0, cos(f + a)) * 22) for a in (0, pi, pi * .55, pi * 1.55)]; bob = abs(sin(f)) * 8
     for i, xx in ((0, -96), (1, 112)): dx, dy = q[i]; limb(c, [(xx, -170), (xx + dx * .5, -90), (xx + dx, -14 - dy)], [30, 20, 21], g2)
     curve(c, [(-160, -250 - bob), (-196, -190), (-186 + 14 * sin(f), -120)], 11); ell(c, -186 + 14 * sin(f), -108, 13, 26, '#3f3230', lw=5)
     c.translate(0, -bob); shape(c, [(-164, -220), (-140, -286), (-20, -278), (110, -290), (160, -236), (140, -166), (20, -136), (-120, -146)], g, sd=(-22, -26)); shape(c, [(-86, -290), (0, -284), (70, -292), (80, -206), (0, -188), (-92, -206)], '#c2452f'); shape(c, [(-92, -226), (0, -208), (82, -226), (80, -200), (0, -182), (-92, -200)], '#e6b23f', lw=5); c.translate(0, bob)

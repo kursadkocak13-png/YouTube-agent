@@ -1,0 +1,32 @@
+kanca|K|koylu|Hocam yetiş, Timur'un fili evimi yiyor!
+kis|U|koylu2|Kış kış! Haydi, evine git!
+ama|K|hoca|Ama Timur'un karşısına yalnız çıkamam!
+bahce|K|kadin|Dün bahçemi yedi, bugün çamaşırımı!
+kapi|U|koylu2|Benim samanlıktan geriye bir kapı kaldı!
+arkanda|K|koylu|Sen konuş Hocam, biz arkandayız!
+sozver|U|hoca|Söz verin, kimse arkamdan ayrılmayacak!
+soz|U|kadin|Söz Hocam, gölgen gibi olacağız!
+onden|U|hoca|Korkmayın, ben önden yürürüm.
+corba|K|koylu2|Eyvah, ocakta çorbam kaldı!
+karis|K|kadin|Ben de çorbayı karıştırayım!
+esegim|U|koylu|Benim de eşeğim yalnız korkar!
+sessiz|U|hoca|Aslansınız aslan, hiç ses çıkmıyor!
+geldik|K|hoca|İşte geldik, aslanlarım!
+gitmis|K|hoca|Demek aslanlar çorba içmeye gitmiş.
+yazik|U|koylu2|Hocamız şimdi ne hâldedir, yazık!
+tuz|U|kadin|Boş ver, çorbanın tuzu az olmuş.
+konus|K|timur|Konuş Hoca! Köylü filden şikâyetçiymiş.
+vay|U|timur|Ona laf edenin vay hâline!
+yok|K|hoca|Yok efendim! Fil yalnız kalmış, bir de eş isteriz!
+agliyor|U|hoca|Garibim geceleri ağlıyor, köylü de uyuyamıyor.
+tez|K|timur|Tez bir fil daha verin!
+mujde|K|koylu|Müjde, Hoca filden kurtardı bizi!
+neyaptin|K|koylu|Hocam, sen ne yaptın!
+arkamda|K|hoca|Arkamdaydınız ya, hep beraber istedik!
+bakiyor|U|koylu2|Biz ocaktaki çorbaya bakıyorduk!
+sever|U|hoca|İyi, çorbayı filler de sever.
+ders|K|hoca|Sözünün arkasında durmayan, filin önünde durur.
+dur|K|timur|Dur Hoca! Sen benden yüz yıl önce yaşadın!
+dogru|U|hoca|Doğru! Ben göçtüğümde sen doğmamıştın bile.
+fikra|K|hoca|Fıkra bu, efendim!
+son|K|hoca|Sence ben korktum mu, yoksa ders mi verdim?

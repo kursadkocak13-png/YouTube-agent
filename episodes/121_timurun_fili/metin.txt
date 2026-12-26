@@ -1,8 +1,13 @@
-Ama az önce arkasında bütün köy vardı.
-Timur köye bir fil bırakmıştı; fil ne bulursa yiyordu.|0.30
-Hocam, sen konuş, biz arkandayız!|0.25
-Ama otağa yaklaştıkça, köylüler birer birer kaçtı.|0.30
-Söyle Hoca! Filden şikâyetin varmış.|0.30
-Yok efendim! Fil yalnız kalmış; bir de dişisini isteriz!|0.35
-Bu bir fıkra; gerçekte Hoca, Timur'dan yüz yıl önce yaşamıştı.|0.35
-Sence fıkradaki Hoca korktu mu, yoksa köylüye ders mi verdi?|0.35
+Ama Timur'un karşısına yalnız çıkamam!
+Sen konuş Hocam, biz arkandayız!|0.15
+Eyvah, ocakta çorbam kaldı!|0.9
+Ben de çorbayı karıştırayım!|0.25
+İşte geldik, aslanlarım!|0.8
+Konuş Hoca! Köylü filden şikâyetçiymiş.|1.7
+Yok efendim! Fil yalnız kalmış, bir de eş isteriz!|0.9
+Tez bir fil daha verin!|0.35
+Hocam, sen ne yaptın!|0.9
+Arkamdaydınız ya, hep beraber istedik!|0.2
+Dur Hoca! Sen benden yüz yıl önce yaşadın!|0.6
+Fıkra bu, efendim!|0.2
+Sence ben korktum mu, yoksa ders mi verdim?|0.35

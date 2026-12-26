@@ -20,7 +20,7 @@ o=np.zeros((n,2),np.float32)
 for f,a,b,db,*r in C['yatak']:
     k=rd(K+f+'.wav'); x=k[int((r[0] if r else 0)*SR):]; m=int((b-a)*SR); c=int(.8*SR); w=np.linspace(0,1,c)[:,None]
     while len(x)<m: x=np.concatenate([x[:-c],x[-c:]*np.sqrt(1-w)+k[:c]*np.sqrt(w),k[c:]])
-    x=x[:m].copy(); add(o,fade(x*10**(db/20)/np.sqrt((x**2).mean()),.18,.25),a)
+    x=x[:m]*10**(db/20)/np.sqrt((x[:m]**2).mean()); q=C.get('yumusat'); x=q*np.tanh(x/q) if q else x; add(o,fade(x,.18,.25),a)   # yumusat: çıtırtı gibi sivri tepeler tık yapmasın
 for f,t,db in C['vurus']:
     x=rd(K+f+'.wav'); p=np.abs(x).max(); s=np.where(np.abs(x).max(1)>p*.12)[0][0]; add(o,fade(x[max(0,s-240):].copy(),.004,.2)*10**(db/20)/p,t)
 sf.write(T+'/f.wav',o,SR); ff('-i',T+'/f.wav','-i',T+'/m.wav','-i',mus,'-filter_complex',f"[1:a]aformat=channel_layouts=stereo,deesser=i=0.35:m=0.5:f=0.5:s=o,treble=g=-2.5:f=6500,apad=whole_dur={D},atrim=0:{D},asplit=3[v][k][k2];[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{D},volume={C.get('muzik',-11)}dB[m0];[m0][k]sidechaincompress=threshold=0.03:ratio=5:attack=60:release=600[m];[0:a][k2]sidechaincompress=threshold=0.03:ratio=2:attack=40:release=400[f];[v][m][f]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={D-.6}:d=0.6",'-ar','48000','-c:a','pcm_f32le',T+'/x.wav')

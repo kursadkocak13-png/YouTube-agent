@@ -1,13 +1,17 @@
 Ama Timur'un karşısına yalnız çıkamam!
-Sen konuş Hocam, biz arkandayız!|0.15
-Eyvah, ocakta çorbam kaldı!|0.9
-Ben de çorbayı karıştırayım!|0.25
-İşte geldik, aslanlarım!|0.8
-Konuş Hoca! Köylü filden şikâyetçiymiş.|1.7
-Yok efendim! Fil yalnız kalmış, bir de eş isteriz!|0.9
-Tez bir fil daha verin!|0.35
-Hocam, sen ne yaptın!|0.9
-Arkamdaydınız ya, hep beraber istedik!|0.2
-Dur Hoca! Sen benden yüz yıl önce yaşadın!|0.6
-Fıkra bu, efendim!|0.2
-Sence ben korktum mu, yoksa ders mi verdim?|0.35
+Dün bahçemi yedi, bugün çamaşırımı!
+Sen konuş Hocam, biz arkandayız!
+Eyvah, çorbam ocakta kaldı!
+Ben de çorbayı karıştırayım!
+Geldik işte, aslanlarım!
+Demek aslanlar çorba içmeye gitmiş.
+Konuş Hoca! Köylü filden şikâyetçiymiş.
+Yok efendim! Fil yalnız kalmış, bir de eş isteriz!
+Tez bir fil daha verin!
+Müjde komşular, filden kurtulduk!
+Hocam, sen ne yaptın!
+Arkamdaydınız ya, hep beraber istedik!
+Kim sözünün arkasında durmazsa, filin önünde durur!
+Dur Hoca! Sen benden yüz yıl önce yaşadın!
+Fıkra bu, efendim!
+Sence ben korktum mu, yoksa ders mi verdim?

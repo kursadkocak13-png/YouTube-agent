@@ -2,7 +2,7 @@
 # python3 film121.py <iş> <kisa|uzun> plan | kare <plan> <sn> <png> | render <plan...> | efekt
 import sys, os, json, subprocess, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sahne import *
-IP, TUR = sys.argv[1], sys.argv[2]; UZ = TUR == 'uzun'; SR = 24000; YOK = 1e9
+IP, TUR = sys.argv[1], sys.argv[2]; UZ = TUR == 'uzun'; SR = 24000; YOK = 1e9; UZ = UZ or GEN
 DY = {a[0]: a for a in (l.strip().split('|') for l in open(f'{IP}/diyalog.txt') if l.strip())}
 KEL = dict(KOY[1], hat='kel', lid=.05); KOYLU2, KADIN, DEDE, SISKO = KOY[0], KOY[2], KOY[3], KOY[4]
 def ses(a):
@@ -14,6 +14,8 @@ PL = [('dam', [.3, 'kanca', (1.3, 1.5)]), ('kovala', [(1.25, 1.7)]), ('kis@', [.
  ('soru@', [.3, 'yemek', .25]), ('comert@', [.35, 'comert', .6]), ('gul', [(1.3, 1.8), 'tez', (.4, .5)]), ('alay@', [3.7]),
  ('mujde', [(.4, .8), 'mujde', (1.2, 1.5)]), ('cift', [(1.0, 1.5), 'neyaptin', (.45, .5)]), ('arkamda', [.15, 'arkamda', (.5, .45), 'bakiyor@', '.35@', 'sever@', '1.4@']), ('ders', [.2, 'ders', (1.1, 1.3)]), ('yalvar@', [.75, 'kacmayiz', .3, 'besle', 1.6]),
  ('dur', [(.65, .8), 'dur', .3, 'dogru@', '.4@', 'fikra', (.75, 1.1)]), ('son', [.2, 'son', (1.35, 1.6)])]
+if GEN: W, H = 1920, 1080
+YK = dict(dam=(1.05, 80), kovala=(1.25, 60), kis=(1.12, 60), meydan=(1.03, -10), bahce=(1.05, 190), kapi=(1.02, 160), soz=(.97, 80), yuru=(1.12, 40), sessiz=(.93, 170), geldik=(.93, -5), corbabasi=(1.1, 60), timur=(.8, -160), yutkun=(.78, -200), yok=(.86, -10), soru=(.8, -150), comert=(.98, 120), gul=(.8, -130), alay=(1.1, 20), mujde=(1.08, 15), cift=(1.12, 10), arkamda=(1.05, 160), ders=(1.0, 150), yalvar=(1.05, 160), dur=(.86, -135), son=(.93, 190))      # yatay kadraj: plan -> (yakınlık, dikey kayma)
 def planla():
     O, T = [], 0.
     for ad, it in PL:
@@ -65,7 +67,7 @@ def kacis(c, x, y, s, D, t, t0, P, yon=-1, seed=0):
     if u < 0: human(c, x, y, s, D, P); return
     if u < .24: v = ease(u / .24); human(c, x - yon * 34 * v, y, s, D, dict(P, turn=yon * .8, look=(yon * .8, 0), egil=-yon * .2 * v, yay=.12 * v, wide=1.4, lid=0, brow=1, m=max(.4, P.get('m', 0)), el=((-150, -430, 'acik', -.7), (150, -430, 'acik', .7)))); return
     v = u - .24; X = x + yon * (600 * v + 3400 * v * v)
-    if -300 < X < 1400: human(c, X, y, s, D, dict(P, yuru=t * 40, turn=.9, look=(.8, 0), egil=.24, wide=1.2, lid=0, brow=1, m=.7, mw=.3, yay=-.05, el=((-170, -480, 'acik', -.9), (175, -450, 'acik', .9))), yon)
+    if -300 - 600 * GEN < X < 1400 + 600 * GEN: human(c, X, y, s, D, dict(P, yuru=t * 40, turn=.9, look=(.8, 0), egil=.24, wide=1.2, lid=0, brow=1, m=.7, mw=.3, yay=-.05, el=((-170, -480, 'acik', -.9), (175, -450, 'acik', .9))), yon)
     toz(c, x, y, v / .75, 1.15, 8, seed)
 def jest(t, m, k=0, a=-330, g=150): return (g + 16 * sin(t * 5 + k), a - 70 * m - 10 * sin(t * 6 + k), 'acik', .35 + .25 * sin(t * 7 + k) * m)
 SOL = lambda x=-112, y=-238, tur='yumruk', r=0: (x, y, tur, r)
@@ -75,7 +77,7 @@ def patla(c, x, y, u, n=7, r=170, fill='#ffe08a', k=26):
     if 0 < u < 1: [yildiz(c, x + cos(a) * r * ease(u ** .6), y + sin(a) * r * ease(u ** .6) + 90 * u * u, k * (1 - u) + 4, a + 5 * u, fill) for a in np.arange(0, 2 * pi, 2 * pi / n)]
 def hiz(c, t, n=9, renk='#fff8e6', a=.5):
     r = np.random.default_rng(int(t * 15))
-    for i in range(n): y, x, l = r.uniform(300, 1350), r.uniform(-100, 1000), r.uniform(120, 420); c.set_source_rgba(*col(renk), a); c.set_line_width(r.uniform(4, 10)); c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(x, y); c.line_to(x + l, y); c.stroke()
+    for i in range(n): y, x, l = r.uniform(300 + 250 * GEN, 1350), r.uniform(-100 - 400 * GEN, 1000 + 300 * GEN), r.uniform(120, 420); c.set_source_rgba(*col(renk), a); c.set_line_width(r.uniform(4, 10)); c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(x, y); c.line_to(x + l, y); c.stroke()
 def dilek(c, x, y, r, a):      # yuvarlanan çalı: dağınık kıvrımlar (yıldıza benzeyen düz çizgi yok)
     c.save(); c.translate(x, y); c.rotate(a); r_ = np.random.default_rng(5)
     for k in range(9):
@@ -97,7 +99,7 @@ DUZ = [(96, 40), (150, 130), (140, 230), (176, 300)]; AGIZ = [(96, 40), (150, 90
 # ================================================================= SAHNELER f(c, t, d, K)
 def dam(c, t, d, K):
     p0 = .3; son = K.e('kanca'); h0 = son - .15; sars = 12 * max(0, 1 - abs(t - p0) * 5); z = lerp(1.16, 1.0, ease((t - .1) / .7)) + .10 * ease((t - h0) / .5); kam(c, 560 + sars * sin(t * 80) + 90 * ease((t - h0) / .5), lerp(1050, 1000, ease(t)) + sars * cos(t * 67), z)
-    gok(c, t); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1110, .8, 6 * sin(t * 1.6 + x)) for x in (40, 130, 640)]; tepe(c, 0, 1120, 30, .005, '#8bb257'); ev(c, 420, 1200, .7, renk='#f0d7ae'); yol(c, 1230)
+    gok(c, t); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1110, .8, 6 * sin(t * 1.6 + x)) for x in cok((40, 130, 640), -300, 1330)]; tepe(c, 0, 1120, 30, .005, '#8bb257'); ev(c, 420, 1200, .7, renk='#f0d7ae'); yol(c, 1230)
     L = ease((t - p0) / .4); yen = ease((t - p0 - .75) / .4); al = ease((t - h0) / .22); tak = ease((t - h0 - .3) / .3); ex, ey = 880, 1320
     tit = 10 * sin(t * 60) * (t < p0); evx = ex + tit * .3; ev(c, evx, ey, 1.15, dam=0, ot=1, renk='#e7c595')
     TU = [(96, 30), (190, -70), (290, -210), (345, -180)]; TE = [(96, 30), (176, 60), (250, 50), (300 + 4 * sin(t * 50), 0)]; H_ = hortum(TE, TU, L); H_ = hortum(H_, AGIZ, yen); KAP = [(96, 20), (210, -90), (320, -150), (392, -118)]; BAS = [(80, 0), (130, -90), (90, -190), (20, -190)]
@@ -123,7 +125,7 @@ def kalabalik_diz(c, t, K, G, gel=None):
         if gel is not None:
             u = (t - gel - .05 * i) / .45; yon = -1 if x < 600 else 1
             if u < 0: continue
-            if u < 1: dx = yon * 700 * (1 - u) ** 1.6; P.update(yuru=t * 30, egil=(.22 if yon < 0 else -.22) * (1 if u < .7 else -1))
+            if u < 1: dx = yon * (700 + 600 * GEN) * (1 - u) ** 1.6; P.update(yuru=t * 30, egil=(.22 if yon < 0 else -.22) * (1 if u < .7 else -1))
             else: P['egil'] = -yon * -.12 * max(0, 1 - (u - 1) * 3); toz(c, x - yon * -50, y, (u - 1) / 1.3, .7, 5, i)
         human(c, x + dx, y, s, D, yuz(K, kim, t, i * .7, **P))
 def meydan(c, t, d, K):
@@ -149,10 +151,10 @@ def kapi(c, t, d, K):
     c.save(); c.translate(kx, 1690); c.rotate(.06 * sin(t * 6) + .25 * cek); q = [(-150, 0), (-150, -560), (0, -640), (150, -560), (150, 0)]; shape(c, q, '#8a5630', lw=10, path=poly, sd=(-34, -10)); [curve(c, [(k, -10), (k, -600 + abs(k) * .5)], 6, '#5d3a1e') for k in (-75, 0, 75)]; [shape(c, [(-148, a), (148, a), (148, a + 34), (-148, a + 34)], '#4a4552', lw=6, path=poly, shade=0) for a in (-470, -150)]; ell(c, 100, -300, 20, 20, '#e9c46a', lw=6); c.restore()
     if t < e + .8: ell(c, 520, 1240, 42, 40, KOYLU2['skin'], lw=7)
     if g > 0:      # sağdan hortum gelir, kapıyı alır
-        a = 1250 - 480 * g + 900 * cek; boru(c, [(1500 + 900 * cek, 980), (1250 + 700 * cek, 900 + 20 * sin(t * 20)), (a + 60, 1060), (a, 1180)], [120, 100, 78, 60], '#8f98a8', 9); [curve(c, [(a + 20 + 50 * i, 1130 - 54 * i - 46), (a + 66 + 50 * i, 1130 - 54 * i)], 5, '#6f7788') for i in range(5)]
+        a = 1250 - 480 * g + 900 * cek; boru(c, [(2300 + 900 * cek, 700)] * GEN + [(1500 + 900 * cek, 980), (1250 + 700 * cek, 900 + 20 * sin(t * 20)), (a + 60, 1060), (a, 1180)], [150] * GEN + [120, 100, 78, 60], '#8f98a8', 9); [curve(c, [(a + 20 + 50 * i, 1130 - 54 * i - 46), (a + 66 + 50 * i, 1130 - 54 * i)], 5, '#6f7788') for i in range(5)]
 def supurge(c, x, y, r, s=1): c.save(); c.translate(x, y); c.rotate(r); c.scale(s, s); limb(c, [(0, 120), (0, -250)], [9, 9], '#9a6a3a', lw=6, shade=0); shape(c, [(-26, -240), (26, -240), (70, -400), (36, -388), (0, -410), (-36, -388), (-70, -400)], '#e8bd4f', lw=7, line='#7d5a1f'); curve(c, [(-34, -276), (0, -268), (34, -276)], 8, '#a33c2c'); c.restore()
 def kis(c, t, d, K):
-    b, e = K.b('kis'), K.e('kis'); al = ease((t - e - .1) / .22); sav = ease((t - e - .62) / .16); kam(c, 540, 1000, 1 + .05 * ease(t / d)); fon(c, t, 1500); m, _ = K.agiz('koylu2', t); sal = sin(t * 15) * (b - .1 < t < e); X = lerp(1350, 800, ease(t / .35)); u = t - e - .70
+    b, e = K.b('kis'), K.e('kis'); al = ease((t - e - .1) / .22); sav = ease((t - e - .62) / .16); kam(c, 540, 1000, 1 + .05 * ease(t / d)); fon(c, t, 1500); m, _ = K.agiz('koylu2', t); sal = sin(t * 15) * (b - .1 < t < e); X = lerp(1350 + 400 * GEN, 800, ease(t / .35)); u = t - e - .70
     TU = hortum(DUZ, [(96, 20), (190, -40), (260, -90), (300, -60)], al); TU = hortum(TU, [(96, 30), (180, 60), (240, 90), (330, 40)], sav); sp_ = 2.0 * sav - .6 * al; fil(c, 290, 1370, .92, dict(t=t, sapka=1, kulak=.12 * sin(t * 6) + .25 * al, look=(.8, .1), lid=.5 if al < .5 else .15, tek=1, hortum=TU, sis=.4, brow=.2 if not al else -.5, bob=4 * sin(t * 4), blink=goz(t, .5)))
     hx, hy = 290 + (250 + TU[3][0]) * .92, 1370 + (-430 + TU[3][1]) * .92; P = yuz(K, 'koylu2', t, turn=-.7, look=(-.7, -.2), brow=-.8 if t < e else 1, wide=1.5 * (t > e), lid=.05, smile=-.6, yuru=t * 24 if t < .35 else None, egil=-.05 * sal, el=(SOL(-150, -420 + 30 * sal), (100, -400 + 30 * sal, 'yumruk', 0)) if al < .5 else (SOL(-130, -480, 'acik', -.4), (130, -480, 'acik', .4)))
     if u < 0: human(c, X, 1400, .9, KOYLU2, P)
@@ -169,7 +171,7 @@ def corbabasi(c, t, d, K):
     human(c, 290, 1480, 1.0, KOYLU2, yuz(K, 'koylu2', t, .4, turn=.6 if m1 < .05 else .15, look=(.5, .3) if m1 < .05 else (.2, -.7), brow=.9 if t < K.e('yazik') + .1 else .3, smile=-.5 if t < K.e('yazik') + .1 else 1, blink=ic > .5 or goz(t, .4), bas=(0, -10 * ic, 0), el=(SOL(), ((kasik[0] - 290) - 40, -400 + 10 * sin(a), 'yumruk', 0)))); limb(c, [(430 + 50 * cos(a), 1080), kasik], [9, 8], '#9a6a3a', lw=6)
     by = lerp(-290, -430, ease((t - K.b('tuz') + 1.1) / .2)) if t < K.b('tuz') - .5 else lerp(-430, -290, ease((t - K.b('tuz') + .15) / .15)) if ic == 0 else lerp(-290, -430, ic); human(c, 830, 1480, 1.0, KADIN, yuz(K, 'kadin', t, 1, turn=-.5 if m2 < .05 else -.1, look=(-.5, .2) if m2 < .05 else (0, 0), brow=.2, tek=1 if m2 > .05 else 0, lid=.35, smile=.2 if ic == 0 else 1, blink=ic > .5 or goz(t, 1), bas=(0, -10 * ic, 0), el=((-50, by, 'acik', .6), (50, by, 'acik', -.6) if m2 < .05 else (170, -430 - 40 * m2, 'acik', .5)))); kase(826, 1480 + by - 20 - 6 * hup, 1.25)
 def alay(c, t, d, K):
-    x = t * 230; h = t * 7.2; kam(c, 540, 1000, lerp(1.12, 1.0, ease(t / 1.2))); gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, (a - x * .45) % 1700 - 250, 1110, .8, 6 * sin(t * 1.6 + a)) for a in (80, 170, 820, 1300)]; tepe(c, x, 1120, 30, .005, '#8bb257', .5, 300); yol(c, 1230, x); fx = lerp(-420, 330, ease(t / 1.5))
+    x = t * 230; h = t * 7.2; kam(c, 540, 1000, lerp(1.12, 1.0, ease(t / 1.2))); gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, sar(a - x * .45, 1700, 250), 1110, .8, 6 * sin(t * 1.6 + a)) for a in cok((80, 170, 820, 1300), 1900, 2440)]; tepe(c, x, 1120, 30, .005, '#8bb257', .5, 300); yol(c, 1230, x); fx = lerp(-420 - 600 * GEN, 330, ease(t / 1.5))
     fil(c, fx, 1360, .95, dict(t=t, yuru=h, kulak=.18 * sin(h), look=(.6, -.1), lid=.4, hortum=[(96, 20), (180, -20), (230, -110), (290 + 20 * sin(h), -170)]), 1, True); [kalp(c, fx + 330 + 30 * sin(t * 3 + i), 760 - 240 * ((t * .5 + i / 3) % 1), .5 + .4 * sin(pi * ((t * .5 + i / 3) % 1)), a=.2 * sin(t * 3 + i)) for i in range(3)]
     esek(c, 730, 1420, .86, dict(yuru=h * 1.3, blink=goz(t, 1.2))); human(c, 722, 1318 - 7 * abs(sin(h * 1.3)), .76, HOCA, yuz(K, 'hoca', t, golge=0, oturur=1, turn=.2, look=(.1, 0), lid=.3, smile=1, brow=.6, tek=1, bas=(0, 0, .05 * sin(h)), el=((-60, -250, 'yumruk', 0), (150, -470 + 20 * sin(h), 'acik', .3 + .2 * sin(h)))))
     vur = max(0, sin(h * 2)); X = 1000; human(c, X, 1400, .84, dict(TIMUR, robe='#46566b', ic='#8d1f2d', w=1.05, beard=None, biyik='ince', burma=0, kurk=None, bw=9), dict(t=t, yuru=h * 1.3, turn=-.2, look=(-.2, .2), smile=1, brow=.4, blink=goz(t, .4), el=((-140, -330 - 60 * vur, 'yumruk', 0), (120, -320, 'yumruk', 0)))); c.save(); c.translate(X + 6, 1130 - 10 * abs(sin(h * 1.3))); shape(c, [(-88, -80), (88, -80), (96, 0), (88, 80), (-88, 80), (-96, 0)], '#b3262f', lw=8); [curve(c, [(-84 + 42 * k, -78), (-63 + 42 * k, 78), (-42 + 42 * k, -78)], 5, '#f3e2bd') for k in range(4)]; ell(c, -96, 0, 26, 86, '#f3e2bd', lw=7); c.restore(); limb(c, [(X - 122, 1110 - 50 * vur), (X - 96 - 20 * (1 - vur), 1130 - 90 * vur)], [8, 15], '#7a4a2a', lw=6)
@@ -189,12 +191,12 @@ def yuru(c, t, d, K):
     mh, _ = K.agiz('hoca', t); human(c, 760, 1400, .98, HOCA, yuz(K, 'hoca', t, turn=.8 if mh < .05 else .5, yuru=f, look=(.6, -.1), brow=.2, smile=1, egil=-.03, el=(SOL(-130 + 24 * sin(f), -250), (146, -430 - 18 * abs(sin(f)), 'isaret', .15))))
 def sessiz(c, t, d, K):
     x = 800 + t * 200; kam(c, 540, 960, 1.02); c.save(); c.translate(540, 960); c.scale(1.3, 1.3); c.translate(-540, -1000); gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#c3bd72', .3); tepe(c, x, 1120, 30, .005, '#a8ab5c', .5, 300); yol(c, 1230, x); c.restore(); f = t * 8.5
-    dilek(c, lerp(-120, 420, t / d), 1500 - 90 * abs(sin(t * 5)), 66, t * 7); bx = 120 + 30 * sin(t); human(c, 640, 1790, 1.5, HOCA, yuz(K, 'hoca', t, yuru=f, turn=.7, look=(.5, -.1), blink=1 if K.b('sessiz') - .1 < t < K.e('sessiz') else goz(t), brow=.8, smile=1, egil=-.04, el=(SOL(-130 + 24 * sin(f), -250), (160, -430 - 18 * abs(sin(f)), 'isaret', .15))))
+    dilek(c, lerp(-120 - 450 * GEN, 420, t / d), 1500 - 90 * abs(sin(t * 5)), 66, t * 7); bx = 120 + 30 * sin(t); human(c, 640, 1790, 1.5, HOCA, yuz(K, 'hoca', t, yuru=f, turn=.7, look=(.5, -.1), blink=1 if K.b('sessiz') - .1 < t < K.e('sessiz') else goz(t), brow=.8, smile=1, egil=-.04, el=(SOL(-130 + 24 * sin(f), -250), (160, -430 - 18 * abs(sin(f)), 'isaret', .15))))
 def geldik(c, t, d, K):
     e1 = K.e('geldik'); g1 = K.b('gitmis') if K.b('gitmis') < YOK else d; e2 = K.e('gitmis'); don = ease((t - e1 - .12) / .18); ka = ease((t - g1 + .25) / .25); u = (t - e2 - .22); z = lerp(1.32, .92, back((t - e1 - .3) / .3, 1.2)) if t < g1 - .3 else lerp(.92, 1.3, ka)
     kam(c, lerp(640, 470, ease((t - e1 - .3) / .3)) if t < g1 - .3 else lerp(470, 640, ka), lerp(1060, 960, ease((t - e1 - .3) / .3)) if t < g1 - .3 else lerp(960, 1060, ka), z)
     gok(c, t, 0); daglar(c); tepe(c, 0, 1010, 46, .0042, '#c3bd72'); tepe(c, 0, 1120, 30, .005, '#a8ab5c'); yol(c, 1230); [toz(c, 40 + 90 * i, 1370, (t - .1 * i) / 1.6, .8, 5, i) for i in range(4)]; cadir(c, 1010, 1300, 1.2, t)
-    if t > e1 + .3: dilek(c, lerp(-150, 1500, (t - e1 - .3) / 2.6), 1450 - 80 * abs(sin(t * 5)), 58, t * 7); [curve(c, [(a + 260 * ((t * .9 + i * .3) % 1), y), (a + 90 + 260 * ((t * .9 + i * .3) % 1), y - 16), (a + 190 + 260 * ((t * .9 + i * .3) % 1), y + 4)], 6, '#fff8e6') for i, (a, y) in enumerate(((-40, 1080), (120, 1180), (-20, 1290)))]
+    if t > e1 + .3: dilek(c, lerp(-150 - 500 * GEN, 1500, (t - e1 - .3) / 2.6), 1450 - 80 * abs(sin(t * 5)), 58, t * 7); [curve(c, [(a + 260 * ((t * .9 + i * .3) % 1), y), (a + 90 + 260 * ((t * .9 + i * .3) % 1), y - 16), (a + 190 + 260 * ((t * .9 + i * .3) % 1), y + 4)], 6, '#fff8e6') for i, (a, y) in enumerate(((-40, 1080), (120, 1180), (-20, 1290)))]
     m, _ = K.agiz('hoca', t); ir, w = irkil(t, e1 + .34); hx = 640; P = yuz(K, 'hoca', t, turn=lerp(.4, -1, don), look=(lerp(.2, -.8, don), 0), wide=w, lid=.05, brow=.6 + .4 * don, smile=1 - 1.7 * don, yay=ir, blink=1 if t < e1 and m > .02 else (e1 + 1.0 < t < e1 + 1.1 or e1 + 1.22 < t < e1 + 1.32), el=(lerp_el((-112, -238), (-210, -420 - 20 * m), ease((t - K.b('geldik') - .3) / .3), 'acik', -.8), SOL(112, -238)))
     if ka > 0: P.update(turn=lerp(-1, .05, ka), look=(0, 0), lid=.42, brow=-.1, tek=1, wide=0, smile=-.4, blink=goz(t), el=(SOL(-150, -330, 'acik', -.6), (150, -330, 'acik', .6)) if t < e2 + .2 else (SOL(-150, -560, 'acik', -.6), (150, -560, 'acik', .6)), ter=0)
     if u > 0:      # çadırdan çıkan el Hoca'yı içeri çeker
@@ -213,9 +215,9 @@ def yutkun(c, t, d, K):
     tit = 5 * sin(t * 55) * (1 - fk); yut = max(0, sin((t - d + .95) * 14)) * (d - .95 < t < d - .72); human(c, 300 + tit, 1410, .98, HOCA, dict(turn=lerp(.6, -1, don), look=(lerp(.5, -.8, don), lerp(-.7, 0, don)) if fk < .1 else (.2, -.2), wide=1.4, lid=0, brow=1, smile=lerp(-.8, 1, fk), ter=t * 1.4 if fk < .1 else 0, yay=.07 * yut + .03 * sin(t * 40) * (1 - fk) - .06 * fk, bas=(0, 14 * yut, 0), blink=d - .72 < t < d - .60, el=((-60, -250, 'yumruk', 0), lerp_el((62, -250), (150, -480), fk, 'isaret' if fk > .3 else 'yumruk', .1))))
     if fk > .1: k = back(fk, 2.5); c.save(); c.translate(300, 505); c.scale(k, k); [flat(c, [(cos(q) * 74, sin(q) * 74 - 10), (cos(q + .09) * 118, sin(q + .09) * 118 - 10), (cos(q - .09) * 118, sin(q - .09) * 118 - 10)], '#ffe08a', path=poly) for q in np.arange(0, 6.2, .785)]; text(c, '!', 0, 42, 150, '#ffe08a', 14); c.restore()
 def balon(c, b, ic):
-    [ell(c, 860 - 26 * i, 720 - 62 * i, (15 + 9 * i) * min(1, b), (13 + 8 * i) * min(1, b), '#fffaf0', lw=6, shade=0) for i in range(3)]; c.save(); c.translate(560, 350); c.scale(.05 + .95 * b, .05 + .95 * b); P = [(-430, 20), (-400, -130), (-270, -190), (-120, -240), (60, -228), (220, -238), (370, -160), (440, -30), (410, 120), (270, 190), (90, 215), (-90, 210), (-270, 196), (-390, 130)]; shape(c, P, '#fffaf0', lw=9, shade=.07); ic(); c.restore()
+    [ell(c, 800 + 46 * i if GEN else 860 - 26 * i, 860 - 52 * i if GEN else 720 - 62 * i, (15 + 9 * i) * min(1, b), (13 + 8 * i) * min(1, b), '#fffaf0', lw=6, shade=0) for i in range(3)]; c.save(); c.translate(1330 if GEN else 560, 640 if GEN else 350); c.scale(.05 + .95 * b, .05 + .95 * b); P = [(-430, 20), (-400, -130), (-270, -190), (-120, -240), (60, -228), (220, -238), (370, -160), (440, -30), (410, 120), (270, 190), (90, 215), (-90, 210), (-270, 196), (-390, 130)]; shape(c, P, '#fffaf0', lw=9, shade=.07); ic(); c.restore()
 def yok(c, t, d, K):
-    by, ey, ba = K.b('yok'), K.e('yok'), K.b('agliyor'); L = ey - by; b1 = by + L * .28; b2 = by + L * .62; kam(c, 540, 960, 1 + .05 * ease(t / d)); c.save(); c.translate(540, 960); c.scale(-1.35, 1.35); c.translate(-540, -930); otag(c, t); c.restore(); m, _ = K.agiz('hoca', t); w = sin(t * 5); s_ = .02 * sin(t * 4); uz_ = t > ba
+    by, ey, ba = K.b('yok'), K.e('yok'), K.b('agliyor'); L = ey - by; b1 = by + L * .28; b2 = by + L * .62; kam(c, 860 if GEN else 540, 960, 1 + .05 * ease(t / d)); c.save(); c.translate(540, 960); c.scale(-1.35, 1.35); c.translate(-540, -930); otag(c, t); c.restore(); m, _ = K.agiz('hoca', t); w = sin(t * 5); s_ = .02 * sin(t * 4); uz_ = t > ba
     hay = sin((t - by) * 15) * (t < by + .55); human(c, 540, 1960, 1.78, HOCA, yuz(K, 'hoca', t, .4, turn=.35 + .35 * hay if not uz_ else -.2, look=(.45 + .3 * hay, -.4) if not uz_ else (0, -.8), brow=.8 if t < b2 else .4, tek=1 if t > b2 and m < .15 else 0, lid=.05 if not uz_ else .4, smile=.8 if not uz_ else -.8, egil=s_, el=((-205, -400 - 50 * m, 'acik', -.35), (165, -395 - 45 * m, 'isaret' if b1 < t < ba else 'acik', .12 + .1 * sin(t * 7))) if not uz_ else ((-60, -400 - 12 * m, 'acik', .5), (150, -430 - 40 * m, 'acik', .3 + .2 * sin(t * 5)))))
     if t > b1:
         def ic():
@@ -244,15 +246,15 @@ def gul(c, t, d, K):
     human(c, 540, 1840, 1.98, TIMUR, yuz(K, 'timur', t, .7, oturur=1, t=t, turn=-.3 + .25 * g, look=(-.4, .5) if t < pat else (0, -.3), brow=.1 if t < pat else 1, tek=1 if t < pat else 0, lid=.3 if t < pat else .1, blink=g > .3, m=.55 * g + .5 * ha, mw=.7, smile=lerp(-.4, 1, ease((t - pat) / .1)), yay=.05 * ha - .03 * sis, egil=-.05 * g + .012 * sin(t * 30) * g, bas=(0, -16 * g + 22 * ha, -.08 * g), el=(((-120, -250 + 14 * ha, 'acik', .7), (120, -250 - 14 * ha, 'acik', -.7)) if g > .3 else (SOL(-196, -226), (214, -400 - 50 * m, 'isaret', .5)) if t > b - .1 else (SOL(-196, -226), (60, -470, 'yumruk', 0))), elonde=t < pat))
     if g > .3: [flat(c, [(540 + sx * (190 + 90 * u), 760 + 140 * u * u - 40 * u), (550 + sx * (190 + 90 * u), 785 + 140 * u * u - 40 * u), (540 + sx * (190 + 90 * u), 800 + 140 * u * u - 40 * u), (530 + sx * (190 + 90 * u), 785 + 140 * u * u - 40 * u)], '#7fd0ee', 1 - u) for sx in (-1, 1) for u in ((t * 2.2 + (sx > 0) * .5) % 1,)]
 def koyfon(c, t, kirik=0, dy=-120): 
-    gok(c, t); c.save(); c.translate(0, dy); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1100, .8, 6 * sin(t * 1.6 + x)) for x in (30, 1040)]; tepe(c, 0, 1100, 24, .005, '#8bb257')
-    (kirik_ev if kirik else lambda *a, **k: ev(*a, ot=1, **k))(c, 150, 1180, .8); (kirik_ev if kirik else lambda *a, **k: ev(*a, ot=1, **k))(c, 930, 1185, .8, renk='#f0d7ae'); yol(c, 1190); flat(c, [(-200, 1900), (1400, 1900), (1400, 2300), (-200, 2300)], '#e3c186', path=poly); c.restore()
+    gok(c, t); c.save(); c.translate(0, dy); daglar(c); tepe(c, 0, 1010, 46, .0042, '#a9c36a'); [kavak(c, x, 1100, .8, 6 * sin(t * 1.6 + x)) for x in cok((30, 1040), -330, 1430)]; tepe(c, 0, 1100, 24, .005, '#8bb257')
+    (kirik_ev if kirik else lambda *a, **k: ev(*a, ot=1, **k))(c, 150, 1180, .8); (kirik_ev if kirik else lambda *a, **k: ev(*a, ot=1, **k))(c, 930, 1185, .8, renk='#f0d7ae'); [ev(c, x, 1182, .8, renk=q) for x, q in cok((), (-230, '#dfb583'), (1330, '#e7c595'))]; yol(c, 1190); flat(c, [(-200 - 1000 * GEN, 1900), (1400 + 900 * GEN, 1900), (1400 + 900 * GEN, 2300), (-200 - 1000 * GEN, 2300)], '#e3c186', path=poly); c.restore()
 def mujde(c, t, d, K):
     e = K.e('mujde'); n = 3 if UZ else 2; ad = [e + .22 + (d - e - .3) / n * i for i in range(n)]; st = next((max(0, 1 - (t - a) * 4) for a in ad[::-1] if t >= a), 0); don = t > ad[0] - .02; kam(c, 540 + 14 * st * sin(t * 80), 985 + 26 * st * cos(t * 60), 1.04 + .06 * ease(t / d)); koyfon(c, t); G = [(DEDE, '-', 130, 1310, .8, 0), (SISKO, '-', 960, 1310, .8, 1.1), (KADIN, 'kadin', 320, 1370, .86, 2), (KOYLU2, 'koylu2', 790, 1375, .88, .6), (KEL, 'koylu', 550, 1410, .96, 0)]
     for i, (D, kim, x, y, s, f) in enumerate(G):
         if not don: a = sin(t * 9 + f); P = dict(turn=.6 * sin(t * 4.5 + f), look=(.3, -.2), brow=.8, smile=1, m=.5, mw=.9, el=((-140, -600 + 40 * a, 'acik', -.3), (140, -600 - 40 * a, 'acik', .3)), **sicra(t, 9, 120, f))
         else: P = dict(turn=.85, look=(.9, -.5), wide=1.6, lid=0, brow=1, smile=-.9, m=.25, mw=0, zipla=70 * st * (1 - st) * 4 * .8, yay=.08 * st, ter=t, el=((-90, -430, 'yumruk', 0), (90, -430, 'yumruk', 0)))
         human(c, x, y, s, D, yuz(K, kim, t, i * .6, **P))
-    if not don: [disc(c, (i * 97 + 40 * sin(t * 3 + i)) % 1080, (i * 211 + t * 420) % 1250, 9, ('#e2553d', '#ffe08a', '#7fd0ee', '#f27aa0')[i % 4]) for i in range(26)]
+    if not don: [disc(c, sar(i * 97 + 40 * sin(t * 3 + i), 1080, 0), (i * 211 + t * 420) % 1250, 9, ('#e2553d', '#ffe08a', '#7fd0ee', '#f27aa0')[i % 4]) for i in range(26)]
     else: k = ease((t - ad[0]) / .8); c.push_group(); fil(c, 1750 - 1050 * k, 1560, 1.5, dict(t=t, golge=0, kulak=.1 * sin(t * 5), hortum=[(96, 20), (190, -40), (260, -140), (300, -230)]), -1); g_ = c.pop_group(); c.set_source_rgba(.14, .07, .16, .5); c.mask(g_)
 def cift(c, t, d, K):
     g = ease(t / .5); kam(c, 540, 985, lerp(1.25, 1.0, ease(t / .6))); koyfon(c, t, 1); w = sin(t * 5); b = K.b('neyaptin'); k1, k2 = abs(sin(t * 7)), abs(sin(t * 7 + 1)); c.save(); c.translate(0, -70)
@@ -279,7 +281,7 @@ def ders(c, t, d, K):
     if 0 < u < .6: hiz_y = np.random.default_rng(int(t * 15)); [curve(c, [(560 + a, 940 + k), (760 + a, 930 + k * 1.3), (980 + a, 925 + k * 1.7)], 9, '#fff8e6') for k, a in zip(hiz_y.uniform(-90, 130, 7), hiz_y.uniform(-20, 260, 7))]
     human(c, 560, 1830, 1.18, HOCA, yuz(K, 'hoca', t, turn=.05 + .12 * sin(t * 3), look=(0, 0) if u < .1 else (.8, -.5), brow=.4, tek=1 if u < 0 else 0, smile=1, lid=.12, el=(SOL(-112, -238), (170, -470 - 36 * m, 'isaret', .1 + .15 * sin(t * 6)))))
 def dur(c, t, d, K):
-    b, e, bd, bf, ef = K.b('dur'), K.e('dur'), K.b('dogru'), K.b('fikra'), K.e('fikra'); kam(c, 540, 985, 1.03 + .05 * ease(t / d)); koyfon(c, t, 1); g0 = b - .5; tx = lerp(1500, 760, ease((t - g0) / .35)); gl = ease((t - ef) / .15); m, _ = K.agiz('timur', t); mh, _ = K.agiz('hoca', t); lh = min(bd, bf) - .12; ha = abs(sin(t * 14)) * gl; ir, w = irkil(t, g0 + .2); q1 = back((t - b - .35) / .25) if t > b + .35 else 0; q2 = back((t - lh) / .25) if t > lh else 0
+    b, e, bd, bf, ef = K.b('dur'), K.e('dur'), K.b('dogru'), K.b('fikra'), K.e('fikra'); kam(c, 540, 985, 1.03 + .05 * ease(t / d)); koyfon(c, t, 1); g0 = b - .5; tx = lerp(1500 + 500 * GEN, 760, ease((t - g0) / .35)); gl = ease((t - ef) / .15); m, _ = K.agiz('timur', t); mh, _ = K.agiz('hoca', t); lh = min(bd, bf) - .12; ha = abs(sin(t * 14)) * gl; ir, w = irkil(t, g0 + .2); q1 = back((t - b - .35) / .25) if t > b + .35 else 0; q2 = back((t - lh) / .25) if t > lh else 0
     if q1: levha(c, tx + 132, 1010 - 30 * q1 + 14 * ha, .92 * q1, '1402', .08 * sin(t * 5))
     if q2: levha(c, 178, 1020 - 30 * q2 + 14 * ha, .92 * q2, '1284', -.08 * sin(t * 5))
     human(c, tx, 1420, 1.0, TIMUR, yuz(K, 'timur', t, .5, t=t, yuru=t * 24 if t < g0 + .35 else None, turn=-.65, look=(-.7, 0) if m > .03 or t < lh else (-.5, -.2), brow=-.5 * (1 - gl) + gl, lid=.2, wide=.5 * (t > lh), smile=lerp(-.5, 1, gl), m=.8 * ha, egil=-.16 if t < g0 + .35 else 0, yay=.05 * ha, blink=gl > .5, el=((-175, -430 - 40 * m, 'isaret', -.5) if t < e else (-130, -300, 'yumruk', 0), (165, -480 + 14 * ha, 'yumruk', 0)))); toz(c, tx + 130, 1420, (t - g0 - .3) / .7, 1, 7, 3)
@@ -288,7 +290,7 @@ def son(c, t, d, K):
     e = K.e('son'); m, _ = K.agiz('hoca', t); kam(c, 540, 960, 1 + .04 * t / d); yakin_fon(c, t, 900); L = e - K.b('son'); u = (t - K.b('son')) / L; s1 = u < .5; g = t > e + .42; ir = ease((t - e - .02) / .38); cl_ = ease((t - d + .28) / .2); w = sin(t * 4)
     c.save(); c.translate(1010, 1500); fil(c, 0, 0, 1.1, dict(t=t, golge=0, kulak=.16 * w, look=(.6, .2), lid=.35, bob=5 * abs(w), hortum=[(96, 40), (170, 90), (190, 170), (150, 220)]), -1, True); c.restore(); fil(c, 60, 1500, 1.1, dict(t=t, golge=0, sapka=1, kulak=-.16 * w, look=(.6, .2), lid=.35, bob=5 * abs(w + .3), hortum=[(96, 40), (170, 90), (190, 170), (150, 220)]))
     human(c, 540, 1840, 1.62, HOCA, yuz(K, 'hoca', t, turn=(-.35 if s1 else .35) * (0 < u < 1), look=(0, 0), brow=.7, tek=1 if g else 0, smile=1, lid=.1, blink=e + .55 < t < e + .85, egil=(.04 if s1 else -.04) * (0 < u < 1), el=((-190, -400 - 50 * m, 'acik', -.5) if s1 or u > 1 else SOL(), (190, -400 - 50 * m, 'acik', .5) if not s1 or u > 1 else SAG())))
-    if ir > 0: r = lerp(1300, 330, ir) * (1 - cl_); c.identity_matrix(); c.rectangle(0, 0, W, H); c.arc(545, 1010, max(.1, r), 0, 2 * pi); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); c.set_source_rgb(.06, .03, .06); c.fill(); c.set_fill_rule(cairo.FILL_RULE_WINDING)
+    if ir > 0: r = lerp(1300, 330, ir) * (1 - cl_); c.identity_matrix(); c.rectangle(0, 0, W, H); c.arc(965 if GEN else 545, 470 if GEN else 1010, max(.1, r), 0, 2 * pi); c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); c.set_source_rgb(.06, .03, .06); c.fill(); c.set_fill_rule(cairo.FILL_RULE_WINDING)
 F = dict(soru=soru, comert=comert, yalvar=yalvar, kis=kis, corbabasi=corbabasi, alay=alay, dam=dam, kovala=kovala, meydan=meydan, bahce=bahce, kapi=kapi, soz=soz, yuru=yuru, sessiz=sessiz, geldik=geldik, timur=timur, yutkun=yutkun, yok=yok, gul=gul, mujde=mujde, cift=cift, arkamda=arkamda, ders=ders, dur=dur, son=son)
 # ---------------------------------------------------------------- yazılar
 def bol(s, n=27):
@@ -300,18 +302,22 @@ def bol(s, n=27):
 def yazi(c, ad, t, K):
     c.identity_matrix()
     if ad == 'dam':
+        if GEN:
+            text(c, 'DİVAN DEFTERİ', 960, 84, 34, '#ffe08a', 6)
+            for j, l in enumerate(('Hocam yetiş,', "Timur'un fili evimi yiyor!")): u = back((t - .12 - .3 * j) / .22); u > 0 and text(c, l, 960, 900 + 104 * j, 92 * u, '#ffe08a' if j else '#fff8e6', 20)
+            return
         text(c, 'DİVAN DEFTERİ', 540, 150, 34, '#ffe08a', 6)
         for j, l in enumerate(bol(DY['kanca'][3], 18)): u = back((t - .12 - .22 * j) / .22); u > 0 and text(c, l, 540, 1500 + 100 * j, 88 * u, '#ffe08a' if j else '#fff8e6', 20)
         return
     if ad == 'son' and t > K.e('son') + .05: return
-    c.save(); c.select_font_face('Inter Display', 0, 1); c.set_font_size(27); c.move_to(60, 140); c.set_source_rgba(1, .97, .9, .55); c.show_text('DİVAN DEFTERİ'); c.restore()
+    c.save(); c.select_font_face('Inter Display', 0, 1); c.set_font_size(27); c.move_to(60, 84 if GEN else 140); c.set_source_rgba(1, .97, .9, .55); c.show_text('DİVAN DEFTERİ'); c.restore()
     for a, (b, e) in K.L.items():
-        if b - .06 <= t < e + .22: R = bol(DY[a][3]); [text(c, l, 540, 1560 + 70 * (j - (len(R) - 1) / 2), 56, '#fff8e6', 14) for j, l in enumerate(R)]
+        if b - .06 <= t < e + .22: R = bol(DY[a][3], 45 if GEN else 27); [text(c, l, W / 2, (985 if GEN else 1560) + 70 * (j - (len(R) - 1) / 2), 56, '#fff8e6', 14) for j, l in enumerate(R)]
 def kagit():
     """sabit, yumuşak kâğıt dokusu + köşe karartma (her karede değişmez: dosya küçük kalır)"""
-    r = np.random.default_rng(1); g = np.repeat(np.repeat(r.normal(0, 1, (H // 2, W // 2)), 2, 0), 2, 1); yy, xx = np.mgrid[0:H, 0:W]; v = np.clip(((xx - 540) / 760) ** 2 + ((yy - 960) / 1330) ** 2 - .55, 0, 1) * 60; a = np.clip(8 + g * 4.5 + v, 0, 90).astype(np.uint32); return np.ascontiguousarray((a << 24) | ((a * 40 // 255) << 16) | ((a * 16 // 255) << 8) | (a * 30 // 255)).astype(np.uint32)
+    r = np.random.default_rng(1); g = np.repeat(np.repeat(r.normal(0, 1, (H // 2, W // 2)), 2, 0), 2, 1); yy, xx = np.mgrid[0:H, 0:W]; v = np.clip(((xx - W / 2) / (1351 if GEN else 760)) ** 2 + ((yy - H / 2) / (748 if GEN else 1330)) ** 2 - .55, 0, 1) * 60; a = np.clip(8 + g * 4.5 + v, 0, 90).astype(np.uint32); return np.ascontiguousarray((a << 24) | ((a * 40 // 255) << 16) | ((a * 16 // 255) << 8) | (a * 30 // 255)).astype(np.uint32)
 def kare(p, K, t, tex):
-    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s); c.set_antialias(cairo.ANTIALIAS_GOOD); frame(t); c.save(); F[p['ad']](c, t, p['d'], K); c.restore(); k = tex; c.identity_matrix(); c.set_source_surface(cairo.ImageSurface.create_for_data(memoryview(k), cairo.FORMAT_ARGB32, W, H, W * 4)); c.paint(); yazi(c, p['ad'], t, K); return s
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s); c.set_antialias(cairo.ANTIALIAS_GOOD); frame(t); KADRAJ[:] = YK[p['ad']]; c.save(); F[p['ad']](c, t, p['d'], K); c.restore(); k = tex; c.identity_matrix(); c.set_source_surface(cairo.ImageSurface.create_for_data(memoryview(k), cairo.FORMAT_ARGB32, W, H, W * 4)); c.paint(); yazi(c, p['ad'], t, K); return s
 def efekt(O, T):
     Y, V, St = [], [], []
     for p in O:

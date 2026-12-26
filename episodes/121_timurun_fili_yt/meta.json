@@ -21,5 +21,6 @@
  "end": [],
  "anlatici": "yok (karakterler konuşur)",
  "sure_max": 125,
- "sure_notu": "26 Ara kullanıcı: TT/IG 1 dakika, YouTube 2 dakika"
+ "sure_notu": "26 Ara kullanıcı: YouTube'da uzun video (yatay 1920x1080, 2 dk) + Short (dikey 1 dk)",
+ "yatay": true
 }

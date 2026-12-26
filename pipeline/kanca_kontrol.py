@@ -35,7 +35,8 @@ if V5:
 if vid:
     pr = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height,r_frame_rate:format=duration', '-of', 'csv=p=0', vid], capture_output=True, text=True).stdout.split()
     wh, dur = pr[0], float(pr[-1])
-    if not wh.startswith('1080,1920,30'): err.append(f"çözünürlük/fps {wh}")
+    bek = '1920,1080,30' if meta.get('yatay') else '1080,1920,30'      # yatay: YouTube uzun video
+    if not wh.startswith(bek): err.append(f"çözünürlük/fps {wh}")
     MAXS = float(meta.get('sure_max', 37))   # yalnız kullanıcının açıkça istediği süre için meta 'sure_max'
     if dur > MAXS + 0.05: err.append(f"süre {dur:.1f} sn (en fazla {MAXS:g})")
     import numpy as np

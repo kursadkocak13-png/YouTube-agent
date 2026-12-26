@@ -1,20 +1,23 @@
 # sahne.py — 121 "Timur'un fili" çizgi filmi: arka planlar + 9 sahne. python3 sahne.py <iş klasörü> [s0 s1 ...] | kare <s> <u> <png>
 import sys, os, json, subprocess; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cizgi import *
-FPS = 30
-def kam(c, x=540, y=960, z=1, r=0): c.translate(540, 960); c.rotate(r); c.scale(z, z); c.translate(-x, -y)
+FPS = 30; GEN = sys.argv[2:3] == ['yatay']      # GEN: 1920x1080 film (arka planlar iki yana uzar, kamera plan plan ayarlı)
+KADRAJ = [1, 0]      # yatayda: (yakınlık, dikey kayma)
+def kam(c, x=540, y=960, z=1, r=0): g, dy = KADRAJ if GEN else (1, 0); c.translate(960 if GEN else 540, 540 if GEN else 960); c.rotate(r); c.scale(z * g, z * g); c.translate(-x, -y - dy)
+def sar(a, m, k): return (a % (m + 1100) - k - 550) if GEN else a % m - k      # yatayda daha geniş dolaşım
+def cok(L, *E): return tuple(L) + (E if GEN else ())
 def grad(c, a, b, y0=0, y1=1920, m=None):
     g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgb(0, *col(a)); g.add_color_stop_rgb(1, *col(b)); m and g.add_color_stop_rgb(.55, *col(m)); c.set_source(g); c.paint()
 def bulut(c, x, y, s, a=1): [disc(c, x + dx * s, y + dy * s, r * s, '#fff8e6', a) for dx, dy, r in ((-70, 8, 42), (-20, -16, 58), (44, -4, 50), (96, 14, 34))]; c.rectangle(x - 104 * s, y + 8 * s, 230 * s, 40 * s); c.set_source_rgba(1, .973, .9, a); c.fill()
 def gok(c, t, x=0, gun=1):
     grad(c, '#58b7c4', '#fbe9b8', 0, 1300, '#a9dcd0')
     if gun: disc(c, 850 - x * .02, 330, 150, '#fff3c4', .35); disc(c, 850 - x * .02, 330, 96, '#ffe08a')
-    for i, (a, y, s) in enumerate(((60, 290, 1.2), (420, 560, .9), (1180, 190, 1.1), (1500, 430, 1))): bulut(c, (a - x * .06 + t * 9) % 1700 - 250, y, s, .95)
+    for i, (a, y, s) in enumerate(cok(((60, 290, 1.2), (420, 560, .9), (1180, 190, 1.1), (1500, 430, 1)), (1950, 600, 1.1), (2400, 520, .9))): bulut(c, sar(a - x * .06 + t * 9, 1700, 250), y, s, .95)
 def daglar(c, x=0, y=0):
-    r = [(-400, 900), (-120, 700), (60, 780), (260, 590), (470, 740), (640, 640), (880, 800), (1090, 650), (1330, 780), (1560, 620), (1800, 760), (2100, 660), (2500, 850), (2500, 1400), (-400, 1400)]
+    r = [(-1300, 1400), (-1300, 700), (-1020, 830), (-760, 640), (-560, 760)] * GEN + [(-400, 900), (-120, 700), (60, 780), (260, 590), (470, 740), (640, 640), (880, 800), (1090, 650), (1330, 780), (1560, 620), (1800, 760), (2100, 660), (2500, 850), (2500, 1400)] + [(-400, 1400)] * (not GEN)
     poly(c, [(a - x * .12, b + y) for a, b in r]); c.set_source_rgb(*col('#7fa9b8')); c.fill()
-    for a, b in ((260, 590), (1090, 650), (1560, 620)): poly(c, [(a - x * .12, b + y), (a - 62 - x * .12, b + 54 + y), (a - 26 - x * .12, b + 44 + y), (a - x * .12, b + 66 + y), (a + 26 - x * .12, b + 42 + y), (a + 66 - x * .12, b + 54 + y)]); c.set_source_rgb(*col('#f7f3e6')); c.fill()
-def tepe(c, x, y0, a, f, fill, k=.35, dx=0): P = [(i * 60 - 60, y0 + a * sin((i * 60 + x * k + dx) * f) + a * .5 * sin((i * 60 + x * k + dx) * f * 2.3)) for i in range(-2, 24)]; flat(c, P + [(1500, 2100), (-300, 2100)], fill, path=poly)
+    for a, b in cok(((260, 590), (1090, 650), (1560, 620)), (-760, 640)): poly(c, [(a - x * .12, b + y), (a - 62 - x * .12, b + 54 + y), (a - 26 - x * .12, b + 44 + y), (a - x * .12, b + 66 + y), (a + 26 - x * .12, b + 42 + y), (a + 66 - x * .12, b + 54 + y)]); c.set_source_rgb(*col('#f7f3e6')); c.fill()
+def tepe(c, x, y0, a, f, fill, k=.35, dx=0): P = [(i * 60 - 60, y0 + a * sin((i * 60 + x * k + dx) * f) + a * .5 * sin((i * 60 + x * k + dx) * f * 2.3)) for i in (range(-20, 40) if GEN else range(-2, 24))]; flat(c, P + ([(2400, 2100), (-1400, 2100)] if GEN else [(1500, 2100), (-300, 2100)]), fill, path=poly)
 def kavak(c, x, y, s, e=0): limb(c, [(x, y), (x, y - 70 * s)], [9 * s, 7 * s], '#7a5233', lw=4, shade=0); shape(c, [(x - 40 * s, y - 60 * s), (x - 50 * s, y - 170 * s), (x - 26 * s + e, y - 300 * s), (x + 2 * e, y - 385 * s), (x + 28 * s + e, y - 290 * s), (x + 50 * s, y - 165 * s), (x + 36 * s, y - 58 * s)], '#4f8a4a', lw=5, line='#2d5a34', sd=(-14 * s, -10 * s))
 def agac(c, x, y, s): limb(c, [(x, y), (x + 4, y - 120 * s)], [17 * s, 12 * s], '#7a5233', lw=5, shade=.1); shape(c, [(x - 110 * s, y - 130 * s), (x - 118 * s, y - 220 * s), (x - 60 * s, y - 290 * s), (x + 20 * s, y - 310 * s), (x + 96 * s, y - 262 * s), (x + 122 * s, y - 180 * s), (x + 80 * s, y - 112 * s), (x, y - 100 * s)], '#6ba04c', lw=6, line='#35602f', sd=(-26 * s, -20 * s)); [disc(c, x + a * s, y + b * s, 11 * s, '#e2553d') for a, b in ((-60, -180), (0, -250), (60, -200), (20, -150), (-20, -210))]
 def ev(c, x, y, s, dam=1, renk='#e7c595', kapi=1, ot=0):
@@ -28,12 +31,13 @@ def ev(c, x, y, s, dam=1, renk='#e7c595', kapi=1, ot=0):
     for k in (-92, 90): shape(c, q([(k - 24, -104), (k - 24, -156), (k + 24, -156), (k + 24, -104)]), '#4a3a44', lw=5, line=ln, path=poly, shade=0); c.set_source_rgb(*col('#c99a5e')); [(c.rectangle(x + (k + j) * s - 2, y - 156 * s, 5, 52 * s), c.fill()) for j in (-9, 8)]
 def samandam(c, x, y, s, r=0):
     c.save(); c.translate(x, y); c.rotate(r); c.scale(s, s); shape(c, [(-184, 14), (-120, -90), (-40, -132), (40, -132), (120, -90), (184, 14), (120, 22), (60, 12), (0, 24), (-60, 12), (-120, 24)], '#e8bd4f', lw=6, line='#7d5a1f', sd=(-20, -20)); [curve(c, [(k, -108 + abs(k) * .35), (k * 1.25, 4)], 4, '#a97b28') for k in (-110, -70, -30, 12, 52, 96)]; c.restore()
-def cit(c, y, x0=0, x1=1080, s=1, x=0): [shape(c, [(a - 13 * s, y), (a - 12 * s, y - 100 * s), (a, y - 122 * s), (a + 12 * s, y - 100 * s), (a + 13 * s, y)], '#b07c48', lw=5, line='#5d3a1e', path=poly, shade=.1, sd=(-6, 0)) for a in np.arange(x0 - (x % (74 * s)), x1 + 80, 74 * s)]; [shape(c, [(x0 - 90, y - k * s), (x1 + 90, y - k * s + 4), (x1 + 90, y - k * s + 20 * s), (x0 - 90, y - k * s + 18 * s)], '#c08c54', lw=5, line='#5d3a1e', path=poly, shade=0) for k in (86, 42)]
+def cit(c, y, x0=0, x1=1080, s=1, x=0): x0 -= 800 * GEN * (x0 <= 0); x1 += 800 * GEN * (x1 >= 1080); [shape(c, [(a - 13 * s, y), (a - 12 * s, y - 100 * s), (a, y - 122 * s), (a + 12 * s, y - 100 * s), (a + 13 * s, y)], '#b07c48', lw=5, line='#5d3a1e', path=poly, shade=.1, sd=(-6, 0)) for a in np.arange(x0 - (x % (74 * s)), x1 + 80, 74 * s)]; [shape(c, [(x0 - 90, y - k * s), (x1 + 90, y - k * s + 4), (x1 + 90, y - k * s + 20 * s), (x0 - 90, y - k * s + 18 * s)], '#c08c54', lw=5, line='#5d3a1e', path=poly, shade=0) for k in (86, 42)]
 def yol(c, y=1250, x=0):
-    flat(c, [(-200, y), (1300, y), (1300, 2400), (-200, 2400)], '#e3c186', path=poly); flat(c, [(-200, y + 6 * sin(i * 1.7)) if i < 0 else (i * 90 - 200, y + 9 * sin(i * 1.7 + (x // 90) * 1.7)) for i in range(18)] + [(1400, y - 40), (-200, y - 40)], '#8bb257', path=poly)
-    r = np.random.default_rng(3)
-    for i in range(26): a, b = r.uniform(0, 1500), r.uniform(y + 60, 1900); disc(c, (a - x) % 1500 - 150, b, r.uniform(6, 15), '#c79f63', 1, r.uniform(3, 7))
-    for i in range(14): a = (i * 137 - x) % 1500 - 150; b = y + 8 + 20 * (i % 3); [curve(c, [(a + k * 7, b), (a + k * 13, b - 26 - 7 * (i % 2))], 5, '#4f7a35') for k in (-1, 0, 1)]
+    A, B, n = (-1200, 2300, 40) if GEN else (-200, 1300, 18)
+    flat(c, [(A, y), (B, y), (B, 2400), (A, 2400)], '#e3c186', path=poly); flat(c, [(A, y + 6 * sin(i * 1.7)) if i < 0 else (i * 90 + A, y + 9 * sin(i * 1.7 + (x // 90) * 1.7)) for i in range(n)] + [(B + 100, y - 40), (A, y - 40)], '#8bb257', path=poly)
+    r = np.random.default_rng(3); M = 1500 + 1100 * GEN
+    for i in range(26 + 20 * GEN): a, b = r.uniform(0, M), r.uniform(y + 60, 1900); disc(c, sar(a - x, 1500, 150), b, r.uniform(6, 15), '#c79f63', 1, r.uniform(3, 7))
+    for i in range(14 + 10 * GEN): a = sar(i * 137 - x, 1500, 150); b = y + 8 + 20 * (i % 3); [curve(c, [(a + k * 7, b), (a + k * 13, b - 26 - 7 * (i % 2))], 5, '#4f7a35') for k in (-1, 0, 1)]
 def cadir(c, x, y, s, t=0, kapi=1):
     """Timur'un otağı: açık renk keçe, kırmızı kuşak, üç halka damgası"""
     c.save(); c.translate(x, y); c.scale(s, s); ln = '#4a2a24'
@@ -46,14 +50,17 @@ def cadir(c, x, y, s, t=0, kapi=1):
 def otag(c, t, kara=0):
     """otağın içi"""
     grad(c, '#5b1626', '#8f2a2e', 0, 1250)
-    for i in range(-1, 10): x = i * 130 + 10; flat(c, [(x, -10), (x + 64, -10), (x + 64, 1260), (x, 1260)], '#a8363a' if i % 2 else '#74202c', .75, path=poly)
+    for i in (range(-9, 19) if GEN else range(-1, 10)): x = i * 130 + 10; flat(c, [(x, -10), (x + 64, -10), (x + 64, 1260), (x, 1260)], '#a8363a' if i % 2 else '#74202c', .75, path=poly)
     for j in range(4):
-        for i in range(-1, 9): [ell(c, i * 130 + 105 + a, 250 + j * 250 + 60 * (i % 2) + b, 11, 11, None, lw=4.5, line='#d9a441', j=.4) for a, b in ((0, -14), (-14, 10), (14, 10))]
-    for sx in (-1, 1): shape(c, [(540 + sx * 640, -30), (540 + sx * 210, -30), (540 + sx * 330, 130), (540 + sx * 440, 420), (540 + sx * 470, 800), (540 + sx * 640, 860)], '#d8a13a', lw=8, line='#5a3216', sd=(-20, -30)); shape(c, [(540 + sx * 640, 700), (540 + sx * 452, 690), (540 + sx * 458, 760), (540 + sx * 640, 775)], '#8d1f2d', lw=7)
-    flat(c, [(-60, 1210), (1140, 1210), (1140, 2000), (-60, 2000)], '#33507c', path=poly); flat(c, [(150, 1210), (930, 1210), (1260, 2000), (-180, 2000)], '#a32b33', path=poly)
+        for i in (range(-9, 18) if GEN else range(-1, 9)): [ell(c, i * 130 + 105 + a, 250 + j * 250 + 60 * (i % 2) + b, 11, 11, None, lw=4.5, line='#d9a441', j=.4) for a, b in ((0, -14), (-14, 10), (14, 10))]
+    if GEN: c.save(); perde = 330
+    else: perde = 0
+    for sx in (-1, 1): c.save(); c.translate(sx * perde, 0); shape(c, [(540 + sx * (640 + 700 * GEN), -30), (540 + sx * 210, -30), (540 + sx * 330, 130), (540 + sx * 440, 420), (540 + sx * 470, 800), (540 + sx * (640 + 700 * GEN), 860)], '#d8a13a', lw=8, line='#5a3216', sd=(-20, -30)); shape(c, [(540 + sx * 640, 700), (540 + sx * 452, 690), (540 + sx * 458, 760), (540 + sx * 640, 775)], '#8d1f2d', lw=7); c.restore()
+    if GEN: c.restore()
+    flat(c, [(-60 - 1100 * GEN, 1210), (1140 + 1100 * GEN, 1210), (1140 + 1100 * GEN, 2000), (-60 - 1100 * GEN, 2000)], '#33507c', path=poly); flat(c, [(150, 1210), (930, 1210), (1260, 2000), (-180, 2000)], '#a32b33', path=poly)
     for k in range(6): y = 1250 + 24 * k * (k + 4) * .55; h = 5 + 2.4 * k; flat(c, [(540 - (390 + (y - 1210) * .42) * .93, y), (540 + (390 + (y - 1210) * .42) * .93, y), (540 + (390 + (y - 1210) * .42) * .94, y + h), (540 - (390 + (y - 1210) * .42) * .94, y + h)], '#e0a93a', path=poly)
     for sx in (-1, 1):
-        x = 540 + sx * 440; limb(c, [(x, 1290), (x, 1010)], [9, 9], '#7a4a2a', lw=6); shape(c, [(x - 58, 1010), (x + 58, 1010), (x + 34, 1066), (x - 34, 1066)], '#d8a13a', lw=7)
+        x = 540 + sx * (440 + 230 * GEN); limb(c, [(x, 1290), (x, 1010)], [9, 9], '#7a4a2a', lw=6); shape(c, [(x - 58, 1010), (x + 58, 1010), (x + 34, 1066), (x - 34, 1066)], '#d8a13a', lw=7)
         for k in range(3): f = sin(t * 11 + k * 2 + sx); flat(c, [(x - 34 + 12 * k, 1008), (x - 36 + 14 * k, 962 - 10 * f), (x - 6 + 6 * k + 8 * f, 890 + 26 * k - 16 * f), (x + 20 + 6 * k, 960 + 8 * f), (x + 34, 1008)], ('#e8552b', '#f59b2e', '#ffe08a')[k])
         disc(c, x, 950, 190, '#ffb347', .12 + .02 * sin(t * 13))
 def taht(c, x, y, s): c.save(); c.translate(x, y); c.scale(s, s); shape(c, [(-300, 130), (-290, 30), (290, 30), (300, 130)], '#b98232', path=poly, sd=(-30, -10)); shape(c, [(-190, 30), (-196, -200), (-204, -480), (-150, -640), (0, -700), (150, -640), (204, -480), (196, -200), (190, 30), (60, 34), (-60, 34)], '#d8a13a', sd=(-30, -30)); shape(c, [(-150, 10), (-155, -200), (-160, -470), (-110, -590), (0, -636), (110, -590), (160, -470), (155, -200), (150, 10), (50, 14), (-50, 14)], '#33507c', lw=6); [(ell(c, sx * 204, -500, 28, 28, '#b3262f'), limb(c, [(sx * 214, -20), (sx * 214, -230)], [22, 22], '#d8a13a'), limb(c, [(sx * 170, -230), (sx * 246, -230)], [26, 28], '#b3262f', acik=False)) for sx in (-1, 1)]; c.restore()
@@ -69,7 +76,7 @@ def s0(c, t, d, m):
     don = ease((t - 1.75) / .22) - ease((t - 2.95) / .22); tit = 3 * sin(t * 46) * (t > 1.2)
     human(c, 292 + tit, 1640, 1.02, HOCA, dict(turn=lerp(.75, -1, don), look=(lerp(.5, -.8, don), lerp(-.8, .1, don)), brow=.9, wide=1.2, lid=0, blink=goz(t, 1.6), smile=-.7, m=.22 * don, mw=0, ter=t * 1.3, yay=.05 * abs(sin(t * 6)) * (t > 3), el=((-60, -250, 'yumruk', 0), (62, -250, 'yumruk', 0))))
     g = cairo.RadialGradient(292, 1200, 260, 470, 900, 1150); g.add_color_stop_rgba(0, .08, 0, .1, 0); g.add_color_stop_rgba(1, .08, 0, .1, .5); c.set_source(g); c.paint()
-def koyde(c, t, x): gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, (a - x * .45) % 1700 - 250, 1110, .8, 6 * sin(t * 1.6 + a)) for a in (80, 170, 820, 1300)]; tepe(c, x, 1120, 30, .005, '#8bb257', .5, 300); [ev(c, (a - x * .62) % 2100 - 350, 1215, .92, renk=r) for a, r in ((180, '#e7c595'), (760, '#f0d7ae'), (1420, '#dfb583'))]; yol(c, 1230, x)
+def koyde(c, t, x): gok(c, t, x); daglar(c, x); tepe(c, x, 1010, 46, .0042, '#a9c36a', .3); [kavak(c, sar(a - x * .45, 1700, 250), 1110, .8, 6 * sin(t * 1.6 + a)) for a in cok((80, 170, 820, 1300), 1900, 2440)]; tepe(c, x, 1120, 30, .005, '#8bb257', .5, 300); [ev(c, sar(a - x * .62, 2100, 350), 1215, .92, renk=r) for a, r in cok(((180, '#e7c595'), (760, '#f0d7ae'), (1420, '#dfb583')), (2050, '#e7c595'), (2700, '#f0d7ae'))]; yol(c, 1230, x)
 def s1(c, t, d, m):
     x = t * 330; kam(c, 540 - 26 * cos(t), 1015, 1.03 + .04 * t / d); koyde(c, t, x); f = t * 9.5
     for i, (k, xx, yy, s) in enumerate(((3, 60, 1290, .78), (4, 260, 1285, .8), (2, 440, 1290, .78), (1, -20, 1400, .92), (0, 200, 1405, .92), (4, 410, 1400, .9))):

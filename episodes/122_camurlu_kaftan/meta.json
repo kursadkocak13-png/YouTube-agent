@@ -1,0 +1,17 @@
+{
+ "title": "Yavuz Sultan Selim'in çamurlu kaftanı",
+ "hook_title": "Hocanın atı, Yavuz'un kaftanını çamura buladı",
+ "hook_say": "Hocanın atı, Yavuz'un kaftanını çamura buladı",
+ "hook_alt": [
+  "Yavuz, çamurlu kaftanını mezarına istedi",
+  "Bir atın çamuru, Yavuz'un üstüne sıçradı"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "TDV İslâm Ansiklopedisi, Kemalpaşazâde (Şerafettin Turan): sefer dönüşü atının sıçrattığı çamur padişahın kaftanını kirletti; Yavuz bunu 'medâr-ı zînet' sayıp kaftanın sandukasına örtülmesini istedi. Dönüş 1517-1518, Yavuz'un ölümü 1520. Kaftan bakımdan sonra 2016'da türbedeki yerine kondu.",
+ "mood": "epic",
+ "scenes": [{"title": "ÇAMURLU KAFTAN", "sub": "", "move": "push"}],
+ "end": []
+}

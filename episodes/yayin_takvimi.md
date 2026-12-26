@@ -131,6 +131,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 - 27 Ara 118 Haliç timsahı (3D, v5, 35 sn): TT 15:30Z + IG Reel 18:00Z (post cd45a1f5, upload 4577ddf8, 25 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
 - 26 Ara 119 Karınca fetvası (3D, v5, 35 sn): TT 15:30Z + IG Reel 28 Ara 18:00Z (post 2ed71f9d, upload 7048a916, 25 Ara kullanıcı onayı, KANCA+SES GEÇTİ)
 - 25 Ara: 118 timsah yeni sesli (anlatıcı 4, gerçek efekt) dosyayla değiştirildi, saatler aynı (post cd45a1f5, upload 84632496)
+- 28 Ara 120 Kanuni'nin gizli sayısı (3D, v5, 32 sn): TT 15:30Z + IG Reel 29 Ara 18:00Z (post 22eb00df, upload 7fd23132, geçici tam onay, KANCA+SES GEÇTİ)
+- Hikâye görselleri hazır (elle): 26 Ara 117, 27 Ara 118, 28 Ara 119, 29 Ara 120 → indir/hikaye/<EP>/ · sıradaki boş yuva: TT 29 Ara, IG 30 Ara
 - 23 Ara Kudüs: carousel + TT + IG Reel yayınlandı (24 Ara kontrol). TikTok adresi artık @divandefteri görünüyor.
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
 

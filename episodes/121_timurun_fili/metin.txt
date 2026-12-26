@@ -1,0 +1,8 @@
+Ama az önce arkasında bütün köy vardı.
+Timur köye bir fil bırakmıştı; fil ne bulursa yiyordu.|0.30
+Hocam, sen konuş, biz arkandayız!|0.25
+Ama otağa yaklaştıkça, köylüler birer birer kaçtı.|0.30
+Söyle Hoca! Filimden bir derdin varmış.|0.30
+Yok efendim! Fil yalnız kalmış; bir de dişisini isteriz!|0.35
+Bu bir fıkra; gerçekte Hoca, Timur'dan yüz yıl önce yaşamıştı.|0.35
+Sence fıkradaki Hoca korktu mu, yoksa köylüye ders mi verdi?|0.35

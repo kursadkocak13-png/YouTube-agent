@@ -7,5 +7,9 @@
  "124_v_s0": {
   "uploadId": "aaaebcca-113e-400e-a64c-c5d6b86b374d",
   "icerik": "124 sahne 0, 113 kare, crf 9 ara video (plan.json HD 3.7667)"
+ },
+ "124_ses": {
+  "uploadId": "a496d2da-e111-4fc1-91f7-6ac87a835cae",
+  "icerik": "124 seslendirme, 9 satır (kayıpsız, 24 kHz) → v4_lines/NNN.npy"
  }
 }

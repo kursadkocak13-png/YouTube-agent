@@ -1,0 +1,14 @@
+{
+ "title": "Kaşıkçı Elması: üç kaşığa verilen elmas",
+ "hook_title": "Adam, çöpte bulduğu elması üç kaşığa verdi",
+ "hook_say": "Adam, çöpte bulduğu elması üç kaşığa verdi",
+ "hook_alt": ["Dev elması, üç kaşığa değişti", "Çöpten çıkan taş, padişahı ayağa kaldırdı"],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Rivayet: Defterdar Sarı Mehmed Paşa, Zübde-i Vekayiat (1090/1679 olayları) ve Râşid Tarihi. Eğrikapı çöplüğünde bulunan taş üç kaşığa değiştirildi, kuyumcu 10 akçeye aldı, kuyumcular çekişti, kuyumcubaşı ve sadrazam duydu, padişah (IV. Mehmed) saraya getirtti. Yıl kaynaklara göre 1669/1679/1699 değiştiği için videoda verilmedi. Elmas 86 kırat, Topkapı Sarayı Dış Hazine. Menşei için başka görüşler de var (Pigot elması).",
+ "mood": "epic",
+ "scenes": [{"title": "KAŞIKÇI ELMASI", "sub": "", "move": "push"}],
+ "end": []
+}

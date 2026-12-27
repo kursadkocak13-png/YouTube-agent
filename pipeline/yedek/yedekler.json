@@ -11,5 +11,9 @@
  "124_ses": {
   "uploadId": "a496d2da-e111-4fc1-91f7-6ac87a835cae",
   "icerik": "124 seslendirme, 9 satır (kayıpsız, 24 kHz) → v4_lines/NNN.npy"
+ },
+ "124_s1_s2": {
+  "uploadId": "fbc6607d-325f-4018-89e9-9bc76ca1a678",
+  "icerik": "124 sahne 1 (64 kare) + sahne 2 (132 kare), art arda"
  }
 }

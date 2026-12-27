@@ -4,5 +4,5 @@ Kaşıkçı da anlamadı; taşı bir kuyumcuya on akçeye verdi.|0.30
 Ama kuyumcular o taş için birbirine girdi.|0.36
 Haber saraya ulaştı; padişah taşı getirtti.|0.30
 Taş işlendi; içinden dev bir elmas çıktı.|0.30
-Bugün Topkapı Sarayı'nda duruyor; adı hâlâ Kaşıkçı Elması.|0.36
+Elmas şimdi Topkapı Sarayı'nda; adı hâlâ Kaşıkçı Elması.|0.36
 Sence asıl kaybeden, çöpteki adam mı, yoksa kaşıkçı mı?|0.42

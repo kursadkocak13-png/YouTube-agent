@@ -1,0 +1,3 @@
+{
+ "ses_yedek": {"uploadId": "ff22ba0a-014c-4c77-88d3-fccaac3656ab", "icerik": "anlatıcı refB.wav, Hicaz mus.wav, 16 gerçek efekt (kayıpsız)", "ac": "python3 pipeline/yedek/paketle.py --ac <indirilen.mp4>"}
+}

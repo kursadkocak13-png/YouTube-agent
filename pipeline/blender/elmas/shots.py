@@ -109,7 +109,7 @@ def s3(sc,cam,D):
 def s4(sc,cam,D):
     dark(sc,(.03,.026,.03)); root=empty('r'); fl=dukkan(root); X=.47; b,m=kuyumcu(root,(-X,.05,0),1.12,0); b2,m2=kuyumcu(root,(X,.05,0),-1.12,1); h=ham(root,.085); G=Glint(root,5,7,.13); gl=light('AREA',(-.3,-1.7,2.3),14,'#fff4dc',.22,root); (aim(gl,(0,-.1,1.4)), setattr(gl,'visible_glossy',False)); cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=3.4; T1=D*.60
     def up(t):
-        fl(t); a=1-fr(t,T1-.02,T1+.05); s=.075*math.sin(t*9.5)*a; tt=max(0,t-T1); pz=1.30+.02*math.sin(t*19)*a+(2.1*tt-1.7*tt*tt if tt>0 else 0); p=V((s,-.16,pz)); h.location=p; h.rotation_euler=(.3+tt*5,tt*7+s*3,.4); G.at(t,[p+V(v) for v in((.03,-.08,.05),(-.05,-.07,.02),(.0,-.07,.085))],cam,1); u=1-a
+        fl(t); a=1-fr(t,T1-.14,T1+.05); s=.075*math.sin(t*9.5)*a; tt=max(0,t-T1); pz=1.30+.02*math.sin(t*19)*a+(2.1*tt-1.7*tt*tt if tt>0 else 0); p=V((s,-.16,pz)); h.location=p; h.rotation_euler=(.3+tt*5,tt*7+s*3,.4); G.at(t,[p+V(v) for v in((.03,-.08,.05),(-.05,-.07,.02),(.0,-.07,.085))],cam,1); u=fr(t,T1-.07,T1+.24)   # eller ve baş yumuşak kalkar (tek karede sıçramasın)
         for B,M,sg in((b,m,-1),(b2,m2,1)):
             for q in(-1,1):   # iki el
                 g=V((s+sg*.085,-.16+(.055 if q*sg>0 else -.055),1.30+.02*math.sin(t*19)-.02)); W=g+V((sg*.075,0,0)); o=V((sg*(.20+.03*q),-.20-.03*q,1.50+.05*math.sin(t*13+q))); arm2(B,M,q,W.lerp(o,u),(-sg,.0,.05+.9*u),(0,q*-sg*.8,.6-1.0*u),lerp(.75,.25,u),(sg*.4,-.3 if q*sg<0 else .5,-.9))

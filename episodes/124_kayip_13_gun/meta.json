@@ -1,0 +1,23 @@
+{
+ "title": "Osmanlı'da silinen 13 gün: ilk 1 Ocak",
+ "hook_title": "Kâtip 15 Şubat'ta uyudu, 1 Mart'ta uyandı",
+ "hook_say": "Kâtip 15 Şubat'ta uyudu, 1 Mart'ta uyandı",
+ "hook_alt": [
+  "O yıl 20 Şubat hiç yaşanmadı",
+  "Bir gecede 13 gün kayboldu"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Rumi (mali) takvim: 15 Şubat 1332'nin ertesi günü 1 Mart 1333 = 1 Mart 1917; 1333 yılı 1 Mart-31 Aralık (on ay); 1 Kânunusani 1334 = 1 Ocak 1918 (Vikipedi TR/EN Rumi takvim, Padişahlar Atlası (TDV 'Takvim' maddesine atıf), DergiPark 910161). Kanun numaraları kaynaklarda çeliştiği için videoda yok. Kâtip temsilî. 1926'da 698 sayılı kanunla yalnız miladi takvim.",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "KAYIP 13 GÜN",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

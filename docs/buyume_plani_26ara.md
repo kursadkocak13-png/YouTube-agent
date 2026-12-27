@@ -22,3 +22,12 @@ Takipçi/beğeni satın alma, bot, takip et-bırak, toplu kopya yorum, başkası
 | 28 Ara TT / 29 Ara IG | 120 Kanuni'nin gizli sayısı | zamanlandı; ebced = 950 doğrulandı |
 | 29 Ara TT / 30 Ara IG | 122 Yavuz'un çamurlu kaftanı | zamanlandı |
 | 30 Ara TT / 31 Ara IG | 123 Kaşıkçı Elması | zamanlandı |
+
+## Uzun hedef: Instagram ve YouTube'u milyonluk hesap yapmak (27 Ara, kullanıcı)
+Başlangıç (22 Ara ölçümü): YouTube 63 abone, Instagram 33 takipçi. Sonuç garanti edilemez; hedef, basamak basamak ölçülür.
+- Basamaklar: 1.000 → 10.000 → 100.000 → 1.000.000. Her basamakta neyin tuttuğu bakılır, sonraki basamağın içeriği ona göre seçilir.
+- Haftalık döngü: 1) son 7 videoyu izlenme/tutma/takip getirisine göre sırala, 2) en iyi 2'nin konusunu ve kancasını yeni videoda sürdür, 3) en kötü kalıbı bırak, 4) tek bir şeyi dene (kanca, süre, stil) ve sonucu yaz.
+- Instagram: günde 1 Reel + carousel + 2–3 hikâye görseli. Ölçüt: paylaşma ve takip, yalnız izlenme değil.
+- YouTube: günde 1 Short + haftada 1 uzun video (8–12 dk); Short uzun videoya yönlendirir. Ölçüt: ilk 3 saniyede kalma, ortalama izlenme, abone.
+- Güncel güne denk konular (yılbaşı, 18 Mart, 29 Mayıs, Ramazan, 30 Ağustos, 29 Ekim, 10 Kasım) en az 1 hafta önce üretime girer.
+- İlk adım: 124 yılbaşı videosu bitince iki hesabın ölçümü (vidIQ analiz, ölçülü) ve ilk haftalık karar.

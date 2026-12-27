@@ -21,3 +21,4 @@ Takipçi/beğeni satın alma, bot, takip et-bırak, toplu kopya yorum, başkası
 | 27 Ara TT+IG | 118 Timsah | yeni sesle zamanlandı |
 | 28 Ara TT / 29 Ara IG | 120 Kanuni'nin gizli sayısı | zamanlandı; ebced = 950 doğrulandı |
 | 29 Ara TT / 30 Ara IG | 122 Yavuz'un çamurlu kaftanı | zamanlandı |
+| 30 Ara TT / 31 Ara IG | 123 Kaşıkçı Elması | zamanlandı |

@@ -9,7 +9,7 @@ Dayanak: 22 Ara ölçümü (YouTube 63 abone, IG 33 takipçi). vidIQ kredisi 4, 
 2. Son cümle hep iki taraflı soru; kullanıcı ilk yorumu elle yazar, ilk saatteki yorumlara cevap verir.
 3. YouTube: TT/IG'de çıkan, YouTube'a hiç konmamış videolar 9 Ocak'tan sonra günde 1 Short olur. "Divan Defteri" adıyla hazır 6 video: 114, 115, 116 gravür, 117, 118, 119. Yüklemeden önce iki kontrol ve kullanıcı izni.
 4. IG: Reel + carousel + 2–3 hikâye görseli; her videodan ücretsiz çıkar.
-5. Ölçüm: 3 Ocak'ta kredi yenilenince 3B/gravür videolar (116–120) eski tarzla kıyaslanır; tutmayan bırakılır.
+5. Ölçüm: İlk ücretsiz sayı geldiğinde (vidIQ 26 Ara'da 2000 krediyle yenilendi, sonraki 26 Ocak) 3B/gravür videolar (116–120) eski tarzla kıyaslanır; tutmayan bırakılır.
 
 ## Yapılmaz
 Takipçi/beğeni satın alma, bot, takip et-bırak, toplu kopya yorum, başkasının videosunu yükleme (hesap kapanma riski). Ücretli reklam yok.

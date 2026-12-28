@@ -31,3 +31,4 @@ Başlangıç (22 Ara ölçümü): YouTube 63 abone, Instagram 33 takipçi. Sonu�
 - YouTube: günde 1 Short + haftada 1 uzun video (8–12 dk); Short uzun videoya yönlendirir. Ölçüt: ilk 3 saniyede kalma, ortalama izlenme, abone.
 - Güncel güne denk konular (yılbaşı, 18 Mart, 29 Mayıs, Ramazan, 30 Ağustos, 29 Ekim, 10 Kasım) en az 1 hafta önce üretime girer.
 - İlk adım: 124 yılbaşı videosu bitince iki hesabın ölçümü (vidIQ analiz, ölçülü) ve ilk haftalık karar.
+- 28 Ara ilk haftalık karar (ayrıntı: docs/performans_analizi.md): IG 37 takipçi, haftada 9,4 bin izlenme ama 1 paylaşma. Sürdür: "Ama bu … değildi" kancası + 3D/gravür saray hikâyesi. Bırak: "Neden?" kancası, IG'de cephe konusu. Dene: 20–24 sn'lik 3D video.

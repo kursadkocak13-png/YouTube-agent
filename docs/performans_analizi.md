@@ -115,3 +115,23 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 - YouTube: abone 43→63, izlenme 27,7 bin→44,5 bin (8–22 Ara, ~1,26 bin/gün); stok 8 Oca'ya kadar.
 - TT/IG stok: 22 İrlanda, 23 Kudüs; 24 Ara'dan itibaren boş (112 Nene Hatun hazır, izin bekliyor).
 - Kredi: 20 Ara 12:54–13:48Z başka MCP istemcisi 145 kr (ses ayırma 15, video üretimi 84, birleştirme 36, kırpma ~10) — bu oturum değil.
+
+## 28 Ara haftalık ölçüm (25 kredi; kaynak: vidIQ analiz, 28 Ara 07:17Z)
+**Instagram (22–28 Ara):** 9.403 izlenme, 7.452 erişim, takipçi 34→37. Paylaşma 1, yorum 0, kaydetme 8 → asıl sorun erişim değil, takip/paylaşmaya dönmemesi.
+| Reel | Stil | İzlenme | İzlenme oranı | Atlama |
+|---|---|---|---|---|
+| Çeşnigir (22 sn) | gravür | 2.673 | %50 | %34 |
+| Timsah (35 sn, 13 saatlik) | 3D | 1.943 | %43 | %34 |
+| İrlanda (36 sn) | çizim | 1.396 | %38 | %45 |
+| Lâgari (40 sn) | 3D | 1.349 | %43 | %37 |
+| Timur'un Fili (59 sn) | çizgi film | 1.342 | %38 (22 sn, en uzun) | %24 (en düşük) |
+| Nene Hatun (32 sn) | çizim | 575 | %26 | %57 |
+| Kudüs (33 sn) | çizim | 130 | %17 | %66 |
+**TikTok:** Çeşnigir 801, Timsah 796 (15 saatte) öne çıktı; kalan 250–350. Çizgi film 252 (TT'de tutmadı).
+**YouTube:** 14–20 Ara 7.055 izlenme (günde ~1.008), 21–25 Ara 5.353 (günde ~1.071); 26–27 Ara verisi henüz yok. Abone 14–25 Ara: +16 / −2. En iyiler: Evliya Çelebi 1.177 (3 abone), Piri Reis 1.125, Pargalı 1.055 (2 günde, 2 abone), Kapalıçarşı 1.050. Uzun videolar zayıf: L3 96, L4 16 (ilk gün).
+**Haftalık karar**
+1. Sürdür: "sahne cümlesi + Ama bu … değildi" kancası (Çeşnigir, Timsah, Lâgari: atlama %34–37). Stil de değiştiği için kesin sebep değil, güçlü işaret.
+2. Bırak: tek başına "… Neden?" kancası (atlama %53–66, Plevne %39 ve Hasan Tahsin %37 hariç); IG'de Çanakkale/Kudüs cephe konuları.
+3. Dene (tek değişken): 20–24 sn'ye inmiş 3D video. Çeşnigir 22 sn ile en çok izlenen ve en yüksek oran.
+4. Ölçüt: 100 izlenmede paylaşma + kaydetme (şu an ~0,1).
+Maliyet: hafta içinde bu oturumun harcaması yalnız analiz; 27 Ara'daki 122 kredi kullanıcının kendi işi.

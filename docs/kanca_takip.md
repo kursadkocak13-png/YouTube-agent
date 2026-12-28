@@ -42,3 +42,15 @@ Not (13 Ara sabah): v3 ile henüz yayınlanan video yok (ilk: 14 Ara). Analitik 
 | Yaralı Subay (20 Ara) | v4 | 320 | 130 / %20 / %62 | TUTMADI |
 | Bayezid (21 Ara, <24 sa) | v4 | 321 | 1.006 / %37 / %52 | IG TUTTU (erken) |
 Not: TT'de eski videolar 19→20 Ara aynı gün topluca sıçradı (Mustafa 626→3.612, Hasan 434→1.606, Plevne 400→865); son 4 video henüz ikinci dalga almadı. v4: son 4'ten 2'si TUTTU → model ölçülüyor, v5 tek video (Cihangir).
+
+## 28 Ara ölçüm (IG izlenme / oran / atlama)
+| Video | Model | TT | IG | Sonuç |
+|---|---|---|---|---|
+| İrlanda | v5 | 348 | 1.396 / %38 / %45 | IG TUTTU |
+| Çeşnigir | v5 | 801 | 2.673 / %50 / %34 | TUTTU |
+| Kudüs | v4 | 287 | 130 / %17 / %66 | TUTMADI |
+| Lâgari | v5 | 274 | 1.349 / %43 / %37 | IG TUTTU |
+| Nene Hatun | v4 | 290 | 575 / %26 / %57 | TUTMADI |
+| Karınca | v5 | 276 | 28 Ara yayınlanacak | bekliyor |
+| Timsah (<24 sa) | v5 | 796 | 1.943 / %43 / %34 | TUTTU (erken) |
+Karar: v5 devam; en iyi kalıp "sahne cümlesi. Ama bu … değildi." v4 "Neden?" kancası yeni videolarda kullanılmaz.

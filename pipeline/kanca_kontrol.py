@@ -13,7 +13,7 @@ LIM = 10 if KAL in ('v4', 'v5') else 8
 if len(w) > LIM: err.append(f"kanca {len(w)} kelime (en fazla {LIM})")
 if V5:
     if H.endswith('?'): err.append("v5 kural 1: kanca SORU olamaz ('?' ile bitmiyor olmalı; sahne cümlesi yaz)")
-    PERS = r"çocuk|anne|asker|şehzade|padişah|sultan|kadın|adam|kız|oğul|baba|paşa|esir|bebek|nine|dede|kardeş|onbaşı|vezir|hanım|gelin|damat|çocuğ|genç|yaşlı|kral|komutan|kaptan|sarayl|cariye|hatun|valide|ağa|bey\b|efendi|molla|hoca|derviş|nöbetçi|neferi|kurban|mahkûm|mahkum|koca|karı|torun|öğrenci|usta|tüccar|köylü|denizci|şair|alim"
+    PERS = r"çocuk|anne|asker|şehzade|padişah|sultan|kadın|adam|kız|oğul|baba|paşa|esir|bebek|nine|dede|kardeş|onbaşı|vezir|hanım|gelin|damat|çocuğ|genç|yaşlı|kral|komutan|kaptan|sarayl|cariye|hatun|valide|ağa|bey\b|efendi|molla|hoca|derviş|nöbetçi|neferi|kurban|mahkûm|mahkum|koca|karı|torun|öğrenci|usta|tüccar|köylü|denizci|şair|alim|sadrazam|cella[td]|elçi"
     if not re.search(PERS, H.lower()) and not any(t[:1].isupper() for t in w[1:]): err.append("v5 kural 1: kancada insan/kişi kelimesi yok (çocuk, anne, asker, şehzade... ya da kişi adı)")
 elif not H.endswith('?'): err.append("kanca soru işaretiyle bitmiyor")
 if re.match(r"^\d{3,4}['’]?(de|da|te|ta|'de|'da|'te|'ta)?\b", H): err.append("yasak kalıp: kanca yılla başlıyor (yıl + olay)")

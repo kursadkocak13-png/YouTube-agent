@@ -43,5 +43,13 @@
  "125_126_ses": {
   "uploadId": "b403bd03-547a-4c09-be9a-d62f08bcdd01",
   "icerik": "125 ve 126 seslendirme, 7+7 satır (paketle.py --ac → /home/user/animasyon/ses/125|126/NNN.wav; v4_lines/NNN.npy olarak kaydet)"
+ },
+ "efekt2": {
+  "uploadId": "12dca4e6-c3c6-4ea6-b22d-7962f9268caf",
+  "icerik": "13 yeni gerçek efekt: adim1-4, cin, cin2, deniz, kase, kase2, kos_cakil, kos_cizme, kumas, kuslar (paketle.py --ac)"
+ },
+ "125_s0_s2": {
+  "uploadId": "efc98731-284a-426c-89d7-012d5234d66e",
+  "icerik": "125 sahne 0 (94) + 1 (86) + 2 (154 kare), art arda"
  }
 }

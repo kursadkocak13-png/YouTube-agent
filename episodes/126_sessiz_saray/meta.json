@@ -1,0 +1,14 @@
+{
+ "title": "Osmanlı sarayının kayıp dili",
+ "hook_title": "Elçi saraya girdi, kimse tek kelime etmedi",
+ "hook_say": "Elçi saraya girdi, kimse tek kelime etmedi",
+ "hook_alt": ["Sarayda herkes sustu, ama herkes konuşuyordu", "Bu dilin tek bir işareti bile kalmadı"],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Saray işaret dili: JSTOR Daily 'The Secret Sign Language of the Ottoman Court', Wikipedia 'Ottoman Sign Language' (hiçbir işaret kaydedilmedi), Daily Sabah 2017, M. Miles 'Signing in the Seraglio' (2000), TDV 'Dilsiz' maddesi; Paul Rycaut (17. yy): dil sarayda öyle yaygındı ki neredeyse herkes anlaşabiliyordu. Arama özetlerinden okundu (sayfalar bu ağdan açılmıyor). 'Dilsiz' sarayın resmî görev adıdır. Elçi ve sahneler temsilî; videodaki el hareketleri gerçek işaretler değildir.",
+ "mood": "epic",
+ "scenes": [{"title": "SESSİZ SARAY", "sub": "", "move": "push"}],
+ "end": []
+}

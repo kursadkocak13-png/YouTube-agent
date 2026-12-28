@@ -39,5 +39,9 @@
    "d79b4a80-646e-4455-9ded-66c7638f3f6c"
   ],
   "icerik": "IG carousel 7 kare, post 446cf7fc-6137-4504-8c1b-72b67227dde6"
+ },
+ "125_126_ses": {
+  "uploadId": "b403bd03-547a-4c09-be9a-d62f08bcdd01",
+  "icerik": "125 ve 126 seslendirme, 7+7 satır (paketle.py --ac → /home/user/animasyon/ses/125|126/NNN.wav; v4_lines/NNN.npy olarak kaydet)"
  }
 }

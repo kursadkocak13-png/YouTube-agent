@@ -1,0 +1,6 @@
+Ama herkes harıl harıl konuşuyordu; elleriyle.
+Padişahın yanında ses çıkarmak ayıp sayılırdı.|0.30
+Saray bu dili, dilsiz görevlilerinden öğrendi.|0.30
+Bir İngiliz yazar, neredeyse herkesin onu bildiğini anlattı.|0.30
+Ama o dilin tek bir işareti bile kayda geçmedi.|0.34
+Sence bu dil saygıdan mı doğdu, yoksa sır saklamak için mi?|0.42

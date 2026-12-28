@@ -3,7 +3,7 @@ import json,sys,cairo; sys.path.insert(0,'/home/user/youtube-agent/pipeline')
 from anim_lib import PAL,text
 L=json.load(open('b.json')); P=json.load(open('plan.json')); out=[]
 from itertools import combinations
-def split(t,n=26):   # en az satır, dengeli uzunluk
+def split(t,n=27):   # en az satır, dengeli uzunluk
     w=t.split()
     for k in range(1,6):
         B=[]

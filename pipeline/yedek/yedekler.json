@@ -27,5 +27,17 @@
  "124_final": {
   "uploadId": "d7e51c78-3d4a-4450-8e03-a4749a818f82",
   "icerik": "124 final video, 1080x1920 crf16, 32,2 sn; post e92d38bd-de48-4ed7-8e96-3b805b9ae05d"
+ },
+ "124_carousel": {
+  "imageIds": [
+   "12495852-a687-4ca1-b710-66f940ea0ee2",
+   "3b95faa8-af17-42e7-95c5-f0768a097f08",
+   "27568dfd-4200-4362-98da-aae0707199a8",
+   "03a0abc4-5d05-429b-9897-d1f645ebbe55",
+   "ca49464e-0542-46ea-9564-3ee2dd699da0",
+   "b5a263ff-13e8-437a-b5e4-61defd814db7",
+   "d79b4a80-646e-4455-9ded-66c7638f3f6c"
+  ],
+  "icerik": "IG carousel 7 kare, post 446cf7fc-6137-4504-8c1b-72b67227dde6"
  }
 }

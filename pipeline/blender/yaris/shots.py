@@ -121,7 +121,7 @@ def s5(sc,cam,D):
     return up
 # 6 son soru: biri beyaz, biri kırmızı şerbetle
 def s6(sc,cam,D):
-    sc_[0]=sc; root=empty('r'); salon(root); b,m=kisi(root,'sad',(-.40,.0,0),.20,True); b2,m2=kisi(root,'bos',(.40,.0,0),-.20,True); w=kupa(root,'b',1.35); k=kupa(root,'k',1.35); lamp(130,root,(-1.5,-2.8,2.9),1.4,'#ffe2c0',to=(0,0,1.3)); lamp(55,root,(1.8,-2.2,2.1),.9,'#ffcf9c',to=(.2,0,1.3)); G=Glint(root,3,4,.08); T1=D*.50
+    sc_[0]=sc; root=empty('r'); salon(root); b,m=kisi(root,'sad',(-.40,.0,0),.20,True); b2,m2=kisi(root,'bos',(.40,.0,0),-.20,True); w=kupa(root,'b',1.35); k=kupa(root,'k',1.35); lamp(130,root,(-1.5,-2.8,2.9),1.4,'#ffe2c0',to=(0,0,1.3)); lamp(55,root,(1.8,-2.2,2.1),.9,'#ffcf9c',to=(.2,0,1.3)); G=Glint(root,3,4,.08); T1=D*.42
     def up(t):
         q=fr(t,.15,.45)*(1-fr(t,T1,T1+.3)); u=.5+.5*math.sin(t*2.2); P1=V((-.17,-.40,1.20+.06*q+.008*u)); P2=V((.17,-.40,1.20+.06*fr(t,T1,T1+.3)+.008*(1-u))); w.location=P1; k.location=P2
         for bb,mm,P,sx in((b,m,P1,1),(b2,m2,P2,-1)): arm2(bb,mm,sx,P+V((-sx*.115,.045,.02)),(sx*1,-.35,.05),(-.2*sx,-.9,.35),.95,(sx*.6,.5,-.9)); rahat(mm,-sx)

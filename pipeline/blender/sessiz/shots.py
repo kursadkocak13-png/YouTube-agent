@@ -96,19 +96,19 @@ def s5(sc,cam,D):
         for j in range(2):
             for i in range(n+1): x=.462*i/n; vs.append((sx*x,-.40+(-.30+.60*j),.930+.045*math.sin(pi*min(1,x/.462)**.6)*(1-x/.462*.65)))
         mesh('sy',vs,[(i,i+1,n+2+i,n+1+i) for i in range(n)],pg,root).modifiers.new('s','SOLIDIFY').thickness=.010
-    an=candle(root,(-.62,-.05,.90),6); hokka(root,(.60,-.30,.90)); W=V((.0,-.40,1.17)); al=mat('altinel','#ffcf5a',.28,.55,emit='#ff9c2a',es=.28); T1=D*.42; K_=2.6; C0=(.03,.06,1.15,1.2,.15); vs,fs=hand(None,W,(0,.06,1),(0,1,0),1,C0,k=1.15); vs=[tuple(W+(V(v)-W)*(K_/1.15)) for v in vs]; h=mesh('eh',vs,fs,al,root); r=random.Random(7); ps=mat('tozel','#ffd97a',.4,.3,emit='#ffc04a',es=2.2)
+    an=candle(root,(-.62,-.05,.90),6); hokka(root,(.60,-.30,.90)); W=V((.0,-.40,1.17)); al=mat('altinel','#d08a22',.30,.9,emit='#ff8a1a',es=.05,bump=.2,bs=40); T1=D*.42; K_=2.6; C0=(.03,.06,1.15,1.2,.15); vs,fs=hand(None,W,(0,.06,1),(0,1,0),1,C0,k=1.15); vs=[tuple(W+(V(v)-W)*(K_/1.15)) for v in vs]; h=mesh('eh',vs,fs,al,root); r=random.Random(7); ps=mat('tozel','#ffd97a',.4,.3,emit='#ffc04a',es=2.2)
     tr=[]; [tr.extend([(f[0],f[i],f[i+1]) for i in range(1,len(f)-1)]) for f in fs]; ar=[((V(vs[b])-V(vs[a])).cross(V(vs[c])-V(vs[a]))).length for a,b,c in tr]; cs=np.cumsum(ar)/sum(ar); PT=[]
     for i in range(620):
         a,b,c=tr[int(np.searchsorted(cs,r.random()))]; u,v=sorted((r.random(),r.random())); p=V(vs[a])*u+V(vs[b])*(v-u)+V(vs[c])*(1-v); PT.append((sph(p,(.0075,)*3,ps,root,seg=6),p,[r.random() for _ in range(5)]))
-    L=light('POINT',(0,-.62,1.45),3.2,'#ffc56a',.12,root); lamp(60,root,(-1.1,-2.2,2.6),1.2,'#ffe2c0',to=(0,-.3,1.2)); lamp(35,root,(1.4,.4,2.4),.8,'#6a8ad8',to=(0,-.3,1.2))
+    L=light('POINT',(-.35,-1.0,1.55),4.0,'#ffc56a',.12,root); lamp(60,root,(-1.1,-2.2,2.6),1.2,'#ffe2c0',to=(0,-.3,1.2)); lamp(35,root,(1.4,.4,2.4),.8,'#6a8ad8',to=(0,-.3,1.2))
     def up(t):
         an(t); cut=.93+(1.80-.93)*(1-fr(t,T1,D*.86)); g=.5+.5*math.sin(t*4); wv=.10*math.sin(t*2.6)*(1-fr(t,T1-.2,T1)); k=fr(t,T1-.02,T1+.02)
         # el yukarıdan aşağı çözülür: gövde hattın altında kalanı
-        nv=[(x,y,min(z,cut)) for x,y,z in vs]; setmesh(h.data,nv,fs); h.hide_render=cut<1.10; L.data.energy=3.2*(1-.85*fr(t,D*.5,D*.9))
+        nv=[(x,y,min(z,cut)) for x,y,z in vs]; setmesh(h.data,nv,fs); h.hide_render=cut<1.10; L.data.energy=4.0*(1-.85*fr(t,D*.5,D*.9))
         for o,p,q in PT:
             t0=T1+(D*.86-T1)*float(np.clip((1.80-p.z)/(1.80-.93),0,1))**.9; f=t-t0
             if f<0: o.location=(0,0,-9); continue
-            u=min(1,f/(.9+.7*q[4])); o.location=p+V(((-.08+.34*q[0])*f+.06*math.sin(9*f+q[1]*6),-.12*q[2]*f,(.10+.42*q[3])*f+.03*math.sin(7*f+q[2]*6))); s=.0100*(1-u)**.8+1e-5; o.scale=(s,s,s)
+            u=min(1,f/(.9+.7*q[4])); o.location=p+V(((-.26+.40*q[0])*f+.06*math.sin(9*f+q[1]*6),-.12*q[2]*f,(.10+.42*q[3])*f+.03*math.sin(7*f+q[2]*6))); s=.0100*(1-u)**.8+1e-5; o.scale=(s,s,s)
         e=ease(t/D); cam.location=mixv((.04,-2.05,1.86),(-.02,-1.75,1.95),e); aim(cam,mixv((0,-.38,1.27),(0,-.38,1.17),e)); cam.data.lens=29
     return up
 # 6 son soru: biri eli kalbinde (saygı), biri parmağı dudağında (sır)

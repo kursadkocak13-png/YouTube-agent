@@ -6,3 +6,7 @@ Bulut bilgisayar her an yenilenebilir; o zaman yalnız GitHub ve vidIQ kitaplı�
 - Biten her sahne videosu (v_sN.mp4), bitmiş seslendirme ve final video: hemen vidIQ kitaplığına (0 kredi) yüklenir, uploadId yedekler.json'a yazılır. Ses dosyaları GitHub'a konmaz.
 - Yayındaki kendi videolarımız da geri iner: `vidiq_video_upload {url: YouTube/TikTok bağlantısı}` (0 kredi).
 - Yükleme: araçtan adres al, `bash pipeline/yukle.sh <dosya> <bayt> "$(printf '%b' "$RAW")"`, sonra uploadId ile "ready" doğrula. Bu yedekler YAYINLANMAZ.
+
+## Eski videolardan kare / hikâye görseli (28 Ara'da denendi)
+`pipeline/blender/{karinca,gizli_sayi,kaftan,elmas}` sahneleri `takvim` kitinin üstüne kopyalanınca çalışır: `cp takvim/*.py takvim/pvs.sh <dizin>/; cp <kit>/* <dizin>/; echo {} > <dizin>/yazi.json`; tam kare: `PAR=1 SC=1 SPP=12 bash pvs.sh "s1:3:1.5"` (~20 sn). TikTok'tan geri alınan kopya 576x1024'tür, kullanılmaz (HD kuralı). gizli_sayi'nin yazılı sahneleri ayrıca font/ (Nastaliq, Amiri) + `yazi.py` ister.
+Metin planı örneği: `pipeline/blender/hikaye_plan_ornek.py`. vidIQ'ya yüklenen her finalin TAM uploadId'si yedekler.json'a yazılır (kısa numara ile geri indirilemez).

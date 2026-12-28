@@ -26,7 +26,7 @@ def _split(ws, n=3):                            # karakter sayısına göre deng
     for a in range(1, len(ws) - 1):
         for b in range(a + 1, len(ws)):
             L = [' '.join(ws[:a]), ' '.join(ws[a:b]), ' '.join(ws[b:])]
-            m = max(len(x) for x in L)
+            m = max(len(x) for x in L) + 9 * sum(x.split()[-1].isdigit() for x in L[:2])   # sayı, sonraki kelimeden ayrılmasın
             if best is None or m < best[0]: best = (m, L)
     return best[1]
 LINES = _split(words)

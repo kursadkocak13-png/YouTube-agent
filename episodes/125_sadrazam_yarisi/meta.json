@@ -1,0 +1,14 @@
+{
+ "title": "Sadrazam ile celladın yarışı",
+ "hook_title": "Sadrazam, canı için celladıyla yarıştı",
+ "hook_say": "Sadrazam, canı için celladıyla yarıştı",
+ "hook_alt": ["Kırmızı şerbet geldi, sadrazam koşmaya başladı", "Celladını geçen sadrazam yaşadı"],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Rivayet: azledilen sadrazamın bostancıbaşıyla Balıkhane Kapısı'na yarışması ve beyaz/kırmızı şerbet, G. Goodwin (Topkapı Palace) anlatısına dayanan ikincil yazılarda geçer (Smithsonian 2012, Today I Found Out 2016; arama özetinden okundu, sayfa bu ağdan açılmıyor). Birincil Osmanlı kaynağı bulunamadı; metin bu yüzden 'anlatıya göre / söylenir' der. Hacı Salih Paşa'nın Kasım 1822'de azledilip Balıkhane'ye konması ve idamdan kurtulması ayrıca anlatılır. 3D sahneler temsilî.",
+ "mood": "epic",
+ "scenes": [{"title": "CELLATLA YARIŞ", "sub": "", "move": "push"}],
+ "end": []
+}

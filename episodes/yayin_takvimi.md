@@ -136,7 +136,7 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 - 29 Ara 122 Yavuz'un çamurlu kaftanı (3D, v5, 35 sn): TT 15:30Z + IG Reel 30 Ara 18:00Z (post 05ef5fc6, upload 9e6393f1, geçici tam onay, KANCA+SES GEÇTİ)
 - 30 Ara 123 Kaşıkçı Elması (3D, v5, 32 sn): TT 15:30Z + IG Reel 1 Oca 18:00Z (28 Ara: 31 Ara'dan kaydırıldı) (post b45660c9, upload d7e00737, geçici tam onay, KANCA+SES GEÇTİ)
 - 31 Ara 124 Kayıp 13 gün (yılbaşı özel, 3D, v5, 32 sn): TT 15:30Z + YT Short 16:00Z (dyivzkr57q0, gizli bekliyor) + IG Reel 18:00Z — ZAMANLANDI (post e92d38bd-de48-4ed7-8e96-3b805b9ae05d, upload d7e51c78-3d4a-4450-8e03-a4749a818f82, kullanıcı onayı 27 Ara, KANCA+SES GEÇTİ)
-- Hikâye görselleri (elle, Reel günü): 28 Ara karınca, 29 Ara gizli sayı, 30 Ara kaftan, 31 Ara kayıp 13 gün, 1 Oca elmas → indir/hikaye/<gün>/ (28 Ara sahnelerden yeniden çizildi) · 2 Oca sadrazam · sıradaki boş yuva: TT 2 Oca, IG 3 Oca (126 çiziliyor)
+- Hikâye görselleri (elle, Reel günü): 28 Ara karınca, 29 Ara gizli sayı, 30 Ara kaftan, 31 Ara kayıp 13 gün, 1 Oca elmas → indir/hikaye/<gün>/ (28 Ara sahnelerden yeniden çizildi) · 2 Oca sadrazam · 3 Oca sessiz saray · sıradaki boş yuva: TT 3 Oca, IG 4 Oca
 - 1 Oca 124 Kayıp 13 gün IG CAROUSEL (7 kare, 1080x1350): 10:00Z = 13:00 TR (post 446cf7fc-6137-4504-8c1b-72b67227dde6, geçici tam onay; kareler pipeline/carousel3d.py)
 - 23 Ara Kudüs: carousel + TT + IG Reel yayınlandı (24 Ara kontrol). TikTok adresi artık @divandefteri görünüyor.
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
@@ -145,3 +145,4 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 Zamanlı stok 8 Ocak'a kadar aynen yayında (silinmez). 9 Ocak'tan itibaren yeni kalıp (Kanca v5 + anlatıcı karakter) videoları; slotlar karakter seçimi ve pilot sonrası yazılır, her yükleme öncesi kullanıcı onayı.
 YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün stok 8 Ocak'a kadar dokunulmadan akar.
 - 1 Oca 125 Sadrazam celladıyla yarıştı (3D, v5, 26,8 sn): TT 15:30Z + IG Reel 2 Oca 18:00Z — ZAMANLANDI (post dd45a0d0-114e-49e2-87b9-52ead405035e, upload 008ec237-d970-47ec-8bb3-75b3be2ca167, geçici tam onay, KANCA+SES GEÇTİ)
+- 2 Oca 126 Sessiz saray (3D, v5, 25,6 sn): TT 15:30Z + IG Reel 3 Oca 18:00Z — ZAMANLANDI (post f49a2e7b-e962-4b0e-b63f-c4cc12455279, upload 7bb117c6-22d8-4cae-89e2-86624bf984da, geçici tam onay, KANCA+SES GEÇTİ)

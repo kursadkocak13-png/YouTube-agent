@@ -30,7 +30,7 @@ if V5:
     else:
         if not re.search(r"\bama\b", ' '.join(L[:2]).lower().replace('İ', 'i')): err.append("v5 kural 5: ilk 2 satırda 'Ama' dönüşü yok")
         last = L[-1]
-        if not last.endswith('?') or not re.search(r" m[iıuü](y[dm][iıuü]\w*|\w{0,4})?,? (yoksa|ya) | ya da | m[iıuü],? (yoksa|ya) ", last.lower()): err.append(f"v5 kural 4: son satır iki seçenekli 'taraf seç' sorusu değil: '{last}'")
+        if not last.endswith('?') or not re.search(r" m[iıuü](y[dm][iıuü]\w*|\w{0,4})?,? (yoksa|ya) | ya da | m[iıuü],? (yoksa|ya) | m[iıuü] \w+, yoksa .+ m[iıuü]\w*\?$", last.lower()): err.append(f"v5 kural 4: son satır iki seçenekli 'taraf seç' sorusu değil: '{last}'")
         if any('?' in l for l in L[:-1]): warn.append("v5: son satır dışında soru işareti var")
 if vid:
     pr = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height,r_frame_rate:format=duration', '-of', 'csv=p=0', vid], capture_output=True, text=True).stdout.split()

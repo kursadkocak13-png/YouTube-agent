@@ -71,5 +71,9 @@
  "126_final": {
   "uploadId": "7bb117c6-22d8-4cae-89e2-86624bf984da",
   "icerik": "126 final video, 1080x1920 crf16, 25,6 sn; post f49a2e7b-e962-4b0e-b63f-c4cc12455279"
+ },
+ "127_ses": {
+  "uploadId": "a6217dc1-9a89-4154-8920-a3f4b829d71e",
+  "icerik": "127 seslendirme 7 satır (ses/127/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 6 yeni efekt: nal, nal2, kisneme, kilic, mars, kalem (paketle.py --ac)"
  }
 }

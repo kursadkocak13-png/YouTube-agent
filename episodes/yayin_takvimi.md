@@ -143,8 +143,22 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 
 ## YouTube 8 Ocak sonrası (18 Ara karar)
 Zamanlı stok 8 Ocak'a kadar aynen yayında (silinmez). 9 Ocak'tan itibaren yeni kalıp (Kanca v5 + anlatıcı karakter) videoları; slotlar karakter seçimi ve pilot sonrası yazılır, her yükleme öncesi kullanıcı onayı.
-YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün stok 8 Ocak'a kadar dokunulmadan akar.
+YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün stok 8 Ocak'a kadar dokunulmadan akar. GÜNCELLEME (29 Ara, kullanıcı): 3D videolar 1 Ocak'tan itibaren YouTube'a da bölüştürülür.
 - 1 Oca 125 Sadrazam celladıyla yarıştı (3D, v5, 26,8 sn): TT 15:30Z + IG Reel 2 Oca 18:00Z — ZAMANLANDI (post dd45a0d0-114e-49e2-87b9-52ead405035e, upload 008ec237-d970-47ec-8bb3-75b3be2ca167, geçici tam onay, KANCA+SES GEÇTİ)
 - 2 Oca 126 Sessiz saray (3D, v5, 25,6 sn): TT 15:30Z + IG Reel 3 Oca 18:00Z — ZAMANLANDI (post f49a2e7b-e962-4b0e-b63f-c4cc12455279, upload 7bb117c6-22d8-4cae-89e2-86624bf984da, geçici tam onay, KANCA+SES GEÇTİ)
 - 3 Oca 127 Esir kralın mektubu (3D, v5, 28,2 sn): TT 15:30Z + IG Reel 4 Oca 18:00Z — ZAMANLANDI (post 11be1487-ba27-4511-9e3b-3df2df9eecd8, upload d6539324-b5df-4daa-b4d2-4ec6977d4ddf, geçici tam onay, KANCA+SES GEÇTİ)
 - 4 Oca 128 Boğaz dondu (3D, v5, 23,1 sn): TT 15:30Z + IG Reel 5 Oca 18:00Z — ZAMANLANDI (post 01b4c59b-b898-425f-983a-a08655bdbcb1, upload 7dd505e7-2e8d-437f-8dd2-09d09ddb5e6f, geçici tam onay, KANCA+SES GEÇTİ)
+
+## YouTube 3D Shorts (29 Ara, kullanıcı: 1 Ocak'tan itibaren YouTube'a da bölüştür)
+1–8 Oca 19:00 TR (eski stok 16:00/21:00 yanında), 9 Oca'dan sonra günde 1, 21:00 TR. Var olan gönderiye YouTube hedefi eklenerek yüklendi (orijinal HD dosya).
+- 1 Oca 16:00Z 123 Kaşıkçı Elması: "Kaşıkçı Elması Çöpte Nasıl Bulundu?" (post b45660c9)
+- 2 Oca 16:00Z 125 Sadrazam: "Sadrazam Neden Celladıyla Yarıştı?" (post dd45a0d0)
+- 3 Oca 16:00Z 118 Timsah: "Haliç'ten Dev Bir Timsah Nasıl Çıktı?" (post cd45a1f5)
+- 4 Oca 16:00Z 127 Esir kral: "Fransa Kralı Neden Kanuni'den Yardım İstedi?" (post 11be1487)
+- 5 Oca 16:00Z 122 Kaftan: "Yavuz Çamurlu Kaftanı Neden Sandukasına İstedi?" (post 05ef5fc6)
+- 6 Oca 16:00Z 128 Boğaz dondu: "İstanbul Boğazı Nasıl Dondu? Üsküdar'a Yürüdüler" (post 01b4c59b)
+- 7 Oca 16:00Z 126 Sessiz saray: "Osmanlı Sarayında Neden Kimse Konuşmazdı?" (post f49a2e7b)
+- 8 Oca 16:00Z 120 Gizli sayı: "Kanuni'nin Satırındaki Gizli Sayı Neydi?" (post 22eb00df)
+- 9 Oca 18:00Z 117 Lâgari: "Lâgari Hasan Çelebi Göğe Nasıl Çıktı?" (post c0d28c30)
+- 10 Oca 18:00Z 119 Karınca: "Kanuni Karıncalar İçin Neden Fetva İstedi?" (post 2ed71f9d)
+- Sıradaki boş YouTube yuvası: 11 Oca 18:00Z

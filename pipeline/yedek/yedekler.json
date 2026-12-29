@@ -79,5 +79,17 @@
  "127_s0_s5": {
   "uploadId": "25fbf46c-21e5-4c8b-8ea1-5ee1001dc060",
   "icerik": "127 sahne 0 (124) + 1 (106) + 2 (68) + 3 (62) + 4 (51) + 5 (118 kare), art arda"
+ },
+ "127_s6_s8": {
+  "uploadId": "8e34887b-d61f-47d8-8ab0-9b4ef03f3d66",
+  "icerik": "127 sahne 6 (81) + 7 (101) + 8 (133 kare), art arda"
+ },
+ "127_final": {
+  "uploadId": "d6539324-b5df-4daa-b4d2-4ec6977d4ddf",
+  "icerik": "127 final video, 1080x1920, 28,2 sn; post 11be1487-ba27-4511-9e3b-3df2df9eecd8"
+ },
+ "128_ses": {
+  "uploadId": "712c4636-bb11-4b23-b046-3f9e81b19641",
+  "icerik": "128 seslendirme 7 satır (ses/128/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 8 yeni efekt: karadim, karadim2, buzkir, buzcatla, tipi, marti, kalabalik, gicirti (paketle.py --ac)"
  }
 }

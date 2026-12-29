@@ -1,0 +1,23 @@
+{
+ "title": "Boğaz'ın donduğu kış",
+ "hook_title": "Adam, donmuş Boğaz'ın üstünde Üsküdar'a yürüyordu",
+ "hook_say": "Adam, donmuş Boğaz'ın üstünde Üsküdar'a yürüyordu",
+ "hook_alt": [
+  "Denizin üstünde Üsküdar'a yürüdüler",
+  "Adam bastı, Boğaz çatladı"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Şubat 1621: Peçevi Boğaz'ın günler süren buzlanmadan sonra tamamen donduğunu, Üsküdar ile İstanbul arasında buz üstünde yüründüğünü yazar (S. White, Climate of Rebellion, Cambridge). Tuği, Musibetname (aktaran Arkeonews; Afyoncu, Sabah 30 Oca 2022): yaya gidiş geliş; Mart başında hava yumuşadı. Gemiler gelemedi, erzak azaldı, ekmek ve et pahalandı (Sakaoğlu, Bu Mülkün Sultanları, ikincil aktarım). Kesin fiyat rakamları kaynaklarda çelişiyor: KULLANILMADI. Genç Osman'dan söz edilmez (kanalda işlendi). Arama özetlerinden okundu. Kişiler ve sahneler temsilî.",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "BOĞAZ DONDU",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

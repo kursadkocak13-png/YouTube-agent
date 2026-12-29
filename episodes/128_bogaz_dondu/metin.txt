@@ -1,0 +1,6 @@
+Ama bu masal değildi. O kış Boğaz baştan başa buz tuttu.|
+İstanbul'dan Üsküdar'a yaya gidilip geliniyordu.|0.30
+Ama buz, gemilerin de yolunu kesti.|0.34
+Ekmek azaldı, fiyatlar fırladı.|0.30
+Şehir, buzların çözülmesini bekledi.|0.34
+Sen o buza basar mıydın, yoksa kıyıda mı beklerdin?|0.42

@@ -1,0 +1,23 @@
+{
+ "title": "Esir kralın Kanuni'ye gizli mektubu",
+ "hook_title": "Esir Fransa kralı, Kanuni'ye gizlice mektup yolladı",
+ "hook_say": "Esir Fransa kralı, Kanuni'ye gizlice mektup yolladı",
+ "hook_alt": [
+  "Kral zindandan Kanuni'ye yazdı",
+  "Fransa kralı kurtuluşu İstanbul'da aradı"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Wikipedia 'Franco-Ottoman alliance' ve 'Jean Frangipani': Pavia 24 Şub 1525, I. François Madrid'de tutsak; ilk Fransız heyeti Bosna'da kayboldu; Aralık 1525'te Jean Frangipani gizli mektuplarla İstanbul'a ulaştı, kralın kurtarılması istendi. Kanuni'nin cevabı (1526 başı): 'gece gündüz atımız eyerlenmiş ve kılıcımız kuşanılmıştır' (Yeni Şafak, Sabah). François Mart 1526'da serbest (Madrid Antlaşması 14 Oca 1526); ordu 23 Nisan 1526'da İstanbul'dan çıktı, Mohaç 29 Ağu 1526. Arama özetlerinden okundu (sayfalar bu ağdan açılmıyor). Çizme tabanı, on iki yoldaş, yüzük gibi doğrulanmayan ayrıntılar kullanılmadı. Kişiler ve sahneler temsilî.",
+ "mood": "epic",
+ "scenes": [
+  {
+   "title": "ESİR KRAL",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

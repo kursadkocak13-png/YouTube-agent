@@ -75,5 +75,9 @@
  "127_ses": {
   "uploadId": "a6217dc1-9a89-4154-8920-a3f4b829d71e",
   "icerik": "127 seslendirme 7 satır (ses/127/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 6 yeni efekt: nal, nal2, kisneme, kilic, mars, kalem (paketle.py --ac)"
+ },
+ "127_s0_s5": {
+  "uploadId": "25fbf46c-21e5-4c8b-8ea1-5ee1001dc060",
+  "icerik": "127 sahne 0 (124) + 1 (106) + 2 (68) + 3 (62) + 4 (51) + 5 (118 kare), art arda"
  }
 }

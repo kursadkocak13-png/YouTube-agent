@@ -91,5 +91,9 @@
  "128_ses": {
   "uploadId": "712c4636-bb11-4b23-b046-3f9e81b19641",
   "icerik": "128 seslendirme 7 satır (ses/128/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 8 yeni efekt: karadim, karadim2, buzkir, buzcatla, tipi, marti, kalabalik, gicirti (paketle.py --ac)"
+ },
+ "128_s0_s4": {
+  "uploadId": "c94f3e21-f457-464f-af17-952707be379b",
+  "icerik": "128 Boğaz dondu sahneler s0-s4 birleşik (kare: 117,110,97,78,72)"
  }
 }

@@ -103,5 +103,9 @@
  "128_final": {
   "uploadId": "7dd505e7-2e8d-437f-8dd2-09d09ddb5e6f",
   "icerik": "128 Boğaz dondu final 1080x1920 30 fps 23,1 sn"
+ },
+ "129_ses": {
+  "uploadId": "3d0f4d3e-10b4-4ecc-ac2b-737474ca41e6",
+  "icerik": "129 seslendirme 7 satır (ses/129/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 3 yeni efekt: kalp, vapur, sayfa2 (paketle.py --ac)"
  }
 }

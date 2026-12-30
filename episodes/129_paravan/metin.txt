@@ -1,0 +1,6 @@
+Ama bu bir suç değildi. Okunan, polisiye romandı.|
+İkinci Abdülhamid, uyumadan önce roman okuturdu.|0.30
+Dinledikleri arasında Sherlock Holmes da vardı.|0.30
+Bir gün Holmes'un yazarı İstanbul'a geldi.|0.34
+Ama padişah karşısına çıkmadı. Sadece bir nişan gönderdi.|0.30
+Sen gizlice dinler miydin, yoksa yazarla tanışır mıydın?|0.42

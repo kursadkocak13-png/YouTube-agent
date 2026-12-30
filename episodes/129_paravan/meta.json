@@ -1,0 +1,14 @@
+{
+ "title": "Paravanın arkasındaki padişah",
+ "hook_title": "Padişah, her gece paravanın arkasından cinayet dinlerdi",
+ "hook_say": "Padişah, her gece paravanın arkasından cinayet dinlerdi",
+ "hook_alt": ["Padişahın odasında her gece bir cinayet", "Sherlock Holmes'u paravandan dinledi"],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Ayşe Osmanoğlu'nun anıları (aktaran Daily Sabah, 28 Tem 2018): esvapçıbaşı İsmet Bey, yatağın yanındaki taşınabilir paravanın arkasında polisiye romanları sesli okur, padişah uyuyunca çıkardı. Doyle'un hikâyeleri saray için çevrildi (aynı yazı). Conan Doyle 1907 sonbaharında balayında İstanbul'a geldi; padişah onu bizzat değil başmabeyinci aracılığıyla kabul etti ve ikinci rütbe Mecidiye nişanı verdi (Doyle, Memories and Adventures, aktaran Daily Sabah; Times saray duyurusu 4 Kas 1907, arthur-conan-doyle.com). Kitap sayısı (2.000 roman) ve sokak köpeği ayrıntısı doğrulanamadı: KULLANILMADI. Arama özetlerinden okundu. Kişiler ve sahneler temsilî.",
+ "mood": "mystery",
+ "scenes": [{"title": "PARAVAN", "sub": "", "move": "push"}],
+ "end": []
+}

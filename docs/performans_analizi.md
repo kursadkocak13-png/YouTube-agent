@@ -135,3 +135,12 @@ Sonuç: IG'de animasyon 4 videonun 3'ünde 5–8 kat izlenme aldı ama izlenen %
 3. Dene (tek değişken): 20–24 sn'ye inmiş 3D video. Çeşnigir 22 sn ile en çok izlenen ve en yüksek oran.
 4. Ölçüt: 100 izlenmede paylaşma + kaydetme (şu an ~0,1).
 Maliyet: hafta içinde bu oturumun harcaması yalnız analiz; 27 Ara'daki 122 kredi kullanıcının kendi işi.
+
+## 30 Ara — "Patlayan videolar neden patladı?" (3 platform, 50 kredi; vidIQ sahip verisi, 30 Ara 13:40Z)
+**TikTok** (67 video; en çok izlenen 50'de medyan 362): Yavuz'un kaftanı 16.436 (22 saat, 349 beğeni, 19 kaydetme, 1 paylaşma), Karlofça 6.003, Kanuni gizli sayı 4.763 (2 gün), Şehzade Mustafa 3.635 (201 beğeni, 10 paylaşma), Piri Reis 1.725, Hasan Tahsin 1.666, Sarıkamış 1.116, Timsah 1.070.
+- İki tür: (a) gecikmeli dalga: Karlofça + Piri Reis 15→16 Ara, Mustafa + Hasan Tahsin + Sarıkamış 19→20 Ara aynı gün sıçradı, sonra durdu (platform dalgası, tek başına videoya bağlanamaz); (b) ilk günde büyüyen: Timsah, Kanuni, Yavuz (son 4 günün 3D'leri).
+- Yavuz: ünlü padişah + beklenmedik davranış; açıklama sonucu saklıyor ("Herkes ceza bekliyordu ama…"); yorumlar "ilme saygı" değerinde. Aynı formatlı Karınca 278, Lâgari 276 → 3D tek başına yetmiyor.
+- Saat ve "Neden?" kancası medyanda fark göstermiyor.
+**Instagram** (50 Reel, medyan 302; 23'ü ≥800): demir çivi 3.434 (6 paylaşma = aylık 11'in yarısından çoğu), Çeşnigir 2.679, Timsah 2.034, Osman Ağa 1.692. Atlama <%40: 9'un 7'si ≥800; %60+: 14'ün 2'si. 16:00–20:00: medyan 1.310 (n15), 20:00 sonrası 320 (n17) → konu karışık, deneme gerekir. Takipçi 38; 39.215 izlenme, 11 paylaşma, 2 yorum.
+**YouTube** (74 Short, medyan 812, en yüksek 1.716 = gerçek patlama yok): Timur'un Fili çizgi filmi 4 günde 1.716, kalan izleyici %63 (medyan %44). 5 Ara sonrası: 1914–22 cephe konuları medyan 147 (n12), diğerleri 916 (n39). Abone getiren: Yıldırım–Timur 5, 1492 Yahudiler 5, Ayasofya 4. Trafiğin ~%94'ü Shorts akışı. Uzun videolar 32–128.
+**Karar:** 1) yeni videolar: ünlü padişah + beklenmedik insani davranış, 2) açıklama sonucu saklar, 3) YT/IG'de 1914–22 cephe konusu yok (TT'de olabilir), 4) IG'de 19:00 denemesi, 5) çizgi film YT'de tekrar denenir.

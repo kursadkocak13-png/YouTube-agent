@@ -107,5 +107,13 @@
  "129_ses": {
   "uploadId": "3d0f4d3e-10b4-4ecc-ac2b-737474ca41e6",
   "icerik": "129 seslendirme 7 satır (ses/129/NNN.wav; v4_lines/NNN.npy olarak kaydet) + 3 yeni efekt: kalp, vapur, sayfa2 (paketle.py --ac)"
+ },
+ "129_s0_s2": {
+  "uploadId": "80af6786-adb2-4962-9db1-56828702fbf9",
+  "icerik": "129 Paravan sahneler s0-s2 birleşik (kare: 130,98,100)"
+ },
+ "129_s4_s6": {
+  "uploadId": "a047237d-a922-41bc-a1db-90887a44eecf",
+  "icerik": "129 Paravan sahneler s4-s6 birleşik (kare: 87,121,132)"
  }
 }

@@ -11,3 +11,4 @@ for i,(x,_,g) in enumerate(T): t+=(float(g or .3) if i else 0); q=d(i+1); L.appe
 json.dump(L,open('b.json','w'),ensure_ascii=False,indent=1); BD=math.ceil((t+.9)*30)/30; f=lambda x:round(round(x*30)/30,4); c=[0]+[f(l['start']-.14) for l in L[1:]]+[BD]
 S=[['s%d'%(i+1),c[i],round(c[i+1]-c[i],4)] for i in range(len(c)-1)]; json.dump(dict(HD=round(HD,4),BD=round(BD,4),TOT=round(HD+BD,4),shots=S),open('plan.json','w'),indent=1)
 print('HD',HD,'TOT',HD+BD); [print(*s) for s in S]; print([.12]+[round(HD+l['start'],3) for l in L])
+for n in ('bm','bsfx'): sf.write(n+'.wav',np.zeros((int(BD*48000),2)),48000)  # mon.sh için sessiz yer tutucu; gerçek ses gercek_ses.py ile kurulur

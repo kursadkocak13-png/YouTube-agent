@@ -162,5 +162,5 @@ YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün sto
 - 8 Oca 16:00Z 120 Gizli sayı: "Kanuni'nin Satırındaki Gizli Sayı Neydi?" (post 22eb00df, ID A0EvZFBbfvM, yüklendi 29 Ara)
 - 9 Oca 18:00Z 117 Lâgari: "Lâgari Hasan Çelebi Göğe Nasıl Çıktı?" (post c0d28c30, ID j960mLJ5ocs, yüklendi 29 Ara)
 - 10 Oca 18:00Z 119 Karınca: "Kanuni Karıncalar İçin Neden Fetva İstedi?" (post 2ed71f9d, ID elCKgAD4ggI, yüklendi 29 Ara)
-- 11 Oca 18:00Z 129 Paravan: "Sherlock Holmes Osmanlı Sarayına Nasıl Girdi?" (post fedfe816, 30 Ara gönderildi, YouTube onayı bekleniyor)
+- 11 Oca 18:00Z 129 Paravan: "Sherlock Holmes Osmanlı Sarayına Nasıl Girdi?" (post fedfe816, ID JJAtUhYQ87c, yüklendi 30 Ara)
 - Sıradaki boş YouTube yuvası: 12 Oca 18:00Z

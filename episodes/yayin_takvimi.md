@@ -66,46 +66,46 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | 60 | 60_anadolu_hisari.mp4 | Anadolu Hisarı'nı Yıldırım Bayezid neden yaptırdı? | 30 Ara 21:00 | 2026-12-30T18:00Z | 9 Ara yüklendi, ID loHeV08u7gg (vidIQ postId f6a1f840) |
 | 61 | 61_preveze.mp4 | Preveze'de Barbaros Haçlı donanmasını nasıl yendi? | 31 Ara 16:00 | 2026-12-31T13:00Z | 9 Ara yüklendi, ID 3EHPTJbZIgQ (vidIQ postId e89c162d) |
 | 62 | 62_barbaros.mp4 | Barbaros Hayreddin Akdeniz'in kaptanı nasıl oldu? | 31 Ara 21:00 | 2026-12-31T18:00Z | 9 Ara yüklendi, ID Lhnzrz1MuLo (vidIQ postId 18849f9b) |
-| 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | 9 Ara yüklendi, ID S0xs3Y-8MJo (vidIQ postId 072e7af8) |
-| 64 | 64_turgut_reis.mp4 | Turgut Reis Trablus'a nasıl vali oldu? | 1 Oca 21:00 | 2027-01-01T18:00Z | 9 Ara yüklendi, ID G6AenpdrWME (vidIQ postId 5927ff05) |
-| 65 | 65_kandiye.mp4 | Kandiye neden yıllarca alınamadı? | 2 Oca 16:00 | 2027-01-02T13:00Z | 9 Ara yüklendi, ID m5Z3QKucEhU (vidIQ postId 496204ab) |
-| 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | 9 Ara yüklendi, ID KKjZIHKbHvM (vidIQ postId 23671013) |
-| 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | 9 Ara yüklendi, ID 9TZY3YGGseY (vidIQ postId 29beef94) |
-| 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | 9 Ara yüklendi, ID DmR94-Q4wgY (vidIQ postId d9286139) |
-| 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | 9 Ara yüklendi, ID TyGnXjec-Wo (vidIQ postId 05dd0737) |
-| 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | 9 Ara yüklendi, ID LmZtasoE62k (vidIQ postId a3b4293e) |
-| 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | 9 Ara yüklendi, ID w-8El7lHB7k (vidIQ postId de31f030) |
-| 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | 9 Ara yüklendi, ID NhlC9VQ6VJA (vidIQ postId a87bb173) |
-| 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | 9 Ara yüklendi, ID 0awAOF_J-Gg (vidIQ postId 24d167cf) |
-| 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | 9 Ara yüklendi, ID bnXwmd7W7zc (vidIQ postId 9502926b) |
-| 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | 9 Ara yüklendi, ID V4CpvCsJwgA (vidIQ postId 8d586e1b) |
-| 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | 9 Ara yüklendi, ID iQ3KX79N-jU (vidIQ postId 0f8dbc56) |
-| 77 | 77_mondros.mp4 | Mondros Mütarekesi bir gemide nasıl imzalandı? | 8 Oca 16:00 | 2027-01-08T13:00Z | 9 Ara yüklendi, ID zlFuS0-beyk (vidIQ postId 0631f2b6) |
+| 63 | 63_cerbe.mp4 | Cerbe Deniz Savaşı'nı Piyale Paşa nasıl kazandı? | 1 Oca 16:00 | 2027-01-01T13:00Z | 9 Ara yüklendi, ID S0xs3Y-8MJo (vidIQ postId 072e7af8) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 64 | 64_turgut_reis.mp4 | Turgut Reis Trablus'a nasıl vali oldu? | 1 Oca 21:00 | 2027-01-01T18:00Z | 9 Ara yüklendi, ID G6AenpdrWME (vidIQ postId 5927ff05) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 65 | 65_kandiye.mp4 | Kandiye neden yıllarca alınamadı? | 2 Oca 16:00 | 2027-01-02T13:00Z | 9 Ara yüklendi, ID m5Z3QKucEhU (vidIQ postId 496204ab) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 66 | 66_katip_celebi.mp4 | Katip Çelebi dünyayı nasıl anlattı? | 2 Oca 21:00 | 2027-01-02T18:00Z | 9 Ara yüklendi, ID KKjZIHKbHvM (vidIQ postId 23671013) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 67 | 67_caldiran.mp4 | Çaldıran'da Yavuz Safevi ordusunu nasıl yendi? | 3 Oca 16:00 | 2027-01-03T13:00Z | 9 Ara yüklendi, ID 9TZY3YGGseY (vidIQ postId 29beef94) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 68 | 68_ali_kuscu.mp4 | Ali Kuşçu neden İstanbul'a geldi? | 3 Oca 21:00 | 2027-01-03T18:00Z | 9 Ara yüklendi, ID DmR94-Q4wgY (vidIQ postId d9286139) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 69 | 69_mercidabik.mp4 | Mercidabık'ta Memlûk ordusu nasıl bozuldu? | 4 Oca 16:00 | 2027-01-04T13:00Z | 9 Ara yüklendi, ID TyGnXjec-Wo (vidIQ postId 05dd0737) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 70 | 70_osman_hamdi.mp4 | Osman Hamdi Bey Kaplumbağa Terbiyecisi'ni neden çizdi? | 4 Oca 21:00 | 2027-01-04T18:00Z | 9 Ara yüklendi, ID LmZtasoE62k (vidIQ postId a3b4293e) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 71 | 71_ridaniye.mp4 | Ridaniye'de Mısır nasıl Osmanlı'ya geçti? | 5 Oca 16:00 | 2027-01-05T13:00Z | 9 Ara yüklendi, ID w-8El7lHB7k (vidIQ postId de31f030) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 72 | 72_kemaleddin.mp4 | Mimar Kemaleddin İstanbul'u nasıl değiştirdi? | 5 Oca 21:00 | 2027-01-05T18:00Z | 9 Ara yüklendi, ID NhlC9VQ6VJA (vidIQ postId a87bb173) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 73 | 73_bagdat.mp4 | IV. Murad Bağdat'ı nasıl geri aldı? | 6 Oca 16:00 | 2027-01-06T13:00Z | 9 Ara yüklendi, ID 0awAOF_J-Gg (vidIQ postId 24d167cf) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 74 | 74_kiz_kulesi.mp4 | Kız Kulesi'nin efsanesi nereden çıktı? | 6 Oca 21:00 | 2027-01-06T18:00Z | 9 Ara yüklendi, ID bnXwmd7W7zc (vidIQ postId 9502926b) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 75 | 75_babiali.mp4 | Babıali Baskını'nda neler yaşandı? | 7 Oca 16:00 | 2027-01-07T13:00Z | 9 Ara yüklendi, ID V4CpvCsJwgA (vidIQ postId 8d586e1b) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 76 | 76_topkapi.mp4 | Topkapı Sarayı'nda padişahlar nasıl yaşardı? | 7 Oca 21:00 | 2027-01-07T18:00Z | 9 Ara yüklendi, ID iQ3KX79N-jU (vidIQ postId 0f8dbc56) · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| 77 | 77_mondros.mp4 | Mondros Mütarekesi bir gemide nasıl imzalandı? | 8 Oca 16:00 | 2027-01-08T13:00Z | 9 Ara yüklendi, ID zlFuS0-beyk (vidIQ postId 0631f2b6) · 30 Ara İPTAL (video kanalda bulunamadı) |
 | 78 | 78_harem.mp4 | Topkapı'da Harem'de kimler yaşardı? | — | — | üretilmedi (YouTube üretimi durdu); yuvası 34'e verildi |
-| 79 | 79_istanbul_isgal.mp4 | İtilaf donanması İstanbul'a nasıl girdi? | 9 Oca 16:00 | 2027-01-09T13:00Z | hazırlanıyor |
-| 80 | 80_dolmabahce.mp4 | Dolmabahçe Sarayı'nı kim neden yaptırdı? | 9 Oca 21:00 | 2027-01-09T18:00Z | hazırlanıyor |
-| 81 | 81_samsun.mp4 | Mustafa Kemal Samsun'a neden gönderildi? | 10 Oca 16:00 | 2027-01-10T13:00Z | hazırlanıyor |
-| 82 | 82_yildiz.mp4 | Yıldız Sarayı'nı II. Abdülhamid neden tercih etti? | 10 Oca 21:00 | 2027-01-10T18:00Z | hazırlanıyor |
-| 83 | 83_amasya.mp4 | Amasya Genelgesi neden yayınlandı? | 11 Oca 16:00 | 2027-01-11T13:00Z | hazırlanıyor |
-| 84 | 84_yerebatan.mp4 | Yerebatan Sarnıcı İstanbul'un altına nasıl yapıldı? | 11 Oca 21:00 | 2027-01-11T18:00Z | hazırlanıyor |
-| 85 | 85_erzurum.mp4 | Erzurum Kongresi'nde neler kararlaştırıldı? | 12 Oca 16:00 | 2027-01-12T13:00Z | hazırlanıyor |
-| 86 | 86_haydarpasa.mp4 | Haydarpaşa Garı neden yapıldı? | 12 Oca 21:00 | 2027-01-12T18:00Z | hazırlanıyor |
-| 87 | 87_sivas.mp4 | Sivas Kongresi nasıl toplandı? | 13 Oca 16:00 | 2027-01-13T13:00Z | hazırlanıyor |
-| 88 | 88_sirkeci.mp4 | Orient Express'in son durağı neden Sirkeci'ydi? | 13 Oca 21:00 | 2027-01-13T18:00Z | hazırlanıyor |
-| 89 | 89_viyana1683_1.mp4 | Kara Mustafa Paşa Viyana'ya neden yürüdü? Part 1 | 14 Oca 16:00 | 2027-01-14T13:00Z | hazırlanıyor |
-| 90 | 90_koprulu.mp4 | Köprülü Mehmed Paşa devleti nasıl toparladı? | 14 Oca 21:00 | 2027-01-14T18:00Z | hazırlanıyor |
-| 91 | 91_viyana1683_2.mp4 | Viyana Kuşatması nasıl kırıldı? Part 2 | 15 Oca 16:00 | 2027-01-15T13:00Z | hazırlanıyor |
-| 92 | 92_mehter.mp4 | Mehter marşı Avrupa müziğini nasıl etkiledi? | 15 Oca 21:00 | 2027-01-15T18:00Z | hazırlanıyor |
-| 93 | 93_zenta.mp4 | Zenta'da Osmanlı ordusu nasıl bozguna uğradı? | 16 Oca 16:00 | 2027-01-16T13:00Z | hazırlanıyor |
-| 94 | 94_fuzuli.mp4 | Fuzuli Leyla ile Mecnun'u neden yazdı? | 16 Oca 21:00 | 2027-01-16T18:00Z | hazırlanıyor |
-| 95 | 95_belgrad1739.mp4 | Osmanlı Belgrad'ı 1739'da nasıl geri aldı? | 17 Oca 16:00 | 2027-01-17T13:00Z | hazırlanıyor |
-| 96 | 96_baki.mp4 | Baki Kanuni'nin şairi nasıl oldu? | 17 Oca 21:00 | 2027-01-17T18:00Z | hazırlanıyor |
-| 97 | 97_akka.mp4 | Napolyon Akka'da neden durduruldu? | 18 Oca 16:00 | 2027-01-18T13:00Z | hazırlanıyor |
-| 98 | 98_karagoz.mp4 | Karagöz ile Hacivat gerçekten yaşadı mı? | 18 Oca 21:00 | 2027-01-18T18:00Z | hazırlanıyor |
-| 99 | 99_navarin.mp4 | Navarin'de Osmanlı donanması nasıl yok oldu? | 19 Oca 16:00 | 2027-01-19T13:00Z | hazırlanıyor |
-| 100 | 100_selimiye.mp4 | Selimiye Camii Edirne'ye neden yapıldı? | 19 Oca 21:00 | 2027-01-19T18:00Z | hazırlanıyor |
-| 101 | 101_sinop.mp4 | Sinop'ta Osmanlı donanması nasıl yandı? | 20 Oca 16:00 | 2027-01-20T13:00Z | hazırlanıyor |
-| 102 | 102_eyup.mp4 | Eyüp Sultan'ın türbesi nasıl bulundu? | 20 Oca 21:00 | 2027-01-20T18:00Z | hazırlanıyor |
+| 79 | 79_istanbul_isgal.mp4 | İtilaf donanması İstanbul'a nasıl girdi? | 9 Oca 16:00 | 2027-01-09T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 80 | 80_dolmabahce.mp4 | Dolmabahçe Sarayı'nı kim neden yaptırdı? | 9 Oca 21:00 | 2027-01-09T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 81 | 81_samsun.mp4 | Mustafa Kemal Samsun'a neden gönderildi? | 10 Oca 16:00 | 2027-01-10T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 82 | 82_yildiz.mp4 | Yıldız Sarayı'nı II. Abdülhamid neden tercih etti? | 10 Oca 21:00 | 2027-01-10T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 83 | 83_amasya.mp4 | Amasya Genelgesi neden yayınlandı? | 11 Oca 16:00 | 2027-01-11T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 84 | 84_yerebatan.mp4 | Yerebatan Sarnıcı İstanbul'un altına nasıl yapıldı? | 11 Oca 21:00 | 2027-01-11T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 85 | 85_erzurum.mp4 | Erzurum Kongresi'nde neler kararlaştırıldı? | 12 Oca 16:00 | 2027-01-12T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 86 | 86_haydarpasa.mp4 | Haydarpaşa Garı neden yapıldı? | 12 Oca 21:00 | 2027-01-12T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 87 | 87_sivas.mp4 | Sivas Kongresi nasıl toplandı? | 13 Oca 16:00 | 2027-01-13T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 88 | 88_sirkeci.mp4 | Orient Express'in son durağı neden Sirkeci'ydi? | 13 Oca 21:00 | 2027-01-13T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 89 | 89_viyana1683_1.mp4 | Kara Mustafa Paşa Viyana'ya neden yürüdü? Part 1 | 14 Oca 16:00 | 2027-01-14T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 90 | 90_koprulu.mp4 | Köprülü Mehmed Paşa devleti nasıl toparladı? | 14 Oca 21:00 | 2027-01-14T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 91 | 91_viyana1683_2.mp4 | Viyana Kuşatması nasıl kırıldı? Part 2 | 15 Oca 16:00 | 2027-01-15T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 92 | 92_mehter.mp4 | Mehter marşı Avrupa müziğini nasıl etkiledi? | 15 Oca 21:00 | 2027-01-15T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 93 | 93_zenta.mp4 | Zenta'da Osmanlı ordusu nasıl bozguna uğradı? | 16 Oca 16:00 | 2027-01-16T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 94 | 94_fuzuli.mp4 | Fuzuli Leyla ile Mecnun'u neden yazdı? | 16 Oca 21:00 | 2027-01-16T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 95 | 95_belgrad1739.mp4 | Osmanlı Belgrad'ı 1739'da nasıl geri aldı? | 17 Oca 16:00 | 2027-01-17T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 96 | 96_baki.mp4 | Baki Kanuni'nin şairi nasıl oldu? | 17 Oca 21:00 | 2027-01-17T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 97 | 97_akka.mp4 | Napolyon Akka'da neden durduruldu? | 18 Oca 16:00 | 2027-01-18T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 98 | 98_karagoz.mp4 | Karagöz ile Hacivat gerçekten yaşadı mı? | 18 Oca 21:00 | 2027-01-18T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 99 | 99_navarin.mp4 | Navarin'de Osmanlı donanması nasıl yok oldu? | 19 Oca 16:00 | 2027-01-19T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 100 | 100_selimiye.mp4 | Selimiye Camii Edirne'ye neden yapıldı? | 19 Oca 21:00 | 2027-01-19T18:00Z | 30 Ara İPTAL (animasyon değil) |
+| 101 | 101_sinop.mp4 | Sinop'ta Osmanlı donanması nasıl yandı? | 20 Oca 16:00 | 2027-01-20T13:00Z | 30 Ara İPTAL (animasyon değil) |
+| 102 | 102_eyup.mp4 | Eyüp Sultan'ın türbesi nasıl bulundu? | 20 Oca 21:00 | 2027-01-20T18:00Z | 30 Ara İPTAL (animasyon değil) |
 | 103 | H11_sisli_etfal | Şişli Etfal Hastanesi neden cami olmadı? (TT/IG kısa) | 11 Ara 23:00 | 2026-12-11T20:00Z | YT+TT+IG yüklendi (post 239d810b) |
 
 ## Haftalık uzun video (yatay 16:9, cuma 20:00 TR)
@@ -115,9 +115,9 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 | L2 | L02_hilafet.mp4 | Hilafetin Kaldırıldığı Gün: 3 Mart 1924'te Ankara'da Ne Oldu? | 11 Ara 20:00 | 2026-12-11T17:00Z | 4 Ara yüklendi, ID _XWCxswsyQ4, kapak hazır (indir/L02_hilafet_kapak.jpg, vidIQ 58), 9 Ara YouTube'a yüklendi |
 | L3 | L03_canakkale.mp4 | Çanakkale Deniz Savaşı: 18 Mart 1915'te Boğaz'da Ne Oldu? | 18 Ara 20:00 | 2026-12-18T17:00Z | 16 Ara bayrak düzeltmeli yeni ID nbVp5A57tbg (private + publishAt 18 Ara 20:00, başlık: Çanakkale Boğazı Neden Geçilemedi? 18 Mart 1915); eski ID Ck2ELZrZS4c gizli (16 Ara), kullanıcı silecek; kapak yüklenmedi (kredi) | |
 | L4 | L04_mohac.mp4 | Mohaç'ta 2 Saatte Neler Oldu? Macaristan'ın Sonu | 25 Ara 20:00 | 2026-12-25T17:00Z | 15 Ara yüklendi (yeni 11:29 sürüm, zamanlı), ID 45625lVQeww · eski gxblk2aWWvE Studio'da silindi |
-| L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo |
-| L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o |
-| L7 | L07_viyana1683.mp4 | İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu? | 15 Oca 20:00 | 2027-01-15T17:00Z | hazırlanıyor |
+| L5 | L05_preveze.mp4 | Preveze Deniz Savaşı: Barbaros 1538'de Haçlı Donanmasını Nasıl Yendi? | 1 Oca 20:00 | 2027-01-01T17:00Z | 7 Ara yüklendi, ID ld4fgVA78Bo · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| L6 | L06_topkapi.mp4 | Topkapı Sarayı'nda Hayat: Padişahlar ve Harem Nasıl Yaşardı? | 8 Oca 20:00 | 2027-01-08T17:00Z | 7 Ara yüklendi, ID gCEeKhs5D3o · 30 Ara YAYINDAN ÇEKİLDİ (kullanıcı; YouTube'da gizli, saatsiz) |
+| L7 | L07_viyana1683.mp4 | İkinci Viyana Kuşatması: 1683'te Kapılarda Ne Oldu? | 15 Oca 20:00 | 2027-01-15T17:00Z | 30 Ara İPTAL (animasyon değil) |
 | T103-T108 | 103_ertugrul, 104_sehzade_mustafa, 105_yemen, 106_plevne, 107_kinali_kuzular, 108_yarali_subay | Duygusal gerçek hikâye serisi (yalnız TT/IG) | sıradaki boş TT/IG slotları | | | hazırlanıyor |
 
 ## TT/IG 21 ve 23 Ara (18 Ara kullanıcı onayı)
@@ -142,7 +142,8 @@ Yüklemeden önce 2 kez kontrol: (1) dosya adı ↔ başlık ↔ bölüm no, (2)
 - TikTok 18 Ara'dan itibaren 18:30 TR (kullanıcı isteği; önceki 21:40)
 
 ## YouTube 8 Ocak sonrası (18 Ara karar)
-Zamanlı stok 8 Ocak'a kadar aynen yayında (silinmez). 9 Ocak'tan itibaren yeni kalıp (Kanca v5 + anlatıcı karakter) videoları; slotlar karakter seçimi ve pilot sonrası yazılır, her yükleme öncesi kullanıcı onayı.
+**GÜNCEL (30 Ara, kullanıcı: "Animasyon olmayan gönderileri 1 Ocak itibariyle kaldır"):** 1 Ocak'tan itibaren YouTube'da yalnız animasyon videoları yayınlanır; eski stok 63–77 ve L5, L6 yayından çekildi (gizli, silinmedi).
+(eski) Zamanlı stok 8 Ocak'a kadar aynen yayında (silinmez). 9 Ocak'tan itibaren yeni kalıp (Kanca v5 + anlatıcı karakter) videoları; slotlar karakter seçimi ve pilot sonrası yazılır, her yükleme öncesi kullanıcı onayı.
 YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün stok 8 Ocak'a kadar dokunulmadan akar. GÜNCELLEME (29 Ara, kullanıcı): 3D videolar 1 Ocak'tan itibaren YouTube'a da bölüştürülür.
 - 1 Oca 125 Sadrazam celladıyla yarıştı (3D, v5, 26,8 sn): TT 15:30Z + IG Reel 2 Oca 18:00Z — ZAMANLANDI (post dd45a0d0-114e-49e2-87b9-52ead405035e, upload 008ec237-d970-47ec-8bb3-75b3be2ca167, geçici tam onay, KANCA+SES GEÇTİ)
 - 2 Oca 126 Sessiz saray (3D, v5, 25,6 sn): TT 15:30Z + IG Reel 3 Oca 18:00Z — ZAMANLANDI (post f49a2e7b-e962-4b0e-b63f-c4cc12455279, upload 7bb117c6-22d8-4cae-89e2-86624bf984da, geçici tam onay, KANCA+SES GEÇTİ)

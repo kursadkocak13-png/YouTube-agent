@@ -143,5 +143,13 @@
  "131_ses": {
   "uploadId": "c764169d-3656-4a6d-9428-883a23ac0728",
   "icerik": "131 zürafa anlatıcı satırları 000-008 (ses/131/*.wav)"
+ },
+ "131_s0": {
+  "uploadId": "9db465ff-6cf4-4157-980b-b28f6f39be78",
+  "icerik": "131 zürafa final sahne s0 (v_s0.mp4, 123 kare, sessiz)"
+ },
+ "131_s6": {
+  "uploadId": "afc35294-8fe2-4aee-8deb-f9835e96dcf5",
+  "icerik": "131 zürafa final sahne s6 (v_s6.mp4, 99 kare, sessiz)"
  }
 }

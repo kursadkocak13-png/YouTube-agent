@@ -2,3 +2,7 @@
 Sahneler: s0 usta değneği tezgâha indirir (kanca) · s1 çırağın gölgesi padişaha dönüşür · s2 valide (arkadan, tüllü) altınları döker · s3 usta başını sallar, altını çırağın önüne sürer · s4 hadde: altın tel çekilir · s5 altın demet çizme tabanına iki kez dokunur · s6 bir elde altın, öbür elde değnek; değnek yine kalkar (döngü).
 Kaynak: Evliya Çelebi, Seyahatname 1. kitap (kuyumcular esnafı). Rivayet olarak sunulur ("Evliya Çelebi anlatır").
 Şehzade ve valide yalnız arkadan görünür. Ceza sahnesi yumuşak ve mizahi: vuruş değil, dokunuş.
+
+## DURUM (31 Ara 18.10 TR)
+Seslendirme, efekt planı ve metin hazır. Eski görünümde s1 ve s2 tam (yedekte 130_s0_s3 içinde), s0/s5 yarım; s3, s4, s6 yeniden çizilmeli. Çizim durduruldu: kullanıcı iki örnek dosya gönderecek, önce onlar incelenip bir örnek çıkarılacak; 130 hangi görünümle bitecek ona göre belli olacak.
+Yeni (sinematik) görünüm: pipeline/blender/sinema/look.py + pipeline/blender/kuyumcu/shots_sinema.py. Kalan ince ayar: takke soluk, yakın planda yüz fazla parlak, hareketli kamera denenmedi. Yayın yuvası: TT 6 Oca 15:30Z, IG 7 Oca 16:00Z, YT 12 Oca 18:00Z.

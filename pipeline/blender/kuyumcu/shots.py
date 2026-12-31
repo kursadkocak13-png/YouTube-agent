@@ -7,10 +7,11 @@ def sakla(m,pre): [setattr(o,'hide_render',True) for o in m.head.o.children if o
 def sariksiz(m): [setattr(o,'hide_render',True) for o in list(m.head.o.children) if o.type=='MESH' and (o.name.startswith('cap') or (o.name.startswith('t') and o.data.materials and o.data.materials[0]==m.M['turb']))]
 def ustad(root,loc,rot=0):   # Rum kuyumcu: lacivert sarık, kır sakal, deri önlük
     recol(kaf='#7a4a2a',sash='#c9842c',turb='#34507c',hair='#b9b2a6',skin='#c98f68',capm='#23232b',boot='#4a2614'); b,m=stander(root,loc,rot); d=mat('onluk','#4a2816',.6,var=.35,vs=5,bump=.4,bs=40,coat=.15)
-    n=24; vs=[]; Z=[(.45,.232),(.30,.212),(.14,.226),(-.05,.245),(-.35,.305),(-.62,.335)]
-    for z,r in Z:
-        for i in range(n+1): a=-pi/2+lerp(-.92,.92,i/n)*(.62 if z>.4 else 1); vs.append((r*1.03*math.cos(a),r*.86*math.sin(a),z))
-    mesh('onl',vs,[(j*(n+1)+i,(j+1)*(n+1)+i,(j+1)*(n+1)+i+1,j*(n+1)+i+1) for j in range(len(Z)-1) for i in range(n)],d,b).modifiers.new('s','SOLIDIFY').thickness=.010; [setattr(o,'hide_render',True) for o in m.t.children if o.name.startswith('knot')]; return b,m
+    n=24   # önlük iki parça: göğüslük gövdeye bağlı (eğilince birlikte döner), etek kalçaya bağlı
+    for nm,par,Z in (('onlg',m.t,[(.45,.232),(.38,.230),(.30,.214),(.22,.218),(.14,.226),(.06,.235),(-.01,.238)]),('onl',b,[(.04,.239),(-.05,.245),(-.35,.305),(-.62,.335)])):
+        vs=[(r*1.03*math.cos(a),r*.86*math.sin(a),z) for z,r in Z for a in [-pi/2+lerp(-.92,.92,i/n)*(.62 if z>.4 else .80 if z>.36 else 1) for i in range(n+1)]]
+        mesh(nm,vs,[(j*(n+1)+i,(j+1)*(n+1)+i,(j+1)*(n+1)+i+1,j*(n+1)+i+1) for j in range(len(Z)-1) for i in range(n)],d,par).modifiers.new('s','SOLIDIFY').thickness=.010
+    [setattr(o,'hide_render',True) for o in m.t.children if o.name.startswith('knot')]; return b,m
 def cirak(root,loc,rot=pi,s=.86):   # genç şehzade: YALNIZ arkadan; önlük bağı sırtta fiyonk
     recol(kaf='#1f5f78',sash='#d9b25a',turb='#f4ecda',hair='#2a180f',skin='#d6a27c',capm='#a3201c',boot='#7a3a1c'); b,m=stander(root,loc,rot); b.location.z=loc[2]+.86*s; b.scale=(s,)*3; sakla(m,('mus','beard')); H=m.head.o; hm=m.M['hair']; sph((0,.026,.030),(.121,.116,.124),hm,H,seg=32); sph((0,.055,-.045),(.092,.080,.080),hm,H,seg=28); [mesh('tel',*tube([(.112*math.cos(a),.030+.108*math.sin(a),.05),(.108*math.cos(a),.034+.106*math.sin(a),-.03),(.088*math.cos(a),.050+.086*math.sin(a),-.112)],[.018,.017,.006],8,10,flat=.6),hm,H) for a in[pi*(i+.5)/11 for i in range(11)]]
     k=mat('bagk','#c9a06a',.8,var=.2,vs=9,bump=.4,bs=60); mesh('bg',*lathe([(.243,-.035),(.246,-.018),(.243,-.0)],48,lambda a,z:(1,.80),cap=False),k,b)

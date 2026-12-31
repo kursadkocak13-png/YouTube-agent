@@ -6,3 +6,6 @@ Kaynak: Evliya Çelebi, Seyahatname 1. kitap (kuyumcular esnafı). Rivayet olara
 ## DURUM (31 Ara 18.10 TR)
 Seslendirme, efekt planı ve metin hazır. Eski görünümde s1 ve s2 tam (yedekte 130_s0_s3 içinde), s0/s5 yarım; s3, s4, s6 yeniden çizilmeli. Çizim durduruldu: kullanıcı iki örnek dosya gönderecek, önce onlar incelenip bir örnek çıkarılacak; 130 hangi görünümle bitecek ona göre belli olacak.
 Yeni (sinematik) görünüm: pipeline/blender/sinema/look.py + pipeline/blender/kuyumcu/shots_sinema.py. Kalan ince ayar: takke soluk, yakın planda yüz fazla parlak, hareketli kamera denenmedi. Yayın yuvası: TT 6 Oca 15:30Z, IG 7 Oca 16:00Z, YT 12 Oca 18:00Z.
+
+## GÜNCEL (31 Ara 23.35 TR)
+Karar: eski tarz + sinematik görünüm (look.py). Yeni yuva: TT 7 Oca 15:30Z, IG 8 Oca 16:00Z, YT 12 Oca 18:00Z (6 Oca yuvasını 131 zürafa aldı).

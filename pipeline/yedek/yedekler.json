@@ -171,5 +171,9 @@
  "131_kisa": {
   "uploadId": "52bc8bad-762a-4d7d-9c89-78f2527e1505",
   "icerik": "131 zürafa KISA sürüm final (26,5 sn, s0 s2-s6 + kapanış s0; kontroller GEÇTİ, yayınlanmadı)"
+ },
+ "131_final": {
+  "uploadId": "1ec71707-af67-447a-9229-ece903d6699b",
+  "icerik": "131 zürafa SON hâl (26,5 sn, 1080x1920; TT 6 Oca + IG 7 Oca'da kullanılan dosya)"
  }
 }

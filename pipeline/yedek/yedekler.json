@@ -127,5 +127,9 @@
  "130_ses": {
   "uploadId": "1a41c092-0172-4d30-ae9c-52ccfa01f540",
   "icerik": "130 Kuyumcu seslendirme 7 satır (130_NNN.wav; v4_lines/NNN.npy olarak kaydet) + 6 yeni efekt: altin1-3, cekic, demet, tel (paketle.py --ac)"
+ },
+ "130_s0_s3": {
+  "uploadId": "0f5d5a6a-5732-4936-83ef-1192bf67011f",
+  "icerik": "130 Kuyumcu sahneler s0-s3 birleşik (kare: 115,108,126,124)"
  }
 }

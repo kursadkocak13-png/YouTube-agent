@@ -159,7 +159,8 @@ def s6(sc,cam,D):
 import look; look.kur(); LK=dict(s4=dict(isik=dict(key=92),poz=.22)); LC=dict(s4=dict(f=2.6),s1=dict(f=1.8))
 ALL=dict(s0=s0,s1=s1,s2=s2,s3=s3,s4=s4,s5=s5,s6=s6)
 def go(name,D,times,scale,spp,out,step=None):
-    sc,cam=start(spp,scale); up0=ALL[name](sc,cam,D); up0(0); look.uygula(sc,cam,**(json.loads(os.environ['LK']) if 'LK' in os.environ else LK.get(name,{}))); up=lambda t:(up0(t),look.kamera(cam,t,int(name[1:]),**LC.get(name,{}))); im=sc.render.image_settings; im.file_format='PNG'; im.compression=15
+    hz=name not in('s0','s6') and 'LK' not in os.environ; spp=3 if hz else spp   # hizli kip: pus cizilmez, enc.sh pus_sN.png ile montajda ekler (3 kat hizli)
+    sc,cam=start(spp,scale); up0=ALL[name](sc,cam,D); up0(0); look.uygula(sc,cam,**(json.loads(os.environ['LK']) if 'LK' in os.environ else LK.get(name,{}))); [setattr(bpy.data.objects['hv'],'hide_render',True) for _ in range(hz)]; up=lambda t:(up0(t),look.kamera(cam,t,int(name[1:]),**LC.get(name,{}))); im=sc.render.image_settings; im.file_format='PNG'; im.compression=15
     [setattr(m.cycles,'emission_sampling','NONE') for m in bpy.data.materials]; [setattr(o,'visible_camera',False) for o in sc.objects if o.type=='LIGHT']
     if 'BRD' in os.environ: r=sc.render; r.use_border=r.use_crop_to_border=True; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=[float(x) for x in os.environ['BRD'].split(',')]
     if times: up(times[0][1]); bpy.context.view_layer.update()

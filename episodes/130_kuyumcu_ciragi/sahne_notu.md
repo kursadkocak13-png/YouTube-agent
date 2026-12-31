@@ -9,3 +9,6 @@ Yeni (sinematik) görünüm: pipeline/blender/sinema/look.py + pipeline/blender/
 
 ## GÜNCEL (31 Ara 23.35 TR)
 Karar: eski tarz + sinematik görünüm (look.py). Yeni yuva: TT 7 Oca 15:30Z, IG 8 Oca 16:00Z, YT 12 Oca 18:00Z (6 Oca yuvasını 131 zürafa aldı).
+
+## Hızlı kip (1 Oca, kullanıcı: "Düşürebilirsin")
+s1–s5: hacimli pus Blender'da çizilmez (kare 38 sn → 12 sn), örnek 5 → 3; pus montajda `pus_sN.png` + `pus.json` ile eklenir (pus.py: bench2.py'nin puslu/pussuz örnek karelerinden uydurur, enc_sinema.sh uygular, hqdn3d zaman süzgeci titremeyi eski düzeye indirir). s0 ve s6 yarılanmıştı, eski ayarla biter. Yeni 3D bölümlerde varsayılan yöntem bu olsun: çözünürlük ve dokular değişmez.

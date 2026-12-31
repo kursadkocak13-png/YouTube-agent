@@ -14,12 +14,12 @@ def kur():   # başka modüller sonradan yüklendiyse
     for m in list(sys.modules.values()):
         if getattr(m,'setmesh',None) is _eski: m.setmesh=setmesh
 # ad: (paket, desen boyu m, renk, pürüz, kabartma m, ek)
-K=dict(kaf=('caban',.55,1.2,.12,.0030,dict(Sheen=.10)),turb=('rough_linen',.80,.9,.10,.0040,dict(Sheen=.08)),sash=('rough_linen',.55,1.0,.1,.0036,dict(Sheen=.10)),capm=('velour_velvet',0.500,0.75,.1,0.0022,dict(Sheen=0.18)),tul=('rough_linen',0.364,0.85,.1,0.0028,dict(Sheen=0.13)),bagk=('rough_linen',0.416,1.02,.1,0.0028,{}),kurdele=('velour_velvet',0.400,0.60,.1,0.0013,dict(Sheen=0.15)),
+K=dict(kaf=('caban',.55,1.2,.12,.0030,dict(Sheen=.10)),turb=('rough_linen',.80,.9,.10,.0040,dict(Sheen=.08)),sash=('rough_linen',.55,1.0,.1,.0036,dict(Sheen=.10)),capm=('velour_velvet',0.500,0.75,.1,0.0022,dict(Sheen=0.03)),tul=('rough_linen',0.364,0.85,.1,0.0028,dict(Sheen=0.13)),bagk=('rough_linen',0.416,1.02,.1,0.0028,{}),kurdele=('velour_velvet',0.400,0.60,.1,0.0013,dict(Sheen=0.15)),
  onluk=('brown_leather',1.265,1.60,.55,0.0108,dict(Coat=.22)),boot=('brown_leather',0.782,1.44,.5,0.0072,dict(Coat=.25)),
  desk=('wood_table_worn',1.1,1.1,.5,.0022,dict(Coat=.18)),plk=('wood_table_worn',1.0,1.1,.4,.003,{}),sandik=('wood_table_worn',.55,1.0,.4,.0015,dict(Coat=.2)),degnek=('wood_table_worn',.45,.8,.3,.0012,{}),kutuk=('wood_table_worn',.5,1,.3,.002,{}),
  siva2=('clay_plaster',1.5,.9,.3,.010,{}),duvar=('clay_plaster',1.5,.9,.3,.010,{}),hali=('caban',.9,1.2,.1,.010,dict(Sheen=.1)),minder=('velour_velvet',0.800,0.75,.1,0.0044,dict(Sheen=0.18)),
  brass=('metal_plate_02',.40,.8,.9,.0005,{}),trim=('rough_linen',.45,1.1,.3,.0030,{}),trimk=('metal_plate_02',.2,.6,.7,.0004,{}),altin=('metal_plate_02',.16,.35,.6,.0003,{}),demir=('metal_plate_02',.3,.9,.8,.0008,{}),celik=('metal_plate_02',.2,.5,.8,.0003,{}),canak=('clay_plaster',.35,.5,.2,.0008,dict(Coat=.6)))
-KOYU=dict(kaf=.72,onluk=.62,turb=.80,capm=.6,siva2=.72,duvar=.72,plk=.8,sash=.8)
+KOYU=dict(kaf=.66,onluk=.55,turb=.76,capm=.36,siva2=.72,duvar=.72,plk=.8,sash=.8)
 def doku(m,tex,size,kc,kr,h,ek):
     nt=m.node_tree; N=nt.nodes; L=nt.links; b=N.get('Principled BSDF')
     if not b or 'lk' in N: return
@@ -66,5 +66,5 @@ def kamera(cam,t,sid=0,lens=35,f=1.1,g=1.0):   # tripod değil: 0,1–0,4 Hz sü
     cam.location+=V((.016*s(.17,.31,.1),.010*s(.13,.27,.4),.011*s(.21,.37,.7)))*g; q=cam.rotation_quaternion if cam.rotation_mode=='QUATERNION' else None
     if q is not None: from_=math.radians(.22)*g; from mathutils import Euler; cam.rotation_quaternion=q@Euler((from_*s(.19,.33,.2),from_*s(.15,.29,.5),from_*.8*s(.12,.23,.8))).to_quaternion()
 def uygula(sc,cam,**k):
-    sc.view_settings.exposure=.42; malzeme(); rest_tamam(); dunya(sc,**k.get('hdri',{})); isik(sc,**k.get('isik',{}))
+    sc.view_settings.exposure=k.get('poz',.30); malzeme(); rest_tamam(); dunya(sc,**k.get('hdri',{})); isik(sc,**k.get('isik',{}))
     if k.get('hacim',.010): hacim(sc,k.get('hacim',.010))

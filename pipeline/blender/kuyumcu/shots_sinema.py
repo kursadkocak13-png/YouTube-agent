@@ -6,7 +6,7 @@ gold=lambda: mat('altin','#f6bb42',.26,.80,bump=.10,bs=60,emit='#c97a12',es=.16)
 def sakla(m,pre): [setattr(o,'hide_render',True) for o in m.head.o.children if o.type=='MESH' and o.name.split('.')[0] in pre]
 def sariksiz(m): [setattr(o,'hide_render',True) for o in list(m.head.o.children) if o.type=='MESH' and (o.name.startswith('cap') or (o.name.startswith('t') and o.data.materials and o.data.materials[0]==m.M['turb']))]
 def ustad(root,loc,rot=0):   # Rum kuyumcu: lacivert sarık, kır sakal, deri önlük
-    recol(kaf='#7a4a2a',sash='#c9842c',turb='#34507c',hair='#b9b2a6',skin='#c98f68',capm='#23232b',boot='#4a2614'); b,m=stander(root,loc,rot); d=mat('onluk','#4a2816',.6,var=.35,vs=5,bump=.4,bs=40,coat=.15)
+    recol(kaf='#7a4a2a',sash='#c9842c',turb='#34507c',hair='#b9b2a6',skin='#c98f68',capm='#6a1719',boot='#4a2614'); b,m=stander(root,loc,rot); d=mat('onluk','#4a2816',.6,var=.35,vs=5,bump=.4,bs=40,coat=.15)
     n=24   # önlük iki parça: göğüslük gövdeye bağlı (eğilince birlikte döner), etek kalçaya bağlı
     for nm,par,Z in (('onlg',m.t,[(.45,.232),(.38,.230),(.30,.214),(.22,.218),(.14,.226),(.06,.235),(-.01,.238)]),('onl',b,[(.04,.239),(-.05,.245),(-.35,.305),(-.62,.335)])):
         vs=[(r*1.03*math.cos(a),r*.86*math.sin(a),z) for z,r in Z for a in [-pi/2+lerp(-.92,.92,i/n)*(.62 if z>.4 else .80 if z>.36 else 1) for i in range(n+1)]]
@@ -57,6 +57,7 @@ def govde_g(): # tek parça padişah silueti (arkadan): kürklü kaftan + büyü
     R=[(.60,-1.25),(.55,-.55),(.50,-.10),(.46,.12),(.42,.22),(.31,.295),(.17,.325),(.13,.34),(.125,.40),(.20,.43),(.275,.50),(.300,.60),(.275,.70),(.20,.765),(.135,.80),(.125,.90),(.09,.965),(0,.985)]
     S_=[(p.x,p.z) for p in spline([(x,0,z) for x,z in R],90)]; return S_+[(-x,z) for x,z in S_[::-1][1:]]
 # ---------------------------------------------------------------- 0 kanca: usta değneği tezgâha indirir; çırak (arkadan) irkilir
+EL=eval(os.environ['EL']) if 'EL' in os.environ else ((.34,-.20,.54),(.15,-.15,1),(.9,-.5,.1))
 def s0(sc,cam,D):
     dark(sc,(.03,.026,.03)); root=empty('r'); mat('siva2','#5c6470',.95,var=.22,vs=1.8,bump=.4,bs=14); fl=dukkan(root); temiz(root,0.23); tezgah(root); tz=terazi(root,(.66,-.02,.90),.90); b,m=ustad(root,(.20,.42,0),-.10); c,n=cirak(root,(-.29,-1.08,0),pi-.30); dg=degnek(root); dg.rotation_mode='QUATERNION'; bl=bilezik(root,.062); br2=bilezik(root,.045,3.4); G=Glint(root,4,3,.09); r=random.Random(5); J=[(altin(root,.026,i),V((r.uniform(-.38,.42),r.uniform(-.58,-.40),.90)),r.uniform(.6,1.2),r.uniform(-6,6)) for i in range(7)]; lamp(85,root,(-.6,-2.6,2.5),.9,'#ffe4c8',to=(.2,.4,1.55)); cam.data.dof.use_dof=True; cam.data.dof.aperture_fstop=4; T0=.36
     def up(t):
@@ -64,7 +65,7 @@ def s0(sc,cam,D):
         U=V((-.13,.06,1.92)); DN=V((.02,-.20,1.03)); YM=V((-.16,.02,1.80)); W=U.lerp(DN,1-a).lerp(YM,k); du=V((-.25,.35,1)); dd=V((.42,-.90,-.08)); dy=V((.18,-.38,1)); d=du.lerp(dd,1-a).lerp(dy,k)+V((sh*3,0,0)); arm2(b,m,-1,W,d.cross(V((0,1,.2))) if 0 else V((.35,-.85,.35)).lerp(V((.2,-1,-.1)),(1-a)*(1-k)),V((-1,-.2,.2)),1.25,(-1,.2,-.3)); tut(dg,W+V((.035,-.075,.02)),d)
         arm2(b,m,1,V((.54,-.06,1.10)).lerp(V((.35,-.02,1.30)),k),V((-.3,-1,-.2)).lerp(V((-1,-.15,.15)),k),V((0,0,1)).lerp(V((0,-1,.1)),k),.35,(.9,.2,-.4))
         im=max(0,t-T0); s=math.exp(-im*3.2)*(im>0); m.t.rotation_euler=(.02+.20*(1-a)*(1-k),0,.04*math.sin(t*2)); m.head.o.rotation_euler=(.10+.08*(1-a)*(1-k)+.03*math.sin(t*9)*k,0,-.10+.02*math.sin(t*23)*s); m.head.look(-.18,.12); m.head.face(-.1,1.5,.25+.55*abs(math.sin(t*8.5))*(t>.15)); m.head.blink(.32+.6*bump_(t,T0,.07)+.7*bump_(t,D*.80,.08))
-        h=.045*bump_(im,.09,.09)*(im>0); g=fr(t,T0,T0+.10); c.location=(-.29-.03*g,-1.08-.10*g*(1-.4*q),.86*.86+h-.03*g); c.rotation_euler=(.06*g,0,pi-.30); n.t.rotation_euler.x=-.10*g; n.head.o.rotation_euler=(.10*(1-g)+.16*g,.03*math.sin(t*17)*g*(1-q),.04); [n.arm(sx,V((sx*.30,-.12,.02)).lerp(V((sx*.22,-.20,.46)),g),V((sx*.1,-.25,-1)).lerp(V((-sx*.3,-.4,1)),g),V((sx,0,.1)).lerp(V((sx*.4,-1,.2)),g),.45,(sx*.95,.25,-.4)) for sx in(-1,1)]
+        h=.045*bump_(im,.09,.09)*(im>0); g=fr(t,T0,T0+.10); c.location=(-.29-.03*g,-1.08-.10*g*(1-.4*q),.86*.86+h-.03*g); c.rotation_euler=(.06*g,0,pi-.30); n.t.rotation_euler.x=-.10*g; n.head.o.rotation_euler=(.10*(1-g)+.16*g,.03*math.sin(t*17)*g*(1-q),.04); [n.arm(sx,V((sx*.30,-.12,.02)).lerp(V((sx*EL[0][0],EL[0][1],EL[0][2])),g),V((sx*.1,-.25,-1)).lerp(V((sx*EL[1][0],EL[1][1],EL[1][2])),g),V((sx,0,.1)).lerp(V((sx*EL[2][0],EL[2][1],EL[2][2])),g),.45,(sx*.95,.25,-.4)) for sx in(-1,1)]
         for o,p,v,w in J: z=max(0,v*1.5*im-4.6*im*im) if im<v/3.0+.02 else 0; o.location=p+V((0,0,z*.9)); o.rotation_euler=(w*im if z>0 else 0,0,0)
         zb=max(0,1.7*im-4.8*im*im) if im<.36 else 0; bl.location=(.13,-.44,.912+zb*.8); bl.rotation_euler=(zb*7,0,.5); br2.location=(.27,-.50,.910+zb*.5); br2.rotation_euler=(0,zb*6,2.2); G.at(t,[V((.13,-.50,.96)),V((.27,-.55,.95)),V((.0,-.5,.95))],cam,.8); tz(.05*math.sin(t*2)+.20*math.sin(im*13)*s)
         e=ease(t/D); cam.location=mixv((.14,-3.05,1.70),(.12,-2.72,1.76),e)+V((.016*math.sin(im*52),0,.024*math.cos(im*47)))*s; aim(cam,mixv((.04,.1,1.42),(.06,.2,1.46),e)); cam.data.lens=27; cam.data.dof.focus_distance=(cam.location-V((0,.3,1.6))).length
@@ -155,7 +156,7 @@ def s6(sc,cam,D):
         m.t.rotation_euler=(.04,0,.05*(a-y)); m.head.o.rotation_euler=(.03+.03*math.sin(t*2)+.07*z,.10*(a-y),.24*a*(1-y)-.24*y*(1-z)-.10*z); m.head.look(.20*a*(1-y)-.18*y,.08); m.head.face(.9*(1-z)-.1*z,1.5*z,.12+.25*abs(math.sin(t*7))*(1-z)+.4*z); m.head.blink(.16+.75*bump_(t,D*.44,.08)); n.head.o.rotation_euler=(.06,0,-.26*a*(1-y)+.24*y); n.t.rotation_euler.x=0; [n.arm(sx,(sx*.30,-.12,.02),(sx*.1,-.25,-1),(sx,0,.1),.45,(sx*.95,.25,-.4)) for sx in(-1,1)]; tz(.10*math.sin(t*1.9)); G.at(t,[Wl+V(p) for p in((-.03,-.15,.10),(.04,-.13,.08),(0,-.16,.05))],cam,a)
         e=ease(t/D); cam.location=mixv((.12,-2.72,1.76),(.14,-3.05,1.70),e); aim(cam,mixv((.06,.2,1.46),(.04,.1,1.42),e)); cam.data.lens=27; cam.data.dof.focus_distance=(cam.location-V((0,.3,1.6))).length
     return up
-import look; look.kur(); LK={}; LC=dict(s4=dict(f=2.6),s1=dict(f=1.8))
+import look; look.kur(); LK=dict(s4=dict(isik=dict(key=92),poz=.22)); LC=dict(s4=dict(f=2.6),s1=dict(f=1.8))
 ALL=dict(s0=s0,s1=s1,s2=s2,s3=s3,s4=s4,s5=s5,s6=s6)
 def go(name,D,times,scale,spp,out,step=None):
     sc,cam=start(spp,scale); up0=ALL[name](sc,cam,D); up0(0); look.uygula(sc,cam,**(json.loads(os.environ['LK']) if 'LK' in os.environ else LK.get(name,{}))); up=lambda t:(up0(t),look.kamera(cam,t,int(name[1:]),**LC.get(name,{}))); im=sc.render.image_settings; im.file_format='PNG'; im.compression=15

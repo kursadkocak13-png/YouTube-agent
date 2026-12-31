@@ -194,12 +194,15 @@ def s6(sc,cam,D):
     gm=mat('gulm','#c9203e',.55,var=.25,vs=30,sub=.25,sheen=.4); gm2=mat('gulm2','#e0506a',.55,var=.2,vs=30,sub=.25,sheen=.4); rr=random.Random(3); G=[]
     for i in range(20): g=yaprak(gm if i%3 else gm2,el,rr.uniform(.020,.028)); g.location=W+dv*(.125+rr.uniform(-.05,.05))+V((0,rr.uniform(-.040,.040),.022+.0032*i)); g.rotation_euler=(rr.uniform(-.6,.6),rr.uniform(-.6,.6),rr.uniform(0,6)); g['q']=rr.random(); g['h']=list(g.location); G.append(g)
     gunes((-.45,-.25,.75),3.2,'#ffdca8',.03); alan((C.x+1.6,2.2,C.z+1.6),tuple(C),70,'#ffd9a0',.8); alan((C.x-2,-3,C.z+.6),tuple(C),70,'#cfe0ff',2.4)
-    def up(t):
-        u=ease(t/1.0); q=max(0,t-.95); ne=math.sin(2*pi*1.5*q)*(q>0); d=.5+.5*math.sin(2*pi*1.15*q-pi/2) if q>0 else 0; z.at(t,LOC,YON,None,(B0[0]-.16*(1-u)+.008*ne,0),(BS[0]+.05*(1-u)+.022*ne,0,.02*math.sin(t*1.8)),(.12,.30),kapak=max(.22,kirp(t,.55,2.3)),kulak=(.4*kirp(t,.8,2.0),.4*kirp(t,1.4)),dil=d*.85)
-        el.location=C+V((.010*math.sin(t*1.7),.006*math.sin(t*2.1),.008*math.sin(t*1.3)-.03*(1-u)))
+    agz=lambda:z.o.matrix_basis@z.B['head']@(H0+V((0,-.49,-.13))*KB)
+    def up(t,t0=1):
+        u=ease(t/1.0); q=max(0,t-.95); ne=-.95*u+.30*math.sin(2*pi*1.5*q)*min(1,q/.3); d=.5+.5*math.sin(2*pi*1.15*q-pi/2) if q>0 else 0; z.at(t,LOC,YON,None,(B0[0]-.16*(1-u)+.008*ne,0),(BS[0]+.05*(1-u)+.022*ne,0,.02*math.sin(t*1.8)),(.12,.30),kapak=max(.22,kirp(t,.55,2.3)),kulak=(.4*kirp(t,.8,2.0),.4*kirp(t,1.4)),dil=0)
+        if t0 is None: return agz()
+        el.location=agz()+O+V((-.05*(1-u)+.003*math.sin(t*1.7),0,-.06*(1-u)+.005*math.sin(2*pi*1.5*q)*min(1,q/.3)-.003))   # el ağzı izler: iç içe geçmez
         for g in G:
             a=(t-1.0-g['q']*2.6)/.34; g.scale=(1-ease(a),)*3; g.location=mixv(g['h'],tuple(W+dv*.22+V((0,0,.12))),ease(a))
         kam(cam,(C.x-.09+.05*t,C.y-2.55+.10*t,C.z+.34),(C.x-.03,C.y,C.z+.19),39,(C.x+.10,C.y-.10,C.z+.12),1.1,t,6,.6)
+    O=C+V((.010*math.sin(1.65*1.7),.006*math.sin(1.65*2.1),.008*math.sin(1.65*1.3)))-up(1.65,None)
     return up
 # ---------------------------------------------------------------- 7 gece, ay, pencere
 def s7(sc,cam,D):

@@ -1,6 +1,6 @@
 Ama bu sıradan bir çırak değildi. Geleceğin Kanuni'siydi.|
 Evliya Çelebi anlatır: Annesi, bin altınla yalvarmaya geldi.|0.30
-Ama usta yemininden dönmedi. Altınları çırağının önüne koydu.|0.30
+Ama usta yemininden dönmedi. Bin altını çırağının önüne koydu.|0.30
 Şehzade, o altınlardan ince ince tam beş yüz tel çekti.|0.32
 Usta tel demetiyle iki kez vurdu. Beş yüz, beş yüz daha: Bin!|0.30
 Sen altını alır mıydın, yoksa yeminini tutar mıydın?|0.42

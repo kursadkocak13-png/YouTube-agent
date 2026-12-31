@@ -123,5 +123,9 @@
  "129_final": {
   "uploadId": "94176a31-f830-4489-ad3a-64060a82a65d",
   "icerik": "129 Paravan final 1080x1920 30 fps 25,5 sn; post fedfe816-8663-41bf-8031-7659924e0af6"
+ },
+ "130_ses": {
+  "uploadId": "1a41c092-0172-4d30-ae9c-52ccfa01f540",
+  "icerik": "130 Kuyumcu seslendirme 7 satır (130_NNN.wav; v4_lines/NNN.npy olarak kaydet) + 6 yeni efekt: altin1-3, cekic, demet, tel (paketle.py --ac)"
  }
 }

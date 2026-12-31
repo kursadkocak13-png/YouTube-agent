@@ -1,0 +1,23 @@
+{
+ "title": "Kuyumcunun çırağı",
+ "hook_title": "Kuyumcu, şehzadeye bin değnek vuracağına yemin etti",
+ "hook_say": "Kuyumcu, şehzadeye bin değnek vuracağına yemin etti",
+ "hook_alt": [
+  "Usta, şehzade çırağına değneği kaldırdı",
+  "Bir kuyumcu Kanuni'ye ceza kesti"
+ ],
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D modelleme (Blender/Cycles, özgün)",
+ "ses": "kanalın eski sesi (refB, 25 Ara kullanıcı seçimi: 4)",
+ "kaynak": "Evliya Çelebi, Seyahatname 1. kitap, kuyumcular esnafı bahsi (Latin harfli metnin OCR'ı: huggingface.co/datasets/fatihburakkaragoz/evliya-celebi-seyahatname-ocr, sayfa 638-639; ayrıca sayfa 495). Metin: usta Rum Kostanta öfkelenip 'Bin deyenek uram' diye yemin eder; valide bin altın verip affını rica eder, kabul edilmez; bin altın Süleyman'a haddeden tel çektirilir, beş yüz çubuk tel yapılır, ayağına iki kere vurulunca bin değnek olur. Evliya 'meşhur' bir anlatı olarak aktarır; belgelenmiş olay değil, rivayettir. Kişiler ve sahneler temsilî.",
+ "mood": "mystery",
+ "scenes": [
+  {
+   "title": "ÇIRAK",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

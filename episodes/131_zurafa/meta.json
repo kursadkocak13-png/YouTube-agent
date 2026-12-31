@@ -1,0 +1,18 @@
+{
+ "title": "Paşanın zürafası",
+ "hook_title": "Denizciler, bir yolcunun boynu için güverteyi kesti",
+ "hook_say": "Denizciler, bir yolcunun boynu için güverteyi kesti",
+ "hook_scene": 0,
+ "kalip": "v5",
+ "stil": "3D sinematik (Blender/Cycles, özgün model; doku, gökyüzü, fıçı/sandık/kova/sepet Poly Haven CC0)",
+ "ses": "kanalın eski sesi (refB)",
+ "mood": "mystery",
+ "scenes": [
+  {
+   "title": "ZÜRAFA",
+   "sub": "",
+   "move": "push"
+  }
+ ],
+ "end": []
+}

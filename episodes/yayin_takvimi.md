@@ -151,7 +151,7 @@ YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün sto
 - 4 Oca 128 Boğaz dondu (3D, v5, 23,1 sn): TT 15:30Z + IG Reel 5 Oca 18:00Z — ZAMANLANDI (post 01b4c59b-b898-425f-983a-a08655bdbcb1, upload 7dd505e7-2e8d-437f-8dd2-09d09ddb5e6f, geçici tam onay, KANCA+SES GEÇTİ)
 - 5 Oca 129 Paravan (3D, v5, 25,5 sn): TT 15:30Z + IG Reel 6 Oca 18:00Z — ZAMANLANDI (post fedfe816-8663-41bf-8031-7659924e0af6, upload 94176a31-f830-4489-ad3a-64060a82a65d, geçici tam onay, KANCA+SES GEÇTİ)
 - 6 Oca 131 Paşanın zürafası (3D, v5, 26,5 sn): TT 15:30Z + IG Reel 7 Oca 16:00Z (19:00 TR denemesi) — ZAMANLANDI (post 86ce22e8-1382-4ce2-8d75-625b43662210, upload 1ec71707-af67-447a-9229-ece903d6699b, kullanıcı onayı 31 Ara: "Bunu Instagram'a ve TikTok'a yükleyebilirsin"; YouTube'a YÜKLENMEYECEK, kullanıcı 31 Ara; KANCA+SES GEÇTİ)
-- 7 Oca 130 Kuyumcunun çırağı (3D, v5, 28 sn): TT 15:30Z + IG Reel 8 Oca 16:00Z (19:00 TR) + YT Short 12 Oca 18:00Z — TASLAK, HENÜZ ZAMANLANMADI (1 Oca: onay penceresi yanıtsız kapandı; post 16f572a6-536b-49c3-8488-52e71301accb, upload 21489514-031e-48bd-b8ea-6f816a685b83, KANCA+SES GEÇTİ)
+- 7 Oca 130 Kuyumcunun çırağı (3D, v5, 28 sn): TT 15:30Z + IG Reel 8 Oca 16:00Z (19:00 TR) + YT Short 12 Oca 18:00Z — ZAMANLANDI (1 Oca, kullanıcı: "Bugün son kez yüklemelerini yap"; post 16f572a6-536b-49c3-8488-52e71301accb, upload 21489514-031e-48bd-b8ea-6f816a685b83, KANCA+SES GEÇTİ)
 
 ## YouTube 3D Shorts (29 Ara, kullanıcı: 1 Ocak'tan itibaren YouTube'a da bölüştür)
 1–8 Oca 19:00 TR (eski stok 16:00/21:00 yanında), 9 Oca'dan sonra günde 1, 21:00 TR. Var olan gönderiye YouTube hedefi eklenerek yüklendi (orijinal HD dosya).
@@ -166,4 +166,5 @@ YouTube 9 Ocak'tan itibaren günde 1 video, 21:00 TR (18:00Z). Mevcut 2/gün sto
 - 9 Oca 18:00Z 117 Lâgari: "Lâgari Hasan Çelebi Göğe Nasıl Çıktı?" (post c0d28c30, ID j960mLJ5ocs, yüklendi 29 Ara)
 - 10 Oca 18:00Z 119 Karınca: "Kanuni Karıncalar İçin Neden Fetva İstedi?" (post 2ed71f9d, ID elCKgAD4ggI, yüklendi 29 Ara)
 - 11 Oca 18:00Z 129 Paravan: "Sherlock Holmes Osmanlı Sarayına Nasıl Girdi?" (post fedfe816, ID JJAtUhYQ87c, yüklendi 30 Ara)
-- Sıradaki boş YouTube yuvası: 12 Oca 18:00Z
+- 12 Oca 18:00Z 130 Kuyumcu çırağı: "Kanuni'nin Ustası Bin Değneği Nasıl Vurdu?" (post 16f572a6, ID OnuNHCaCTzI, yüklendi 1 Oca)
+- Sıradaki boş YouTube yuvası: 13 Oca 18:00Z (TT 8 Oca 15:30Z, IG 9 Oca)
